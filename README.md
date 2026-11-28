@@ -456,8 +456,10 @@ Data that is only missing something passes every check above, and a page a site 
 drop a set's cards, its logo or an artist's credits. The fetchers refuse to cache a page that lacks what every page
 of its kind holds, and `check_losses.py` compares what the data holds with a git ref (`--base`, `HEAD` by
 default): the printings and sealed products of each set, the printings with each field, each artist's credits and
-the releases with a logo or key art. A count that falls by more than 2 and by more than 5% fails it.
-`--allow-loss` reports a loss that is meant without failing.
+the releases with a logo or key art. A count that falls by more than 2 and by more than 5% fails it. It
+compares a card's printed facts (cost, power, counter, life, colors, attributes and types) card by card instead, so
+a single card that loses one fails it too. A fact Bandai's list had wrong can go for good, when Bandai fixes the list
+or a correction removes it. `--allow-loss` reports a loss that is meant without failing.
 
 ## Development
 

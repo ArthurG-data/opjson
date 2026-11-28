@@ -78,10 +78,10 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
 
-  # A merge into main that changes sets/, data/ or legality/ is released as the next patch version, so readers of the
-  # latest release get it the same day. The daily refresh (refresh.yml) arrives this way. A minor version is still a
-  # tag pushed by hand. tools/release.sh creates the release through the API with GITHUB_TOKEN, and the tag it creates
-  # starts no run, so the release job above does not run for it.
+  # A merge into main that leaves sets/, data/ or legality/ different from the latest release is released as the next
+  # patch version, so readers of the latest release get it the same day. The daily refresh (refresh.yml) arrives this
+  # way. A minor version is still a tag pushed by hand. tools/release.sh creates the release through the API with
+  # GITHUB_TOKEN, and the tag it creates starts no run, so the release job above does not run for it.
   publish:
     needs: validate
     if: github.event_name == 'push' && github.ref == 'refs/heads/main'
@@ -89,27 +89,25 @@ jobs:
     permissions:
       contents: write
     steps:
-      # The whole history and every tag, so the diff can reach the commit before the push and next_version.sh can
-      # read the tags.
+      # The whole history and every tag, so the diff can reach the latest release and next_version.sh can read the
+      # tags.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           fetch-depth: 0
+      # If a merge's release failed, the next merge releases its data, even a merge that changes no data itself. So
+      # this compares the data with the latest release, not with the commit before the push. A run started again
+      # after a newer release checks out a commit older than that release, and releases nothing.
       - id: version
         run: |
-          base=HEAD^
-          if [ "$BEFORE" != 0000000000000000000000000000000000000000 ] && git cat-file -e "$BEFORE^{commit}" 2> /dev/null; then
-            base=$BEFORE
-          fi
-          if git diff --quiet "$base" HEAD -- sets data legality; then
-            echo "the data did not change: nothing to release"
-          elif git tag --points-at HEAD | grep -q '^v'; then
-            echo "HEAD is already released"
+          latest=$(tools/next_version.sh --latest)
+          if ! git merge-base --is-ancestor "$latest" HEAD; then
+            echo "HEAD is older than $latest, the latest release: nothing to release"
+          elif git diff --quiet "$latest" HEAD -- sets data legality; then
+            echo "the data is as $latest released it: nothing to release"
           else
             tag=$(tools/next_version.sh)
             echo "tag=$tag" >> "$GITHUB_OUTPUT"
           fi
-        env:
-          BEFORE: ${{ github.event.before }}
       - if: steps.version.outputs.tag
         uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:

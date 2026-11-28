@@ -1,6 +1,11 @@
+import collections
+import re
 from pathlib import Path
 
+import images
 import refresh
+
+WORKFLOW = Path(__file__).resolve().parents[1] / ".github" / "workflows" / "refresh.yml"
 
 
 def stems(commands):
@@ -55,3 +60,16 @@ def test_prepare_replaces_an_earlier_move_aside_of_the_same_day(tmp_path):
     (tmp_path / "tcgcsv.2026-11-30" / "old").write_text("x")
     refresh.prepare(weekly=False, fresh_tcgcsv=True, cache=tmp_path, today="2026-11-30")
     assert not (tmp_path / "tcgcsv.2026-11-30" / "old").exists()
+
+
+def test_the_refresh_job_keeps_the_images_of_every_source():
+    # The job keeps .cache/images as two Actions cache entries. Each entry's restore and save must list the same paths,
+    # since a restore finds only an entry saved with the same paths. A source in neither entry would be downloaded
+    # again by every run.
+    lists = collections.defaultdict(list)
+    for paths, key in re.findall(r"path: \|\n((?: +\.cache/images/\S+\n)+) +key: (images-[a-z]+)-", WORKFLOW.read_text()):
+        lists[key].append(paths.split())
+    assert sorted(lists) == ["images-bandai", "images-tcgplayer"]
+    for key, (restore, save) in lists.items():
+        assert restore == save, key
+    assert {Path(p).name for restore, _ in lists.values() for p in restore} == {*images.DELAY_S, "hashes.json"}

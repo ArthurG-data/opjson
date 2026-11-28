@@ -482,8 +482,10 @@ passes `--weekly`, and a run started by hand can ask for it. When anything chang
 `mappings/` or this README, the job opens a pull request from the branch `data/refresh`, or updates the one already
 open, and starts CI on it. The job never merges. A person reads the `review/` diffs and merges it. If someone has
 committed to `data/refresh` by hand, the job leaves the branch and its pull request as they are. The images and the
-Bandai and Limitless pages are kept in the Actions cache between runs. With an empty cache, downloading every image
-can take more than one run. Each run keeps what it downloaded, and the next one picks up where it stopped.
+Bandai and Limitless pages are kept in the Actions cache between runs. The images are two entries, Bandai's (about
+2 GB) and TCGplayer's (about 300 MB), and a run saves one only when it downloaded an image into it. With an empty
+cache, downloading every image can take more than one run. Each run keeps what it downloaded, and the next one picks
+up where it stopped.
 
 A refresh run that fails is the notice that something needs a person: a host that refuses the runner, a UUID
 conflict, a loss, or a page a fetcher refused to cache. The run's log says which.

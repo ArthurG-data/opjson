@@ -146,6 +146,25 @@ def test_a_card_only_japan_has_takes_its_japanese_name_and_english_types():
     assert review["untranslatedTypes"] == [{"type": "新種", "cards": 1}]
 
 
+def test_a_card_tcgplayer_minted_takes_the_facts_it_lacks_from_the_japanese_list():
+    # TCGplayer sells an English printing of P-200 that Bandai's English list lacks, so import_tcgplayer minted the
+    # card with only a name and a category (P-160 on 2026-11-28 lost its cost, power, counter, colors, attributes
+    # and types this way).
+    files = {**copy.deepcopy(FILES), "P": {"cards": [
+        {"number": "P-200", "name": "Nami", "names": {"en": "Nami"}, "category": "Character", "source": "tcgplayer",
+         "printings": [{"id": "P-200~tcg999", "set": "P", "rarity": "P", "image": "https://tcg/999.jpg",
+                        "source": "tcgplayer", "identifiers": {"tcgplayerProductIds": [999]}}]}]}}
+    _, files, review = merged(files=files)
+    nami = files["P"]["cards"][0]
+    assert nami["name"] == "Nami" and nami["names"] == {"en": "Nami", "ja": "ナミ"}
+    assert {k: nami.get(k) for k in ("category", "cost", "power", "counter", "life", "colors", "attributes", "types")} \
+        == {"category": "Character", "cost": 1, "power": 2000, "counter": None, "life": None, "colors": ["Red"],
+            "attributes": ["Slash"], "types": ["Straw Hat Crew", "新種"]}
+    assert list(nami)[-1] == "printings"
+    assert review["untranslatedTypes"] == [{"type": "新種", "cards": 1}]
+    assert merged(files=files)[1] == files  # a second run changes nothing
+
+
 def test_the_same_id_in_another_set_is_another_printing():
     # Japan's OP01-001_p1 is a collection card filed under OTHER; English's is the OP-01 parallel.
     printings = [PRINTINGS[0], dataclasses.replace(PRINTINGS[1], series_id="550801", facts={**PRINTINGS[1].facts,

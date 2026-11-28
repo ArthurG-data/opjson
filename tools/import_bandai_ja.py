@@ -149,6 +149,13 @@ def _facts(p: bandai.Printing, corrections: dict[str, dict]) -> dict:
     return {**facts, **corrections.get(p.number, {}).get("facts", {})}
 
 
+def _add_before_printings(card: dict, facts: dict) -> None:
+    """Set facts on card in place, placed just before its printings, where a card from the list has them."""
+    printings = card.pop("printings")
+    card.update(facts)
+    card["printings"] = printings
+
+
 def _twin(en: dict | None, ja_set: str, rarity: str) -> dict | None:
     """The English printing a Japanese one is the same printing as: the one with its Bandai id, when it is in the
     same set (a combined English set such as OP14-EB04 counts for OP14 and EB04) and has the same rarity. Bandai
@@ -222,18 +229,25 @@ def merge(sets: list[dict], files: dict[str, dict], series: list[bandai.Series],
         group = sorted(group, key=_order)
         base = group[0]
         card = cards.get(number)
+        names = [types.get(t) for t in base.facts["types"]]
+        facts = {**_facts(base, corrections), "types": [e or t for t, e in zip(base.facts["types"], names)]}
+        facts = {k: v for k, v in facts.items() if v not in (None, [])}
         if card is None:
-            names = [types.get(t) for t in base.facts["types"]]
             untranslated.update(t for t, e in zip(base.facts["types"], names) if e is None)
-            facts = {**_facts(base, corrections), "types": [e or t for t, e in zip(base.facts["types"], names)]}
-            card = {"number": number, "name": base.name, "names": {"ja": base.name},
-                    **{k: v for k, v in facts.items() if v not in (None, [])}, "printings": []}
+            card = {"number": number, "name": base.name, "names": {"ja": base.name}, **facts, "printings": []}
             body = files.setdefault(import_bandai.card_file(number), {"cards": []})
             body["cards"].append(card)
             body["cards"].sort(key=lambda c: c["number"])
             cards[number] = card
         else:
             card["names"]["ja"] = base.name
+            if card.get("source") == "tcgplayer":
+                # A card TCGplayer minted, because Bandai's English list lacks it, has only a name and a category.
+                # The Japanese list gives it the rest. A card from Bandai's English list keeps its own facts.
+                missing = {k: v for k, v in facts.items() if card.get(k) in (None, [])}
+                if "types" in missing:
+                    untranslated.update(t for t, e in zip(base.facts["types"], names) if e is None)
+                _add_before_printings(card, missing)
         for p in group:
             twin = _twin(english.get(p.printing_id), code_of[p.series_id], p.rarity)
             printing_id = p.printing_id + "~ja"

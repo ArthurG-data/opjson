@@ -488,9 +488,11 @@ can take more than one run. Each run keeps what it downloaded, and the next one 
 A refresh run that fails is the notice that something needs a person: a host that refuses the runner, a UUID
 conflict, a loss, or a page a fetcher refused to cache. The run's log says which.
 
-- **A merge into `main` that changes `sets/`, `data/` or `legality/`** is released as the next patch version
-  (`tools/next_version.sh`) by CI's `publish` job, through `tools/release.sh`. Merging a refresh pull request that
-  changes only `review/`, `mappings/` or the README releases nothing, and its body says so.
+- **A merge into `main` that leaves `sets/`, `data/` or `legality/` different from the latest release** is
+  released as the next patch version (`tools/next_version.sh`) by CI's `publish` job, through `tools/release.sh`.
+  Because it compares with the latest release and not with the commit before, the next merge releases the data of
+  a merge whose release failed. Merging a refresh pull request that changes only `review/`, `mappings/` or the README
+  releases nothing unless an earlier release failed, and its body says which.
 - **A minor version** is a tag pushed by hand (`git tag -a v0.5.0`, then `git push origin v0.5.0`). CI builds it and
   attaches the files.
 

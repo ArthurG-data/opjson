@@ -140,6 +140,9 @@ jobs:
             exit 0
           fi
           bot="41898282+github-actions[bot]@users.noreply.github.com"
+          # The body says whether merging releases anything. The publish job in ci.yml compares with the latest
+          # release, so the body does too.
+          latest=$(tools/next_version.sh --latest)
           # gh fails the step when GitHub cannot answer, rather than read an error as "no pull request open".
           open=$(gh pr list --head "$BRANCH" --state open --json number --jq length)
           # A commit on the open pull request's branch that anyone else authored or committed is a person's work,
@@ -180,8 +183,8 @@ jobs:
             echo
             echo "Checked in the refresh run: the validator (with the UUID history against main), the losses against main and the tests."
             echo
-            if git diff --quiet HEAD~1 HEAD -- sets data legality; then
-              echo "Nothing under \`sets/\`, \`data/\` or \`legality/\` changed, so merging releases nothing."
+            if git diff --quiet "$latest" HEAD -- sets data legality; then
+              echo "\`sets/\`, \`data/\` and \`legality/\` are as $latest released them, so merging releases nothing."
             else
               echo "Merging releases the data as the next patch version."
             fi

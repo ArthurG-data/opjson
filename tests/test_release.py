@@ -22,6 +22,12 @@ def test_next_version_sorts_by_version(tmp_path):
     assert out.stdout.strip() == "v0.10.2"
 
 
+def test_latest_is_the_highest_release_tag(tmp_path):
+    repo = repo_with_tags(tmp_path, "v0.9.3", "v0.10.1", "v0.4.0", "data-2026")
+    out = subprocess.run([TOOLS / "next_version.sh", "--latest"], cwd=repo, capture_output=True, text=True, check=True)
+    assert out.stdout.strip() == "v0.10.1"
+
+
 def test_next_version_without_a_tag_fails(tmp_path):
     repo = repo_with_tags(tmp_path)
     out = subprocess.run([TOOLS / "next_version.sh"], cwd=repo, capture_output=True, text=True)

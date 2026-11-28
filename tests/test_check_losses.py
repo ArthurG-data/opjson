@@ -53,3 +53,31 @@ def test_the_data_at_head_loads_and_tallies(tmp_path):
     sets, cards, sealed = check_losses.load_at("HEAD", tmp_path)
     count = check_losses.tally(sets, cards, sealed)
     assert count["sets"] > 0 and count["cards"] > 0 and count["en printings in OP01"] > 0
+
+
+def promos(**facts_by_number) -> dict:
+    return {"P": {"cards": [{"number": n, "name": "N", "names": {"en": "N"}, "category": "Character", **facts,
+                             "printings": [{"id": n, "set": "P", "image": "x", "source": "bandai"}]}
+                            for n, facts in facts_by_number.items()]}}
+
+
+def test_a_card_that_loses_a_fact_is_a_loss_even_alone():
+    # import_tcgplayer once rebuilt P-160 from its TCGplayer listing, which gave it a name and nothing else. That is one
+    # card of 145 in its file, under every count's threshold.
+    base = promos(**{"P-160": {"cost": 2, "power": 3000, "colors": ["Yellow"]}, "P-001": {"cost": 1}})
+    now = promos(**{"P-160": {"colors": ["Yellow"]}, "P-001": {"cost": 1}})
+    assert check_losses.lost_facts(base, now) == ["P-160 lost cost, power"]
+    assert check_losses.lost_facts(now, base) == []
+
+
+def test_a_card_that_is_gone_loses_no_facts():
+    # The count of a set's printings catches cards gone missing; the facts of one withdrawn card are not a loss.
+    base = promos(**{"P-160": {"cost": 2}, "P-001": {"cost": 1}})
+    assert check_losses.lost_facts(base, promos(**{"P-001": {"cost": 1}})) == []
+
+
+def test_compare_reports_the_counts_and_the_lost_facts():
+    base = promos(**{f"P-{i:03d}": {"cost": 1} for i in range(100)})
+    now = promos(**{f"P-{i:03d}": {} for i in range(1)}, **{f"P-{i:03d}": {"cost": 1} for i in range(1, 90)})
+    assert check_losses.compare((SETS, base, {}), (SETS, now, {})) == [
+        "cards: 100 -> 90 (lost 10)", "en printings in P: 100 -> 90 (lost 10)", "P-000 lost cost"]

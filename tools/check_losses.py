@@ -1,4 +1,5 @@
-"""Compare the data with a git ref and fail when it lost more than a few of anything. Exits 1 on a loss.
+"""Compare the data with a git ref and fail when it lost more than a few of anything, or a card lost a fact. Exits 1
+on a loss.
 
     uv run python tools/check_losses.py [--base HEAD] [--allow-loss]
 
@@ -8,6 +9,12 @@ missing something. This one counts what the data holds (the printings and sealed
 printings with each field, overall and per set, each artist's credits, the releases with a logo or key art) and
 compares each count with the same count at --base: a count that fell by more than MIN_LOSS and by more than
 LOSS_SHARE of itself is a loss. A gain is never one.
+
+It compares a card's facts (its cost, power, colors and the rest of CARD_FIELDS) card by card instead. A card at
+both refs that lacks a fact it had is a loss. A printed fact does not go away, so a lost one is usually a tool that
+rebuilt the card from a source without it, which strips that card alone and shows in no count. A fact Bandai's list
+had wrong can go for good, when Bandai fixes the list or an entry in mappings/bandai_corrections.json removes it.
+That is a loss that is meant (below).
 
 Run it after a pipeline run, before committing (the default base is HEAD). CI runs it on a pull request against
 the branch it targets. When a loss is meant (Bandai withdrew a card), --allow-loss prints it and exits 0, and
@@ -29,6 +36,7 @@ MIN_LOSS = 2
 LOSS_SHARE = 0.05
 # The fields of a printing whose absence nothing else notices.
 PRINTING_FIELDS = ("artist", "finishes", "artOf", "twinOf", "block", "treatments", "promoTypes")
+CARD_FIELDS = ("cost", "power", "counter", "life", "colors", "attributes", "types")
 DATA = ("sets", "data/cards", "data/sealed")
 
 
@@ -73,6 +81,23 @@ def losses(base: collections.Counter, now: collections.Counter) -> list[str]:
     return out
 
 
+def lost_facts(base: dict[str, dict], now: dict[str, dict]) -> list[str]:
+    """A message for each card at both base and now that lacks one of the CARD_FIELDS it had at base."""
+    had = {card["number"]: card for body in base.values() for card in body["cards"]}
+    out = []
+    for body in now.values():
+        for card in body["cards"]:
+            was = had.get(card["number"], {})
+            if gone := [key for key in CARD_FIELDS if key in was and key not in card]:
+                out.append(f"{card['number']} lost {', '.join(gone)}")
+    return sorted(out)
+
+
+def compare(base: tuple, now: tuple) -> list[str]:
+    """Every loss from base to now, each a (sets, cards, sealed) tuple as load_at returns."""
+    return losses(tally(*base), tally(*now)) + lost_facts(base[1], now[1])
+
+
 def load_at(ref: str, into: Path) -> tuple[list[dict], dict[str, dict], dict[str, dict]]:
     """The sets, cards and sealed products as committed at ref, unpacked into the directory into."""
     present = subprocess.run(["git", "ls-tree", "--name-only", ref, "--", *DATA], cwd=opjson.ROOT, check=True,
@@ -91,9 +116,8 @@ def main() -> None:
     ap.add_argument("--allow-loss", action="store_true", help="print the losses but exit 0")
     args = ap.parse_args()
     with tempfile.TemporaryDirectory(prefix="opjson-base-") as tmp:
-        base = tally(*load_at(args.base, Path(tmp)))
-    now = tally(opjson.load_sets(), opjson.load_cards(), opjson.load_sealed())
-    found = losses(base, now)
+        base = load_at(args.base, Path(tmp))
+    found = compare(base, (opjson.load_sets(), opjson.load_cards(), opjson.load_sealed()))
     for message in found:
         print(message)
     print(f"{len(found)} losses against {args.base}")

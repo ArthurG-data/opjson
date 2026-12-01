@@ -2725,6 +2725,36 @@
           "artist": "BISAI"
         },
         {
+          "id": "EB04-027_p1",
+          "uuid": "882e829c-3748-5794-a9f3-1b7b7f63a2cd",
+          "versionId": "d56a0292-9088-5791-9667-fb2cfab91867",
+          "set": "OTHER",
+          "rarity": "R",
+          "block": "4",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB04-027_p1.png",
+          "cardSet": "Gift Collection -ONE PIECE Heroines- [GC-2026]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              735316
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Boa Hancock (Gift Collection -ONE PIECE Heroines- Set)",
+            "match": "image",
+            "distance": 7
+          },
+          "promoTypes": [
+            {
+              "type": "retail_product",
+              "category": "retail"
+            }
+          ]
+        },
+        {
           "id": "EB04-027~ja",
           "uuid": "32670272-c0a4-5b11-b409-a561b279b460",
           "versionId": "0e91ae08-d57a-58c8-bf92-b788e4bb81c6",
@@ -3396,6 +3426,17 @@
           "artist": "Sunohara"
         },
         {
+          "id": "EB04-034_p2",
+          "uuid": "b0b62139-8ea8-5144-a665-ec158e1f3eed",
+          "versionId": "9bff5fd6-0cbd-5e3e-990f-c579e066f3c6",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB04-034_p2.png",
+          "cardSet": "Illustration Box Vol.9",
+          "source": "bandai"
+        },
+        {
           "id": "EB04-034~tcg671803",
           "uuid": "5b7dfd79-a114-5fa9-9fc3-8d3a40b90acd",
           "versionId": "c916930c-071a-5fdd-be09-20eac0aecfd3",
@@ -3424,6 +3465,31 @@
             }
           ],
           "artist": "Sunohara"
+        },
+        {
+          "id": "EB04-034~tcg733586",
+          "uuid": "4279ef48-01e8-551f-8b08-176d2f106744",
+          "versionId": "a733777d-0162-5267-9201-9d099d405e16",
+          "set": "P",
+          "rarity": "C",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/733586_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              733586
+            ]
+          },
+          "tcgplayer": {
+            "name": "Charlotte Pudding (Illustration Box Vol.9)",
+            "match": "minted",
+            "distance": null
+          },
+          "promoTypes": [
+            {
+              "type": "retail_product",
+              "category": "retail"
+            }
+          ]
         },
         {
           "id": "EB04-034~ja",
@@ -5188,6 +5254,9 @@
             "match": "minted",
             "distance": null
           },
+          "finishes": [
+            "foil"
+          ],
           "promoTypes": [
             {
               "type": "championship",

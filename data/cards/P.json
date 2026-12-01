@@ -5264,6 +5264,19 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 4,
+      "power": 5000,
+      "counter": 1000,
+      "colors": [
+        "Black"
+      ],
+      "attributes": [
+        "Slash"
+      ],
+      "types": [
+        "Heart Pirates",
+        "Dressrosa"
+      ],
       "printings": [
         {
           "id": "P-038~tcg544794",
@@ -5343,6 +5356,9 @@
             "match": "minted",
             "distance": null
           },
+          "finishes": [
+            "foil"
+          ],
           "promoTypes": [
             {
               "type": "championship",
@@ -5454,6 +5470,18 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 8,
+      "power": 10000,
+      "colors": [
+        "Purple"
+      ],
+      "attributes": [
+        "Strike"
+      ],
+      "types": [
+        "The Four Emperors",
+        "Animal Kingdom Pirates"
+      ],
       "printings": [
         {
           "id": "P-040~tcg709539",
@@ -9127,6 +9155,19 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 6,
+      "power": 8000,
+      "counter": 1000,
+      "colors": [
+        "Yellow"
+      ],
+      "attributes": [
+        "Special"
+      ],
+      "types": [
+        "Land of Wano",
+        "Kouzuki Clan"
+      ],
       "printings": [
         {
           "id": "P-064~tcg544797",
@@ -9393,6 +9434,19 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 4,
+      "power": 5000,
+      "counter": 1000,
+      "colors": [
+        "Blue"
+      ],
+      "attributes": [
+        "Special"
+      ],
+      "types": [
+        "The Seven Warlords of the Sea",
+        "Kuja Pirates"
+      ],
       "printings": [
         {
           "id": "P-066~tcg552138",
@@ -9460,6 +9514,18 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 5,
+      "power": 6000,
+      "colors": [
+        "Green"
+      ],
+      "attributes": [
+        "Special"
+      ],
+      "types": [
+        "Supernovas",
+        "Kid Pirates"
+      ],
       "printings": [
         {
           "id": "P-067~tcg552050",
@@ -11622,6 +11688,20 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 7,
+      "power": 9000,
+      "counter": 1000,
+      "colors": [
+        "Red"
+      ],
+      "attributes": [
+        "Strike"
+      ],
+      "types": [
+        "The Four Emperors",
+        "Egghead",
+        "Straw Hat Crew"
+      ],
       "printings": [
         {
           "id": "P-080~tcg580056",
@@ -12864,6 +12944,18 @@
       },
       "category": "Leader",
       "source": "tcgplayer",
+      "power": 5000,
+      "life": 4,
+      "colors": [
+        "Red",
+        "Purple"
+      ],
+      "attributes": [
+        "Slash"
+      ],
+      "types": [
+        "Heart Pirates"
+      ],
       "printings": [
         {
           "id": "P-086~tcg620834",
@@ -13730,6 +13822,9 @@
             "match": "minted",
             "distance": null
           },
+          "finishes": [
+            "foil"
+          ],
           "promoTypes": [
             {
               "type": "championship",
@@ -16234,6 +16329,19 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 3,
+      "power": 2000,
+      "counter": 1000,
+      "colors": [
+        "Green"
+      ],
+      "attributes": [
+        "Strike"
+      ],
+      "types": [
+        "Supernovas",
+        "Straw Hat Crew"
+      ],
       "printings": [
         {
           "id": "P-108~tcg709561",
@@ -16261,6 +16369,50 @@
               "type": "event_pack",
               "category": "event"
             }
+          ]
+        },
+        {
+          "id": "P-108~tcg725427",
+          "uuid": "98076414-c3eb-5e62-b308-5861d12fd71e",
+          "versionId": "0c58ef7e-ba54-573c-8d84-855f65a9a0e0",
+          "set": "P",
+          "rarity": "P",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/725427_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              725427
+            ]
+          },
+          "tcgplayer": {
+            "name": "Monkey.D.Luffy (P-108) (Mini Case Set Vol. 3 Sunohara Artwork)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "P-108~tcg725429",
+          "uuid": "c30c6d67-dd7c-5f83-8637-ce7993a75a46",
+          "versionId": "d4de2f34-6469-57ed-9a3e-cf26b9f05b9c",
+          "set": "P",
+          "rarity": "P",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/725429_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              725429
+            ]
+          },
+          "tcgplayer": {
+            "name": "Monkey.D.Luffy (P-108) (Mini Case Set Vol. 3 Ryuda Artwork)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
           ]
         },
         {
@@ -16357,7 +16509,7 @@
             "nonfoil"
           ],
           "tcgplayer": {
-            "name": "Monkey.D.Luffy (4th Anniversary)",
+            "name": "Monkey.D.Luffy (OP17 4th Anniversary)",
             "match": "whole-card",
             "distance": 2
           },
@@ -16387,7 +16539,7 @@
             "foil"
           ],
           "tcgplayer": {
-            "name": "Monkey.D.Luffy (4th Anniversary) (Winner)",
+            "name": "Monkey.D.Luffy (OP17 4th Anniversary) (Winner)",
             "match": "image",
             "distance": 3
           },
@@ -16500,6 +16652,36 @@
             }
           ],
           "artist": "BISAI"
+        },
+        {
+          "id": "P-111_p2",
+          "uuid": "f971bf12-0dba-544e-a1d2-70223577a6c6",
+          "versionId": "b73c9538-9e7a-54a5-a3ee-150d8c37aed5",
+          "set": "OTHER",
+          "rarity": "P",
+          "block": "4",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/P-111_p2.png",
+          "cardSet": "Gift Collection -ONE PIECE Heroines- [GC-2026]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              735317
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Nico Robin (Gift Collection -ONE PIECE Heroines- Set)",
+            "match": "image",
+            "distance": 8
+          },
+          "promoTypes": [
+            {
+              "type": "retail_product",
+              "category": "retail"
+            }
+          ]
         },
         {
           "id": "P-111~ja",
@@ -16736,6 +16918,19 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 4,
+      "power": 5000,
+      "counter": 1000,
+      "colors": [
+        "Green"
+      ],
+      "attributes": [
+        "Slash"
+      ],
+      "types": [
+        "Supernovas",
+        "Straw Hat Crew"
+      ],
       "printings": [
         {
           "id": "P-114~tcg683972",
@@ -16890,6 +17085,19 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 2,
+      "power": 1000,
+      "counter": 1000,
+      "colors": [
+        "Black"
+      ],
+      "attributes": [
+        "Strike"
+      ],
+      "types": [
+        "Straw Hat Crew",
+        "Former Baroque Works"
+      ],
       "printings": [
         {
           "id": "P-116~tcg709566",
@@ -17009,6 +17217,19 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 6,
+      "power": 6000,
+      "counter": 1000,
+      "colors": [
+        "Yellow"
+      ],
+      "attributes": [
+        "Wisdom"
+      ],
+      "types": [
+        "Egghead",
+        "Scientist"
+      ],
       "printings": [
         {
           "id": "P-118~tcg709632",
@@ -17198,6 +17419,468 @@
       ]
     },
     {
+      "number": "P-122",
+      "uuid": "5b1e2c45-5887-5c0e-9404-b17006c4fb7c",
+      "oracleId": "2c7fdbcb-3a98-5091-8939-718c03314e5a",
+      "name": "エース＆サボ＆ルフィ",
+      "names": {
+        "ja": "エース＆サボ＆ルフィ"
+      },
+      "category": "Leader",
+      "power": 5000,
+      "life": 5,
+      "colors": [
+        "Red"
+      ],
+      "attributes": [
+        "Strike"
+      ],
+      "types": [
+        "Navy"
+      ],
+      "printings": [
+        {
+          "id": "P-122~ja",
+          "uuid": "99a9bacf-e46a-59b8-966e-eaebe1548232",
+          "versionId": "8291fcf5-b13e-5739-818b-a85b24f1353c",
+          "language": "ja",
+          "set": "P",
+          "rarity": "P",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/P-122.png",
+          "cardSet": "週刊少年ジャンプ4・5合併特大号応募者全員サービス（2025年12月22日売）",
+          "source": "bandai"
+        }
+      ]
+    },
+    {
+      "number": "P-123",
+      "uuid": "bd6a31b7-5fd7-5546-8986-e69d8dd2f8e1",
+      "oracleId": "1a8cb175-da92-5075-88a1-7f9038d673ae",
+      "name": "エドワード・ニューゲート",
+      "names": {
+        "ja": "エドワード・ニューゲート"
+      },
+      "category": "Character",
+      "cost": 10,
+      "power": 12000,
+      "counter": 1000,
+      "colors": [
+        "Red"
+      ],
+      "attributes": [
+        "Special"
+      ],
+      "types": [
+        "The Four Emperors",
+        "Whitebeard Pirates"
+      ],
+      "printings": [
+        {
+          "id": "P-123~ja",
+          "uuid": "996182cb-5b32-5f3f-a46f-4065303c0c70",
+          "versionId": "4cb3c77d-1a28-5d90-a8b4-e7f713ff949c",
+          "language": "ja",
+          "set": "P",
+          "rarity": "P",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/P-123.png",
+          "cardSet": "週刊少年ジャンプ4・5合併特大号応募者全員サービス（2025年12月22日売）",
+          "source": "bandai"
+        }
+      ]
+    },
+    {
+      "number": "P-124",
+      "uuid": "04bb9e69-687a-5952-b7d4-adddafc07c66",
+      "oracleId": "6331c9db-26d5-54b0-8ff9-caefc8b2f131",
+      "name": "カーリー・ダダン",
+      "names": {
+        "ja": "カーリー・ダダン"
+      },
+      "category": "Character",
+      "cost": 3,
+      "power": 5000,
+      "counter": 1000,
+      "colors": [
+        "Red"
+      ],
+      "attributes": [
+        "Slash"
+      ],
+      "types": [
+        "Mountain Bandits"
+      ],
+      "printings": [
+        {
+          "id": "P-124~ja",
+          "uuid": "a04f9b41-640f-5bd9-a722-11a95bffa0d3",
+          "versionId": "8862aef6-90c1-52e1-9f8d-ca6572b89471",
+          "language": "ja",
+          "set": "P",
+          "rarity": "P",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/P-124.png",
+          "cardSet": "週刊少年ジャンプ4・5合併特大号応募者全員サービス（2025年12月22日売）",
+          "source": "bandai"
+        }
+      ]
+    },
+    {
+      "number": "P-125",
+      "uuid": "ab02f239-09ab-5d3a-8b6f-5ab8fc31daf9",
+      "oracleId": "54c94b79-d9e0-58a0-97f1-ec2e024f86ab",
+      "name": "コビー",
+      "names": {
+        "ja": "コビー"
+      },
+      "category": "Character",
+      "cost": 4,
+      "power": 6000,
+      "counter": 1000,
+      "colors": [
+        "Red"
+      ],
+      "attributes": [
+        "Strike"
+      ],
+      "types": [
+        "Navy",
+        "SWORD"
+      ],
+      "printings": [
+        {
+          "id": "P-125~ja",
+          "uuid": "d8e048f4-beee-5566-be98-ca6788642a84",
+          "versionId": "d69ec9d7-4ff9-584b-83d5-73cbc371b37e",
+          "language": "ja",
+          "set": "P",
+          "rarity": "P",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/P-125.png",
+          "cardSet": "週刊少年ジャンプ4・5合併特大号応募者全員サービス（2025年12月22日売）",
+          "source": "bandai"
+        }
+      ]
+    },
+    {
+      "number": "P-126",
+      "uuid": "16ced823-8c56-5ef7-87bc-589a8d702c63",
+      "oracleId": "cf50880c-1576-5670-b996-cc0eccb4e805",
+      "name": "サボ",
+      "names": {
+        "ja": "サボ"
+      },
+      "category": "Character",
+      "cost": 4,
+      "power": 6000,
+      "colors": [
+        "Red"
+      ],
+      "attributes": [
+        "Strike"
+      ],
+      "types": [
+        "Navy"
+      ],
+      "printings": [
+        {
+          "id": "P-126~ja",
+          "uuid": "23d0243d-810e-5bde-bc4d-29f54008e7e6",
+          "versionId": "238bf534-c4d4-5b7e-b462-229806a8647d",
+          "language": "ja",
+          "set": "P",
+          "rarity": "P",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/P-126.png",
+          "cardSet": "週刊少年ジャンプ4・5合併特大号応募者全員サービス（2025年12月22日売）",
+          "source": "bandai"
+        }
+      ]
+    },
+    {
+      "number": "P-127",
+      "uuid": "c761134d-a711-5316-939c-aea147dc162e",
+      "oracleId": "64a39524-30cf-5533-a8cd-a1ad7ff299a8",
+      "name": "シャンクス",
+      "names": {
+        "ja": "シャンクス"
+      },
+      "category": "Character",
+      "cost": 6,
+      "power": 7000,
+      "counter": 2000,
+      "colors": [
+        "Red"
+      ],
+      "attributes": [
+        "Slash"
+      ],
+      "types": [
+        "The Four Emperors",
+        "Red-Haired Pirates"
+      ],
+      "printings": [
+        {
+          "id": "P-127~ja",
+          "uuid": "3758f971-5a73-5161-92fd-34392d18f829",
+          "versionId": "4d0e788e-dea2-52d0-827d-b5df2b107653",
+          "language": "ja",
+          "set": "P",
+          "rarity": "P",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/P-127.png",
+          "cardSet": "週刊少年ジャンプ4・5合併特大号応募者全員サービス（2025年12月22日売）",
+          "source": "bandai"
+        }
+      ]
+    },
+    {
+      "number": "P-128",
+      "uuid": "2a1ccfba-deb6-56ed-8a1f-730ff3a0f47f",
+      "oracleId": "a69ea3e6-d5e3-50c0-8b00-5a3c94a9abae",
+      "name": "ポートガス・Ｄ・エース",
+      "names": {
+        "ja": "ポートガス・Ｄ・エース"
+      },
+      "category": "Character",
+      "cost": 5,
+      "power": 6000,
+      "counter": 1000,
+      "colors": [
+        "Red"
+      ],
+      "attributes": [
+        "Strike"
+      ],
+      "types": [
+        "Navy"
+      ],
+      "printings": [
+        {
+          "id": "P-128~ja",
+          "uuid": "a7c0de95-e748-5b41-9fbd-9059334f33fd",
+          "versionId": "aab8ef6a-a969-5e4e-8b7f-b3e1a3aace8c",
+          "language": "ja",
+          "set": "P",
+          "rarity": "P",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/P-128.png",
+          "cardSet": "週刊少年ジャンプ4・5合併特大号応募者全員サービス（2025年12月22日売）",
+          "source": "bandai"
+        }
+      ]
+    },
+    {
+      "number": "P-129",
+      "uuid": "c2e6e54a-a473-5338-9069-34a16d8c8ca9",
+      "oracleId": "8f63dffa-731f-5a97-9993-f97ba6ee6580",
+      "name": "マキノ",
+      "names": {
+        "ja": "マキノ"
+      },
+      "category": "Character",
+      "cost": 1,
+      "counter": 2000,
+      "colors": [
+        "Red"
+      ],
+      "attributes": [
+        "Wisdom"
+      ],
+      "types": [
+        "Windmill Village"
+      ],
+      "printings": [
+        {
+          "id": "P-129~ja",
+          "uuid": "4ec46051-eeb2-55af-a18a-c68abb161d7b",
+          "versionId": "38f2abbe-765e-5efd-baf1-a01262dc47d8",
+          "language": "ja",
+          "set": "P",
+          "rarity": "P",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/P-129.png",
+          "cardSet": "週刊少年ジャンプ4・5合併特大号応募者全員サービス（2025年12月22日売）",
+          "source": "bandai"
+        }
+      ]
+    },
+    {
+      "number": "P-130",
+      "uuid": "f1b08fb0-d5ad-520b-a646-ba5c52a89eb6",
+      "oracleId": "d722a6d1-2792-5bf3-b73b-9a791ade484f",
+      "name": "モンキー・Ｄ・ガープ",
+      "names": {
+        "ja": "モンキー・Ｄ・ガープ"
+      },
+      "category": "Character",
+      "cost": 1,
+      "power": 2000,
+      "counter": 1000,
+      "colors": [
+        "Red"
+      ],
+      "attributes": [
+        "Strike"
+      ],
+      "types": [
+        "Navy"
+      ],
+      "printings": [
+        {
+          "id": "P-130~ja",
+          "uuid": "87cf3651-2989-5317-941d-b60feba5c722",
+          "versionId": "a03028ac-48e3-5453-a2e9-efaebac322d0",
+          "language": "ja",
+          "set": "P",
+          "rarity": "P",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/P-130.png",
+          "cardSet": "週刊少年ジャンプ4・5合併特大号応募者全員サービス（2025年12月22日売）",
+          "source": "bandai"
+        }
+      ]
+    },
+    {
+      "number": "P-131",
+      "uuid": "f47ecd12-1954-5766-8888-e1803d9de42e",
+      "oracleId": "4540f17f-75a6-5683-bcd2-0e566e5d9613",
+      "name": "モンキー・Ｄ・ドラゴン",
+      "names": {
+        "ja": "モンキー・Ｄ・ドラゴン"
+      },
+      "category": "Character",
+      "cost": 5,
+      "power": 6000,
+      "counter": 2000,
+      "colors": [
+        "Red"
+      ],
+      "attributes": [
+        "Special"
+      ],
+      "types": [
+        "Revolutionary Army"
+      ],
+      "printings": [
+        {
+          "id": "P-131~ja",
+          "uuid": "78201893-893d-50be-8581-0a5254d2b8e3",
+          "versionId": "f3abb295-895e-5c1c-875c-d7434c66a294",
+          "language": "ja",
+          "set": "P",
+          "rarity": "P",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/P-131.png",
+          "cardSet": "週刊少年ジャンプ4・5合併特大号応募者全員サービス（2025年12月22日売）",
+          "source": "bandai"
+        }
+      ]
+    },
+    {
+      "number": "P-132",
+      "uuid": "56c32a91-b275-5c8b-b2b2-96d8c971550c",
+      "oracleId": "2b6bfd5b-81f5-55ff-8afe-31c9d860a48c",
+      "name": "モンキー・Ｄ・ルフィ",
+      "names": {
+        "ja": "モンキー・Ｄ・ルフィ"
+      },
+      "category": "Character",
+      "cost": 4,
+      "power": 6000,
+      "colors": [
+        "Red"
+      ],
+      "attributes": [
+        "Strike"
+      ],
+      "types": [
+        "Navy"
+      ],
+      "printings": [
+        {
+          "id": "P-132~ja",
+          "uuid": "a72d43ec-e437-599e-90fc-039c23bd1727",
+          "versionId": "873a59ef-5bb0-5208-b5dd-28790e597738",
+          "language": "ja",
+          "set": "P",
+          "rarity": "P",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/P-132.png",
+          "cardSet": "週刊少年ジャンプ4・5合併特大号応募者全員サービス（2025年12月22日売）",
+          "source": "bandai"
+        }
+      ]
+    },
+    {
+      "number": "P-133",
+      "uuid": "89f8998d-9138-5c7b-ab7c-350b902f5e22",
+      "oracleId": "b274781a-f3db-5d97-90cf-6d348a4a90b6",
+      "name": "ヤマト",
+      "names": {
+        "ja": "ヤマト"
+      },
+      "category": "Character",
+      "cost": 4,
+      "power": 5000,
+      "counter": 1000,
+      "colors": [
+        "Red"
+      ],
+      "attributes": [
+        "Strike"
+      ],
+      "types": [
+        "Land of Wano"
+      ],
+      "printings": [
+        {
+          "id": "P-133~ja",
+          "uuid": "a2cda428-07d5-51a0-ac50-ab6ba574a1db",
+          "versionId": "0690ad98-3dea-5da2-9fe7-5c308e00c0b7",
+          "language": "ja",
+          "set": "P",
+          "rarity": "P",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/P-133.png",
+          "cardSet": "週刊少年ジャンプ4・5合併特大号応募者全員サービス（2025年12月22日売）",
+          "source": "bandai"
+        }
+      ]
+    },
+    {
+      "number": "P-134",
+      "uuid": "16af21e0-9b9e-5b04-bfae-facd52764ffd",
+      "oracleId": "965e48dc-e216-5718-937a-4f90f6b50451",
+      "name": "食い逃げ常習犯",
+      "names": {
+        "ja": "食い逃げ常習犯"
+      },
+      "category": "Event",
+      "cost": 1,
+      "colors": [
+        "Red"
+      ],
+      "types": [
+        "Goa Kingdom"
+      ],
+      "printings": [
+        {
+          "id": "P-134~ja",
+          "uuid": "10a327f1-51e7-598f-8d35-036c1334394f",
+          "versionId": "3552baed-02e4-55eb-b28f-c39aaafa8ad1",
+          "language": "ja",
+          "set": "P",
+          "rarity": "P",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/P-134.png",
+          "cardSet": "週刊少年ジャンプ4・5合併特大号応募者全員サービス（2025年12月22日売）",
+          "source": "bandai"
+        }
+      ]
+    },
+    {
       "number": "P-135",
       "uuid": "d2431a20-12ed-545d-a3c6-13a0e75d9c9a",
       "oracleId": "e0c6e00f-147a-5166-80b3-d4ba77aa8621",
@@ -17315,6 +17998,18 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 1,
+      "power": 2000,
+      "counter": 2000,
+      "colors": [
+        "Red"
+      ],
+      "attributes": [
+        "Ranged"
+      ],
+      "types": [
+        "Straw Hat Crew"
+      ],
       "printings": [
         {
           "id": "P-136~tcg690672",
@@ -17370,6 +18065,18 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 6,
+      "power": 7000,
+      "counter": 1000,
+      "colors": [
+        "Red"
+      ],
+      "attributes": [
+        "Strike"
+      ],
+      "types": [
+        "Straw Hat Crew"
+      ],
       "printings": [
         {
           "id": "P-137~tcg690673",
@@ -17425,6 +18132,19 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 3,
+      "power": 4000,
+      "counter": 1000,
+      "colors": [
+        "Red"
+      ],
+      "attributes": [
+        "Strike"
+      ],
+      "types": [
+        "Animal",
+        "Straw Hat Crew"
+      ],
       "printings": [
         {
           "id": "P-138~tcg690674",
@@ -17480,6 +18200,18 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 5,
+      "power": 6000,
+      "counter": 1000,
+      "colors": [
+        "Red"
+      ],
+      "attributes": [
+        "Wisdom"
+      ],
+      "types": [
+        "Straw Hat Crew"
+      ],
       "printings": [
         {
           "id": "P-139~tcg690671",
@@ -17535,6 +18267,17 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 7,
+      "power": 8000,
+      "colors": [
+        "Red"
+      ],
+      "attributes": [
+        "Strike"
+      ],
+      "types": [
+        "Straw Hat Crew"
+      ],
       "printings": [
         {
           "id": "P-140~tcg690669",
@@ -17590,6 +18333,18 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 7,
+      "power": 6000,
+      "counter": 1000,
+      "colors": [
+        "Red"
+      ],
+      "attributes": [
+        "Slash"
+      ],
+      "types": [
+        "Straw Hat Crew"
+      ],
       "printings": [
         {
           "id": "P-141~tcg690670",
@@ -17645,6 +18400,13 @@
       },
       "category": "Stage",
       "source": "tcgplayer",
+      "cost": 1,
+      "colors": [
+        "Red"
+      ],
+      "types": [
+        "Straw Hat Crew"
+      ],
       "printings": [
         {
           "id": "P-142~tcg690675",
@@ -17700,6 +18462,18 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 6,
+      "power": 8000,
+      "colors": [
+        "Black"
+      ],
+      "attributes": [
+        "Special"
+      ],
+      "types": [
+        "The Seven Warlords of the Sea",
+        "Baroque Works"
+      ],
       "printings": [
         {
           "id": "P-143~tcg690662",
@@ -17755,6 +18529,18 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 5,
+      "power": 6000,
+      "counter": 1000,
+      "colors": [
+        "Black"
+      ],
+      "attributes": [
+        "Strike"
+      ],
+      "types": [
+        "Baroque Works"
+      ],
       "printings": [
         {
           "id": "P-144~tcg690665",
@@ -17810,6 +18596,18 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 4,
+      "power": 5000,
+      "counter": 1000,
+      "colors": [
+        "Black"
+      ],
+      "attributes": [
+        "Slash"
+      ],
+      "types": [
+        "Baroque Works"
+      ],
       "printings": [
         {
           "id": "P-145~tcg690666",
@@ -17865,6 +18663,18 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 1,
+      "power": 2000,
+      "counter": 1000,
+      "colors": [
+        "Black"
+      ],
+      "attributes": [
+        "Wisdom"
+      ],
+      "types": [
+        "Baroque Works"
+      ],
       "printings": [
         {
           "id": "P-146~tcg690667",
@@ -17920,6 +18730,18 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 3,
+      "power": 3000,
+      "counter": 1000,
+      "colors": [
+        "Black"
+      ],
+      "attributes": [
+        "Strike"
+      ],
+      "types": [
+        "Baroque Works"
+      ],
       "printings": [
         {
           "id": "P-147~tcg690668",
@@ -17975,6 +18797,18 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 5,
+      "power": 6000,
+      "counter": 1000,
+      "colors": [
+        "Black"
+      ],
+      "attributes": [
+        "Special"
+      ],
+      "types": [
+        "Baroque Works"
+      ],
       "printings": [
         {
           "id": "P-148~tcg690663",
@@ -18030,6 +18864,18 @@
       },
       "category": "Character",
       "source": "tcgplayer",
+      "cost": 5,
+      "power": 6000,
+      "counter": 1000,
+      "colors": [
+        "Black"
+      ],
+      "attributes": [
+        "Special"
+      ],
+      "types": [
+        "Baroque Works"
+      ],
       "printings": [
         {
           "id": "P-149~tcg690664",
@@ -18592,11 +19438,13 @@
       "number": "P-160",
       "uuid": "6446839a-9740-566d-a204-7fdba2ecfe31",
       "oracleId": "82c56428-ccc1-5c60-8876-9c1d46d52a21",
-      "name": "ネフェルタリ・ビビ",
+      "name": "Nefeltari Vivi",
       "names": {
+        "en": "Nefeltari Vivi",
         "ja": "ネフェルタリ・ビビ"
       },
       "category": "Character",
+      "source": "tcgplayer",
       "cost": 3,
       "power": 4000,
       "counter": 1000,
@@ -18611,6 +19459,34 @@
       ],
       "printings": [
         {
+          "id": "P-160~tcg727895",
+          "uuid": "9d031595-8eeb-59c1-a4c8-af665ad4e8c5",
+          "versionId": "533c783f-c51d-557e-bc11-d6dd15a3f348",
+          "set": "P",
+          "rarity": "P",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/727895_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              727895
+            ]
+          },
+          "tcgplayer": {
+            "name": "Nefeltari Vivi (Pirates Party 2026 Vol. 4)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "event_pack",
+              "category": "event"
+            }
+          ]
+        },
+        {
           "id": "P-160~ja",
           "uuid": "f19b284c-89c7-5ce3-bf87-71afdb4f1cb4",
           "versionId": "8469c254-1fd6-5c51-ae33-fbea6c912714",
@@ -18621,6 +19497,79 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/P-160.png",
           "cardSet": "交流会 2026年11月開催記念品",
           "source": "bandai"
+        }
+      ]
+    },
+    {
+      "number": "P-161",
+      "uuid": "d7ef7240-f9f0-55dd-bcf9-dcc1149aa24f",
+      "oracleId": "427a64c8-1643-57a9-a1de-294ca66077e3",
+      "name": "Monkey.D.Luffy",
+      "names": {
+        "en": "Monkey.D.Luffy"
+      },
+      "category": "Character",
+      "source": "tcgplayer",
+      "printings": [
+        {
+          "id": "P-161~tcg733375",
+          "uuid": "d7230224-5118-5c06-a4ef-ddcff8c8b631",
+          "versionId": "a85ad9b6-954f-51ea-b54e-8afb660abf11",
+          "set": "P",
+          "rarity": "P",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/733375_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              733375
+            ]
+          },
+          "tcgplayer": {
+            "name": "Monkey.D.Luffy (OP18 4th Anniversary)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "promoTypes": [
+            {
+              "type": "anniversary",
+              "category": "anniversary"
+            }
+          ]
+        },
+        {
+          "id": "P-161~tcg733376",
+          "uuid": "1469c565-c46f-5ca7-934f-28f71f1dedd5",
+          "versionId": "455310b3-227a-574b-85ea-785bf055683a",
+          "set": "P",
+          "rarity": "P",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/733376_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              733376
+            ]
+          },
+          "tcgplayer": {
+            "name": "Monkey.D.Luffy (OP18 4th Anniversary) (Winner)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "anniversary",
+              "category": "anniversary"
+            },
+            {
+              "type": "placement",
+              "category": "placement"
+            }
+          ]
         }
       ]
     }

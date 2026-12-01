@@ -222,6 +222,42 @@
     ]
   },
   {
+    "id": "OP18",
+    "uuid": "4bcbcffd-1000-5abd-8fe1-1889e3c63c9c",
+    "type": "booster",
+    "bandaiSeriesId": "569118",
+    "releases": [
+      {
+        "language": "en",
+        "name": "The Dominance of God",
+        "source": "https://en.onepiece-cardgame.com/cardlist/?series=569118",
+        "releaseDate": "2026-11-20",
+        "logo": {
+          "url": "https://en.onepiece-cardgame.com/onepiececg/bccard/en/products/2026/09/18/68g26pmHJowl0k6G/logo_product.webp",
+          "source": "https://en.onepiece-cardgame.com/products/op18.html"
+        },
+        "keyArt": {
+          "url": "https://en.onepiece-cardgame.com/onepiececg/bccard/jp/products/2026/09/17/5QaRrm0qPipzIQfF/mv.webp",
+          "source": "https://en.onepiece-cardgame.com/products/op18.html",
+          "size": [
+            1200,
+            1200
+          ]
+        }
+      },
+      {
+        "language": "ja",
+        "name": "神の支配",
+        "releaseDate": "2026-11-21",
+        "source": "https://www.onepiece-cardgame.com/cardlist/?series=550118"
+      }
+    ],
+    "block": "5",
+    "tcgplayerGroupIds": [
+      24833
+    ]
+  },
+  {
     "id": "OP17",
     "uuid": "55622086-2af4-54c2-b3a0-d898dec635b8",
     "type": "booster",
@@ -2543,6 +2579,24 @@
     "parent": "OP17",
     "tcgplayerGroupIds": [
       24775
+    ]
+  },
+  {
+    "id": "OP18-RE",
+    "uuid": "bbad74fa-798b-53f2-881a-dcc7a8a68bc3",
+    "type": "promo",
+    "source": "tcgplayer",
+    "releases": [
+      {
+        "language": "en",
+        "name": "The Dominance of God Release Event Cards",
+        "releaseDate": "2026-11-13",
+        "source": "https://tcgcsv.com/tcgplayer/68/24834/products"
+      }
+    ],
+    "parent": "OP18",
+    "tcgplayerGroupIds": [
+      24834
     ]
   },
   {

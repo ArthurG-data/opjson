@@ -271,6 +271,16 @@
       }
     },
     {
+      "product": 712884,
+      "limitless": "OP01-016_p8",
+      "opjson": "OP01-016_p10",
+      "opjsonMatch": {
+        "name": "Nami (OP01-016) (SP)",
+        "match": "image-only-candidate",
+        "distance": 3
+      }
+    },
+    {
       "product": 503020,
       "limitless": "OP01-017_p1",
       "opjson": "OP01-017~tcg503020",
@@ -4281,6 +4291,16 @@
       }
     },
     {
+      "product": 731752,
+      "limitless": "OP13-012_p2",
+      "opjson": "OP13-012_p1",
+      "opjsonMatch": {
+        "name": "Nefeltari Vivi (SP)",
+        "match": "image-only-candidate",
+        "distance": 6
+      }
+    },
+    {
       "product": 686281,
       "limitless": "OP13-016_p2",
       "opjson": "OP13-016~tcg686281",
@@ -4541,6 +4561,26 @@
       }
     },
     {
+      "product": 723138,
+      "limitless": "OP14-033_p4",
+      "opjson": "OP14-033_p3",
+      "opjsonMatch": {
+        "name": "Perona (OP14-033) (SP)",
+        "match": "image-only-candidate",
+        "distance": 2
+      }
+    },
+    {
+      "product": 724620,
+      "limitless": "OP14-041_p2",
+      "opjson": "OP14-041_p3",
+      "opjsonMatch": {
+        "name": "Boa Hancock (OP14-041) (Heroine Leader)",
+        "match": "image-only-candidate",
+        "distance": 3
+      }
+    },
+    {
       "product": 719665,
       "limitless": "OP14-060_p2",
       "opjson": "OP14-060~tcg719665",
@@ -4668,6 +4708,16 @@
         "name": "Rebecca (Flame-Flame Fruit Coliseum)",
         "match": "minted",
         "distance": null
+      }
+    },
+    {
+      "product": 726599,
+      "limitless": "OP15-039_p3",
+      "opjson": "OP15-039_p2",
+      "opjsonMatch": {
+        "name": "Rebecca (OP15-039) (Heroine Leader)",
+        "match": "image-only-candidate",
+        "distance": 1
       }
     },
     {
@@ -7411,6 +7461,16 @@
       }
     },
     {
+      "product": 722773,
+      "limitless": "ST17-004_p2",
+      "opjson": "ST17-004_p1",
+      "opjsonMatch": {
+        "name": "Boa Hancock (ST17-004) (SP)",
+        "match": "image-only-candidate",
+        "distance": 2
+      }
+    },
+    {
       "product": 714355,
       "limitless": "ST20-005_p1",
       "opjson": "ST20-005~tcg714355",
@@ -7478,38 +7538,12 @@
     "EB01-014_p3",
     "EB02-006_p3",
     "EB02-054_p2",
-    "EB03-001_p2",
-    "EB03-052_p1",
     "EB04-001_p2",
     "EB04-023_p1",
     "EB04-023_p2",
     "EB04-030_p1",
     "EB04-032_p1",
     "EB04-061_p3",
-    "EB05-001_p1",
-    "EB05-004_p1",
-    "EB05-006_p1",
-    "EB05-006_p2",
-    "EB05-010_p1",
-    "EB05-010_p2",
-    "EB05-014_p1",
-    "EB05-014_p2",
-    "EB05-016_p1",
-    "EB05-016_p2",
-    "EB05-018_p1",
-    "EB05-021_p1",
-    "EB05-028_p1",
-    "EB05-031_p1",
-    "EB05-034_p1",
-    "EB05-037_p1",
-    "EB05-043_p1",
-    "EB05-046_p1",
-    "EB05-052_p1",
-    "EB05-055_p1",
-    "EB05-055_p2",
-    "EB05-055_p3",
-    "EB05-057_p1",
-    "EB05-061_p1",
     "OP01-004_p2",
     "OP01-005_p3",
     "OP01-006_p2",
@@ -7724,9 +7758,7 @@
     "OP10-111_p4",
     "OP10-113_p1",
     "OP11-012_p1",
-    "OP11-022_p2",
     "OP11-040_p2",
-    "OP11-041_p4",
     "OP11-106_p3",
     "OP12-028_p3",
     "OP12-031_p3",
@@ -7739,7 +7771,7 @@
     "OP12-112_p4",
     "OP13-002_p2",
     "OP13-004_p3",
-    "OP13-012_p1",
+    "OP13-012_p2",
     "OP13-016_p2",
     "OP13-019_p1",
     "OP13-027_p2",
@@ -7751,7 +7783,6 @@
     "OP13-057_p1",
     "OP13-067_p1",
     "OP13-087_p1",
-    "OP13-100_p2",
     "OP13-108_p2",
     "OP13-118_p5",
     "OP13-119_p5",
@@ -7762,7 +7793,6 @@
     "OP14-026_p1",
     "OP14-027_p2",
     "OP14-031_p2",
-    "OP14-033_p3",
     "OP14-033_p4",
     "OP14-041_p2",
     "OP14-060_p2",
@@ -7777,7 +7807,6 @@
     "OP14-120_p2",
     "OP15-002_p2",
     "OP15-020_p1",
-    "OP15-039_p2",
     "OP15-039_p3",
     "OP15-060_p2",
     "OP15-066_p1",
@@ -7790,8 +7819,6 @@
     "OP16-001_p3",
     "OP16-032_p2",
     "OP16-095_p1",
-    "OP17-081_p1",
-    "OP17-109_p1",
     "P-001_p7",
     "P-003_p2",
     "P-006_p1",
@@ -7955,7 +7982,6 @@
     "ST15-004_p1",
     "ST15-004_p2",
     "ST16-005_p2",
-    "ST17-004_p1",
     "ST17-004_p2",
     "ST20-005_p1",
     "ST21-001_p3",

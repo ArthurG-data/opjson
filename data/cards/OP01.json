@@ -518,6 +518,9 @@
             "match": "minted",
             "distance": null
           },
+          "finishes": [
+            "foil"
+          ],
           "promoTypes": [
             {
               "type": "treasure_cup",
@@ -2680,6 +2683,33 @@
           "artist": "Sunohara"
         },
         {
+          "id": "OP01-016_p10",
+          "uuid": "3581ecb2-c5a2-584b-b13e-4b63e1bfd049",
+          "versionId": "449293fc-3bd3-5247-b81d-0658515c91a8",
+          "set": "EB05",
+          "rarity": "SP CARD",
+          "block": "X",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/OP01-016_p10.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              712884
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Nami (OP01-016) (SP)",
+            "match": "image-only-candidate",
+            "distance": 3
+          },
+          "treatments": [
+            "sp"
+          ]
+        },
+        {
           "id": "OP01-016_p2",
           "uuid": "04c50b9f-dc2c-5e37-98ec-27098a507bfa",
           "versionId": "e00f26a9-5494-5e67-aaab-bf820d7a84d1",
@@ -3058,6 +3088,19 @@
           "cardSet": "スタートデッキ 赤 モンキー・D・ルフィ【ST-31】",
           "source": "bandai",
           "twinOf": "OP01-016_p9"
+        },
+        {
+          "id": "OP01-016_p9~ja",
+          "uuid": "a32d75ac-af26-543b-b1d0-a2de5b6e5b84",
+          "versionId": "449293fc-3bd3-5247-b81d-0658515c91a8",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "SP CARD",
+          "block": "X",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/OP01-016_p9.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "OP01-016_p10"
         }
       ]
     },

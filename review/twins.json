@@ -1,86 +1,5 @@
 {
-  "suspect": [
-    {
-      "printing": "EB01-038_p1~ja",
-      "reason": "suspect",
-      "twinOf": "EB01-038_p1",
-      "distance": 70,
-      "nearest": {
-        "printing": "EB01-038_r1",
-        "distance": 60
-      }
-    },
-    {
-      "printing": "OP03-114_p2~ja",
-      "reason": "suspect",
-      "twinOf": "OP03-114_p2",
-      "distance": 44,
-      "nearest": {
-        "printing": "OP03-114",
-        "distance": 125
-      }
-    },
-    {
-      "printing": "OP05-081_p2~ja",
-      "reason": "suspect",
-      "twinOf": "OP05-081_p2",
-      "distance": 77,
-      "nearest": {
-        "printing": "OP05-081_p3",
-        "distance": 6
-      }
-    },
-    {
-      "printing": "OP07-113_p1~ja",
-      "reason": "suspect",
-      "twinOf": "OP07-113_p1",
-      "distance": 118,
-      "nearest": {
-        "printing": "OP07-113",
-        "distance": 128
-      }
-    },
-    {
-      "printing": "P-029_p3~ja",
-      "reason": "suspect",
-      "twinOf": "P-029_p3",
-      "distance": 43,
-      "nearest": {
-        "printing": "P-029_p4",
-        "distance": 12
-      }
-    },
-    {
-      "printing": "P-078_p1~ja",
-      "reason": "suspect",
-      "twinOf": "P-078_p1",
-      "distance": 125,
-      "nearest": {
-        "printing": "P-078_r1",
-        "distance": 45
-      }
-    },
-    {
-      "printing": "ST01-006_p4~ja",
-      "reason": "suspect",
-      "twinOf": "ST01-006_p4",
-      "distance": 134,
-      "nearest": {
-        "printing": "ST01-006_p1",
-        "distance": 4
-      }
-    },
-    {
-      "printing": "ST01-012_p5~ja",
-      "reason": "suspect",
-      "twinOf": "ST01-012_p5",
-      "distance": 142,
-      "nearest": {
-        "printing": "ST01-012_p4",
-        "distance": 108
-      }
-    }
-  ],
+  "suspect": [],
   "close": [
     {
       "printing": "EB01-003_p3~ja",
@@ -149,16 +68,6 @@
         {
           "printing": "OP03-094_p3",
           "distance": 34
-        }
-      ]
-    },
-    {
-      "printing": "OP03-110_p2~ja",
-      "reason": "close",
-      "candidates": [
-        {
-          "printing": "OP03-110_r2",
-          "distance": 24
         }
       ]
     },
@@ -317,6 +226,16 @@
         {
           "printing": "OP12-039_p2",
           "distance": 21
+        }
+      ]
+    },
+    {
+      "printing": "OP17-040_p1~ja",
+      "reason": "close",
+      "candidates": [
+        {
+          "printing": "OP17-040_p2",
+          "distance": 34
         }
       ]
     },

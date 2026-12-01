@@ -1145,6 +1145,9 @@
               646746
             ]
           },
+          "finishes": [
+            "foil"
+          ],
           "tcgplayer": {
             "name": "Hibari (Treasure Cup August 2025)",
             "match": "image",
@@ -1201,7 +1204,10 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/OP11-010_p2.png",
           "cardSet": "フラッグシップバトル2025 4月ベスト8記念品",
           "source": "bandai",
-          "twinOf": "OP11-010_p2"
+          "twinOf": "OP11-010_p2",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -1414,6 +1420,9 @@
             "match": "minted",
             "distance": null
           },
+          "finishes": [
+            "foil"
+          ],
           "promoTypes": [
             {
               "type": "championship",
@@ -2504,6 +2513,31 @@
           "artist": "Naruse Uroko"
         },
         {
+          "id": "OP11-022_p2",
+          "uuid": "e7ec4b5f-4a96-56f3-b309-b8cc0e66de80",
+          "versionId": "fe420fad-3715-50da-8bd0-32c659867243",
+          "set": "EB05",
+          "rarity": "L",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/OP11-022_p2.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              724621
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Shirahoshi (OP11-022) (Heroine Leader)",
+            "match": "image-only-candidate",
+            "distance": 2
+          },
+          "artist": "Hashimoto Q"
+        },
+        {
           "id": "OP11-022~ja",
           "uuid": "1a175399-f90d-512f-af9b-423eeb8241be",
           "versionId": "078b61d0-9e87-5011-b057-4316f62f6f82",
@@ -2531,6 +2565,22 @@
           "cardSet": "ブースターパック 神速の拳【OP-11】",
           "source": "bandai",
           "twinOf": "OP11-022_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "OP11-022_p2~ja",
+          "uuid": "a5c26b3e-4dc2-5b65-a965-9d40488d4454",
+          "versionId": "fe420fad-3715-50da-8bd0-32c659867243",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "L",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/OP11-022_p2.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "OP11-022_p2",
           "finishes": [
             "foil"
           ]
@@ -4408,6 +4458,31 @@
           "artist": "otton"
         },
         {
+          "id": "OP11-041_p4",
+          "uuid": "2081acbf-00ba-5abb-8a13-bb183fa1df9c",
+          "versionId": "5334be3a-d811-5478-94ff-79f08b0ae973",
+          "set": "EB05",
+          "rarity": "L",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/OP11-041_p4.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              724683
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Nami (OP11-041) (Heroine Leader)",
+            "match": "image-only-candidate",
+            "distance": 3
+          },
+          "artist": "kudo sakiko"
+        },
+        {
           "id": "OP11-041~tcg656678",
           "uuid": "4b3caf50-ff69-5998-accb-f3cb22b13a91",
           "versionId": "5c345e68-b6ff-5450-af2a-bfec0b5b4f00",
@@ -4460,6 +4535,19 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "OP11-041_p2~ja",
+          "uuid": "3397bce5-e832-5bde-bef1-d8c35c09ef3f",
+          "versionId": "5334be3a-d811-5478-94ff-79f08b0ae973",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "L",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/OP11-041_p2.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "OP11-041_p4"
         }
       ]
     },

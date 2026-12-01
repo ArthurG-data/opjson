@@ -43,10 +43,38 @@
           ],
           "tcgplayer": {
             "name": "Jewelry Bonney",
-            "match": "name",
-            "distance": null
+            "match": "image",
+            "distance": 3
           },
           "artist": "Minato Sashima"
+        },
+        {
+          "id": "EB05-001_p1",
+          "uuid": "5957a618-3ddb-52c3-befb-c8d6ec00ab51",
+          "versionId": "0fb04cb5-860a-56ab-8a4d-fd373a24da7e",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-001_p1.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              723250
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Jewelry Bonney (Super Rare Alternate Art)",
+            "match": "image",
+            "distance": 1
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "artist": "Tanaka"
         },
         {
           "id": "EB05-001~ja",
@@ -60,6 +88,22 @@
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
           "twinOf": "EB05-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-001_p1~ja",
+          "uuid": "4e24eb4f-ec99-545d-a21b-cadba622e149",
+          "versionId": "0fb04cb5-860a-56ab-8a4d-fd373a24da7e",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-001_p1.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-001_p1",
           "finishes": [
             "foil"
           ]
@@ -109,8 +153,8 @@
           ],
           "tcgplayer": {
             "name": "Doll",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 0
           },
           "artist": "Hatori Kyoka"
         },
@@ -170,6 +214,9 @@
               725853
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Pasia",
             "match": "image-only-candidate",
@@ -188,7 +235,10 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-003.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
-          "twinOf": "EB05-003"
+          "twinOf": "EB05-003",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -235,10 +285,38 @@
           ],
           "tcgplayer": {
             "name": "Baby 5",
-            "match": "name",
-            "distance": null
+            "match": "image",
+            "distance": 2
           },
           "artist": "Ryuda"
+        },
+        {
+          "id": "EB05-004_p1",
+          "uuid": "028abdd6-3815-59fe-92c7-b44ae11f5c61",
+          "versionId": "3ab5057e-aaf5-5d3e-82b1-1fdc07318fcc",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-004_p1.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              726585
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Baby 5 (Alternate Art)",
+            "match": "image",
+            "distance": 3
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "artist": "Ozu"
         },
         {
           "id": "EB05-004~ja",
@@ -252,6 +330,22 @@
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
           "twinOf": "EB05-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-004_p1~ja",
+          "uuid": "5678862f-fc17-5a1f-936b-e55a38a252db",
+          "versionId": "3ab5057e-aaf5-5d3e-82b1-1fdc07318fcc",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-004_p1.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-004_p1",
           "finishes": [
             "foil"
           ]
@@ -301,8 +395,8 @@
           ],
           "tcgplayer": {
             "name": "Belo Betty",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 3
           },
           "artist": "kicori"
         },
@@ -367,10 +461,66 @@
           ],
           "tcgplayer": {
             "name": "Miss Buckingham Stussy",
-            "match": "name",
-            "distance": null
+            "match": "image",
+            "distance": 0
           },
           "artist": "Akanegumo"
+        },
+        {
+          "id": "EB05-006_p1",
+          "uuid": "062dce65-47bf-521e-a6b5-81d27708ab63",
+          "versionId": "2ce33676-b459-5536-a789-e5e33434e834",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-006_p1.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              725868
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Miss Buckingham Stussy (Super Rare Alternate Art)",
+            "match": "image",
+            "distance": 2
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "artist": "kunyamon"
+        },
+        {
+          "id": "EB05-006_p2",
+          "uuid": "a712d17b-3f08-5238-ab0b-37985f1c719e",
+          "versionId": "fc276ed9-832f-5e16-8d76-aaea49a2ef15",
+          "set": "EB05",
+          "rarity": "SP CARD",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-006_p2.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              722703
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Miss Buckingham Stussy (SP)",
+            "match": "image",
+            "distance": 4
+          },
+          "treatments": [
+            "sp"
+          ],
+          "artist": "Sunohara"
         },
         {
           "id": "EB05-006~ja",
@@ -384,6 +534,38 @@
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
           "twinOf": "EB05-006",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-006_p1~ja",
+          "uuid": "b91c2ff3-af34-5538-812e-67e589ac3828",
+          "versionId": "2ce33676-b459-5536-a789-e5e33434e834",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-006_p1.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-006_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-006_p2~ja",
+          "uuid": "7ae62eb8-a2ec-5c3b-a30e-506cdaad54fc",
+          "versionId": "fc276ed9-832f-5e16-8d76-aaea49a2ef15",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "SP CARD",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-006_p2.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-006_p2",
           "finishes": [
             "foil"
           ]
@@ -434,8 +616,8 @@
           ],
           "tcgplayer": {
             "name": "Monet",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 4
           },
           "artist": "teo"
         },
@@ -496,8 +678,8 @@
           ],
           "tcgplayer": {
             "name": "Luffy, Now's Your Chance",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 6
           }
         },
         {
@@ -557,8 +739,8 @@
           ],
           "tcgplayer": {
             "name": "Fight and Die with Me!!!",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 2
           }
         },
         {
@@ -622,10 +804,62 @@
           ],
           "tcgplayer": {
             "name": "Nico Robin (010)",
-            "match": "name",
-            "distance": null
+            "match": "image",
+            "distance": 3
           },
           "artist": "Naruse Uroko"
+        },
+        {
+          "id": "EB05-010_p1",
+          "uuid": "5a8d3a14-717b-5418-873c-7b5f9641d016",
+          "versionId": "b0643b00-c1bc-5c5a-a772-e7f35e981c75",
+          "set": "EB05",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-010_p1.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              722644
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Nico Robin (010) (Heroine Leader)",
+            "match": "image",
+            "distance": 5
+          },
+          "artist": "Sunohara"
+        },
+        {
+          "id": "EB05-010_p2",
+          "uuid": "f3719fa5-635b-5586-8539-e44c3c8e8e4d",
+          "versionId": "ff4b78ef-22ce-553c-9c6e-0731c9f5b370",
+          "set": "EB05",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-010_p2.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              726218
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Nico Robin (010) (Super Leader Alternate Art)",
+            "match": "image",
+            "distance": 3
+          },
+          "treatments": [
+            "alternate_art"
+          ]
         },
         {
           "id": "EB05-010~ja",
@@ -641,6 +875,38 @@
           "twinOf": "EB05-010",
           "finishes": [
             "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-010_p1~ja",
+          "uuid": "24869c8b-6d39-5134-a17a-df33b09a4d22",
+          "versionId": "b0643b00-c1bc-5c5a-a772-e7f35e981c75",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-010_p1.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-010_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-010_p2~ja",
+          "uuid": "67bab482-61af-56bc-806b-a82721c00658",
+          "versionId": "ff4b78ef-22ce-553c-9c6e-0731c9f5b370",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-010_p2.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-010_p2",
+          "finishes": [
+            "foil"
           ]
         }
       ]
@@ -688,8 +954,8 @@
           ],
           "tcgplayer": {
             "name": "Otohime",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 1
           },
           "artist": "Koushi Rokushiro"
         },
@@ -754,8 +1020,8 @@
           ],
           "tcgplayer": {
             "name": "Camie",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 5
           },
           "artist": "BISAI"
         },
@@ -821,8 +1087,8 @@
           ],
           "tcgplayer": {
             "name": "Shirley",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 4
           },
           "artist": "Morechand"
         },
@@ -886,10 +1152,65 @@
           ],
           "tcgplayer": {
             "name": "Shirahoshi",
-            "match": "name",
-            "distance": null
+            "match": "image",
+            "distance": 1
           },
           "artist": "Koushi Rokushiro"
+        },
+        {
+          "id": "EB05-014_p1",
+          "uuid": "3be79d5c-70d2-5527-9b32-21f507d7d4e0",
+          "versionId": "e75e1068-e67a-5492-864e-c14b5ac89290",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "X",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-014_p1.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              723376
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Shirahoshi (Super Rare Alternate Art)",
+            "match": "image",
+            "distance": 3
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "artist": "Nanami"
+        },
+        {
+          "id": "EB05-014_p2",
+          "uuid": "3cba151f-a510-53c7-a0f6-adf43b4790e2",
+          "versionId": "83d59656-908a-53aa-916d-deed479c1195",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "X",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-014_p2.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              718677
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Shirahoshi (Manga)",
+            "match": "image",
+            "distance": 3
+          },
+          "treatments": [
+            "manga"
+          ]
         },
         {
           "id": "EB05-014~ja",
@@ -903,6 +1224,38 @@
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
           "twinOf": "EB05-014",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-014_p1~ja",
+          "uuid": "4bc6b2b7-ed0e-5ac5-9d89-30dd51d6685e",
+          "versionId": "e75e1068-e67a-5492-864e-c14b5ac89290",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "X",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-014_p1.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-014_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-014_p2~ja",
+          "uuid": "bad02c5c-57ce-5cab-bf69-46bb82da492c",
+          "versionId": "83d59656-908a-53aa-916d-deed479c1195",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "X",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-014_p2.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-014_p2",
           "finishes": [
             "foil"
           ]
@@ -948,6 +1301,9 @@
               725854
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Tashigi",
             "match": "image-only-candidate",
@@ -966,7 +1322,10 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-015.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
-          "twinOf": "EB05-015"
+          "twinOf": "EB05-015",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1013,10 +1372,66 @@
           ],
           "tcgplayer": {
             "name": "Nico Robin (016)",
-            "match": "name",
-            "distance": null
+            "match": "image",
+            "distance": 0
           },
           "artist": "DAI-XT."
+        },
+        {
+          "id": "EB05-016_p1",
+          "uuid": "a7e83d35-a848-54e6-b996-3d9f470e53ce",
+          "versionId": "297dda21-835c-5bc4-8de9-dcc5534ce02d",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-016_p1.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              723248
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Nico Robin (016) (Super Rare Alternate Art)",
+            "match": "image",
+            "distance": 0
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "artist": "TEENIIKA"
+        },
+        {
+          "id": "EB05-016_p2",
+          "uuid": "95788ad4-ca1a-5c37-81d7-f3c25c70ef6e",
+          "versionId": "8b932e9d-5d24-5a3e-b007-e7b811a1a634",
+          "set": "EB05",
+          "rarity": "SP CARD",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-016_p2.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              712885
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Nico Robin (016) (SP)",
+            "match": "image",
+            "distance": 1
+          },
+          "treatments": [
+            "sp"
+          ],
+          "artist": "Takashi Kojima"
         },
         {
           "id": "EB05-016~ja",
@@ -1030,6 +1445,38 @@
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
           "twinOf": "EB05-016",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-016_p1~ja",
+          "uuid": "2c2f8509-56b2-5190-b51b-1804162ae26a",
+          "versionId": "297dda21-835c-5bc4-8de9-dcc5534ce02d",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-016_p1.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-016_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-016_p2~ja",
+          "uuid": "8596a8fa-b0a4-5e8d-9872-7ca62ff9b13d",
+          "versionId": "8b932e9d-5d24-5a3e-b007-e7b811a1a634",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "SP CARD",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-016_p2.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-016_p2",
           "finishes": [
             "foil"
           ]
@@ -1079,8 +1526,8 @@
           ],
           "tcgplayer": {
             "name": "Mermaid Cafe Dancers",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 4
           },
           "artist": "Koushi Rokushiro"
         },
@@ -1145,10 +1592,38 @@
           ],
           "tcgplayer": {
             "name": "Rebecca",
-            "match": "name",
-            "distance": null
+            "match": "image",
+            "distance": 3
           },
           "artist": "kou takase"
+        },
+        {
+          "id": "EB05-018_p1",
+          "uuid": "39ae2f68-8c95-520a-806a-2c66b609352a",
+          "versionId": "6b3f5f2a-d536-560d-ada2-492186c4d7c8",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-018_p1.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              723375
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Rebecca (Alternate Art)",
+            "match": "image",
+            "distance": 3
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "artist": "Sawa"
         },
         {
           "id": "EB05-018~ja",
@@ -1162,6 +1637,22 @@
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
           "twinOf": "EB05-018",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-018_p1~ja",
+          "uuid": "c5867d39-6b28-57c4-9b7f-ae8df20ab780",
+          "versionId": "6b3f5f2a-d536-560d-ada2-492186c4d7c8",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-018_p1.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-018_p1",
           "finishes": [
             "foil"
           ]
@@ -1206,8 +1697,8 @@
           ],
           "tcgplayer": {
             "name": "I Choose to Open This Country to the World!! I Want to Fight on Your Side!!!",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 6
           }
         },
         {
@@ -1262,10 +1753,13 @@
               718676
             ]
           },
+          "finishes": [
+            "foil"
+          ],
           "tcgplayer": {
             "name": "My name is Shirahoshi!!",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 1
           }
         },
         {
@@ -1279,7 +1773,10 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-020.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
-          "twinOf": "EB05-020"
+          "twinOf": "EB05-020",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -1326,10 +1823,38 @@
           ],
           "tcgplayer": {
             "name": "Alvida",
-            "match": "name",
-            "distance": null
+            "match": "image",
+            "distance": 3
           },
           "artist": "BISAI"
+        },
+        {
+          "id": "EB05-021_p1",
+          "uuid": "402bf876-ebb0-525f-bbb3-d1193b9b6196",
+          "versionId": "0a32c57f-53a9-592a-949a-fafc29230064",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-021_p1.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              726590
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Alvida (Super Rare Alternate Art)",
+            "match": "image",
+            "distance": 2
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "artist": "kumazou"
         },
         {
           "id": "EB05-021~ja",
@@ -1343,6 +1868,22 @@
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
           "twinOf": "EB05-021",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-021_p1~ja",
+          "uuid": "32555a4c-5ae5-58ca-83ac-996cd0137318",
+          "versionId": "0a32c57f-53a9-592a-949a-fafc29230064",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-021_p1.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-021_p1",
           "finishes": [
             "foil"
           ]
@@ -1393,8 +1934,8 @@
           ],
           "tcgplayer": {
             "name": "Octopako",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 3
           },
           "artist": "kankurou"
         },
@@ -1458,8 +1999,8 @@
           ],
           "tcgplayer": {
             "name": "Osome",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 4
           },
           "artist": "Misa Matoki"
         },
@@ -1523,8 +2064,8 @@
           ],
           "tcgplayer": {
             "name": "Little Sadi",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 2
           },
           "artist": "Yuu Shimotsuki"
         },
@@ -1584,10 +2125,13 @@
               714852
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Domino",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 1
           },
           "artist": "HISASHI HUJIWARA"
         },
@@ -1602,7 +2146,10 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-025.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
-          "twinOf": "EB05-025"
+          "twinOf": "EB05-025",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1644,6 +2191,9 @@
               725855
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Hina",
             "match": "image-only-candidate",
@@ -1662,7 +2212,10 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-026.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
-          "twinOf": "EB05-026"
+          "twinOf": "EB05-026",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1710,8 +2263,8 @@
           ],
           "tcgplayer": {
             "name": "Hibari",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 4
           },
           "artist": "Misa Matoki"
         },
@@ -1773,12 +2326,43 @@
               717813
             ]
           },
+          "finishes": [
+            "foil"
+          ],
           "tcgplayer": {
             "name": "Boa Hancock (028)",
-            "match": "name",
-            "distance": null
+            "match": "image",
+            "distance": 1
           },
           "artist": "Nijihayashi"
+        },
+        {
+          "id": "EB05-028_p1",
+          "uuid": "fee73af5-a3da-5966-8c96-30445b8dc70c",
+          "versionId": "54cb140f-628d-5a44-90c1-f1aa699f9c84",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-028_p1.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              723251
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Boa Hancock (028) (Alternate Art)",
+            "match": "image",
+            "distance": 2
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "artist": "Momota"
         },
         {
           "id": "EB05-028~ja",
@@ -1791,7 +2375,26 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-028.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
-          "twinOf": "EB05-028"
+          "twinOf": "EB05-028",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-028_p1~ja",
+          "uuid": "d524f2ca-a615-5a90-84ac-e33db8c85830",
+          "versionId": "54cb140f-628d-5a44-90c1-f1aa699f9c84",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-028_p1.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-028_p1",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -1828,6 +2431,9 @@
               725856
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Kimono Sleeve Cage",
             "match": "image-only-candidate",
@@ -1845,7 +2451,10 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-029.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
-          "twinOf": "EB05-029"
+          "twinOf": "EB05-029",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1888,8 +2497,8 @@
           ],
           "tcgplayer": {
             "name": "Take Care, Everybody.",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 3
           }
         },
         {
@@ -1954,10 +2563,38 @@
           ],
           "tcgplayer": {
             "name": "Vinsmoke Reiju",
-            "match": "name",
-            "distance": null
+            "match": "image",
+            "distance": 3
           },
           "artist": "kudo sakiko"
+        },
+        {
+          "id": "EB05-031_p1",
+          "uuid": "363d0080-1f1a-5989-9dd1-e82a229befe8",
+          "versionId": "6b741db6-96d4-5324-8ac4-b0d270013483",
+          "set": "EB05",
+          "rarity": "SP CARD",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-031_p1.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              722712
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Vinsmoke Reiju (SP)",
+            "match": "image",
+            "distance": 4
+          },
+          "treatments": [
+            "sp"
+          ],
+          "artist": "Hashimoto Q"
         },
         {
           "id": "EB05-031~ja",
@@ -1971,6 +2608,22 @@
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
           "twinOf": "EB05-031",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-031_p1~ja",
+          "uuid": "7171995e-2a6b-5fef-be7a-62deda97149a",
+          "versionId": "6b741db6-96d4-5324-8ac4-b0d270013483",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "SP CARD",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-031_p1.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-031_p1",
           "finishes": [
             "foil"
           ]
@@ -2015,6 +2668,9 @@
               725857
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Ulti",
             "match": "image-only-candidate",
@@ -2033,7 +2689,10 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-032.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
-          "twinOf": "EB05-032"
+          "twinOf": "EB05-032",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -2075,6 +2734,9 @@
               725858
             ]
           },
+          "finishes": [
+            "foil"
+          ],
           "tcgplayer": {
             "name": "Nico Robin (033)",
             "match": "image-only-candidate",
@@ -2093,7 +2755,10 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-033.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
-          "twinOf": "EB05-033"
+          "twinOf": "EB05-033",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -2139,10 +2804,38 @@
           ],
           "tcgplayer": {
             "name": "Sugar",
-            "match": "name",
-            "distance": null
+            "match": "image",
+            "distance": 3
           },
           "artist": "sacanahen"
+        },
+        {
+          "id": "EB05-034_p1",
+          "uuid": "5d7469c9-d4b5-5289-8e4a-152e67123e51",
+          "versionId": "3501d444-de51-509d-971d-7334abdbbdb2",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-034_p1.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              723308
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Sugar (Super Rare Alternate Art)",
+            "match": "image",
+            "distance": 1
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "artist": "orie"
         },
         {
           "id": "EB05-034~ja",
@@ -2156,6 +2849,22 @@
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
           "twinOf": "EB05-034",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-034_p1~ja",
+          "uuid": "b55cafba-866f-5c11-825f-733dcffe9f91",
+          "versionId": "3501d444-de51-509d-971d-7334abdbbdb2",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-034_p1.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-034_p1",
           "finishes": [
             "foil"
           ]
@@ -2206,8 +2915,8 @@
           ],
           "tcgplayer": {
             "name": "Speed",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 1
           },
           "artist": "COGA"
         },
@@ -2271,8 +2980,8 @@
           ],
           "tcgplayer": {
             "name": "Tsuru",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 1
           },
           "artist": "kudo sakiko"
         },
@@ -2337,10 +3046,38 @@
           ],
           "tcgplayer": {
             "name": "Black Maria",
-            "match": "name",
-            "distance": null
+            "match": "image",
+            "distance": 2
           },
           "artist": "Matsumoto Akira"
+        },
+        {
+          "id": "EB05-037_p1",
+          "uuid": "ce4b5cdb-6a9e-50b2-ba99-db79b5f1b54d",
+          "versionId": "79d68fe0-7827-54dc-a37c-9405bdd79b92",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-037_p1.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              723149
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Black Maria (Alternate Art)",
+            "match": "image",
+            "distance": 4
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "artist": "Ono Tako"
         },
         {
           "id": "EB05-037~ja",
@@ -2354,6 +3091,22 @@
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
           "twinOf": "EB05-037",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-037_p1~ja",
+          "uuid": "3f79db13-2790-5908-81aa-e61f17010b8b",
+          "versionId": "79d68fe0-7827-54dc-a37c-9405bdd79b92",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-037_p1.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-037_p1",
           "finishes": [
             "foil"
           ]
@@ -2402,8 +3155,8 @@
           ],
           "tcgplayer": {
             "name": "Russian",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 0
           },
           "artist": "Naruse Uroko"
         },
@@ -2459,6 +3212,9 @@
               725859
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Pink Hornet",
             "match": "image-only-candidate",
@@ -2476,7 +3232,10 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-039.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
-          "twinOf": "EB05-039"
+          "twinOf": "EB05-039",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -2517,8 +3276,8 @@
           ],
           "tcgplayer": {
             "name": "You Need Me, Don't You?!!",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 0
           }
         },
         {
@@ -2578,6 +3337,9 @@
               725860
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Koala",
             "match": "image-only-candidate",
@@ -2596,7 +3358,10 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-041.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
-          "twinOf": "EB05-041"
+          "twinOf": "EB05-041",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -2643,8 +3408,8 @@
           ],
           "tcgplayer": {
             "name": "Shinobu",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 1
           },
           "artist": "phima"
         },
@@ -2709,10 +3474,38 @@
           ],
           "tcgplayer": {
             "name": "Perona",
-            "match": "name",
-            "distance": null
+            "match": "image",
+            "distance": 1
           },
           "artist": "nuisuke"
+        },
+        {
+          "id": "EB05-043_p1",
+          "uuid": "348f6926-d576-5eaf-a529-c94c7e4a80d0",
+          "versionId": "7353cc88-fc0e-57e5-befc-c947f2954e9c",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-043_p1.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              723252
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Perona (Alternate Art)",
+            "match": "image",
+            "distance": 1
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "artist": "ham melon"
         },
         {
           "id": "EB05-043~ja",
@@ -2726,6 +3519,22 @@
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
           "twinOf": "EB05-043",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-043_p1~ja",
+          "uuid": "ecbc8404-b8b1-54bb-949c-7369d7b918f7",
+          "versionId": "7353cc88-fc0e-57e5-befc-c947f2954e9c",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-043_p1.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-043_p1",
           "finishes": [
             "foil"
           ]
@@ -2770,10 +3579,13 @@
               717461
             ]
           },
+          "finishes": [
+            "foil"
+          ],
           "tcgplayer": {
             "name": "Ms. Father's Day",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 1
           },
           "artist": "Akihiro MIYANO"
         },
@@ -2788,7 +3600,10 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-044.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
-          "twinOf": "EB05-044"
+          "twinOf": "EB05-044",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -2835,8 +3650,8 @@
           ],
           "tcgplayer": {
             "name": "Ms. Monday",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 0
           },
           "artist": "COGA"
         },
@@ -2901,10 +3716,38 @@
           ],
           "tcgplayer": {
             "name": "Yamato",
-            "match": "name",
-            "distance": null
+            "match": "image",
+            "distance": 3
           },
           "artist": "SHIE NANAHARA"
+        },
+        {
+          "id": "EB05-046_p1",
+          "uuid": "b3148381-e204-5465-9e73-ff296e3a9326",
+          "versionId": "4f9a5f7f-628a-5aec-aa64-d25c2cb86d6d",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-046_p1.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              723307
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Yamato (Super Rare Alternate Art)",
+            "match": "image",
+            "distance": 1
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "artist": "DenQ"
         },
         {
           "id": "EB05-046~ja",
@@ -2918,6 +3761,22 @@
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
           "twinOf": "EB05-046",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-046_p1~ja",
+          "uuid": "a516ab02-0e8f-596d-a527-edc25266b15c",
+          "versionId": "4f9a5f7f-628a-5aec-aa64-d25c2cb86d6d",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-046_p1.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-046_p1",
           "finishes": [
             "foil"
           ]
@@ -2968,8 +3827,8 @@
           ],
           "tcgplayer": {
             "name": "Ripley",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 4
           },
           "artist": "kudo sakiko"
         },
@@ -3029,8 +3888,8 @@
           ],
           "tcgplayer": {
             "name": "Hedgehog Stinger",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 1
           }
         },
         {
@@ -3089,8 +3948,8 @@
           ],
           "tcgplayer": {
             "name": "Special Hollow",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 8
           }
         },
         {
@@ -3155,8 +4014,8 @@
           ],
           "tcgplayer": {
             "name": "Atlas",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 3
           },
           "artist": "kito"
         },
@@ -3175,6 +4034,30 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-050_p1~ja",
+          "uuid": "16617a91-37a5-58e8-9723-4f7150a0c781",
+          "versionId": "5abe5514-1d83-55cd-8723-3c5fe47ec5a8",
+          "language": "ja",
+          "set": "P",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-050_p1.png",
+          "cardSet": "スタンダードバトル 2026年12月優勝記念品",
+          "source": "bandai"
+        },
+        {
+          "id": "EB05-050_p2~ja",
+          "uuid": "b96050de-fad2-5806-ac82-1be1e5d6f0f5",
+          "versionId": "ce30bd7e-0c02-55b0-8364-2acc280c5b31",
+          "language": "ja",
+          "set": "P",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-050_p2.png",
+          "cardSet": "スタンダードバトルパックVol.18",
+          "source": "bandai"
         }
       ]
     },
@@ -3221,8 +4104,8 @@
           ],
           "tcgplayer": {
             "name": "Ahiru",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 3
           },
           "artist": "NIJIMAARC"
         },
@@ -3287,10 +4170,38 @@
           ],
           "tcgplayer": {
             "name": "Gloriosa",
-            "match": "name",
-            "distance": null
+            "match": "image",
+            "distance": 1
           },
           "artist": "Norikatsu Miyoshi"
+        },
+        {
+          "id": "EB05-052_p1",
+          "uuid": "d230185d-729a-5a02-8aae-cc3ae6fec813",
+          "versionId": "af466b03-0421-55c0-b935-52e50c335eb0",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-052_p1.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              722774
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Gloriosa (Super Rare Alternate Art)",
+            "match": "image",
+            "distance": 2
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "artist": "NAKAKI PANTZ"
         },
         {
           "id": "EB05-052~ja",
@@ -3304,6 +4215,22 @@
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
           "twinOf": "EB05-052",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-052_p1~ja",
+          "uuid": "94739427-602a-5730-966c-a2969d26462d",
+          "versionId": "af466b03-0421-55c0-b935-52e50c335eb0",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-052_p1.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-052_p1",
           "finishes": [
             "foil"
           ]
@@ -3350,6 +4277,9 @@
               725861
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Charlotte Praline",
             "match": "image-only-candidate",
@@ -3368,7 +4298,10 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-053.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
-          "twinOf": "EB05-053"
+          "twinOf": "EB05-053",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -3415,8 +4348,8 @@
           ],
           "tcgplayer": {
             "name": "Charlotte Brulee",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 4
           },
           "artist": "Misa Matoki"
         },
@@ -3481,10 +4414,88 @@
           ],
           "tcgplayer": {
             "name": "Nami (055)",
-            "match": "name",
-            "distance": null
+            "match": "image",
+            "distance": 1
           },
           "artist": "Yuu Shimotsuki"
+        },
+        {
+          "id": "EB05-055_p1",
+          "uuid": "219dbb78-9a84-5e7a-b167-9731ffc2fc99",
+          "versionId": "ab94c390-1490-5b6d-806d-ce7a210968e3",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-055_p1.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              726593
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Nami (055) (Super Rare Alternate Art)",
+            "match": "image",
+            "distance": 0
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "artist": "yonemuro"
+        },
+        {
+          "id": "EB05-055_p2",
+          "uuid": "edaf0e3e-11c9-5b30-a985-897f07f02ba7",
+          "versionId": "4c2e6a91-34f1-5e22-8adc-db16f2997ca8",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-055_p2.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              726216
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Nami (055) (Kentaro Yabuki)",
+            "match": "image",
+            "distance": 2
+          },
+          "artist": "Kentaro Yabuki"
+        },
+        {
+          "id": "EB05-055_p3",
+          "uuid": "c89fda58-ca3e-5e7e-9078-50ccd4deb134",
+          "versionId": "62281eb3-c958-5d26-b1e3-b22e8f745d56",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-055_p3.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              722645
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Nami (055) (Kentaro Yabuki) (Gold Stamped)",
+            "match": "image",
+            "distance": 2
+          },
+          "artist": "Kentaro Yabuki"
         },
         {
           "id": "EB05-055~ja",
@@ -3498,6 +4509,54 @@
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
           "twinOf": "EB05-055",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-055_p1~ja",
+          "uuid": "881ce5a0-5d71-572e-8f13-0e6d107b0a9b",
+          "versionId": "ab94c390-1490-5b6d-806d-ce7a210968e3",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-055_p1.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-055_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-055_p2~ja",
+          "uuid": "ca437d3b-93f6-5543-8895-befc7c3e33b1",
+          "versionId": "4c2e6a91-34f1-5e22-8adc-db16f2997ca8",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-055_p2.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-055_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-055_p3~ja",
+          "uuid": "933399f6-8107-58cb-a734-819df946d01d",
+          "versionId": "62281eb3-c958-5d26-b1e3-b22e8f745d56",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-055_p3.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-055_p3",
           "finishes": [
             "foil"
           ]
@@ -3546,8 +4605,8 @@
           ],
           "tcgplayer": {
             "name": "Nico Olvia",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 7
           },
           "artist": "Kaito Shibano"
         },
@@ -3606,12 +4665,43 @@
               716522
             ]
           },
+          "finishes": [
+            "foil"
+          ],
           "tcgplayer": {
             "name": "Nojiko",
-            "match": "name",
-            "distance": null
+            "match": "image",
+            "distance": 4
           },
           "artist": "Nekobayashi"
+        },
+        {
+          "id": "EB05-057_p1",
+          "uuid": "b891d71d-74b3-5d06-ae14-e65e5557088f",
+          "versionId": "412ee1e9-ed47-567c-9729-c12fcd2d1288",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-057_p1.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              723150
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Nojiko (Alternate Art)",
+            "match": "image",
+            "distance": 3
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "artist": "kakimaku"
         },
         {
           "id": "EB05-057~ja",
@@ -3624,7 +4714,26 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-057.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
-          "twinOf": "EB05-057"
+          "twinOf": "EB05-057",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-057_p1~ja",
+          "uuid": "71bb8f43-4fe8-5096-9dbe-510d41a13f13",
+          "versionId": "412ee1e9-ed47-567c-9729-c12fcd2d1288",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-057_p1.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-057_p1",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -3667,6 +4776,9 @@
               725862
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Bell-mere",
             "match": "image-only-candidate",
@@ -3685,7 +4797,10 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-058.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
-          "twinOf": "EB05-058"
+          "twinOf": "EB05-058",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -3727,8 +4842,8 @@
           ],
           "tcgplayer": {
             "name": "Charlotte Pudding!!",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 2
           }
         },
         {
@@ -3788,8 +4903,8 @@
           ],
           "tcgplayer": {
             "name": "Take Care of Lilith!!!",
-            "match": "name",
-            "distance": null
+            "match": "image-only-candidate",
+            "distance": 6
           }
         },
         {
@@ -3848,12 +4963,43 @@
               725863
             ]
           },
+          "finishes": [
+            "foil"
+          ],
           "tcgplayer": {
             "name": "Nami (061)",
-            "match": "name",
-            "distance": null
+            "match": "image",
+            "distance": 2
           },
           "artist": "Hashimoto Q"
+        },
+        {
+          "id": "EB05-061_p1",
+          "uuid": "f8bdf6b7-ede4-5948-aa7c-f0ace13df793",
+          "versionId": "2a0cfec9-c30a-5a8d-ba37-d1940c1e7bd4",
+          "set": "EB05",
+          "rarity": "SEC",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB05-061_p1.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              723148
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Nami (061) (Alternate Art)",
+            "match": "image",
+            "distance": 2
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "artist": "TSUNKO"
         },
         {
           "id": "EB05-061~ja",
@@ -3866,7 +5012,26 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-061.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
-          "twinOf": "EB05-061"
+          "twinOf": "EB05-061",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-061_p1~ja",
+          "uuid": "7c2b9ece-dafc-5d59-81dd-4702a4cb6432",
+          "versionId": "2a0cfec9-c30a-5a8d-ba37-d1940c1e7bd4",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "SEC",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-061_p1.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-061_p1",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     }

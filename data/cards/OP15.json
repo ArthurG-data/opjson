@@ -3774,6 +3774,31 @@
           "artist": "otton"
         },
         {
+          "id": "OP15-039_p2",
+          "uuid": "7c092e6a-6943-5f68-8184-f5b60b0c4590",
+          "versionId": "026f8f9c-5b27-5b8b-8677-918338bc52b2",
+          "set": "EB05",
+          "rarity": "L",
+          "block": "4",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/OP15-039_p2.png",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              726599
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Rebecca (OP15-039) (Heroine Leader)",
+            "match": "image-only-candidate",
+            "distance": 1
+          },
+          "artist": "Sunohara"
+        },
+        {
           "id": "OP15-039~tcg719666",
           "uuid": "5d32946f-3d6a-5576-ab6c-295058fc1e52",
           "versionId": "7f794ee8-d1da-55ff-a8b9-8ccacde3fe6b",
@@ -3835,6 +3860,19 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/OP15-039_p2.png",
           "cardSet": "メラメラの実争奪戦 上位記念品",
           "source": "bandai"
+        },
+        {
+          "id": "OP15-039_p3~ja",
+          "uuid": "cf0b3677-31dc-5f6b-ac09-fcb78481a9fa",
+          "versionId": "026f8f9c-5b27-5b8b-8677-918338bc52b2",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "L",
+          "block": "4",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/OP15-039_p3.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "OP15-039_p2"
         }
       ]
     },
@@ -12029,7 +12067,10 @@
             "name": "Monkey.D.Luffy (OP15-119)",
             "match": "minted",
             "distance": null
-          }
+          },
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "OP15-119~ja",

@@ -5,17 +5,19 @@
 #
 # A pushed tag, or a release published in the UI, already exists: its files are replaced (--clobber, so a second
 # run is safe). A new version from CI does not: the release is created at <commit>, which also creates its tag.
-# Needs uv, gh and GH_TOKEN. build.py stamps the release with today's date and the version from the tag.
+# Needs uv, gh, GH_TOKEN and the whole git history. build.py stamps the release with the version from the tag and
+# the day the data last changed.
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
 TAG=$1
 TARGET=${2:-}
 uv run python tools/build.py --version "${TAG#v}"
-files=()
-for name in AllSets AllCards AllPrintings AllProducts AllUuids Legality; do
-    files+=("dist/$name.json")
-done
+# SHA256SUMS lists every asset build.py wrote, so a file an older build left in dist/ is not attached.
+files=(dist/SHA256SUMS)
+while read -r _ name; do
+    files+=("dist/$name")
+done < dist/SHA256SUMS
 if gh release view "$TAG" > /dev/null 2>&1; then
     gh release upload "$TAG" "${files[@]}" --clobber
 else

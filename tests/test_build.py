@@ -1,9 +1,14 @@
 import copy
-import json
+import gzip
+import hashlib
+import os
+import shutil
+import subprocess
 
 import pytest
 
 import build
+import release_schema
 import uuids
 from test_opjson import CARDS, SETS
 
@@ -27,15 +32,89 @@ def outputs(sets, cards, sealed, registry, bans=BANS):
     return build.outputs(sets, cards, sealed, FORMATS, DESIG, bans, META, registry)
 
 
-def test_a_build_writes_all_six_files_with_one_meta(tmp_path):
-    sets, cards, sealed, registry = stamped()
-    build.write(outputs(sets, cards, sealed, registry), tmp_path)
-    docs = {p.name: json.loads(p.read_text(encoding="utf-8")) for p in tmp_path.iterdir()}
-    assert sorted(docs) == ["AllCards.json", "AllPrintings.json", "AllProducts.json", "AllSets.json",
-                            "AllUuids.json", "Legality.json"]
-    assert all(d["meta"] == META for d in docs.values())
+JSON_ASSETS = ["AllCards.json", "AllCards.schema.json", "AllPrintings.json", "AllPrintings.schema.json",
+               "AllProducts.json", "AllProducts.schema.json", "AllSets.json", "AllSets.schema.json", "AllUuids.json",
+               "Legality.json", "dataset_release.schema.json", "dataset_uuids.schema.json"]
+
+
+def test_a_build_writes_every_release_asset(tmp_path):
+    build.write(build.assets(outputs(*stamped())), tmp_path)
+    assert sorted(p.name for p in tmp_path.iterdir()) == sorted(
+        JSON_ASSETS + [f"{name}.gz" for name in JSON_ASSETS] + ["SHA256SUMS"])
+
+
+def test_the_six_data_files_share_one_meta():
+    docs = outputs(*stamped())
+    assert all(docs[name]["meta"] == META for name in JSON_ASSETS if not name.endswith(".schema.json"))
     assert set(docs["AllPrintings.json"]["data"]) == {"OP01-120", "OP01-120~tcg9"}
     assert docs["Legality.json"]["data"]["bans"] == BANS["events"]
+
+
+def test_the_shared_schemas_ship_as_copied():
+    assets = build.assets(outputs(*stamped()))
+    for name in release_schema.SHARED_FILES:
+        assert assets[name] == (release_schema.SHARED / name).read_bytes()
+
+
+def test_a_gzip_copy_holds_the_same_bytes_and_no_time_or_file_name():
+    assets = build.assets(outputs(*stamped()))
+    for name in JSON_ASSETS:
+        packed = assets[f"{name}.gz"]
+        assert gzip.decompress(packed) == assets[name]
+        assert packed[4:8] == bytes(4) and not packed[3] & 0x08  # MTIME 0, and no FNAME flag
+
+
+def test_sha256sums_lists_every_other_asset_and_checks(tmp_path):
+    build.write(build.assets(outputs(*stamped())), tmp_path)
+    lines = (tmp_path / "SHA256SUMS").read_text(encoding="utf-8").splitlines()
+    sums = dict(reversed(line.split("  ", 1)) for line in lines)
+    assert sorted(sums) == sorted(p.name for p in tmp_path.iterdir() if p.name != "SHA256SUMS")
+    assert all(hashlib.sha256((tmp_path / name).read_bytes()).hexdigest() == digest for name, digest in sums.items())
+    if shutil.which("sha256sum"):
+        subprocess.run(["sha256sum", "--check", "--quiet", "SHA256SUMS"], cwd=tmp_path, check=True)
+
+
+def git_commit(repo, path, when):
+    """Commit a change to path, with committer date when and an author date that is never the answer."""
+    (repo / path).parent.mkdir(parents=True, exist_ok=True)
+    (repo / path).write_text(when, encoding="utf-8")
+    env = {**os.environ, "GIT_COMMITTER_DATE": when, "GIT_AUTHOR_DATE": "2020-01-01T12:00:00+00:00"}
+    subprocess.run(["git", "-C", str(repo), "add", "-A"], check=True)
+    subprocess.run(["git", "-C", str(repo), "-c", "user.name=t", "-c", "user.email=t@t", "commit", "-q", "-m", when],
+                   env=env, check=True)
+
+
+def git_repo(path):
+    subprocess.run(["git", "init", "-q", str(path)], check=True)
+    return path
+
+
+def test_meta_date_is_the_utc_day_of_the_last_commit_that_changed_the_data(tmp_path):
+    repo = git_repo(tmp_path)
+    git_commit(repo, "data/cards/OP01.json", "2026-03-01T22:30:00-05:00")  # 03:30 on 2 March in UTC
+    git_commit(repo, "tools/build.py", "2026-03-05T12:00:00+00:00")  # code only: the date stays
+    assert build.data_date(repo) == "2026-03-02"
+    git_commit(repo, "sets/sets.json", "2026-03-06T12:00:00+00:00")
+    assert build.data_date(repo) == "2026-03-06"
+    git_commit(repo, "legality/bans.json", "2026-03-07T23:59:00+00:00")
+    assert build.data_date(repo) == "2026-03-07"
+
+
+def test_meta_date_refuses_a_history_without_a_data_commit(tmp_path):
+    repo = git_repo(tmp_path)
+    git_commit(repo, "tools/build.py", "2026-03-05T12:00:00+00:00")
+    with pytest.raises(build.Invalid, match="no commit changed sets/, data/ or legality/"):
+        build.data_date(repo)
+
+
+def test_meta_date_refuses_a_shallow_clone(tmp_path):
+    origin = git_repo(tmp_path / "origin")
+    git_commit(origin, "data/cards/OP01.json", "2026-03-01T12:00:00+00:00")
+    git_commit(origin, "tools/build.py", "2026-03-05T12:00:00+00:00")
+    clone = tmp_path / "clone"
+    subprocess.run(["git", "clone", "-q", "--depth=1", f"file://{origin}", str(clone)], check=True)
+    with pytest.raises(build.Invalid, match="shallow"):
+        build.data_date(clone)
 
 
 def test_invalid_legality_data_stops_the_build_before_any_file_is_written(tmp_path):

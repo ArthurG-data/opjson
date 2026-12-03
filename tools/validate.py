@@ -2,8 +2,10 @@
 
     uv run python tools/validate.py [--since REF] [--online [--images]]
 
-Every record must carry the UUID data/uuids.json gives it (run tools/uuids.py after the import tools). --since also
-checks that no UUID data/uuids.json gave at git REF was dropped or changed: a UUID, once given, never changes.
+Every record must carry the UUID data/uuids.json gives it (run tools/uuids.py after the import tools), and the four
+record files a build would write must pass what build.py checks: every record's id is its key, and each file matches
+its release schema (tools/release_schema.py). --since also checks that no UUID data/uuids.json gave at git REF was
+dropped or changed: a UUID, once given, never changes.
 
 --online also asks TCGCSV whether every TCGplayer product id, on a printing or a sealed product, still exists in
 category 68. --images also asks Bandai whether every Bandai printing's image is still served: about 5,000
@@ -22,10 +24,13 @@ from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
 import opjson
+import release_schema
 import tcgcsv
 import uuids
 
 USER_AGENT = opjson.USER_AGENT
+# The meta of the record files checked here. build.py stamps the real version and date.
+CHECK_META = {"version": "0.0.0-dev", "date": "2000-01-01"}
 IMAGE_WORKERS = 6
 IMAGE_TRIES = 3
 
@@ -98,9 +103,10 @@ def registry_at(ref: str) -> dict:
 def offline_errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], registry: dict,
                    before: dict | None = None, settlements: dict | None = None) -> list[str]:
     """Every problem found without the network: the data and its references, then every record's UUID against
-    registry, then, given an earlier registry, any UUID it gave that registry dropped or changed, unless
-    settlements (mappings/uuid_settlements.json) names its key."""
-    errors = opjson.validate(sets, files, sealed) or uuids.errors(sets, files, sealed, registry)
+    registry, then the record files a build would write, then, given an earlier registry, any UUID it gave that
+    registry dropped or changed, unless settlements (mappings/uuid_settlements.json) names its key."""
+    errors = (opjson.validate(sets, files, sealed) or uuids.errors(sets, files, sealed, registry)
+              or release_schema.errors(release_schema.documents(opjson.flatten(sets, files, sealed), CHECK_META)))
     if before is not None:
         errors += uuids.history_errors(before, registry, settlements)
     return errors

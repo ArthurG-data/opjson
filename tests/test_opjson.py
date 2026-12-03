@@ -67,3 +67,9 @@ def test_schema_rejects_unknown_fields():
     cards = copy.deepcopy(CARDS)
     cards["OP01"]["cards"][0]["printings"][0]["colour"] = "Red"
     assert errors(cards=cards)
+
+
+def test_flatten_gives_each_card_its_number_as_id():
+    card = opjson.flatten(SETS, CARDS)["cards"]["OP01-120"]
+    assert card["id"] == "OP01-120" and "printings" not in card
+    assert "id" not in CARDS["OP01"]["cards"][0]  # the input is untouched

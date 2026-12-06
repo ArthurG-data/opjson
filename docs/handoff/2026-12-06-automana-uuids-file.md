@@ -4,9 +4,9 @@ For the session working in the AutoMana repository. It covers opjson issue 16 (`
 the last item of issue 21 (`meta.contractVersion`, contract version 2). AutoMana has nothing to change first: every
 change is a new file or a new `meta` key. `AllUuids.json` and the other files do not change.
 
-AutoMana paths and lines are on the branch of pull request 3839 (`feat(datasets): read Uuids.json and resolve retired
-dataset UUIDs`) at commit `1226750e0`, which is not merged. Read it with `git show <commit>:<path>`; a line may have
-moved. On `origin/dev` (`7e3d70dc7`) nothing reads `Uuids.json` yet.
+AutoMana paths and lines are on `origin/dev` at `5d81fc9eb`, the merge of pull request 3839 (`feat(datasets): read
+Uuids.json and resolve retired dataset UUIDs`) on 2026-12-06. Read them with `git show 5d81fc9eb:<path>`; a line may
+have moved since.
 
 ## Which release carries it
 
@@ -68,8 +68,9 @@ opjson keeps `AllUuids.json` until AutoMana reads `Uuids.json` in prod.
 
 ## Order
 
-1. Pull request 3839 can merge before or after the release. Before the release, the loader gets a 404 for `Uuids.json`
-   and does nothing. After the release and before 3839, the file is a file the loader never asks for.
+1. Pull request 3839 merged into AutoMana's `dev` on 2026-12-06. It can reach prod before or after the release. Before
+   the release, the loader gets a 404 for `Uuids.json` and does nothing. After the release and before 3839 is on prod,
+   the file is a file the loader never asks for.
 2. The owner merges opjson's `feat/uuids-file` and then releases (see above). Check
    `gh release view --repo ArthurG-data/opjson` lists `Uuids.json`, and that `meta.version` in `Uuids.json` equals the
    other files'.

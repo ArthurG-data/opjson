@@ -8,8 +8,10 @@ import subprocess
 import pytest
 
 import build
+import opjson
 import release_schema
 import uuids
+import uuids_file
 from test_opjson import CARDS, SETS
 
 META = {"version": "1.2.3", "date": "2026-01-01"}
@@ -34,7 +36,8 @@ def outputs(sets, cards, sealed, registry, bans=BANS):
 
 JSON_ASSETS = ["AllCards.json", "AllCards.schema.json", "AllPrintings.json", "AllPrintings.schema.json",
                "AllProducts.json", "AllProducts.schema.json", "AllSets.json", "AllSets.schema.json", "AllUuids.json",
-               "Legality.json", "dataset_release.schema.json", "dataset_uuids.schema.json"]
+               "Legality.json", "Uuids.json", "dataset_release.schema.json", "dataset_uuids.schema.json"]
+RECORD_FILES = ["AllSets.json", "AllCards.json", "AllPrintings.json", "AllProducts.json"]
 
 
 def test_a_build_writes_every_release_asset(tmp_path):
@@ -43,9 +46,11 @@ def test_a_build_writes_every_release_asset(tmp_path):
         JSON_ASSETS + [f"{name}.gz" for name in JSON_ASSETS] + ["SHA256SUMS"])
 
 
-def test_the_six_data_files_share_one_meta():
+def test_the_data_files_share_one_version_and_date_and_the_record_files_say_contract_version_2():
     docs = outputs(*stamped())
-    assert all(docs[name]["meta"] == META for name in JSON_ASSETS if not name.endswith(".schema.json"))
+    assert all(docs[name]["meta"] == {**META, "contractVersion": 2} for name in RECORD_FILES)
+    assert docs["Uuids.json"]["meta"] == {**META, "uuidsVersion": 1}
+    assert docs["AllUuids.json"]["meta"] == docs["Legality.json"]["meta"] == META
     assert set(docs["AllPrintings.json"]["data"]) == {"OP01-120", "OP01-120~tcg9"}
     assert docs["Legality.json"]["data"]["bans"] == BANS["events"]
 
@@ -153,3 +158,28 @@ def test_outputs_include_all_uuids_and_refuse_a_wrong_uuid():
     cards["OP01"]["cards"][0]["uuid"] = cards["OP01"]["cards"][0]["printings"][0]["uuid"]
     with pytest.raises(build.Invalid, match="card OP01-120: uuid"):
         outputs(sets, cards, sealed, registry)
+
+
+def test_uuids_json_is_built_from_the_records_and_validates_against_the_shipped_schema():
+    sets, cards, sealed, registry = stamped()
+    docs = outputs(sets, cards, sealed, registry)
+    flat = opjson.flatten(sets, cards, sealed)
+    assert uuids_file.errors(docs["Uuids.json"], flat) == []
+    assert docs["Uuids.json"] == uuids_file.document(flat, registry, META)
+    printing = docs["Uuids.json"]["data"]["printings"][cards["OP01"]["cards"][0]["printings"][1]["uuid"]]
+    assert printing == {"id": "OP01-120~tcg9", "oracleId": cards["OP01"]["cards"][0]["oracleId"]}
+
+
+def test_all_uuids_json_keeps_its_shape_and_holds_the_registry_unchanged():
+    registry = stamped()[3]
+    docs = outputs(*stamped())
+    assert docs["AllUuids.json"] == {"meta": META, "data": registry}
+    assert set(docs["AllUuids.json"]["data"]) == set(uuids.KINDS)
+
+
+def test_a_uuids_json_that_does_not_describe_the_records_stops_the_build(monkeypatch):
+    monkeypatch.setattr(build.uuids_file, "document", lambda flat, registry, meta: {"meta": {**meta, "uuidsVersion": 1},
+                                                                                 "data": {"printings": {}, "oracles": {},
+                                                                                          "sets": {}, "products": {}}})
+    with pytest.raises(build.Invalid, match="not in Uuids.json"):
+        outputs(*stamped())

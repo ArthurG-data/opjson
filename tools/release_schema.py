@@ -26,6 +26,7 @@ SHARED_FILES = ("dataset_release.schema.json", "dataset_uuids.schema.json")
 # {record file: its key in opjson.flatten}
 RECORD_FILES = {"AllSets.json": "sets", "AllCards.json": "cards", "AllPrintings.json": "printings",
                 "AllProducts.json": "products"}
+CONTRACT_VERSION = 2
 UUID = {"type": "string", "format": "uuid"}
 # Schema errors listed per file. A field gone wrong on every printing would otherwise list 13,000 lines.
 MAX_ERRORS = 20
@@ -109,7 +110,9 @@ def _validators() -> dict[str, Draft202012Validator]:
 
 
 def documents(flat: dict[str, dict], meta: dict) -> dict[str, dict]:
-    """{record file name: {"meta": meta, "data": records}}, from opjson.flatten's output."""
+    """{record file name: {"meta": meta plus contractVersion, "data": records}}, from opjson.flatten's output. The
+    release carries Uuids.json (tools/uuids_file.py), so its record files meet contract version 2."""
+    meta = {**meta, "contractVersion": CONTRACT_VERSION}
     return {name: {"meta": meta, "data": flat[key]} for name, key in RECORD_FILES.items()}
 
 

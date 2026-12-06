@@ -1,11 +1,14 @@
-"""Write the release assets to dist/: AllSets.json, AllCards.json, AllPrintings.json, AllProducts.json, AllUuids.json
-and Legality.json, the release schema of each of the four record files (AllSets.schema.json, ...), the copies of the
-two schemas they extend (dataset_release.schema.json, dataset_uuids.schema.json), a gzip copy of each, and
-SHA256SUMS. Refuses to build invalid data, data whose UUIDs are not the ones data/uuids.json gives (run
-tools/uuids.py), or a record file its release schema refuses (tools/release_schema.py).
+"""Write the release assets to dist/: AllSets.json, AllCards.json, AllPrintings.json, AllProducts.json, Uuids.json,
+AllUuids.json and Legality.json, the release schema of each of the four record files (AllSets.schema.json, ...), the
+copies of the two schemas they extend (dataset_release.schema.json, dataset_uuids.schema.json), a gzip copy of each,
+and SHA256SUMS. Refuses to build invalid data, data whose UUIDs are not the ones data/uuids.json gives (run
+tools/uuids.py), a record file its release schema refuses (tools/release_schema.py), or a Uuids.json that does not
+describe the records (tools/uuids_file.py).
 
-AllUuids.json is the UUID registry: a reader that stored an id opjson no longer uses (a printing Bandai listed after
-TCGplayer sold it) finds the record's UUID in its bridges.
+Uuids.json is the UUID registry in the shape the four datasets share. AllUuids.json is the registry as opjson
+published it before Uuids.json, the raw keys and bridges, and stays as it was until its readers have moved: a reader
+that stored an id opjson no longer uses (a printing Bandai listed after TCGplayer sold it) finds the record's UUID in
+its bridges.
 
 meta.date is the UTC day of the last commit that changed sets/, data/ or legality/, so building one commit twice,
 on any day, gives the same bytes and the same SHA256SUMS. It needs the whole git history.
@@ -27,6 +30,7 @@ import legality
 import opjson
 import release_schema
 import uuids
+import uuids_file
 
 DIST = opjson.ROOT / "dist"
 DATA_PATHS = ("sets", "data", "legality")
@@ -38,7 +42,7 @@ class Invalid(Exception):
 
 def outputs(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], formats: dict, designations: dict,
             bans: dict, meta: dict, registry: dict) -> dict[str, dict]:
-    """{file name: document} for the six data files and the release schemas of the four record files. Raises
+    """{file name: document} for the seven data files and the release schemas of the four record files. Raises
     Invalid, listing every problem, when the cards, their UUIDs or the legality data are invalid, or a record file
     breaks its release schema, so that a build writes every file or none."""
     errors = opjson.validate(sets, files, sealed) or uuids.errors(sets, files, sealed, registry)
@@ -46,10 +50,12 @@ def outputs(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], f
     if not errors:
         errors = legality.validate(formats, designations, bans, set(flat["cards"]))
     docs = release_schema.documents(flat, meta)
+    uuids_doc = uuids_file.document(flat, registry, meta) if not errors else {}
     if not errors:
-        errors = release_schema.errors(docs)
+        errors = release_schema.errors(docs) or uuids_file.errors(uuids_doc, flat)
     if errors:
         raise Invalid("\n".join(errors))
+    docs["Uuids.json"] = uuids_doc
     docs["AllUuids.json"] = {"meta": meta, "data": registry}
     docs["Legality.json"] = {"meta": meta, "data": {
         "formats": formats["formats"],
@@ -106,7 +112,7 @@ def main() -> None:
     data = {name: len(docs[name]["data"]) for name in release_schema.RECORD_FILES}
     print(f"dist/ written, {len(files)} files dated {meta['date']}: {data['AllSets.json']} sets, "
           f"{data['AllCards.json']} cards, {data['AllPrintings.json']} printings, {data['AllProducts.json']} sealed "
-          "products, AllUuids.json, Legality.json, the schemas, their gzip copies and SHA256SUMS")
+          "products, Uuids.json, AllUuids.json, Legality.json, the schemas, their gzip copies and SHA256SUMS")
 
 
 if __name__ == "__main__":

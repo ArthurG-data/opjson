@@ -7,6 +7,7 @@ import pytest
 
 import opjson
 import uuids
+import uuids_file
 import validate
 
 
@@ -164,3 +165,16 @@ def test_offline_errors_checks_the_record_files_a_build_would_write(monkeypatch)
     monkeypatch.setattr(opjson, "flatten", flatten_with_a_wrong_card_id)
     assert validate.offline_errors(sets, files, sealed, registry) == [
         f"AllCards.json: {number}: id is OP99-999, not its key"]
+
+
+def test_offline_errors_checks_the_uuids_json_a_build_would_write(monkeypatch):
+    sets, files, sealed, registry = copy.deepcopy(_SETS), _files(), {}, uuids.empty()
+    uuids.assign(sets, files, sealed, registry)
+    document = uuids_file.document
+
+    def document_without_the_sets(flat, registry, meta):
+        doc = document(flat, registry, meta)
+        doc["data"]["sets"] = {}
+        return doc
+    monkeypatch.setattr(uuids_file, "document", document_without_the_sets)
+    assert any("set OP01" in e and "not in Uuids.json" in e for e in validate.offline_errors(sets, files, sealed, registry))

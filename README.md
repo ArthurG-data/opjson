@@ -12,21 +12,23 @@ The data holds 92 sets, 3,019 cards, 13,006 printings and 532 sealed products. 6
 
 ## Using the data
 
-Each release attaches six data files to a GitHub release:
+Each release attaches seven data files to a GitHub release:
 
 ```
 https://github.com/ArthurG-data/opjson/releases/latest/download/AllSets.json
 https://github.com/ArthurG-data/opjson/releases/latest/download/AllCards.json
 https://github.com/ArthurG-data/opjson/releases/latest/download/AllPrintings.json
 https://github.com/ArthurG-data/opjson/releases/latest/download/AllProducts.json
+https://github.com/ArthurG-data/opjson/releases/latest/download/Uuids.json
 https://github.com/ArthurG-data/opjson/releases/latest/download/AllUuids.json
 https://github.com/ArthurG-data/opjson/releases/latest/download/Legality.json
 ```
 
-Every file is `{"meta": {"version": "0.5.2", "date": "2026-12-03"}, "data": {...}}`, with no other top-level key.
+The four record files are `{"meta": {"version": "0.5.2", "date": "2026-12-03", "contractVersion": 2}, "data": {...}}`,
+and the other files have the same `meta` without `contractVersion` (`Uuids.json` has `uuidsVersion` too), with no other top-level key.
 `meta.version` is the release version without its `v`. `meta.date` is the day, in UTC, of the last commit that
 changed `sets/`, `data/` or `legality/`, so a release that changes only code keeps the date before it and building
-the same commit twice gives the same bytes. All six come from one build, so a reader that downloads them separately
+the same commit twice gives the same bytes. All seven come from one build, so a reader that downloads them separately
 can check that the versions agree. In the four record files, `AllSets`, `AllCards`, `AllPrintings` and
 `AllProducts`, every record has an `id` equal to its key.
 
@@ -36,7 +38,8 @@ can check that the versions agree. In the four record files, `AllSets`, `AllCard
 | `AllCards.json` | card number (`OP03-055`) | the card number again as `id`, the card's UUID and `oracleId`, the facts every printing of the card shares, and its name in each language |
 | `AllPrintings.json` | printing id (`OP03-055_p2`, `OP03-055_p2~ja`) | the printing's UUID, `versionId`, its card's UUID and `oracleId`, language, set, rarity, block, finishes, treatments, promo types, image link, artist, TCGplayer product ids, and for a Japanese printing its English twin |
 | `AllProducts.json` | product id (`romance-dawn-booster-box-wave-1-blue`) | the product's UUID, category, set, TCGplayer product id, release date, contents (each card with its printing's UUID) and the sources that state them |
-| `AllUuids.json` | kind, then `keys` and `bridges` | every UUID opjson has given, by the identity key it belongs to, and the other keys that lead to it (see [UUIDs](#uuids)). A reader that stored an id opjson no longer uses finds the record's UUID here |
+| `Uuids.json` | kind, then UUID | every UUID opjson has given, live or retired, with the id of its record, the ids it had before and what replaced it (see [UUIDs](#uuids)) |
+| `AllUuids.json` | kind, then `keys` and `bridges` | the registry as opjson published it before `Uuids.json`: every UUID opjson has given, by the identity key it belongs to, and the other keys that lead to it. It stays as it is until the readers that use it have moved |
 | `Legality.json` | `formats`, `bans`, `blockDesignations` | the formats and their block windows, every ban and restriction, Bandai's per-card block exceptions |
 
 Both languages are in the same files. A reader that wants one language filters printings on `language` (absent
@@ -68,9 +71,14 @@ registry = Registry().with_resources((name, Resource.from_contents(load(name)))
 Draft202012Validator(load("AllPrintings.schema.json"), registry=registry).validate(load("AllPrintings.json"))
 ```
 
-The files, the wrapper and the record ids follow version 2 of the contract the four datasets share.
-`meta.contractVersion` is absent until a release also carries `Uuids.json`, the shared registry file
-([#16](https://github.com/ArthurG-data/opjson/issues/16)).
+`Uuids.json` is checked against `dataset_uuids.schema.json` the same way:
+
+```python
+Draft202012Validator(load("dataset_uuids.schema.json"), registry=registry).validate(load("Uuids.json"))
+```
+
+The files, the wrapper and the record ids follow version 2 of the contract the four datasets share, which is why
+`meta.contractVersion` is `2` in the four record files, and `Uuids.json` follows version 1 of its registry.
 
 ## Layout
 
@@ -266,6 +274,34 @@ it, so `uuids.py` refuses when the data lost records since the last commit, the 
 (`--allow-loss` for a loss that is meant). `validate.py --since
 <ref>` refuses a registry that dropped or changed a UUID the registry at `<ref>` gave. CI runs it against the branch
 a pull request targets, and against where a pushed branch was.
+
+### Uuids.json
+
+`Uuids.json` lists the UUIDs of each kind in the shape the four datasets share, `{"meta": {"version", "date",
+"uuidsVersion": 1}, "data": {kind: {uuid: entry}}}`, for the kinds `printings`, `oracles`, `sets` and `products`.
+Cards and versions stay in `AllUuids.json`: they are not part of the contract, and no reader needs them.
+
+```json
+"printings": {
+  "<uuid>": {"id": "OP01-001_p5", "oracleId": "<uuid>", "aliases": ["OP01-001~tcg602789"]},
+  "<uuid>": {"status": "retired", "successors": ["<uuid>"], "id": "OP01-002~tcg9", "oracleId": "<uuid>"}
+},
+"oracles": {"<uuid>": {"id": "OP01-001"}}
+```
+
+A live entry has the `id` its record has as a key in the matching file (`AllPrintings.json`, `AllSets.json`,
+`AllProducts.json`), a printing its `oracleId` too, and an oracle the card number, since an oracle has no record of
+its own. `aliases` are the ids the record had before: the ids `data/uuids.json` holds under `id:` that no live
+record has now. A UUID no live record holds is retired, with `"status": "retired"`, the `id` and `oracleId` it had
+when they are known, and `successors`. `data/uuids.json` records no successors, so they are read from its bridges:
+when the identity key of a retired UUID (a minted printing's `tcgplayer:<product>`) now leads, by a bridge, to the UUID
+of another record of the same kind, that record took its place. A successor may be retired itself, so a reader
+follows the chain. There are no retired UUIDs yet, and a retired UUID with no bridge has no successor.
+
+To resolve a UUID, look it up in its kind. To resolve an id a reader stored, find the entry whose `id` or `aliases`
+holds it. `build.py` and `validate.py` check that every live record is in the file once, live, under its kind, with
+its `id` (and a printing its `oracleId`), that no UUID is in two kinds, and that the file matches
+`dataset_uuids.schema.json` (`tools/uuids_file.py`).
 
 ### Twins
 
@@ -474,7 +510,8 @@ uv run python tools/readme_counts.py                 # the counts paragraph abov
 
 `build.py` dates the release from git, so it needs the whole history and refuses a shallow clone. It builds the
 release schemas from the schemas in `schema/` (`tools/release_schema.py`) and refuses a record file they do not
-describe.
+describe. It builds `Uuids.json` from the records and `data/uuids.json` (`tools/uuids_file.py`) and refuses one that
+does not describe them.
 
 The pages and images the tools download are cached under `.cache/`, which is never committed. A rebuild reads the
 cache and does not crawl again unless a tool is given `--refresh`. To take a newer TCGCSV snapshot, move
@@ -486,8 +523,8 @@ on two printings. It also checks the languages: a `~ja` id has `language` `ja` a
 has a release in the printing's language, a card has a name in each language it has printings in, and a Japanese
 printing has no TCGplayer product. It checks each `twinOf` names an English printing of the same card that no other
 Japanese printing names, and that every record carries the UUID `data/uuids.json` gives it. It also builds the four
-record files in memory and checks them as `build.py` would: every record's `id` is its key, and each file matches its
-release schema. `--online` also asks TCGCSV whether every TCGplayer product id, on a printing
+record files and `Uuids.json` in memory and checks them as `build.py` would: every record's `id` is its key, each file
+matches its release schema, and `Uuids.json` lists every live record (see [Uuids.json](#uuidsjson)). `--online` also asks TCGCSV whether every TCGplayer product id, on a printing
 or a sealed product, still exists in category 68. `--images` adds a HEAD request for every Bandai printing's
 image, English and Japanese, about 10,000 of them, sent six at a time. A 5xx or a dropped connection is tried
 three times before it counts as a failure.

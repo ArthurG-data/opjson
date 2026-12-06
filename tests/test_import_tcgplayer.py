@@ -1,5 +1,7 @@
 import json
 
+import pytest
+
 import import_tcgplayer as it
 import tcgcsv
 
@@ -95,6 +97,13 @@ def test_revision_pack_cards_are_reissues_of_their_own_sets_printings():
     assert roles[7]["role"] == "reissue" and roles[7]["set"] == "OP-RP"
     assert it.copied_set(roles[7], "ST04-002") == "ST04"
     assert it.copied_set({"role": "stamp", "parent": "OP14-EB04"}, "OP14-001") == "OP14-EB04"
+
+
+@pytest.mark.parametrize("abbreviation", ["LT-01", "LT01"])
+def test_special_groups_match_either_spelling_of_their_code(abbreviation):
+    # TCGCSV renamed group 24306 from LT-01 to LT01 on 2026-12-02; its 49 printings must stay LT01's.
+    roles = it.group_roles([{"groupId": 24306, "abbreviation": abbreviation, "name": "Learn Together Deck Set"}], set())
+    assert roles[24306]["role"] == "promo" and roles[24306]["set"] == "LT01"
 
 
 def test_only_card_numbers_reach_file_names():

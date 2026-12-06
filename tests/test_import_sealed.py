@@ -78,6 +78,7 @@ def test_mini_case_set_vol_3_is_in_the_promo_set():
 @pytest.mark.parametrize("set_id,abbreviation,name", [
     ("SD01", "SD01", "Set Sail Deck Set"),
     ("LT01", "LT-01", "Learn Together Deck Set"),
+    ("LT01", "LT01", "Learn Together Deck Set"),
 ])
 def test_import_dedicated_tcgplayer_deck_contents(tmp_path, monkeypatch, set_id, abbreviation, name):
     """The deck's own English printings survive without importing Japanese or unrelated cards."""

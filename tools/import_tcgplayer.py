@@ -65,13 +65,14 @@ FINISH_RECORD = ROOT / "data" / "tcgplayer_finishes.json"
 ACCEPT = 28
 MARGIN = 20
 
-# TCGplayer groups that are not one Bandai set. Stamp groups hold stamped copies of their parent's printings.
+# TCGplayer groups that are not one Bandai set, keyed by normalise_set(abbreviation): TCGCSV renamed LT-01 to LT01
+# on 2026-12-02, so either spelling must match. Stamp groups hold stamped copies of their parent's printings.
 SPECIAL_GROUPS = {
     "OP-PR": {"role": "promo", "set": "P"},
     "OP-DD": {"role": "promo", "set": "OP-DD", "type": "starter_deck", "name": "One Piece Demo Deck Cards"},
     "OP-RP": {"role": "reissue", "set": "OP-RP", "type": "promo", "name": "Revision Pack Cards"},
     "OP-CS": {"role": "promo", "set": "OP-CS", "type": "box_set", "name": "One Piece Collection Sets"},
-    "LT-01": {"role": "promo", "set": "LT01", "type": "starter_deck", "name": "Learn Together Deck Set"},
+    "LT01": {"role": "promo", "set": "LT01", "type": "starter_deck", "name": "Learn Together Deck Set"},
     "SD01": {"role": "promo", "set": "SD01", "type": "starter_deck", "name": "Set Sail Deck Set"},
 }
 _STAMP = re.compile(r"^(?P<parent>[A-Z]+-?\d+) (?P<kind>PRE|RE|ANN)$")
@@ -119,8 +120,8 @@ def group_roles(groups: list[dict], set_ids: set[str]) -> dict[int, dict]:
     roles = {}
     for g in groups:
         abbr = g["abbreviation"]
-        if abbr in SPECIAL_GROUPS:
-            roles[g["groupId"]] = dict(SPECIAL_GROUPS[abbr])
+        if normalise_set(abbr) in SPECIAL_GROUPS:
+            roles[g["groupId"]] = dict(SPECIAL_GROUPS[normalise_set(abbr)])
         elif (m := _STAMP.match(abbr)) and _stamp_parent(m.group("parent")) in set_ids:
             parent = _stamp_parent(m.group("parent"))
             promo, category = STAMP_PROMO[m.group("kind")]

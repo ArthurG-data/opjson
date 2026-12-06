@@ -3,8 +3,9 @@
     uv run python tools/validate.py [--since REF] [--online [--images]]
 
 Every record must carry the UUID data/uuids.json gives it (run tools/uuids.py after the import tools), and the four
-record files a build would write must pass what build.py checks: every record's id is its key, and each file matches
-its release schema (tools/release_schema.py). --since also checks that no UUID data/uuids.json gave at git REF was
+record files and Uuids.json a build would write must pass what build.py checks: every record's id is its key, each
+file matches its release schema (tools/release_schema.py), and Uuids.json lists every live record once
+(tools/uuids_file.py). --since also checks that no UUID data/uuids.json gave at git REF was
 dropped or changed: a UUID, once given, never changes.
 
 --online also asks TCGCSV whether every TCGplayer product id, on a printing or a sealed product, still exists in
@@ -27,6 +28,7 @@ import opjson
 import release_schema
 import tcgcsv
 import uuids
+import uuids_file
 
 USER_AGENT = opjson.USER_AGENT
 # The meta of the record files checked here. build.py stamps the real version and date.
@@ -103,10 +105,13 @@ def registry_at(ref: str) -> dict:
 def offline_errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], registry: dict,
                    before: dict | None = None, settlements: dict | None = None) -> list[str]:
     """Every problem found without the network: the data and its references, then every record's UUID against
-    registry, then the record files a build would write, then, given an earlier registry, any UUID it gave that
+    registry, then the record files and Uuids.json a build would write, then, given an earlier registry, any UUID it gave that
     registry dropped or changed, unless settlements (mappings/uuid_settlements.json) names its key."""
-    errors = (opjson.validate(sets, files, sealed) or uuids.errors(sets, files, sealed, registry)
-              or release_schema.errors(release_schema.documents(opjson.flatten(sets, files, sealed), CHECK_META)))
+    errors = opjson.validate(sets, files, sealed) or uuids.errors(sets, files, sealed, registry)
+    if not errors:
+        flat = opjson.flatten(sets, files, sealed)
+        errors = (release_schema.errors(release_schema.documents(flat, CHECK_META))
+                  or uuids_file.errors(uuids_file.document(flat, registry, CHECK_META), flat))
     if before is not None:
         errors += uuids.history_errors(before, registry, settlements)
     return errors

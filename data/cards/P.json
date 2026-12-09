@@ -96,6 +96,9 @@
               450301
             ]
           },
+          "finishes": [
+            "foil"
+          ],
           "tcgplayer": {
             "name": "Monkey.D.Luffy (Super Pre-Release) [Winner]",
             "match": "image",
@@ -501,7 +504,10 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/P-001_p2.png",
           "cardSet": "チャンピオンシップセット2022",
           "source": "bandai",
-          "twinOf": "P-001_p2"
+          "twinOf": "P-001_p2",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "P-001_p4~ja",
@@ -18029,6 +18035,9 @@
             "match": "minted",
             "distance": null
           },
+          "finishes": [
+            "foil"
+          ],
           "promoTypes": [
             {
               "type": "media",
@@ -18096,6 +18105,9 @@
             "match": "minted",
             "distance": null
           },
+          "finishes": [
+            "foil"
+          ],
           "promoTypes": [
             {
               "type": "media",
@@ -18164,6 +18176,9 @@
             "match": "minted",
             "distance": null
           },
+          "finishes": [
+            "foil"
+          ],
           "promoTypes": [
             {
               "type": "media",
@@ -18231,6 +18246,9 @@
             "match": "minted",
             "distance": null
           },
+          "finishes": [
+            "foil"
+          ],
           "promoTypes": [
             {
               "type": "media",
@@ -18297,6 +18315,9 @@
             "match": "minted",
             "distance": null
           },
+          "finishes": [
+            "foil"
+          ],
           "promoTypes": [
             {
               "type": "media",
@@ -18364,6 +18385,9 @@
             "match": "minted",
             "distance": null
           },
+          "finishes": [
+            "foil"
+          ],
           "promoTypes": [
             {
               "type": "media",
@@ -18426,6 +18450,9 @@
             "match": "minted",
             "distance": null
           },
+          "finishes": [
+            "foil"
+          ],
           "promoTypes": [
             {
               "type": "media",
@@ -18493,6 +18520,9 @@
             "match": "minted",
             "distance": null
           },
+          "finishes": [
+            "foil"
+          ],
           "promoTypes": [
             {
               "type": "media",
@@ -18560,6 +18590,9 @@
             "match": "minted",
             "distance": null
           },
+          "finishes": [
+            "foil"
+          ],
           "promoTypes": [
             {
               "type": "media",
@@ -18627,6 +18660,9 @@
             "match": "minted",
             "distance": null
           },
+          "finishes": [
+            "foil"
+          ],
           "promoTypes": [
             {
               "type": "media",
@@ -18694,6 +18730,9 @@
             "match": "minted",
             "distance": null
           },
+          "finishes": [
+            "foil"
+          ],
           "promoTypes": [
             {
               "type": "media",
@@ -18761,6 +18800,9 @@
             "match": "minted",
             "distance": null
           },
+          "finishes": [
+            "foil"
+          ],
           "promoTypes": [
             {
               "type": "media",
@@ -18828,6 +18870,9 @@
             "match": "minted",
             "distance": null
           },
+          "finishes": [
+            "foil"
+          ],
           "promoTypes": [
             {
               "type": "media",
@@ -18895,6 +18940,9 @@
             "match": "minted",
             "distance": null
           },
+          "finishes": [
+            "foil"
+          ],
           "promoTypes": [
             {
               "type": "media",
@@ -19570,6 +19618,43 @@
               "category": "placement"
             }
           ]
+        }
+      ]
+    },
+    {
+      "number": "P-162",
+      "uuid": "4cf1d99b-b6a9-55c9-a401-2c6325dee59a",
+      "oracleId": "f43c21d3-8cfc-5b85-9fb9-cd0d9e7241e8",
+      "name": "Mr.プリンス",
+      "names": {
+        "ja": "Mr.プリンス"
+      },
+      "category": "Character",
+      "cost": 1,
+      "power": 2000,
+      "counter": 2000,
+      "colors": [
+        "Blue"
+      ],
+      "attributes": [
+        "Strike"
+      ],
+      "types": [
+        "Alabasta",
+        "Straw Hat Crew"
+      ],
+      "printings": [
+        {
+          "id": "P-162~ja",
+          "uuid": "b83a31c9-69cc-52f4-97cc-59086b061cb0",
+          "versionId": "a5d03fe4-a84c-5b89-a52c-13d5e28c3eba",
+          "language": "ja",
+          "set": "P",
+          "rarity": "P",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/P-162.png",
+          "cardSet": "交流会 2027年1月開催記念品",
+          "source": "bandai"
         }
       ]
     }

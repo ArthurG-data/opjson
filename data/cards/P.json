@@ -19625,19 +19625,20 @@
       "number": "P-162",
       "uuid": "4cf1d99b-b6a9-55c9-a401-2c6325dee59a",
       "oracleId": "f43c21d3-8cfc-5b85-9fb9-cd0d9e7241e8",
-      "name": "Mr.プリンス",
+      "name": "Mr.Prince",
       "names": {
+        "en": "Mr.Prince",
         "ja": "Mr.プリンス"
       },
       "category": "Character",
       "cost": 1,
       "power": 2000,
       "counter": 2000,
-      "colors": [
-        "Blue"
-      ],
       "attributes": [
         "Strike"
+      ],
+      "colors": [
+        "Blue"
       ],
       "types": [
         "Alabasta",
@@ -19645,16 +19646,28 @@
       ],
       "printings": [
         {
+          "id": "P-162",
+          "uuid": "a18bf9fc-20fe-51de-8397-8b1aa27ba25f",
+          "versionId": "9e1708cc-5c73-5ec4-ae8b-cb697e806eac",
+          "set": "P",
+          "rarity": "P",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/P-162.png",
+          "cardSet": "Pirates Party 2027 Vol. 1",
+          "source": "bandai"
+        },
+        {
           "id": "P-162~ja",
           "uuid": "b83a31c9-69cc-52f4-97cc-59086b061cb0",
-          "versionId": "a5d03fe4-a84c-5b89-a52c-13d5e28c3eba",
+          "versionId": "9e1708cc-5c73-5ec4-ae8b-cb697e806eac",
           "language": "ja",
           "set": "P",
           "rarity": "P",
           "block": "5",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/P-162.png",
           "cardSet": "交流会 2027年1月開催記念品",
-          "source": "bandai"
+          "source": "bandai",
+          "twinOf": "P-162"
         }
       ]
     }

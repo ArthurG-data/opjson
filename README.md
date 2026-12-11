@@ -7,8 +7,8 @@ the two together card by card. A TCGplayer product is matched to a printing by c
 two sites' card images. Nothing is matched by name order, and a product the images cannot settle goes to a review
 file rather than into a guess.
 
-The data holds 92 sets, 3,020 cards, 13,009 printings and 533 sealed products. 64 sets have a Japanese release,
-5,274 printings and 62 sealed products are Japanese, and 4 sets and 23 cards are only on Bandai's Japanese list.
+The data holds 94 sets, 3,054 cards, 13,078 printings and 539 sealed products. 66 sets have a Japanese release,
+5,308 printings and 64 sealed products are Japanese, and 4 sets and 22 cards are only on Bandai's Japanese list.
 
 ## Using the data
 

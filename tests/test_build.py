@@ -15,9 +15,15 @@ import uuids_file
 from test_opjson import CARDS, SETS
 
 META = {"version": "1.2.3", "date": "2026-01-01"}
-FORMATS = {"formats": [{"id": "standard", "windows": [{"from": "2022-12-02", "blocks": "all"}]}]}
+FORMATS = {"formats": [{
+    "id": "standard", "name": "Standard Regulation", "region": "west",
+    "allowedLanguages": ["en", "fr"],
+    "deckRules": {"leaders": 1, "deckSize": 50, "donDeckSize": 10, "maxCopiesPerCardNumber": 4,
+                  "colorIdentity": True, "usesBanList": True},
+    "windows": [{"from": "2022-12-02", "blocks": "all", "source": "https://example.com/std"}]}]}
 DESIG = {"source": "https://example.com/blocks", "designations": []}
-BANS = {"events": [{"effective": "2024-06-21", "status": "banned", "cards": ["OP01-120"]}]}
+BANS = {"events": [{"effective": "2024-06-21", "status": "banned", "cards": ["OP01-120"],
+                    "source": "https://example.com/bans"}]}
 SEALED = {"OP01": {"products": [{"id": "op01-starter", "set": "OP01", "category": "starter_deck", "name": "Starter",
                                  "contentsStatus": "partial", "contents": {"cards": [{"printing": "OP01-120"}]},
                                  "sources": ["https://example.com/starter"]}]}}
@@ -36,7 +42,8 @@ def outputs(sets, cards, sealed, registry, bans=BANS):
 
 JSON_ASSETS = ["AllCards.json", "AllCards.schema.json", "AllPrintings.json", "AllPrintings.schema.json",
                "AllProducts.json", "AllProducts.schema.json", "AllSets.json", "AllSets.schema.json", "AllUuids.json",
-               "Legality.json", "Uuids.json", "dataset_release.schema.json", "dataset_uuids.schema.json"]
+               "Legality.json", "Legality.schema.json", "Uuids.json", "dataset_release.schema.json",
+               "dataset_uuids.schema.json"]
 RECORD_FILES = ["AllSets.json", "AllCards.json", "AllPrintings.json", "AllProducts.json"]
 
 
@@ -123,7 +130,8 @@ def test_meta_date_refuses_a_shallow_clone(tmp_path):
 
 
 def test_invalid_legality_data_stops_the_build_before_any_file_is_written(tmp_path):
-    bans = {"events": [{"effective": "2024-06-21", "status": "banned", "cards": ["OP99-999"]}]}
+    bans = {"events": [{"effective": "2024-06-21", "status": "banned", "cards": ["OP99-999"],
+                        "source": "https://example.com/bans"}]}
     with pytest.raises(build.Invalid, match="OP99-999 is not a card"):
         build.write(outputs(*stamped(), bans=bans), tmp_path)
     assert list(tmp_path.iterdir()) == []

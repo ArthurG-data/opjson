@@ -1,0 +1,74 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ArthurG-data/opjson/schema/formats.schema.json",
+  "title": "opjson tournament formats",
+  "description": "legality/formats.json: official tournament formats, regional language rules, deck construction constraints, and block rotation windows.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["formats"],
+  "properties": {
+    "_comment": {"type": "string"},
+    "formats": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "region", "allowedLanguages", "deckRules", "windows"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+          "name": {"type": "string", "minLength": 1},
+          "region": {
+            "enum": ["west", "east", "global"],
+            "description": "Organized play region: west (NA/EU/OC/LATAM/ME), east (Japan/Asia), or global."
+          },
+          "allowedLanguages": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {"enum": ["en", "ja", "fr", "zh-cn", "ko"]},
+            "description": "Printed card languages permitted in official tournaments for this format."
+          },
+          "languageRuleNote": {"type": "string"},
+          "languageRuleSource": {"type": "string", "format": "uri"},
+          "deckRules": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["leaders", "deckSize", "donDeckSize", "colorIdentity"],
+            "properties": {
+              "leaders": {"type": "integer", "minimum": 1},
+              "deckSize": {"type": "integer", "minimum": 1},
+              "donDeckSize": {"type": "integer", "minimum": 0},
+              "maxCopiesPerCardNumber": {"type": ["integer", "null"], "minimum": 1},
+              "colorIdentity": {"type": "boolean"},
+              "usesBanList": {"type": "boolean"},
+              "source": {"type": "string", "format": "uri"}
+            }
+          },
+          "windows": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["from", "source"],
+              "oneOf": [
+                {"required": ["blocks"]},
+                {"required": ["minBlock", "maxBlock"]}
+              ],
+              "properties": {
+                "from": {"type": "string", "format": "date"},
+                "to": {"type": "string", "format": "date"},
+                "blocks": {"const": "all"},
+                "minBlock": {"type": "integer", "minimum": 1},
+                "maxBlock": {"type": "integer", "minimum": 1},
+                "note": {"type": "string"},
+                "source": {"type": "string", "format": "uri"}
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

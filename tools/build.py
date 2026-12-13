@@ -49,17 +49,31 @@ def outputs(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], f
     errors = opjson.validate(sets, files, sealed) or uuids.errors(sets, files, sealed, registry)
     flat = opjson.flatten(sets, files, sealed)
     if not errors:
-        errors = legality.validate(formats, designations, bans, set(flat["cards"]))
+        errors = legality.validate(formats, designations, bans, set(flat["cards"]), check_schemas=True)
     if not errors and rules is not None:
         errors = opjson.validate_rules(rules, set(flat["cards"]))
     if not errors and translations is not None:
         errors = opjson.validate_translations(translations)
+    if not errors:
+        c_leg, c_pairs, p_leg = legality.compute_legalities(flat, formats, designations, bans, meta["date"])
+        for number, card in flat["cards"].items():
+            card["legalities"] = c_leg[number]
+            if number in c_pairs:
+                card["bannedPairs"] = c_pairs[number]
+        for pid, printing in flat["printings"].items():
+            printing["legalities"] = p_leg[pid]
     docs = release_schema.documents(flat, meta)
     uuids_doc = uuids_file.document(flat, registry, meta) if not errors else {}
+    legality_doc = {"meta": meta, "data": {
+        "formats": formats["formats"],
+        "blockDesignations": [{"source": designations["source"], **d} for d in designations["designations"]],
+        "bans": bans["events"]}}
     rules_doc = {"meta": meta, "data": rules} if (not errors and rules is not None) else None
     translations_doc = {"meta": meta, "data": translations} if (not errors and translations is not None) else None
     if not errors:
-        errors = release_schema.errors(docs) or uuids_file.errors(uuids_doc, flat)
+        errors = (release_schema.errors(docs)
+                  or uuids_file.errors(uuids_doc, flat)
+                  or release_schema.legality_errors(legality_doc))
     if not errors and rules_doc is not None:
         errors = release_schema.rules_errors(rules_doc)
     if not errors and translations_doc is not None:
@@ -68,11 +82,8 @@ def outputs(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], f
         raise Invalid("\n".join(errors))
     docs["Uuids.json"] = uuids_doc
     docs["AllUuids.json"] = {"meta": meta, "data": registry}
-    docs["Legality.json"] = {"meta": meta, "data": {
-        "formats": formats["formats"],
-        "blockDesignations": [{"source": designations["source"], **d} for d in designations["designations"]],
-        "bans": bans["events"]}}
-    extra_schemas: dict[str, dict] = {}
+    docs["Legality.json"] = legality_doc
+    extra_schemas: dict[str, dict] = {"Legality.schema.json": release_schema.legality_schema()}
     if rules_doc is not None:
         docs["AllRules.json"] = rules_doc
         extra_schemas["AllRules.schema.json"] = release_schema.rules_schema()

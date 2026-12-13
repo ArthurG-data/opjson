@@ -1,24 +1,157 @@
 {
-  "_comment": "Tournament formats and which block numbers each allows, by date. A printing's block is the number printed in its lower-right corner; X is always allowed in Standard. Card-level exceptions are in block_designations.json; bans in bans.json.",
+  "_comment": "Official One Piece Card Game tournament formats, regional language usage rules, deck construction constraints, and block rotation windows. A printing's block is printed in its lower-right corner; X is always allowed in Standard. Card-level exceptions are in block_designations.json; bans and banned pairs in bans.json.",
   "formats": [
     {
       "id": "standard",
       "name": "Standard Regulation",
+      "region": "west",
+      "allowedLanguages": ["en", "fr"],
+      "languageRuleNote": "English cards are legal across NA, LATAM, EU, Oceania, and Middle East. French cards are legal in Europe from 2025-02-07 and may be mixed with English cards in European tournaments.",
+      "languageRuleSource": "https://en.onepiece-cardgame.com/rules/announcements/lang_card_rule.php",
+      "deckRules": {
+        "leaders": 1,
+        "deckSize": 50,
+        "donDeckSize": 10,
+        "maxCopiesPerCardNumber": 4,
+        "colorIdentity": true,
+        "usesBanList": true,
+        "source": "https://en.onepiece-cardgame.com/pdf/rule_comprehensive.pdf?20260828"
+      },
       "windows": [
-        {"from": "2022-12-02", "to": "2026-03-31", "blocks": "all",
-         "note": "Before the Block Number System every released card was allowed.",
-         "source": "https://en.onepiece-cardgame.com/topics/013.php"},
-        {"from": "2026-04-01", "to": "2027-03-31", "minBlock": 2, "maxBlock": 5,
-         "source": "https://en.onepiece-cardgame.com/topics/013.php"},
-        {"from": "2027-04-01", "to": "2028-03-31", "minBlock": 3, "maxBlock": 6,
-         "source": "https://en.onepiece-cardgame.com/topics/013.php"}
+        {
+          "from": "2022-12-02",
+          "to": "2026-03-31",
+          "blocks": "all",
+          "note": "Before the Block Number System every released card was allowed.",
+          "source": "https://en.onepiece-cardgame.com/topics/013.php"
+        },
+        {
+          "from": "2026-04-01",
+          "to": "2027-03-31",
+          "minBlock": 2,
+          "maxBlock": 5,
+          "source": "https://en.onepiece-cardgame.com/topics/013.php"
+        },
+        {
+          "from": "2027-04-01",
+          "to": "2028-03-31",
+          "minBlock": 3,
+          "maxBlock": 6,
+          "source": "https://en.onepiece-cardgame.com/topics/013.php"
+        }
       ]
     },
     {
       "id": "extra",
       "name": "Extra Regulation",
+      "region": "west",
+      "allowedLanguages": ["en", "fr"],
+      "languageRuleNote": "English cards are legal across NA, LATAM, EU, Oceania, and Middle East. French cards are legal in Europe and may be mixed with English cards.",
+      "languageRuleSource": "https://en.onepiece-cardgame.com/rules/announcements/lang_card_rule.php",
+      "deckRules": {
+        "leaders": 1,
+        "deckSize": 50,
+        "donDeckSize": 10,
+        "maxCopiesPerCardNumber": 4,
+        "colorIdentity": true,
+        "usesBanList": true,
+        "source": "https://en.onepiece-cardgame.com/topics/013.php"
+      },
       "windows": [
-        {"from": "2026-04-01", "blocks": "all", "source": "https://en.onepiece-cardgame.com/topics/013.php"}
+        {
+          "from": "2026-04-01",
+          "blocks": "all",
+          "source": "https://en.onepiece-cardgame.com/topics/013.php"
+        }
+      ]
+    },
+    {
+      "id": "east_standard",
+      "name": "Standard Regulation (Japan / Asia)",
+      "region": "east",
+      "allowedLanguages": ["ja", "en"],
+      "languageRuleNote": "Japanese cards are legal in Japan, Hong Kong, Taiwan, Singapore, Malaysia, Indonesia, Philippines, and Thailand. English cards may be mixed with Japanese cards in Hong Kong, Taiwan, Thailand, and SEA (not Japan).",
+      "languageRuleSource": "https://en.onepiece-cardgame.com/rules/announcements/lang_card_rule.php",
+      "deckRules": {
+        "leaders": 1,
+        "deckSize": 50,
+        "donDeckSize": 10,
+        "maxCopiesPerCardNumber": 4,
+        "colorIdentity": true,
+        "usesBanList": true,
+        "source": "https://www.onepiece-cardgame.com/rules/"
+      },
+      "windows": [
+        {
+          "from": "2022-07-08",
+          "to": "2026-03-31",
+          "blocks": "all",
+          "note": "Before the Block Number System every released card was allowed.",
+          "source": "https://en.onepiece-cardgame.com/topics/013.php"
+        },
+        {
+          "from": "2026-04-01",
+          "to": "2027-03-31",
+          "minBlock": 2,
+          "maxBlock": 5,
+          "source": "https://en.onepiece-cardgame.com/topics/013.php"
+        },
+        {
+          "from": "2027-04-01",
+          "to": "2028-03-31",
+          "minBlock": 3,
+          "maxBlock": 6,
+          "source": "https://en.onepiece-cardgame.com/topics/013.php"
+        }
+      ]
+    },
+    {
+      "id": "east_extra",
+      "name": "Extra Regulation (Japan / Asia)",
+      "region": "east",
+      "allowedLanguages": ["ja", "en"],
+      "languageRuleNote": "Japanese cards are legal in Japan and Asian territories; English cards may be mixed with Japanese cards in HK/TW/SEA.",
+      "languageRuleSource": "https://en.onepiece-cardgame.com/rules/announcements/lang_card_rule.php",
+      "deckRules": {
+        "leaders": 1,
+        "deckSize": 50,
+        "donDeckSize": 10,
+        "maxCopiesPerCardNumber": 4,
+        "colorIdentity": true,
+        "usesBanList": true,
+        "source": "https://en.onepiece-cardgame.com/topics/013.php"
+      },
+      "windows": [
+        {
+          "from": "2026-04-01",
+          "blocks": "all",
+          "source": "https://en.onepiece-cardgame.com/topics/013.php"
+        }
+      ]
+    },
+    {
+      "id": "sealed",
+      "name": "Sealed Format",
+      "region": "global",
+      "allowedLanguages": ["en", "ja", "fr", "zh-cn", "ko"],
+      "languageRuleNote": "Sealed events use booster packs in the tournament region's official language.",
+      "languageRuleSource": "https://en.onepiece-cardgame.com/rules/announcements/lang_card_rule.php",
+      "deckRules": {
+        "leaders": 1,
+        "deckSize": 40,
+        "donDeckSize": 10,
+        "maxCopiesPerCardNumber": null,
+        "colorIdentity": false,
+        "usesBanList": false,
+        "source": "https://en.onepiece-cardgame.com/rules/"
+      },
+      "windows": [
+        {
+          "from": "2022-07-08",
+          "blocks": "all",
+          "note": "Limited format built from opened booster packs; no block rotation or banned/restricted list applies.",
+          "source": "https://en.onepiece-cardgame.com/rules/"
+        }
       ]
     }
   ]

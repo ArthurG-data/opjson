@@ -57,6 +57,21 @@ def _file(title: str, description: str, record: dict, defs: dict | None = None) 
     }
 
 
+LEGALITIES_PROP = {
+    "type": "object",
+    "description": "Precomputed tournament legality per format as of meta.date.",
+    "propertyNames": {"pattern": "^[a-z][a-z0-9_]*$"},
+    "additionalProperties": {"enum": ["legal", "banned", "restricted", "not_legal"]},
+}
+BANNED_PAIRS_PROP = {
+    "type": "array",
+    "minItems": 1,
+    "uniqueItems": True,
+    "items": {"type": "string", "pattern": "^[A-Z]+[0-9]*-[0-9]{3}$"},
+    "description": "Other card numbers this card cannot be played alongside in the same constructed deck as of meta.date.",
+}
+
+
 def schemas() -> dict[str, dict]:
     """{schema file name: schema} for the four record files: AllSets.schema.json for AllSets.json, and so on."""
     sets = _source("sets.schema.json")["items"]
@@ -68,11 +83,14 @@ def schemas() -> dict[str, dict]:
     del bare["properties"]["printings"]
     bare["required"].remove("printings")
     card_record = _record("cardRecord", bare, ["id", "uuid", "oracleId"],
-                          id={**number, "description": "The card number, the card's key."})
+                          id={**number, "description": "The card number, the card's key."},
+                          legalities=LEGALITIES_PROP,
+                          bannedPairs=BANNED_PAIRS_PROP)
     printing = _record("printingRecord", defs["printing"], ["card", "cardUuid", "uuid", "oracleId"],
                        card={**number, "description": "The number of the printing's card, its key in AllCards.json."},
                        cardUuid={**UUID, "description": "The UUID of the printing's card."},
-                       oracleId=card["properties"]["oracleId"])
+                       oracleId=card["properties"]["oracleId"],
+                       legalities=LEGALITIES_PROP)
 
     product = copy.deepcopy(_source("sealed.schema.json")["properties"]["products"]["items"])
     item = product["properties"]["contents"]["properties"]["cards"]["items"]
@@ -156,6 +174,45 @@ def translations_schema() -> dict:
     }
 
 
+def legality_schema() -> dict:
+    """Release schema for Legality.json (formats, block designations, and ban/restriction events)."""
+    formats_prop = copy.deepcopy(_source("formats.schema.json")["properties"]["formats"])
+    bans_prop = copy.deepcopy(_source("bans.schema.json")["properties"]["events"])
+    desig_prop = copy.deepcopy(_source("block_designations.schema.json")["properties"]["designations"])
+    desig_item = desig_prop["items"]
+    desig_item["properties"]["source"] = {"type": "string", "format": "uri"}
+    desig_item["required"] = list(dict.fromkeys([*desig_item["required"], "source"]))
+    return {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "title": "opjson Legality.json",
+        "description": "Official One Piece Card Game tournament formats, block rotation designations, and dated banned/restricted card events.",
+        "type": "object",
+        "additionalProperties": False,
+        "required": ["meta", "data"],
+        "properties": {
+            "meta": {
+                "type": "object",
+                "additionalProperties": False,
+                "required": ["version", "date"],
+                "properties": {
+                    "version": {"type": "string", "minLength": 1},
+                    "date": {"type": "string", "format": "date"},
+                },
+            },
+            "data": {
+                "type": "object",
+                "additionalProperties": False,
+                "required": ["formats", "blockDesignations", "bans"],
+                "properties": {
+                    "formats": formats_prop,
+                    "blockDesignations": desig_prop,
+                    "bans": bans_prop,
+                },
+            },
+        },
+    }
+
+
 @functools.cache
 def registry() -> Registry:
     """The two shared schemas under their file names, which the release schemas' $ref name."""
@@ -186,6 +243,15 @@ def translations_errors(doc: dict) -> list[str]:
     found = [f"AllTranslations.json: {e.json_path}: {e.message}" for e in validator.iter_errors(doc)]
     if len(found) > MAX_ERRORS:
         return [*found[:MAX_ERRORS], f"AllTranslations.json: and {len(found) - MAX_ERRORS} more"]
+    return found
+
+
+def legality_errors(doc: dict) -> list[str]:
+    """Schema validation errors for Legality.json, at most MAX_ERRORS."""
+    validator = Draft202012Validator(legality_schema(), format_checker=FormatChecker())
+    found = [f"Legality.json: {e.json_path}: {e.message}" for e in validator.iter_errors(doc)]
+    if len(found) > MAX_ERRORS:
+        return [*found[:MAX_ERRORS], f"Legality.json: and {len(found) - MAX_ERRORS} more"]
     return found
 
 

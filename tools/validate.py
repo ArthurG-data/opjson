@@ -24,6 +24,7 @@ import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 
+import legality
 import opjson
 import release_schema
 import tcgcsv
@@ -104,16 +105,37 @@ def registry_at(ref: str) -> dict:
 
 def offline_errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], registry: dict,
                    before: dict | None = None, settlements: dict | None = None,
-                   rules: dict[str, dict] | None = None, translations: dict | None = None) -> list[str]:
+                   rules: dict[str, dict] | None = None, translations: dict | None = None,
+                   legality_data: tuple[dict, dict, dict] | None = None) -> list[str]:
     """Every problem found without the network: the data and its references, then every record's UUID against
-    registry, then the record files and Uuids.json a build would write, then rules and translations when given,
-    then, given an earlier registry, any UUID it gave that registry dropped or changed, unless settlements
+    registry, then the record files and Uuids.json a build would write, then legality, rules and translations when
+    given, then, given an earlier registry, any UUID it gave that registry dropped or changed, unless settlements
     (mappings/uuid_settlements.json) names its key."""
     errors = opjson.validate(sets, files, sealed) or uuids.errors(sets, files, sealed, registry)
     if not errors:
         flat = opjson.flatten(sets, files, sealed)
-        errors = (release_schema.errors(release_schema.documents(flat, CHECK_META))
-                  or uuids_file.errors(uuids_file.document(flat, registry, CHECK_META), flat))
+        legality_doc = None
+        if legality_data is not None:
+            formats, designations, bans = legality_data
+            errors = legality.validate(formats, designations, bans, set(flat["cards"]), check_schemas=True)
+            if not errors:
+                c_leg, c_pairs, p_leg = legality.compute_legalities(flat, formats, designations, bans, CHECK_META["date"])
+                for number, card in flat["cards"].items():
+                    card["legalities"] = c_leg[number]
+                    if number in c_pairs:
+                        card["bannedPairs"] = c_pairs[number]
+                for pid, printing in flat["printings"].items():
+                    printing["legalities"] = p_leg[pid]
+                legality_doc = {"meta": CHECK_META, "data": {
+                    "formats": formats["formats"],
+                    "blockDesignations": [{"source": designations["source"], **d}
+                                          for d in designations["designations"]],
+                    "bans": bans["events"]}}
+        if not errors:
+            errors = (release_schema.errors(release_schema.documents(flat, CHECK_META))
+                      or uuids_file.errors(uuids_file.document(flat, registry, CHECK_META), flat))
+        if not errors and legality_doc is not None:
+            errors = release_schema.legality_errors(legality_doc)
         if not errors and rules is not None:
             errors = opjson.validate_rules(rules, set(flat["cards"])) or release_schema.rules_errors(
                 {"meta": CHECK_META, "data": rules})
@@ -134,7 +156,7 @@ def main() -> None:
     sets, files, sealed = opjson.load_sets(), opjson.load_cards(), opjson.load_sealed()
     errors = offline_errors(sets, files, sealed, uuids.load(), registry_at(args.since) if args.since else None,
                             uuids.load_settlements(), rules=opjson.load_rules(),
-                            translations=opjson.load_translations())
+                            translations=opjson.load_translations(), legality_data=legality.load())
     if not errors and args.online:
         errors = online_errors(sets, files, sealed, images=args.images)
     for e in errors:

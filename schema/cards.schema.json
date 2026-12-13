@@ -69,7 +69,7 @@
     "printing": {
       "type": "object",
       "additionalProperties": false,
-      "required": ["id", "set", "image", "source"],
+      "required": ["id", "set", "rarity", "image", "source"],
       "properties": {
         "id": {"type": "string", "pattern": "^([A-Z]+[0-9]*-[0-9]{3}(_[prc][0-9]+)?(~(ja|fr|zh-cn|ko))?|([A-Z]+[0-9]*-[0-9]{3}|DON)~tcg[0-9]+)$",
                "description": "Bandai's printing id (OP01-006_p1); for non-English portals, its portal printing id plus ~<language> (e.g. OP01-006_p1~ja, OP01-006_p1~fr, OP01-006_c1234~zh-cn, OP01-006_p1~ko); for a printing only TCGplayer sells, the card number and its TCGplayer product id (OP02-013~tcg485123)."},
@@ -78,7 +78,8 @@
         "illustrationId": {"type": "string", "format": "uuid", "description": "Shared by every printing across sets, stamps, and languages that depicts the same illustration (persisted in data/uuids.json)."},
         "language": {"enum": ["en", "ja", "fr", "zh-cn", "ko"], "description": "The printing's language. Absent means en."},
         "set": {"type": "string"},
-        "rarity": {"enum": ["L", "C", "UC", "R", "SR", "SEC", "SP CARD", "TR", "P", "SP", "DON!!"]},
+        "rarity": {"enum": ["C", "UC", "R", "L", "SR", "SEC", "SP", "TR", "P", "DON!!"],
+                   "description": "Canonical One Piece Card Game rarity code (normalized via tools/rarities.py; SP CARD is normalized to SP)."},
         "cardSet": {"type": "string", "description": "What Bandai's card list gives as the printing's Card Set(s), in that portal's language."},
         "block": {"type": "string", "pattern": "^([0-9]+|X)$", "description": "The block icon printed on the card; X on cards exempt from block rotation."},
         "image": {"type": "string", "format": "uri"},
@@ -86,10 +87,14 @@
         "artOf": {"type": "string", "description": "The Bandai printing whose art this printing carries (a stamped or promo copy). The two share one illustration."},
         "twinOf": {"type": "string", "pattern": "^([A-Z]+[0-9]*-[0-9]{3}(_[pr][0-9]+)?|([A-Z]+[0-9]*-[0-9]{3}|DON)~tcg[0-9]+)$",
                    "description": "On a non-English printing, the English printing it is the same printing as. Bandai numbers each language's variants independently, so the ids alone do not say."},
-        "artist": {"type": "string", "minLength": 1, "description": "The illustrator credited on the card. Neither source publishes it today; reserved for when one does."},
+        "artist": {"type": "string", "minLength": 1, "description": "The illustrator credited on the card."},
         "printedText": {"type": "string", "minLength": 1, "description": "Pre-errata text as physically printed on this printing when released prior to an official text erratum in rules/errata.json."},
         "finishes": {"type": "array", "uniqueItems": true, "items": {"enum": ["nonfoil", "foil"]}},
         "treatments": {"type": "array", "uniqueItems": true, "items": {"enum": ["parallel", "alternate_art", "manga", "sp", "full_art", "wanted_poster", "reprint", "gold", "serial"]}},
+        "hasParallelStar": {"type": "boolean", "description": "True when the card carries Bandai's parallel star (★) above the rarity code."},
+        "stamp": {"type": "string", "minLength": 1, "description": "Event, anniversary, or tournament foil stamp printed on the card artwork (e.g. Pre-Release, Release Event, 1st Anniversary, Championship, Judge)."},
+        "isFullArt": {"type": "boolean", "description": "True when the artwork extends across the full card frame."},
+        "isReprint": {"type": "boolean", "description": "True when this printing reprints a card outside its original debut release or as an explicit Bandai reprint (_rN)."},
         "promoTypes": {
           "type": "array",
           "items": {

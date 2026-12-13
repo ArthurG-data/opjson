@@ -88,7 +88,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 910924
-          }
+          },
+          "artist": "Yasushi Yamaguchi"
         },
         {
           "id": "ST32-001_p1~ja",
@@ -101,7 +102,8 @@
           "block": "5",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST32-001_p1.png",
           "cardSet": "プロモーションパックEX vol.5",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST32-001~fr",
@@ -118,7 +120,8 @@
           "twinOf": "ST32-001",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Yasushi Yamaguchi"
         },
         {
           "id": "ST32-001_c6755~zh-cn",
@@ -135,7 +138,8 @@
           "twinOf": "ST32-001",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Yasushi Yamaguchi"
         }
       ]
     },
@@ -215,7 +219,7 @@
           "versionId": "a4256503-72af-5710-ba56-e12be733ebb0",
           "illustrationId": "26e3f80e-2d67-5ada-b583-7379782c3cb0",
           "set": "OP17",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "5",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST32-002_p1.png",
           "cardSet": "BOOSTER PACK -THE WORLD’S STRONGEST WARRIORS- [OP-17]",
@@ -237,7 +241,10 @@
           "treatments": [
             "sp"
           ],
-          "artist": "sakai/INO Ltd."
+          "artist": "sakai/INO Ltd.",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST32-002~ja",
@@ -257,7 +264,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 910925
-          }
+          },
+          "artist": "Minato Sashima"
         },
         {
           "id": "ST32-002_p1~ja",
@@ -266,7 +274,7 @@
           "illustrationId": "26e3f80e-2d67-5ada-b583-7379782c3cb0",
           "language": "ja",
           "set": "OP17",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "5",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST32-002_p1.png",
           "cardSet": "ブースターパック 世界最強の戦士【OP-17】",
@@ -277,7 +285,14 @@
           ],
           "identifiers": {
             "cardmarketProductId": 904999
-          }
+          },
+          "artist": "sakai/INO Ltd.",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST32-002~fr",
@@ -294,7 +309,8 @@
           "twinOf": "ST32-002",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Minato Sashima"
         },
         {
           "id": "ST32-002_p1~fr",
@@ -303,7 +319,7 @@
           "illustrationId": "26e3f80e-2d67-5ada-b583-7379782c3cb0",
           "language": "fr",
           "set": "OP17",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "5",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST32-002_p1.webp",
           "cardSet": "BOOSTER -LES GUERRIERS LES PLUS PUISSANTS AU MONDE- [OP-17]",
@@ -311,7 +327,14 @@
           "twinOf": "ST32-002_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "sakai/INO Ltd.",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST32-002_c6756~zh-cn",
@@ -328,7 +351,8 @@
           "twinOf": "ST32-002",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Minato Sashima"
         },
         {
           "id": "ST32-002_c6991~zh-cn",
@@ -337,11 +361,20 @@
           "illustrationId": "8b92a0cd-912e-5500-8343-1239a94c2ad9",
           "language": "zh-cn",
           "set": "OP17",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "5",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1a472dbad43a474a8c67469d7499fb78.png",
           "cardSet": "补充包 最强斗士【OP-17】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -433,7 +466,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 910926
-          }
+          },
+          "artist": "kicori"
         },
         {
           "id": "ST32-003_p1~ja",
@@ -446,7 +480,8 @@
           "block": "5",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST32-003_p1.png",
           "cardSet": "フラッグシップバトル2026 10月優勝記念品",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST32-003~fr",
@@ -463,7 +498,8 @@
           "twinOf": "ST32-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kicori"
         },
         {
           "id": "ST32-003_c6757~zh-cn",
@@ -480,7 +516,8 @@
           "twinOf": "ST32-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kicori"
         },
         {
           "id": "ST32-003_c7056~zh-cn",
@@ -493,7 +530,8 @@
           "block": "5",
           "image": "https://source.windoent.com/OnePiecePc/Picture/0138aee1d9c542d7915ae7dd4d8c18e7/ST32-003_01.png",
           "cardSet": "旗舰战 优胜奖品",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -585,7 +623,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 910927
-          }
+          },
+          "artist": "Nijihayashi"
         },
         {
           "id": "ST32-004~fr",
@@ -602,7 +641,8 @@
           "twinOf": "ST32-004",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Nijihayashi"
         },
         {
           "id": "ST32-004_c6758~zh-cn",
@@ -619,7 +659,8 @@
           "twinOf": "ST32-004",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Nijihayashi"
         }
       ]
     },
@@ -712,7 +753,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 910928
-          }
+          },
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST32-005~fr",
@@ -729,7 +771,8 @@
           "twinOf": "ST32-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST32-005_c6759~zh-cn",
@@ -746,7 +789,8 @@
           "twinOf": "ST32-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST32-005_c6806~zh-cn",
@@ -759,7 +803,8 @@
           "block": "5",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1783303652617ST32-005_01.png",
           "cardSet": "宣传卡包",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     }

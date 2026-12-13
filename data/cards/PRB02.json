@@ -101,7 +101,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Studio Vigor Co. Ltd"
+          "artist": "Studio Vigor Co. Ltd",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-001~ja",
@@ -118,7 +120,8 @@
           "twinOf": "PRB02-001",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SHINRA AGENCY Co. Ltd."
         },
         {
           "id": "PRB02-001_p1~ja",
@@ -135,7 +138,13 @@
           "twinOf": "PRB02-001_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Studio Vigor Co. Ltd",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-001~fr",
@@ -152,7 +161,8 @@
           "twinOf": "PRB02-001",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SHINRA AGENCY Co. Ltd."
         },
         {
           "id": "PRB02-001_p1~fr",
@@ -169,7 +179,13 @@
           "twinOf": "PRB02-001_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Studio Vigor Co. Ltd",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-001~ko",
@@ -182,7 +198,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170331_9d53fde39e",
           "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "PRB02-001_p1~ko",
@@ -195,7 +212,16 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170338_fa1fefc69c",
           "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-001_c5228~zh-cn",
@@ -327,7 +353,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "AKIRA EGAWA"
+          "artist": "AKIRA EGAWA",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-002~ja",
@@ -344,7 +372,8 @@
           "twinOf": "PRB02-002",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Denim2"
         },
         {
           "id": "PRB02-002_p1~ja",
@@ -361,7 +390,13 @@
           "twinOf": "PRB02-002_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "AKIRA EGAWA",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-002~fr",
@@ -378,7 +413,8 @@
           "twinOf": "PRB02-002",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Denim2"
         },
         {
           "id": "PRB02-002_p1~fr",
@@ -395,7 +431,13 @@
           "twinOf": "PRB02-002_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "AKIRA EGAWA",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-002~ko",
@@ -408,7 +450,11 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170345_28349d762b",
           "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-002_p1~ko",
@@ -421,7 +467,16 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170350_d6ddf1e035",
           "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-002_c5230~zh-cn",
@@ -434,7 +489,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895707PRB02-002.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-002_c5231~zh-cn",
@@ -447,7 +505,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895708PRB02-002_01.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -551,7 +612,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "S-KINOKO"
+          "artist": "S-KINOKO",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-003~ja",
@@ -568,7 +631,8 @@
           "twinOf": "PRB02-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "KISUKE"
         },
         {
           "id": "PRB02-003_p1~ja",
@@ -585,7 +649,13 @@
           "twinOf": "PRB02-003_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "S-KINOKO",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-003~fr",
@@ -602,7 +672,8 @@
           "twinOf": "PRB02-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "KISUKE"
         },
         {
           "id": "PRB02-003_p1~fr",
@@ -619,7 +690,13 @@
           "twinOf": "PRB02-003_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "S-KINOKO",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-003~ko",
@@ -632,7 +709,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_170118_241c999ef306443d878bc40abd304e37",
           "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "PRB02-003_p1~ko",
@@ -645,7 +723,16 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_170137_e3ab00cfaa7b463f86f1880fb7a347b8",
           "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-003_c5232~zh-cn",
@@ -777,7 +864,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "NAKAuMA"
+          "artist": "NAKAuMA",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-004~ja",
@@ -794,7 +883,8 @@
           "twinOf": "PRB02-004",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "nuisuke"
         },
         {
           "id": "PRB02-004_p1~ja",
@@ -811,7 +901,13 @@
           "twinOf": "PRB02-004_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "NAKAuMA",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-004~fr",
@@ -828,7 +924,8 @@
           "twinOf": "PRB02-004",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "nuisuke"
         },
         {
           "id": "PRB02-004_p1~fr",
@@ -845,7 +942,13 @@
           "twinOf": "PRB02-004_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "NAKAuMA",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-004~ko",
@@ -858,7 +961,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170358_921a60e51d",
           "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "PRB02-004_p1~ko",
@@ -871,7 +975,16 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170408_5cf52064e9",
           "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-004_c5234~zh-cn",
@@ -1002,7 +1115,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "otton"
+          "artist": "otton",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-005~tcg681872",
@@ -1032,7 +1147,8 @@
               "category": "retail"
             }
           ],
-          "block": "3"
+          "block": "3",
+          "isReprint": true
         },
         {
           "id": "PRB02-005~tcg681873",
@@ -1063,7 +1179,9 @@
               "category": "placement"
             }
           ],
-          "block": "3"
+          "block": "3",
+          "stamp": "Winner",
+          "isReprint": true
         },
         {
           "id": "PRB02-005~tcg681874",
@@ -1098,7 +1216,12 @@
               "category": "foil-pattern"
             }
           ],
-          "block": "3"
+          "block": "3",
+          "stamp": "Winner",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-005~ja",
@@ -1115,7 +1238,8 @@
           "twinOf": "PRB02-005",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou"
         },
         {
           "id": "PRB02-005_p1~ja",
@@ -1132,7 +1256,13 @@
           "twinOf": "PRB02-005_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "otton",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-005_p2~ja",
@@ -1145,7 +1275,8 @@
           "block": "3",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/PRB02-005_p2.png",
           "cardSet": "プロモーションパックEX Vol.4",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "PRB02-005~fr",
@@ -1162,7 +1293,8 @@
           "twinOf": "PRB02-005",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou"
         },
         {
           "id": "PRB02-005_p1~fr",
@@ -1179,7 +1311,13 @@
           "twinOf": "PRB02-005_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "otton",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-005~ko",
@@ -1192,7 +1330,11 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170423_3eec36105b",
           "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-005_p1~ko",
@@ -1205,7 +1347,16 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170435_834cf8bade",
           "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-005_c5236~zh-cn",
@@ -1218,7 +1369,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895712PRB02-005.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-005_c5237~zh-cn",
@@ -1231,7 +1385,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895713PRB02-005_01.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-005_c7002~zh-cn",
@@ -1244,7 +1401,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/de85eaa3de9d47d89d5eee5c9c1722e2.png",
           "cardSet": "宣传卡",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "PRB02-005_c7003~zh-cn",
@@ -1257,7 +1415,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/448276249c304139910755269d96460d.png",
           "cardSet": "宣传卡",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -1362,7 +1521,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "tatsuya"
+          "artist": "tatsuya",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-006_p2",
@@ -1370,7 +1531,7 @@
           "versionId": "8b9b7100-fb4b-5e82-a136-05301848de78",
           "illustrationId": "1dffed75-6c1d-5f67-82a7-b62cce502716",
           "set": "OP14-EB04",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/PRB02-006_p2.png",
           "cardSet": "-THE AZURE SEA’S SEVEN- [OP14-EB04]",
@@ -1392,7 +1553,10 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Hashimoto Q"
+          "artist": "Hashimoto Q",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "PRB02-006~tcg693119",
@@ -1422,7 +1586,8 @@
               "category": "retail"
             }
           ],
-          "block": "3"
+          "block": "3",
+          "isReprint": true
         },
         {
           "id": "PRB02-006~tcg707252",
@@ -1452,7 +1617,8 @@
               "category": "event"
             }
           ],
-          "block": "3"
+          "block": "3",
+          "isReprint": true
         },
         {
           "id": "PRB02-006~ja",
@@ -1469,7 +1635,8 @@
           "twinOf": "PRB02-006",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hatori Kyoka"
         },
         {
           "id": "PRB02-006_p1~ja",
@@ -1486,7 +1653,13 @@
           "twinOf": "PRB02-006_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "tatsuya",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-006_p2~ja",
@@ -1495,7 +1668,7 @@
           "illustrationId": "1dffed75-6c1d-5f67-82a7-b62cce502716",
           "language": "ja",
           "set": "EB04",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/PRB02-006_p2.png",
           "cardSet": "エクストラブースター EGGHEAD CRISIS【EB-04】",
@@ -1506,7 +1679,14 @@
           ],
           "identifiers": {
             "cardmarketProductId": 871504
-          }
+          },
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "PRB02-006~fr",
@@ -1523,7 +1703,8 @@
           "twinOf": "PRB02-006",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hatori Kyoka"
         },
         {
           "id": "PRB02-006_p1~fr",
@@ -1540,7 +1721,13 @@
           "twinOf": "PRB02-006_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "tatsuya",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-006_p2~fr",
@@ -1549,7 +1736,7 @@
           "illustrationId": "1dffed75-6c1d-5f67-82a7-b62cce502716",
           "language": "fr",
           "set": "OP14-EB04",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-006_p2.webp",
           "cardSet": "-LES SEPT DE LA MER D'AZUR- [OP14-EB04]",
@@ -1557,7 +1744,14 @@
           "twinOf": "PRB02-006_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "PRB02-006~ko",
@@ -1570,7 +1764,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170443_8bd3d47398",
           "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "PRB02-006_p1~ko",
@@ -1583,7 +1778,16 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170459_caeb613a2d",
           "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-006_p2~ko",
@@ -1592,7 +1796,7 @@
           "illustrationId": "1dffed75-6c1d-5f67-82a7-b62cce502716",
           "language": "ko",
           "set": "EB04",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20261020_120632_506cc51067fc456a89b45a0308fa1f7c",
           "cardSet": "[EBK-04] 엑스트라 부스터 팩 EGGHEAD CRISIS",
@@ -1600,7 +1804,14 @@
           "twinOf": "PRB02-006_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "PRB02-006_c5238~zh-cn",
@@ -1635,11 +1846,20 @@
           "illustrationId": "cb67a75b-69c9-5a05-812c-68a6d3fccfe5",
           "language": "zh-cn",
           "set": "EB04",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1769764571499PRB02-006_02.png",
           "cardSet": "特别补充包 艾格赫德危机【EBC-04】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -1745,7 +1965,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Studio Vigor Co. Ltd"
+          "artist": "Studio Vigor Co. Ltd",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-007~ja",
@@ -1762,7 +1984,8 @@
           "twinOf": "PRB02-007",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "tasaka"
         },
         {
           "id": "PRB02-007_p1~ja",
@@ -1779,7 +2002,13 @@
           "twinOf": "PRB02-007_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Studio Vigor Co. Ltd",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-007~fr",
@@ -1796,7 +2025,8 @@
           "twinOf": "PRB02-007",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "tasaka"
         },
         {
           "id": "PRB02-007_p1~fr",
@@ -1813,7 +2043,13 @@
           "twinOf": "PRB02-007_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Studio Vigor Co. Ltd",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-007~ko",
@@ -1826,7 +2062,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260625_181119_405bef19016d4e4da2b22f3f7f2cbb29",
           "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "PRB02-007_p1~ko",
@@ -1839,7 +2076,16 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260625_181323_c28edc7801294db2afa45faa87808ddd",
           "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-007_c5240~zh-cn",
@@ -1969,7 +2215,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "TAPIOCA"
+          "artist": "TAPIOCA",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-008~ja",
@@ -1986,7 +2234,8 @@
           "twinOf": "PRB02-008",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "NIJIMAARC"
         },
         {
           "id": "PRB02-008_p1~ja",
@@ -2003,7 +2252,13 @@
           "twinOf": "PRB02-008_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "TAPIOCA",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-008~fr",
@@ -2020,7 +2275,8 @@
           "twinOf": "PRB02-008",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "NIJIMAARC"
         },
         {
           "id": "PRB02-008_p1~fr",
@@ -2037,7 +2293,13 @@
           "twinOf": "PRB02-008_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "TAPIOCA",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-008~ko",
@@ -2050,7 +2312,11 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170507_c105111d72",
           "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-008_p1~ko",
@@ -2063,7 +2329,16 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170516_ea3bb8302a",
           "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-008_c5242~zh-cn",
@@ -2076,7 +2351,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895718PRB02-008.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-008_c5243~zh-cn",
@@ -2089,7 +2367,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895719PRB02-008_01.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -2193,7 +2474,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Katsuo Tadano"
+          "artist": "Katsuo Tadano",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-009~ja",
@@ -2210,7 +2493,8 @@
           "twinOf": "PRB02-009",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Moopic"
         },
         {
           "id": "PRB02-009_p1~ja",
@@ -2227,7 +2511,13 @@
           "twinOf": "PRB02-009_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Katsuo Tadano",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-009~fr",
@@ -2244,7 +2534,8 @@
           "twinOf": "PRB02-009",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Moopic"
         },
         {
           "id": "PRB02-009_p1~fr",
@@ -2261,7 +2552,13 @@
           "twinOf": "PRB02-009_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Katsuo Tadano",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-009~ko",
@@ -2274,7 +2571,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_163902_61825d3072324350b57b6927e963decc",
           "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "PRB02-009_p1~ko",
@@ -2287,7 +2585,16 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_163912_6d58500f7acb4a859f9898a5d5cffc3b",
           "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-009_c5244~zh-cn",
@@ -2417,7 +2724,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Hashimoto Q"
+          "artist": "Hashimoto Q",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-010~ja",
@@ -2434,7 +2743,8 @@
           "twinOf": "PRB02-010",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Haru Miyajima"
         },
         {
           "id": "PRB02-010_p1~ja",
@@ -2451,7 +2761,13 @@
           "twinOf": "PRB02-010_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-010~fr",
@@ -2468,7 +2784,8 @@
           "twinOf": "PRB02-010",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Haru Miyajima"
         },
         {
           "id": "PRB02-010_p1~fr",
@@ -2485,7 +2802,13 @@
           "twinOf": "PRB02-010_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-010~ko",
@@ -2498,7 +2821,11 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_163922_9dd185c9b5f24565ba8afa7204e5e718",
           "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-010_p1~ko",
@@ -2511,7 +2838,16 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_163932_71f2e68d53cf400a94669ae06d565a0d",
           "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-010_c5246~zh-cn",
@@ -2524,7 +2860,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895721PRB02-010.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-010_c5247~zh-cn",
@@ -2537,7 +2876,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895722PRB02-010_01.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -2642,7 +2984,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "SENNSU"
+          "artist": "SENNSU",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-011~ja",
@@ -2659,7 +3003,8 @@
           "twinOf": "PRB02-011",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "ASAKI KURODA"
         },
         {
           "id": "PRB02-011_p1~ja",
@@ -2676,7 +3021,13 @@
           "twinOf": "PRB02-011_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SENNSU",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-011~fr",
@@ -2693,7 +3044,8 @@
           "twinOf": "PRB02-011",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "ASAKI KURODA"
         },
         {
           "id": "PRB02-011_p1~fr",
@@ -2710,7 +3062,13 @@
           "twinOf": "PRB02-011_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SENNSU",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-011~ko",
@@ -2723,7 +3081,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_163945_4454c824855144dfb69bf8ce9a5cae85",
           "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "PRB02-011_p1~ko",
@@ -2736,7 +3095,16 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_163956_005f4e02e4ae44e7b25fcecc89ab95c1",
           "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-011_c5248~zh-cn",
@@ -2871,7 +3239,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Hashimoto Q"
+          "artist": "Hashimoto Q",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-012~tcg693118",
@@ -2901,7 +3271,8 @@
               "category": "retail"
             }
           ],
-          "block": "3"
+          "block": "3",
+          "isReprint": true
         },
         {
           "id": "PRB02-012~ja",
@@ -2918,7 +3289,8 @@
           "twinOf": "PRB02-012",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Sunohara"
         },
         {
           "id": "PRB02-012_p1~ja",
@@ -2935,7 +3307,13 @@
           "twinOf": "PRB02-012_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-012~fr",
@@ -2952,7 +3330,8 @@
           "twinOf": "PRB02-012",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Sunohara"
         },
         {
           "id": "PRB02-012_p1~fr",
@@ -2969,7 +3348,13 @@
           "twinOf": "PRB02-012_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-012~ko",
@@ -2982,7 +3367,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170527_2ee73b372c",
           "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "PRB02-012_p1~ko",
@@ -2995,7 +3381,16 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170534_1941d05ead",
           "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-012_c5250~zh-cn",
@@ -3034,7 +3429,11 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1780077899044PRB02-012_02.png",
           "cardSet": "补充包 决战之时【OPC-16】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -3137,7 +3536,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Ryuda"
+          "artist": "Ryuda",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-013~ja",
@@ -3154,7 +3555,8 @@
           "twinOf": "PRB02-013",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Akanegumo"
         },
         {
           "id": "PRB02-013_p1~ja",
@@ -3171,7 +3573,13 @@
           "twinOf": "PRB02-013_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Ryuda",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-013~fr",
@@ -3188,7 +3596,8 @@
           "twinOf": "PRB02-013",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Akanegumo"
         },
         {
           "id": "PRB02-013_p1~fr",
@@ -3205,7 +3614,13 @@
           "twinOf": "PRB02-013_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Ryuda",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-013~ko",
@@ -3218,7 +3633,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_164007_5eea2485f3394ec282d55cd315ecc1a1",
           "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "PRB02-013_p1~ko",
@@ -3231,7 +3647,16 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_164016_95659008587a4cf4a9a1b0a2138cb396",
           "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-013_c5252~zh-cn",
@@ -3361,7 +3786,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Sunohara"
+          "artist": "Sunohara",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-014_p2",
@@ -3369,7 +3796,7 @@
           "versionId": "fccb5f6c-a672-585b-a4bf-f378d2e9fdd3",
           "illustrationId": "978f3bbb-63cb-5cf8-b7ec-5bce3a84b5cd",
           "set": "OP15-EB04",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/PRB02-014_p2.png",
           "cardSet": "-ADVENTURE ON KAMI'S ISLAND- [OP15-EB04]",
@@ -3391,7 +3818,10 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Bashikou"
+          "artist": "Bashikou",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "PRB02-014~ja",
@@ -3408,7 +3838,8 @@
           "twinOf": "PRB02-014",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Naruse Uroko"
         },
         {
           "id": "PRB02-014_p1~ja",
@@ -3425,7 +3856,13 @@
           "twinOf": "PRB02-014_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Sunohara",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-014_p2~ja",
@@ -3434,7 +3871,7 @@
           "illustrationId": "978f3bbb-63cb-5cf8-b7ec-5bce3a84b5cd",
           "language": "ja",
           "set": "EB04",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/PRB02-014_p2.png",
           "cardSet": "エクストラブースター EGGHEAD CRISIS【EB-04】",
@@ -3445,7 +3882,14 @@
           ],
           "identifiers": {
             "cardmarketProductId": 871505
-          }
+          },
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "PRB02-014~fr",
@@ -3462,7 +3906,8 @@
           "twinOf": "PRB02-014",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Naruse Uroko"
         },
         {
           "id": "PRB02-014_p1~fr",
@@ -3479,7 +3924,13 @@
           "twinOf": "PRB02-014_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Sunohara",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-014_p2~fr",
@@ -3488,7 +3939,7 @@
           "illustrationId": "978f3bbb-63cb-5cf8-b7ec-5bce3a84b5cd",
           "language": "fr",
           "set": "OP15-EB04",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-014_p2.webp",
           "cardSet": "-AVENTURE SUR L'ÎLE DE DIEU- [OP15-EB04]",
@@ -3496,7 +3947,14 @@
           "twinOf": "PRB02-014_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "PRB02-014~ko",
@@ -3509,7 +3967,11 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_164026_e05ae8428a2348408149f324864d1647",
           "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-014_p1~ko",
@@ -3522,7 +3984,16 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_164036_28fef918ab1f4ec5833f299e2780ac63",
           "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-014_p2~ko",
@@ -3531,7 +4002,7 @@
           "illustrationId": "978f3bbb-63cb-5cf8-b7ec-5bce3a84b5cd",
           "language": "ko",
           "set": "EB04",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20261020_120645_09c0bd1be8e34ef8b83c0997c2d498da",
           "cardSet": "[EBK-04] 엑스트라 부스터 팩 EGGHEAD CRISIS",
@@ -3539,7 +4010,14 @@
           "twinOf": "PRB02-014_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "PRB02-014_c5254~zh-cn",
@@ -3552,7 +4030,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1756869470911PRB02-014.jpg",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-014_c5255~zh-cn",
@@ -3565,7 +4046,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1756869594626PRB02-014p.jpg",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-014_c6054~zh-cn",
@@ -3574,11 +4058,20 @@
           "illustrationId": "f3fa2bfd-61fa-5b57-a1ba-334c72e631ff",
           "language": "zh-cn",
           "set": "EB04",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1769764571499PRB02-014_02.png",
           "cardSet": "特别补充包 艾格赫德危机【EBC-04】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -3682,7 +4175,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Akanegumo"
+          "artist": "Akanegumo",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-015~ja",
@@ -3699,7 +4194,8 @@
           "twinOf": "PRB02-015",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Katsuo Tadano"
         },
         {
           "id": "PRB02-015_p1~ja",
@@ -3716,7 +4212,13 @@
           "twinOf": "PRB02-015_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Akanegumo",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-015~fr",
@@ -3733,7 +4235,8 @@
           "twinOf": "PRB02-015",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Katsuo Tadano"
         },
         {
           "id": "PRB02-015_p1~fr",
@@ -3750,7 +4253,13 @@
           "twinOf": "PRB02-015_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Akanegumo",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-015~ko",
@@ -3763,7 +4272,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170544_80c4cf7026",
           "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "PRB02-015_p1~ko",
@@ -3776,7 +4286,16 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170551_dd6ab41798",
           "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-015_c5256~zh-cn",
@@ -3910,7 +4429,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "SHIE NANAHARA"
+          "artist": "SHIE NANAHARA",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-016~ja",
@@ -3927,7 +4448,8 @@
           "twinOf": "PRB02-016",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "sacanahen"
         },
         {
           "id": "PRB02-016_p1~ja",
@@ -3944,7 +4466,13 @@
           "twinOf": "PRB02-016_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SHIE NANAHARA",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-016~fr",
@@ -3961,7 +4489,8 @@
           "twinOf": "PRB02-016",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "sacanahen"
         },
         {
           "id": "PRB02-016_p1~fr",
@@ -3978,7 +4507,13 @@
           "twinOf": "PRB02-016_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SHIE NANAHARA",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-016~ko",
@@ -3991,7 +4526,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170632_e42fa0eb58",
           "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "PRB02-016_p1~ko",
@@ -4004,7 +4540,16 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170642_8df5aa9bed",
           "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-016_c5258~zh-cn",
@@ -4140,7 +4685,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "otton"
+          "artist": "otton",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-017~ja",
@@ -4157,7 +4704,8 @@
           "twinOf": "PRB02-017",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kicori"
         },
         {
           "id": "PRB02-017_p1~ja",
@@ -4174,7 +4722,13 @@
           "twinOf": "PRB02-017_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "otton",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-017~fr",
@@ -4191,7 +4745,8 @@
           "twinOf": "PRB02-017",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kicori"
         },
         {
           "id": "PRB02-017_p1~fr",
@@ -4208,7 +4763,13 @@
           "twinOf": "PRB02-017_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "otton",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-017~ko",
@@ -4221,7 +4782,11 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_164047_c39077f0790547a3a6a74928cf1e8e24",
           "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-017_p1~ko",
@@ -4234,7 +4799,16 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_164055_4ea2f95dbc94489db58e1046af9f688d",
           "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-017_c5260~zh-cn",
@@ -4247,7 +4821,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895734PRB02-017.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-017_c5261~zh-cn",
@@ -4260,7 +4837,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895735PRB02-017_01.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -4362,7 +4942,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Minato Sashima"
+          "artist": "Minato Sashima",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-018~ja",
@@ -4379,7 +4961,8 @@
           "twinOf": "PRB02-018",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Matsumoto Akira"
         },
         {
           "id": "PRB02-018_p1~ja",
@@ -4396,7 +4979,13 @@
           "twinOf": "PRB02-018_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Minato Sashima",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-018~fr",
@@ -4413,7 +5002,8 @@
           "twinOf": "PRB02-018",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Matsumoto Akira"
         },
         {
           "id": "PRB02-018_p1~fr",
@@ -4430,7 +5020,13 @@
           "twinOf": "PRB02-018_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Minato Sashima",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB02-018~ko",
@@ -4443,7 +5039,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_164107_2301ce12b26e433e9b00ddcb7b9778ec",
           "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "PRB02-018_p1~ko",
@@ -4456,7 +5053,16 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_164117_70dfc599d53649df848fc34ca1c1646d",
           "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB02-018_c5262~zh-cn",

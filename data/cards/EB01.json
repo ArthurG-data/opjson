@@ -100,7 +100,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Hokuyuu"
+          "artist": "Hokuyuu",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-001_p2",
@@ -126,6 +128,12 @@
           },
           "treatments": [
             "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
           ]
         },
         {
@@ -160,7 +168,13 @@
           "twinOf": "EB01-001_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-001_p2~ja",
@@ -177,7 +191,16 @@
           "twinOf": "EB01-001_p2",
           "identifiers": {
             "cardmarketProductId": 808092
-          }
+          },
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-001_p1~fr",
@@ -190,7 +213,16 @@
           "block": "2",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB01-001_p1.webp",
           "cardSet": "-Anime 25th Collection- [EB-02]",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-001~ko",
@@ -224,7 +256,13 @@
           "twinOf": "EB01-001_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-001_p2~ko",
@@ -238,7 +276,16 @@
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260219_160320_87d2ec571f",
           "cardSet": "[EBK-02] 엑스트라 부스터 팩 Anime 25th collection",
           "source": "bandai",
-          "twinOf": "EB01-001_p2"
+          "twinOf": "EB01-001_p2",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-001_c2928~zh-cn",
@@ -281,7 +328,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1741313756664EB01-001_03.png",
           "cardSet": "特别补充包 Anime 25th Collection【EBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -374,7 +422,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754136
-          }
+          },
+          "artist": "Kaito Shibano"
         },
         {
           "id": "EB01-002~ko",
@@ -391,7 +440,8 @@
           "twinOf": "EB01-002",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Kaito Shibano"
         },
         {
           "id": "EB01-002_c2930~zh-cn",
@@ -408,7 +458,8 @@
           "twinOf": "EB01-002",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Kaito Shibano"
         }
       ]
     },
@@ -513,7 +564,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Yosuke Adachi"
+          "artist": "Yosuke Adachi",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-003_p2",
@@ -549,7 +602,9 @@
               "category": "event"
             }
           ],
-          "artist": "K Akagishi"
+          "artist": "K Akagishi",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "EB01-003_p3",
@@ -586,7 +641,9 @@
             }
           ],
           "artist": "Katsuo Tadano",
-          "artOf": "EB01-003_p2"
+          "artOf": "EB01-003_p2",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "EB01-003_p4",
@@ -620,7 +677,9 @@
             }
           ],
           "artist": "K Akagishi",
-          "artOf": "EB01-003_p2"
+          "artOf": "EB01-003_p2",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "EB01-003_p5",
@@ -628,7 +687,7 @@
           "versionId": "b6c1afb6-c54c-5952-b1c2-340120b971d9",
           "illustrationId": "59a24fda-7918-57dc-b899-0889e45029f1",
           "set": "OP14-EB04",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB01-003_p5.png",
           "cardSet": "-THE AZURE SEA’S SEVEN- [OP14-EB04]",
@@ -649,7 +708,10 @@
           },
           "treatments": [
             "sp"
-          ]
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-003~tcg649731",
@@ -683,7 +745,9 @@
               "category": "event"
             }
           ],
-          "block": "2"
+          "block": "2",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "EB01-003~tcg649737",
@@ -717,7 +781,9 @@
               "category": "placement"
             }
           ],
-          "block": "2"
+          "block": "2",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "EB01-003~tcg649741",
@@ -751,7 +817,9 @@
               "category": "placement"
             }
           ],
-          "block": "2"
+          "block": "2",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "EB01-003~tcg658339",
@@ -785,7 +853,9 @@
               "category": "foil-pattern"
             }
           ],
-          "block": "2"
+          "block": "2",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "EB01-003~tcg659236",
@@ -810,7 +880,8 @@
           "finishes": [
             "nonfoil"
           ],
-          "block": "2"
+          "block": "2",
+          "isReprint": true
         },
         {
           "id": "EB01-003~ja",
@@ -827,7 +898,8 @@
           "twinOf": "EB01-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "EB01-003_p1~ja",
@@ -844,7 +916,13 @@
           "twinOf": "EB01-003_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yosuke Adachi",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-003_p2~ja",
@@ -861,7 +939,9 @@
           "twinOf": "EB01-003_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "K Akagishi",
+          "isReprint": true
         },
         {
           "id": "EB01-003_p3~ja",
@@ -870,14 +950,23 @@
           "illustrationId": "21dc4ee3-50e2-5a8b-92c6-7fa12b3296f7",
           "language": "ja",
           "set": "OP14",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB01-003_p3.png",
           "cardSet": "ブースターパック 蒼海の七傑【OP-14】",
           "source": "bandai",
           "identifiers": {
             "cardmarketProductId": 861952
-          }
+          },
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-003_p1~fr",
@@ -886,11 +975,20 @@
           "illustrationId": "b592bc10-8e00-598d-a1fb-c96db1b73492",
           "language": "fr",
           "set": "OP14-EB04",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB01-003_p1.webp",
           "cardSet": "-LES SEPT DE LA MER D'AZUR- [OP14-EB04]",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-003~ko",
@@ -907,7 +1005,8 @@
           "twinOf": "EB01-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "EB01-003_p1~ko",
@@ -924,7 +1023,13 @@
           "twinOf": "EB01-003_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yosuke Adachi",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-003_p2~ko",
@@ -933,11 +1038,20 @@
           "illustrationId": "e637b527-7897-568c-953a-00af792c48fc",
           "language": "ko",
           "set": "OP14",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260813_180704_287ab5534e8444958dc633700cad52b5",
           "cardSet": "[OPK-14] 부스터 팩 창해의 칠걸",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-003_c2931~zh-cn",
@@ -954,7 +1068,8 @@
           "twinOf": "EB01-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "EB01-003_c2932~zh-cn",
@@ -976,11 +1091,20 @@
           "illustrationId": "ee0d586d-851d-5a2d-8b01-573eaa4b57aa",
           "language": "zh-cn",
           "set": "OP14",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1764307019889EB01-003_02.png",
           "cardSet": "补充包 苍海七杰【OPC-14】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -1071,7 +1195,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754139
-          }
+          },
+          "artist": "Nekobayashi"
         },
         {
           "id": "EB01-004~ko",
@@ -1088,7 +1213,8 @@
           "twinOf": "EB01-004",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Nekobayashi"
         },
         {
           "id": "EB01-004_c2933~zh-cn",
@@ -1105,7 +1231,8 @@
           "twinOf": "EB01-004",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Nekobayashi"
         }
       ]
     },
@@ -1179,7 +1306,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754140
-          }
+          },
+          "artist": "Morechand"
         },
         {
           "id": "EB01-005~ko",
@@ -1196,7 +1324,8 @@
           "twinOf": "EB01-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Morechand"
         },
         {
           "id": "EB01-005_c2934~zh-cn",
@@ -1213,7 +1342,8 @@
           "twinOf": "EB01-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Morechand"
         }
       ]
     },
@@ -1319,7 +1449,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "SOWSOW"
+          "artist": "SOWSOW",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-006_p2",
@@ -1348,7 +1480,9 @@
           "treatments": [
             "alternate_art",
             "manga"
-          ]
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-006_p3",
@@ -1380,7 +1514,9 @@
               "category": "championship"
             }
           ],
-          "artist": "SOWSOW"
+          "artist": "SOWSOW",
+          "stamp": "Treasure Cup",
+          "isReprint": true
         },
         {
           "id": "EB01-006_r1",
@@ -1410,7 +1546,10 @@
           "treatments": [
             "manga"
           ],
-          "artOf": "EB01-006_p2"
+          "artOf": "EB01-006_p2",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-006~ja",
@@ -1427,7 +1566,8 @@
           "twinOf": "EB01-006",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kito"
         },
         {
           "id": "EB01-006_p1~ja",
@@ -1444,7 +1584,13 @@
           "twinOf": "EB01-006_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SOWSOW",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-006_p2~ja",
@@ -1461,7 +1607,13 @@
           "twinOf": "EB01-006_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "treatments": [
+            "alternate_art",
+            "manga"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-006_p4~ja",
@@ -1474,7 +1626,8 @@
           "block": "2",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB01-006_p4.png",
           "cardSet": "始めようキャンペーン プロモーションパック",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-006_p5~ja",
@@ -1487,7 +1640,8 @@
           "block": "2",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB01-006_p5.png",
           "cardSet": "始めようキャンペーン プロモーションパック",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-006_r1~ja",
@@ -1507,7 +1661,13 @@
           ],
           "identifiers": {
             "cardmarketProductId": 806193
-          }
+          },
+          "treatments": [
+            "manga"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-006_p1~fr",
@@ -1520,7 +1680,16 @@
           "block": "2",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB01-006_p1.webp",
           "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-006~ko",
@@ -1537,7 +1706,8 @@
           "twinOf": "EB01-006",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kito"
         },
         {
           "id": "EB01-006_p1~ko",
@@ -1554,7 +1724,13 @@
           "twinOf": "EB01-006_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SOWSOW",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-006_p2~ko",
@@ -1571,7 +1747,13 @@
           "twinOf": "EB01-006_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "treatments": [
+            "alternate_art",
+            "manga"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-006_p3~ko",
@@ -1588,7 +1770,9 @@
           "twinOf": "EB01-006_p3",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SOWSOW",
+          "isReprint": true
         },
         {
           "id": "EB01-006_c2935~zh-cn",
@@ -1605,7 +1789,8 @@
           "twinOf": "EB01-006",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kito"
         },
         {
           "id": "EB01-006_c2936~zh-cn",
@@ -1618,7 +1803,10 @@
           "image": "https://source.windoent.com/OnePiecePc/Picture/1710816467892EB01-006P.png",
           "cardSet": "特别补充包 纪念收藏合集【EBC-01】",
           "source": "bandai",
-          "block": "2"
+          "block": "2",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-006_c2937~zh-cn",
@@ -1631,7 +1819,10 @@
           "image": "https://source.windoent.com/OnePiecePc/Picture/1710816467892EB01-006SP.png",
           "cardSet": "特别补充包 纪念收藏合集【EBC-01】",
           "source": "bandai",
-          "block": "2"
+          "block": "2",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-006_c3409~zh-cn",
@@ -1644,7 +1835,11 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190392EB01-006_04.png",
           "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-006_c4657~zh-cn",
@@ -1657,7 +1852,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1745464238578EB01-006_03.png",
           "cardSet": "锦标赛2025 春季入场",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-006_c5485~zh-cn",
@@ -1670,7 +1866,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1758691514620EB01-006_05.png",
           "cardSet": "三周年纪念赛 64强",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -1755,7 +1952,8 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB01-007_p1.png",
           "cardSet": "Premium Card Collection -Best Selection Vol.4-",
           "source": "bandai",
-          "artist": "SHIE NANAHARA"
+          "artist": "SHIE NANAHARA",
+          "isReprint": true
         },
         {
           "id": "EB01-007~tcg649682",
@@ -1785,7 +1983,8 @@
               "category": "retail"
             }
           ],
-          "block": "2"
+          "block": "2",
+          "isReprint": true
         },
         {
           "id": "EB01-007~ja",
@@ -1805,7 +2004,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754144
-          }
+          },
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "EB01-007_p1~ja",
@@ -1819,7 +2019,9 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB01-007_p1.png",
           "cardSet": "プレミアムカードコレクション - ベストセレクション vol.4 -",
           "source": "bandai",
-          "twinOf": "EB01-007_p1"
+          "twinOf": "EB01-007_p1",
+          "artist": "SHIE NANAHARA",
+          "isReprint": true
         },
         {
           "id": "EB01-007~ko",
@@ -1836,7 +2038,8 @@
           "twinOf": "EB01-007",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "EB01-007_c2938~zh-cn",
@@ -1853,7 +2056,8 @@
           "twinOf": "EB01-007",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "EB01-007_c4711~zh-cn",
@@ -1866,7 +2070,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1749198600228EB01-007_01.png",
           "cardSet": "豪华卡牌收藏 精选套装 Vol.4",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-007_c4894~zh-cn",
@@ -1879,7 +2084,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1752456502648EB01-007_02.png",
           "cardSet": "中国内地公开赛入场包",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -1971,7 +2177,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754145
-          }
+          },
+          "artist": "Yasushi Yamaguchi"
         },
         {
           "id": "EB01-008~ko",
@@ -1988,7 +2195,8 @@
           "twinOf": "EB01-008",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yasushi Yamaguchi"
         },
         {
           "id": "EB01-008_c2939~zh-cn",
@@ -2005,7 +2213,8 @@
           "twinOf": "EB01-008",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yasushi Yamaguchi"
         }
       ]
     },
@@ -2107,7 +2316,8 @@
               "category": "foil-pattern"
             }
           ],
-          "artOf": "EB01-009"
+          "artOf": "EB01-009",
+          "isReprint": true
         },
         {
           "id": "EB01-009_r1",
@@ -2136,7 +2346,8 @@
           "treatments": [
             "reprint"
           ],
-          "artOf": "EB01-009"
+          "artOf": "EB01-009",
+          "isReprint": true
         },
         {
           "id": "EB01-009~ja",
@@ -2173,7 +2384,14 @@
           "twinOf": "EB01-009_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "EB01-009_r1~ja",
@@ -2190,7 +2408,8 @@
           "twinOf": "EB01-009_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "EB01-009_p1~fr",
@@ -2207,7 +2426,14 @@
           "twinOf": "EB01-009_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "EB01-009_r1~fr",
@@ -2224,7 +2450,8 @@
           "twinOf": "EB01-009_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "EB01-009~ko",
@@ -2271,7 +2498,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895415EB01-009_01.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-009_c4950~zh-cn",
@@ -2284,7 +2512,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895443EB01-009_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -2633,7 +2862,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Studio Vigor Co. Ltd"
+          "artist": "Studio Vigor Co. Ltd",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-012_p3",
@@ -2664,7 +2895,9 @@
               "type": "treasure_cup",
               "category": "championship"
             }
-          ]
+          ],
+          "stamp": "Treasure Cup",
+          "isReprint": true
         },
         {
           "id": "EB01-012_r1",
@@ -2695,7 +2928,8 @@
             "reprint"
           ],
           "artist": "phima",
-          "artOf": "EB01-012"
+          "artOf": "EB01-012",
+          "isReprint": true
         },
         {
           "id": "EB01-012~tcg656644",
@@ -2720,7 +2954,8 @@
           "finishes": [
             "nonfoil"
           ],
-          "block": "2"
+          "block": "2",
+          "isReprint": true
         },
         {
           "id": "EB01-012~ja",
@@ -2737,7 +2972,8 @@
           "twinOf": "EB01-012",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "phima"
         },
         {
           "id": "EB01-012_p1~ja",
@@ -2754,7 +2990,13 @@
           "twinOf": "EB01-012_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Studio Vigor Co. Ltd",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-012_p2~ja",
@@ -2767,7 +3009,8 @@
           "block": "2",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB01-012_p2.png",
           "cardSet": "フラッグシップバトル2024 4月ベスト8記念品",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-012_r1~ja",
@@ -2787,7 +3030,9 @@
           ],
           "identifiers": {
             "cardmarketProductId": 838689
-          }
+          },
+          "artist": "phima",
+          "isReprint": true
         },
         {
           "id": "EB01-012_r1~fr",
@@ -2804,7 +3049,9 @@
           "twinOf": "EB01-012_r1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "phima",
+          "isReprint": true
         },
         {
           "id": "EB01-012~ko",
@@ -2821,7 +3068,8 @@
           "twinOf": "EB01-012",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "phima"
         },
         {
           "id": "EB01-012_p1~ko",
@@ -2838,7 +3086,13 @@
           "twinOf": "EB01-012_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Studio Vigor Co. Ltd",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-012_p2~ko",
@@ -2851,7 +3105,8 @@
           "block": "2",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260406_172309_a977cb0daa",
           "cardSet": "【프로모션】 플래그쉽 배틀 상위 입상 기념품 2025년 8~9월",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-012_c2943~zh-cn",
@@ -2868,7 +3123,8 @@
           "twinOf": "EB01-012",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "phima"
         },
         {
           "id": "EB01-012_c2944~zh-cn",
@@ -2881,7 +3137,10 @@
           "image": "https://source.windoent.com/OnePiecePc/Picture/1710816467915EB01-012P.png",
           "cardSet": "特别补充包 纪念收藏合集【EBC-01】",
           "source": "bandai",
-          "block": "2"
+          "block": "2",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-012_c3366~zh-cn",
@@ -2894,7 +3153,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1722420158953EB01-012_02.png",
           "cardSet": "旗舰战 八强",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-012_c4951~zh-cn",
@@ -2907,7 +3167,11 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895453EB01-012_03.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -3006,7 +3270,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Sunohara"
+          "artist": "Sunohara",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-013~ja",
@@ -3023,7 +3289,8 @@
           "twinOf": "EB01-013",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Haru Miyajima"
         },
         {
           "id": "EB01-013_p1~ja",
@@ -3040,7 +3307,13 @@
           "twinOf": "EB01-013_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Sunohara",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-013~ko",
@@ -3057,7 +3330,8 @@
           "twinOf": "EB01-013",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Haru Miyajima"
         },
         {
           "id": "EB01-013_p1~ko",
@@ -3074,7 +3348,13 @@
           "twinOf": "EB01-013_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Sunohara",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-013_c2945~zh-cn",
@@ -3091,7 +3371,8 @@
           "twinOf": "EB01-013",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Haru Miyajima"
         },
         {
           "id": "EB01-013_c2946~zh-cn",
@@ -3217,7 +3498,9 @@
               "category": "event"
             }
           ],
-          "artist": "Hashimoto Q"
+          "artist": "Hashimoto Q",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "EB01-014~tcg607971",
@@ -3247,7 +3530,9 @@
               "category": "placement"
             }
           ],
-          "block": "2"
+          "block": "2",
+          "stamp": "Winner",
+          "isReprint": true
         },
         {
           "id": "EB01-014~tcg607976",
@@ -3277,7 +3562,8 @@
               "category": "event"
             }
           ],
-          "block": "2"
+          "block": "2",
+          "isReprint": true
         },
         {
           "id": "EB01-014~ja",
@@ -3297,7 +3583,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754153
-          }
+          },
+          "artist": "tatsuya"
         },
         {
           "id": "EB01-014_p1~ja",
@@ -3314,7 +3601,9 @@
           "twinOf": "EB01-014_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "isReprint": true
         },
         {
           "id": "EB01-014_p1~fr",
@@ -3331,7 +3620,9 @@
           "twinOf": "EB01-014_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "isReprint": true
         },
         {
           "id": "EB01-014_p2~fr",
@@ -3344,7 +3635,8 @@
           "block": "2",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB01-014_p2.webp",
           "cardSet": "Pack Winner 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-014~ko",
@@ -3361,7 +3653,8 @@
           "twinOf": "EB01-014",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "tatsuya"
         },
         {
           "id": "EB01-014_p1~ko",
@@ -3378,7 +3671,9 @@
           "twinOf": "EB01-014_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "isReprint": true
         },
         {
           "id": "EB01-014_c2947~zh-cn",
@@ -3395,7 +3690,8 @@
           "twinOf": "EB01-014",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "tatsuya"
         },
         {
           "id": "EB01-014_c4081~zh-cn",
@@ -3408,7 +3704,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732179049787EB01-014_01.png",
           "cardSet": "标准对战包Vol.9",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -3516,7 +3813,8 @@
               "category": "event"
             }
           ],
-          "artist": "Bashikou"
+          "artist": "Bashikou",
+          "isReprint": true
         },
         {
           "id": "EB01-015_p2",
@@ -3548,7 +3846,9 @@
               "category": "placement"
             }
           ],
-          "artist": "Bashikou"
+          "artist": "Bashikou",
+          "stamp": "Winner",
+          "isReprint": true
         },
         {
           "id": "EB01-015_p3",
@@ -3579,7 +3879,8 @@
             "reprint"
           ],
           "artist": "Bashikou",
-          "artOf": "EB01-015"
+          "artOf": "EB01-015",
+          "isReprint": true
         },
         {
           "id": "EB01-015_p4",
@@ -3615,7 +3916,9 @@
               "category": "event"
             }
           ],
-          "artist": "Yuu Shimotsuki"
+          "artist": "Yuu Shimotsuki",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "EB01-015_p5",
@@ -3643,7 +3946,10 @@
           },
           "treatments": [
             "alternate_art"
-          ]
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-015_r1",
@@ -3673,7 +3979,8 @@
             "reprint"
           ],
           "artist": "UGUME",
-          "artOf": "EB01-015"
+          "artOf": "EB01-015",
+          "isReprint": true
         },
         {
           "id": "EB01-015~ja",
@@ -3693,7 +4000,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754154
-          }
+          },
+          "artist": "UGUME"
         },
         {
           "id": "EB01-015_p1~ja",
@@ -3710,7 +4018,9 @@
           "twinOf": "EB01-015_p1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Bashikou",
+          "isReprint": true
         },
         {
           "id": "EB01-015_p2~ja",
@@ -3724,7 +4034,16 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB01-015_p2.png",
           "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
           "source": "bandai",
-          "twinOf": "EB01-015_p5"
+          "twinOf": "EB01-015_p5",
+          "treatments": [
+            "alternate_art"
+          ],
+          "finishes": [
+            "foil"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-015_r1~ja",
@@ -3741,7 +4060,12 @@
           "twinOf": "EB01-015_p3",
           "identifiers": {
             "cardmarketProductId": 850750
-          }
+          },
+          "artist": "Bashikou",
+          "finishes": [
+            "nonfoil"
+          ],
+          "isReprint": true
         },
         {
           "id": "EB01-015_r2~ja",
@@ -3755,7 +4079,12 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB01-015_r2.png",
           "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
           "source": "bandai",
-          "twinOf": "EB01-015_r1"
+          "twinOf": "EB01-015_r1",
+          "artist": "UGUME",
+          "finishes": [
+            "foil"
+          ],
+          "isReprint": true
         },
         {
           "id": "EB01-015_p1~fr",
@@ -3772,7 +4101,9 @@
           "twinOf": "EB01-015_p1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Bashikou",
+          "isReprint": true
         },
         {
           "id": "EB01-015_p2~fr",
@@ -3789,7 +4120,9 @@
           "twinOf": "EB01-015_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou",
+          "isReprint": true
         },
         {
           "id": "EB01-015_p3~fr",
@@ -3806,7 +4139,9 @@
           "twinOf": "EB01-015_p3",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Bashikou",
+          "isReprint": true
         },
         {
           "id": "EB01-015_p4~fr",
@@ -3819,7 +4154,16 @@
           "block": "2",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB01-015_p4.webp",
           "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-015_r1~fr",
@@ -3836,7 +4180,9 @@
           "twinOf": "EB01-015_r1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "UGUME",
+          "isReprint": true
         },
         {
           "id": "EB01-015~ko",
@@ -3853,7 +4199,8 @@
           "twinOf": "EB01-015",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "UGUME"
         },
         {
           "id": "EB01-015_p1~ko",
@@ -3870,7 +4217,9 @@
           "twinOf": "EB01-015_p1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Bashikou",
+          "isReprint": true
         },
         {
           "id": "EB01-015_p2~ko",
@@ -3883,7 +4232,8 @@
           "block": "2",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_191845_2129aad975604219854017797b498ba0",
           "cardSet": "[STK-24] 스타트 덱 녹 쥬얼리 보니",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-015_c2948~zh-cn",
@@ -3900,7 +4250,8 @@
           "twinOf": "EB01-015",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "UGUME"
         },
         {
           "id": "EB01-015_c4361~zh-cn",
@@ -3913,7 +4264,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1740637852313EB01-015_01.png",
           "cardSet": "标准对战包 Vol.10",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-015_c4952~zh-cn",
@@ -3926,7 +4278,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895466EB01-015_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-015_c4953~zh-cn",
@@ -3939,7 +4292,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895468EB01-015_03.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -4029,7 +4383,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754155
-          }
+          },
+          "artist": "ASAKI KURODA"
         },
         {
           "id": "EB01-016~ko",
@@ -4046,7 +4401,8 @@
           "twinOf": "EB01-016",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "ASAKI KURODA"
         },
         {
           "id": "EB01-016_c2949~zh-cn",
@@ -4063,7 +4419,8 @@
           "twinOf": "EB01-016",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "ASAKI KURODA"
         }
       ]
     },
@@ -4155,7 +4512,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754156
-          }
+          },
+          "artist": "COGA"
         },
         {
           "id": "EB01-017~ko",
@@ -4172,7 +4530,8 @@
           "twinOf": "EB01-017",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "COGA"
         },
         {
           "id": "EB01-017_c2950~zh-cn",
@@ -4189,7 +4548,8 @@
           "twinOf": "EB01-017",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "COGA"
         }
       ]
     },
@@ -4278,7 +4638,8 @@
             }
           ],
           "artist": "nukadokomogera",
-          "artOf": "EB01-018"
+          "artOf": "EB01-018",
+          "isReprint": true
         },
         {
           "id": "EB01-018_r1",
@@ -4308,7 +4669,8 @@
             "reprint"
           ],
           "artist": "nukadokomogera",
-          "artOf": "EB01-018"
+          "artOf": "EB01-018",
+          "isReprint": true
         },
         {
           "id": "EB01-018~ja",
@@ -4328,7 +4690,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754158
-          }
+          },
+          "artist": "nukadokomogera"
         },
         {
           "id": "EB01-018_p1~ja",
@@ -4345,7 +4708,15 @@
           "twinOf": "EB01-018_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "nukadokomogera",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "EB01-018_r1~ja",
@@ -4362,7 +4733,9 @@
           "twinOf": "EB01-018_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "nukadokomogera",
+          "isReprint": true
         },
         {
           "id": "EB01-018_p1~fr",
@@ -4379,7 +4752,15 @@
           "twinOf": "EB01-018_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "nukadokomogera",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "EB01-018_r1~fr",
@@ -4396,7 +4777,9 @@
           "twinOf": "EB01-018_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "nukadokomogera",
+          "isReprint": true
         },
         {
           "id": "EB01-018~ko",
@@ -4413,7 +4796,8 @@
           "twinOf": "EB01-018",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "nukadokomogera"
         },
         {
           "id": "EB01-018_c2951~zh-cn",
@@ -4430,7 +4814,8 @@
           "twinOf": "EB01-018",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "nukadokomogera"
         },
         {
           "id": "EB01-018_c4954~zh-cn",
@@ -4443,7 +4828,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895469EB01-018_01.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-018_c4955~zh-cn",
@@ -4456,7 +4842,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895471EB01-018_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -4800,7 +5187,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "DAI-XT."
+          "artist": "DAI-XT.",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-021_p2",
@@ -4829,7 +5218,10 @@
           },
           "treatments": [
             "sp"
-          ]
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-021~ja",
@@ -4863,7 +5255,13 @@
           "twinOf": "EB01-021_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT.",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-021_p2~ja",
@@ -4883,7 +5281,13 @@
           ],
           "identifiers": {
             "cardmarketProductId": 808093
-          }
+          },
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-021_p1~fr",
@@ -4896,7 +5300,16 @@
           "block": "2",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB01-021_p1.webp",
           "cardSet": "-Anime 25th Collection- [EB-02]",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-021~ko",
@@ -4930,7 +5343,13 @@
           "twinOf": "EB01-021_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT.",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-021_p2~ko",
@@ -4947,7 +5366,13 @@
           "twinOf": "EB01-021_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-021_c2954~zh-cn",
@@ -4990,7 +5415,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1741313756671EB01-021_03.png",
           "cardSet": "特别补充包 Anime 25th Collection【EBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -5090,7 +5516,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Koushi Rokushiro"
+          "artist": "Koushi Rokushiro",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-022~ja",
@@ -5107,7 +5535,8 @@
           "twinOf": "EB01-022",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "EB01-022_p1~ja",
@@ -5124,7 +5553,13 @@
           "twinOf": "EB01-022_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-022~ko",
@@ -5141,7 +5576,8 @@
           "twinOf": "EB01-022",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "EB01-022_p1~ko",
@@ -5158,7 +5594,13 @@
           "twinOf": "EB01-022_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-022_c2956~zh-cn",
@@ -5175,7 +5617,8 @@
           "twinOf": "EB01-022",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "EB01-022_c2957~zh-cn",
@@ -5188,7 +5631,10 @@
           "image": "https://source.windoent.com/OnePiecePc/Picture/1710816467918EB01-022P.png",
           "cardSet": "特别补充包 纪念收藏合集【EBC-01】",
           "source": "bandai",
-          "block": "2"
+          "block": "2",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -5270,7 +5716,7 @@
           "versionId": "bbd90261-e294-5c50-bbee-ec323efbb39f",
           "illustrationId": "19cfb5ff-21ec-5644-a15d-fea11a32d65d",
           "set": "OP14-EB04",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB01-023_p1.png",
           "cardSet": "-THE AZURE SEA’S SEVEN- [OP14-EB04]",
@@ -5292,7 +5738,10 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Bashikou"
+          "artist": "Bashikou",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-023_p2",
@@ -5324,7 +5773,8 @@
               "category": "retail"
             }
           ],
-          "artist": "S-KINOKO"
+          "artist": "S-KINOKO",
+          "isReprint": true
         },
         {
           "id": "EB01-023~tcg583745",
@@ -5354,7 +5804,9 @@
               "category": "program"
             }
           ],
-          "block": "2"
+          "block": "2",
+          "stamp": "Judge",
+          "isReprint": true
         },
         {
           "id": "EB01-023~ja",
@@ -5374,7 +5826,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754165
-          }
+          },
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "EB01-023_p1~ja",
@@ -5387,7 +5840,8 @@
           "block": "2",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB01-023_p1.png",
           "cardSet": "ONE PIECE カードゲーム China 2nd ANNIVERSARY SET",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-023_p2~ja",
@@ -5396,14 +5850,23 @@
           "illustrationId": "bbf5695b-3e55-55fe-a99b-08cd6827df85",
           "language": "ja",
           "set": "EB04",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB01-023_p2.png",
           "cardSet": "エクストラブースター EGGHEAD CRISIS【EB-04】",
           "source": "bandai",
           "identifiers": {
             "cardmarketProductId": 871502
-          }
+          },
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-023_p1~fr",
@@ -5412,7 +5875,7 @@
           "illustrationId": "19cfb5ff-21ec-5644-a15d-fea11a32d65d",
           "language": "fr",
           "set": "OP14-EB04",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB01-023_p1.webp",
           "cardSet": "-LES SEPT DE LA MER D'AZUR- [OP14-EB04]",
@@ -5420,7 +5883,14 @@
           "twinOf": "EB01-023_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-023~ko",
@@ -5437,7 +5907,8 @@
           "twinOf": "EB01-023",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "EB01-023_p1~ko",
@@ -5446,7 +5917,7 @@
           "illustrationId": "19cfb5ff-21ec-5644-a15d-fea11a32d65d",
           "language": "ko",
           "set": "EB04",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20261020_120411_00e3bb738f6b4c85bbf50f0eb2ba8373",
           "cardSet": "[EBK-04] 엑스트라 부스터 팩 EGGHEAD CRISIS",
@@ -5454,7 +5925,14 @@
           "twinOf": "EB01-023_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-023_c2958~zh-cn",
@@ -5471,7 +5949,8 @@
           "twinOf": "EB01-023",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "EB01-023_c4126~zh-cn",
@@ -5484,7 +5963,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1734593981969EB01-023_d%281%29.jpg",
           "cardSet": "航海王卡牌对战 两周年纪念限定套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-023_c6051~zh-cn",
@@ -5493,11 +5973,20 @@
           "illustrationId": "38463955-643d-5364-b2f3-b4cac2cb9816",
           "language": "zh-cn",
           "set": "EB04",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1769764571449EB01-023_02.png",
           "cardSet": "特别补充包 艾格赫德危机【EBC-04】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -5586,7 +6075,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754166
-          }
+          },
+          "artist": "Misa Matoki"
         },
         {
           "id": "EB01-024~ko",
@@ -5603,7 +6093,8 @@
           "twinOf": "EB01-024",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         },
         {
           "id": "EB01-024_c2959~zh-cn",
@@ -5620,7 +6111,8 @@
           "twinOf": "EB01-024",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         }
       ]
     },
@@ -5700,7 +6192,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754167
-          }
+          },
+          "artist": "Misa Matoki"
         },
         {
           "id": "EB01-025~ko",
@@ -5717,7 +6210,8 @@
           "twinOf": "EB01-025",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         },
         {
           "id": "EB01-025_c2960~zh-cn",
@@ -5734,7 +6228,8 @@
           "twinOf": "EB01-025",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         }
       ]
     },
@@ -5827,7 +6322,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754168
-          }
+          },
+          "artist": "Yasushi Yamaguchi"
         },
         {
           "id": "EB01-026~ko",
@@ -5844,7 +6340,8 @@
           "twinOf": "EB01-026",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Yasushi Yamaguchi"
         },
         {
           "id": "EB01-026_c2961~zh-cn",
@@ -5861,7 +6358,8 @@
           "twinOf": "EB01-026",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Yasushi Yamaguchi"
         }
       ]
     },
@@ -5961,7 +6459,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "eiji kaneda"
+          "artist": "eiji kaneda",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-027~tcg636548",
@@ -5991,7 +6491,8 @@
               "category": "event"
             }
           ],
-          "block": "2"
+          "block": "2",
+          "isReprint": true
         },
         {
           "id": "EB01-027~tcg636549",
@@ -6025,7 +6526,9 @@
               "category": "placement"
             }
           ],
-          "block": "2"
+          "block": "2",
+          "stamp": "Winner",
+          "isReprint": true
         },
         {
           "id": "EB01-027~ja",
@@ -6042,7 +6545,8 @@
           "twinOf": "EB01-027",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT."
         },
         {
           "id": "EB01-027_p1~ja",
@@ -6059,7 +6563,13 @@
           "twinOf": "EB01-027_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "eiji kaneda",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-027~ko",
@@ -6076,7 +6586,8 @@
           "twinOf": "EB01-027",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT."
         },
         {
           "id": "EB01-027_p1~ko",
@@ -6093,7 +6604,13 @@
           "twinOf": "EB01-027_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "eiji kaneda",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-027_c2962~zh-cn",
@@ -6110,7 +6627,8 @@
           "twinOf": "EB01-027",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT."
         },
         {
           "id": "EB01-027_c2963~zh-cn",
@@ -6136,7 +6654,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1756711509122EB01-027_02.png",
           "cardSet": "参加纪念",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -6611,7 +7130,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Hatori Kyoka"
+          "artist": "Hatori Kyoka",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-031~ja",
@@ -6628,7 +7149,8 @@
           "twinOf": "EB01-031",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Aidle Co. Ltd."
         },
         {
           "id": "EB01-031_p1~ja",
@@ -6645,7 +7167,13 @@
           "twinOf": "EB01-031_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hatori Kyoka",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-031~ko",
@@ -6662,7 +7190,8 @@
           "twinOf": "EB01-031",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Aidle Co. Ltd."
         },
         {
           "id": "EB01-031_p1~ko",
@@ -6679,7 +7208,13 @@
           "twinOf": "EB01-031_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hatori Kyoka",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-031_c2967~zh-cn",
@@ -6696,7 +7231,8 @@
           "twinOf": "EB01-031",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Aidle Co. Ltd."
         },
         {
           "id": "EB01-031_c2968~zh-cn",
@@ -6784,7 +7320,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754176
-          }
+          },
+          "artist": "tatsuya"
         },
         {
           "id": "EB01-032~ko",
@@ -6801,7 +7338,8 @@
           "twinOf": "EB01-032",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "tatsuya"
         },
         {
           "id": "EB01-032_c2969~zh-cn",
@@ -6818,7 +7356,8 @@
           "twinOf": "EB01-032",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "tatsuya"
         }
       ]
     },
@@ -6910,7 +7449,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754177
-          }
+          },
+          "artist": "ASAKI KURODA"
         },
         {
           "id": "EB01-033~ko",
@@ -6927,7 +7467,8 @@
           "twinOf": "EB01-033",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "ASAKI KURODA"
         },
         {
           "id": "EB01-033_c2970~zh-cn",
@@ -6944,7 +7485,8 @@
           "twinOf": "EB01-033",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "ASAKI KURODA"
         }
       ]
     },
@@ -7046,7 +7588,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Yosuke Adachi"
+          "artist": "Yosuke Adachi",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-034~ja",
@@ -7063,7 +7607,8 @@
           "twinOf": "EB01-034",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou"
         },
         {
           "id": "EB01-034_p1~ja",
@@ -7080,7 +7625,13 @@
           "twinOf": "EB01-034_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yosuke Adachi",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-034~ko",
@@ -7097,7 +7648,8 @@
           "twinOf": "EB01-034",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou"
         },
         {
           "id": "EB01-034_p1~ko",
@@ -7114,7 +7666,13 @@
           "twinOf": "EB01-034_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yosuke Adachi",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-034_c2971~zh-cn",
@@ -7131,7 +7689,8 @@
           "twinOf": "EB01-034",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou"
         },
         {
           "id": "EB01-034_c2972~zh-cn",
@@ -7144,7 +7703,10 @@
           "image": "https://source.windoent.com/OnePiecePc/Picture/1710816467925EB01-034P.png",
           "cardSet": "特别补充包 纪念收藏合集【EBC-01】",
           "source": "bandai",
-          "block": "2"
+          "block": "2",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -7240,7 +7802,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754180
-          }
+          },
+          "artist": "Anderson"
         },
         {
           "id": "EB01-035~ko",
@@ -7257,7 +7820,8 @@
           "twinOf": "EB01-035",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Anderson"
         },
         {
           "id": "EB01-035_c2973~zh-cn",
@@ -7274,7 +7838,8 @@
           "twinOf": "EB01-035",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Anderson"
         }
       ]
     },
@@ -7366,7 +7931,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754181
-          }
+          },
+          "artist": "Studio Vigor Co. Ltd"
         },
         {
           "id": "EB01-036~ko",
@@ -7383,7 +7949,8 @@
           "twinOf": "EB01-036",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Studio Vigor Co. Ltd"
         },
         {
           "id": "EB01-036_c2974~zh-cn",
@@ -7400,7 +7967,8 @@
           "twinOf": "EB01-036",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Studio Vigor Co. Ltd"
         }
       ]
     },
@@ -7493,7 +8061,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754182
-          }
+          },
+          "artist": "tasaka"
         },
         {
           "id": "EB01-037~ko",
@@ -7510,7 +8079,8 @@
           "twinOf": "EB01-037",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "tasaka"
         },
         {
           "id": "EB01-037_c2975~zh-cn",
@@ -7527,7 +8097,8 @@
           "twinOf": "EB01-037",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "tasaka"
         }
       ]
     },
@@ -7634,7 +8205,8 @@
               "type": "pirate_foil",
               "category": "foil-pattern"
             }
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "EB01-038_r1",
@@ -7663,7 +8235,8 @@
           "treatments": [
             "reprint"
           ],
-          "artOf": "EB01-038"
+          "artOf": "EB01-038",
+          "isReprint": true
         },
         {
           "id": "EB01-038~ja",
@@ -7700,7 +8273,14 @@
           "twinOf": "EB01-038_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "EB01-038_r1~ja",
@@ -7717,7 +8297,8 @@
           "twinOf": "EB01-038_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "EB01-038_p1~fr",
@@ -7734,7 +8315,14 @@
           "twinOf": "EB01-038_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "EB01-038_r1~fr",
@@ -7751,7 +8339,8 @@
           "twinOf": "EB01-038_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "EB01-038~ko",
@@ -7798,7 +8387,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895473EB01-038_01.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-038_c4957~zh-cn",
@@ -7811,7 +8401,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895474EB01-038_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -8036,7 +8627,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Koushi Rokushiro"
+          "artist": "Koushi Rokushiro",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-040_p2",
@@ -8065,7 +8658,10 @@
           },
           "treatments": [
             "sp"
-          ]
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-040~ja",
@@ -8099,7 +8695,13 @@
           "twinOf": "EB01-040_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-040_p2~ja",
@@ -8119,7 +8721,13 @@
           ],
           "identifiers": {
             "cardmarketProductId": 808094
-          }
+          },
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-040_p1~fr",
@@ -8132,7 +8740,16 @@
           "block": "2",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB01-040_p1.webp",
           "cardSet": "-Anime 25th Collection- [EB-02]",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-040~ko",
@@ -8166,7 +8783,13 @@
           "twinOf": "EB01-040_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-040_p2~ko",
@@ -8183,7 +8806,13 @@
           "twinOf": "EB01-040_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-040_c2978~zh-cn",
@@ -8226,7 +8855,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1741313756675EB01-040_03.png",
           "cardSet": "特别补充包 Anime 25th Collection【EBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -8300,7 +8930,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754187
-          }
+          },
+          "artist": "Nekobayashi"
         },
         {
           "id": "EB01-041~ko",
@@ -8317,7 +8948,8 @@
           "twinOf": "EB01-041",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Nekobayashi"
         },
         {
           "id": "EB01-041_c2980~zh-cn",
@@ -8334,7 +8966,8 @@
           "twinOf": "EB01-041",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Nekobayashi"
         }
       ]
     },
@@ -8424,7 +9057,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754189
-          }
+          },
+          "artist": "Hagane Tsurugi"
         },
         {
           "id": "EB01-042~ko",
@@ -8441,7 +9075,8 @@
           "twinOf": "EB01-042",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hagane Tsurugi"
         },
         {
           "id": "EB01-042_c2981~zh-cn",
@@ -8458,7 +9093,8 @@
           "twinOf": "EB01-042",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hagane Tsurugi"
         }
       ]
     },
@@ -8565,7 +9201,9 @@
               "category": "event"
             }
           ],
-          "artist": "BISAI"
+          "artist": "BISAI",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "EB01-043_p2",
@@ -8579,7 +9217,8 @@
           "cardSet": "Offline Regional Finalist Card Set 25-26 Season 1",
           "source": "bandai",
           "artist": "BISAI",
-          "artOf": "EB01-043_p1"
+          "artOf": "EB01-043_p1",
+          "isReprint": true
         },
         {
           "id": "EB01-043_p3",
@@ -8593,7 +9232,8 @@
           "cardSet": "Offline Regional Champion Card Set 25-26 Season 1",
           "source": "bandai",
           "artist": "BISAI",
-          "artOf": "EB01-043_p1"
+          "artOf": "EB01-043_p1",
+          "isReprint": true
         },
         {
           "id": "EB01-043_p4",
@@ -8607,7 +9247,8 @@
           "cardSet": "Online Regional Participation Pack 25-26 Season 1",
           "source": "bandai",
           "artist": "BISAI",
-          "artOf": "EB01-043_p1"
+          "artOf": "EB01-043_p1",
+          "isReprint": true
         },
         {
           "id": "EB01-043_p5",
@@ -8621,7 +9262,8 @@
           "cardSet": "Online Regional Finalist Card Set 25-26 Season 1",
           "source": "bandai",
           "artist": "BISAI",
-          "artOf": "EB01-043_p1"
+          "artOf": "EB01-043_p1",
+          "isReprint": true
         },
         {
           "id": "EB01-043_p6",
@@ -8635,7 +9277,8 @@
           "cardSet": "Online Regional Champion Card Set 25-26 Season 1",
           "source": "bandai",
           "artist": "BISAI",
-          "artOf": "EB01-043_p1"
+          "artOf": "EB01-043_p1",
+          "isReprint": true
         },
         {
           "id": "EB01-043~ja",
@@ -8655,7 +9298,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754190
-          }
+          },
+          "artist": "Amano Yoichi"
         },
         {
           "id": "EB01-043_p1~ja",
@@ -8668,7 +9312,8 @@
           "block": "2",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB01-043_p1.png",
           "cardSet": "プレミアムブースター ONE PIECE CARD THE BEST ストレージボックスセット",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-043_p2~ja",
@@ -8681,7 +9326,8 @@
           "block": "2",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB01-043_p2.png",
           "cardSet": "プレミアムブースター ONE PIECE CARD THE BEST ストレージボックスセット",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-043~ko",
@@ -8698,7 +9344,8 @@
           "twinOf": "EB01-043",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Amano Yoichi"
         },
         {
           "id": "EB01-043_c2982~zh-cn",
@@ -8724,7 +9371,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1736148947844EB01-043_01.png",
           "cardSet": "5包现开赛特典包",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -8815,7 +9463,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754192
-          }
+          },
+          "artist": "kankurou"
         },
         {
           "id": "EB01-044~ko",
@@ -8832,7 +9481,8 @@
           "twinOf": "EB01-044",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "EB01-044_c2983~zh-cn",
@@ -8849,7 +9499,8 @@
           "twinOf": "EB01-044",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         }
       ]
     },
@@ -8941,7 +9592,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754193
-          }
+          },
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "EB01-045~ko",
@@ -8958,7 +9610,8 @@
           "twinOf": "EB01-045",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "EB01-045_c2984~zh-cn",
@@ -8975,7 +9628,8 @@
           "twinOf": "EB01-045",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         }
       ]
     },
@@ -9079,7 +9733,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Nijihayashi"
+          "artist": "Nijihayashi",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-046_r1",
@@ -9110,7 +9766,8 @@
             "reprint"
           ],
           "artist": "BISAI",
-          "artOf": "EB01-046"
+          "artOf": "EB01-046",
+          "isReprint": true
         },
         {
           "id": "EB01-046~ja",
@@ -9127,7 +9784,8 @@
           "twinOf": "EB01-046",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "EB01-046_p1~ja",
@@ -9144,7 +9802,13 @@
           "twinOf": "EB01-046_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nijihayashi",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-046_p2~ja",
@@ -9157,7 +9821,8 @@
           "block": "2",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB01-046_p2.png",
           "cardSet": "始めようキャンペーン プロモーションパック",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-046_p3~ja",
@@ -9170,7 +9835,8 @@
           "block": "2",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB01-046_p3.png",
           "cardSet": "始めようキャンペーン プロモーションパック",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-046_r1~ja",
@@ -9190,7 +9856,9 @@
           ],
           "identifiers": {
             "cardmarketProductId": 838696
-          }
+          },
+          "artist": "BISAI",
+          "isReprint": true
         },
         {
           "id": "EB01-046_r1~fr",
@@ -9207,7 +9875,9 @@
           "twinOf": "EB01-046_r1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI",
+          "isReprint": true
         },
         {
           "id": "EB01-046~ko",
@@ -9224,7 +9894,8 @@
           "twinOf": "EB01-046",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "EB01-046_p1~ko",
@@ -9241,7 +9912,13 @@
           "twinOf": "EB01-046_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nijihayashi",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-046_c2985~zh-cn",
@@ -9258,7 +9935,8 @@
           "twinOf": "EB01-046",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "EB01-046_c2986~zh-cn",
@@ -9271,7 +9949,10 @@
           "image": "https://source.windoent.com/OnePiecePc/Picture/1710816467933EB01-046P.png",
           "cardSet": "特别补充包 纪念收藏合集【EBC-01】",
           "source": "bandai",
-          "block": "2"
+          "block": "2",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-046_c4658~zh-cn",
@@ -9284,7 +9965,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1745464326730EB01-046_02.png",
           "cardSet": "锦标赛2025 春季入场",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-046_c4958~zh-cn",
@@ -9297,7 +9979,11 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895476EB01-046_03.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -9387,7 +10073,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754206
-          }
+          },
+          "artist": "shosuke"
         },
         {
           "id": "EB01-047~ko",
@@ -9404,7 +10091,8 @@
           "twinOf": "EB01-047",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "shosuke"
         },
         {
           "id": "EB01-047_c2987~zh-cn",
@@ -9421,7 +10109,8 @@
           "twinOf": "EB01-047",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "shosuke"
         }
       ]
     },
@@ -9524,7 +10213,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "SOWSOW"
+          "artist": "SOWSOW",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-048_p2",
@@ -9556,7 +10247,9 @@
               "category": "championship"
             }
           ],
-          "artist": "SOWSOW"
+          "artist": "SOWSOW",
+          "stamp": "Treasure Cup",
+          "isReprint": true
         },
         {
           "id": "EB01-048_r1",
@@ -9587,7 +10280,8 @@
             "reprint"
           ],
           "artist": "S-KINOKO",
-          "artOf": "EB01-048"
+          "artOf": "EB01-048",
+          "isReprint": true
         },
         {
           "id": "EB01-048~ja",
@@ -9604,7 +10298,8 @@
           "twinOf": "EB01-048",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "S-KINOKO"
         },
         {
           "id": "EB01-048_p1~ja",
@@ -9621,7 +10316,13 @@
           "twinOf": "EB01-048_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SOWSOW",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-048_r1~ja",
@@ -9641,7 +10342,9 @@
           ],
           "identifiers": {
             "cardmarketProductId": 838697
-          }
+          },
+          "artist": "S-KINOKO",
+          "isReprint": true
         },
         {
           "id": "EB01-048_r1~fr",
@@ -9658,7 +10361,9 @@
           "twinOf": "EB01-048_r1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "S-KINOKO",
+          "isReprint": true
         },
         {
           "id": "EB01-048~ko",
@@ -9675,7 +10380,8 @@
           "twinOf": "EB01-048",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "S-KINOKO"
         },
         {
           "id": "EB01-048_p1~ko",
@@ -9692,7 +10398,13 @@
           "twinOf": "EB01-048_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SOWSOW",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-048_c2988~zh-cn",
@@ -9709,7 +10421,8 @@
           "twinOf": "EB01-048",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "S-KINOKO"
         },
         {
           "id": "EB01-048_c2989~zh-cn",
@@ -9722,7 +10435,10 @@
           "image": "https://source.windoent.com/OnePiecePc/Picture/1710816467937EB01-048P.png",
           "cardSet": "特别补充包 纪念收藏合集【EBC-01】",
           "source": "bandai",
-          "block": "2"
+          "block": "2",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-048_c4959~zh-cn",
@@ -9735,7 +10451,11 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895477EB01-048_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -9835,7 +10555,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Hayaken-sarena"
+          "artist": "Hayaken-sarena",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-049~tcg619206",
@@ -9865,7 +10587,9 @@
               "category": "program"
             }
           ],
-          "block": "2"
+          "block": "2",
+          "stamp": "Judge",
+          "isReprint": true
         },
         {
           "id": "EB01-049~ja",
@@ -9882,7 +10606,8 @@
           "twinOf": "EB01-049",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "eiji kaneda"
         },
         {
           "id": "EB01-049_p1~ja",
@@ -9899,7 +10624,13 @@
           "twinOf": "EB01-049_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hayaken-sarena",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-049~ko",
@@ -9916,7 +10647,8 @@
           "twinOf": "EB01-049",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "eiji kaneda"
         },
         {
           "id": "EB01-049_p1~ko",
@@ -9933,7 +10665,13 @@
           "twinOf": "EB01-049_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hayaken-sarena",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-049_c2990~zh-cn",
@@ -9950,7 +10688,8 @@
           "twinOf": "EB01-049",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "eiji kaneda"
         },
         {
           "id": "EB01-049_c2991~zh-cn",
@@ -10186,7 +10925,10 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Misa Matoki"
+          "artist": "Misa Matoki",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-051_r1",
@@ -10215,7 +10957,8 @@
           "treatments": [
             "reprint"
           ],
-          "artOf": "EB01-051"
+          "artOf": "EB01-051",
+          "isReprint": true
         },
         {
           "id": "EB01-051~ja",
@@ -10252,7 +10995,14 @@
           "twinOf": "EB01-051_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Misa Matoki",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-051_r1~ja",
@@ -10269,7 +11019,8 @@
           "twinOf": "EB01-051_r1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "EB01-051_p1~fr",
@@ -10286,7 +11037,14 @@
           "twinOf": "EB01-051_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Misa Matoki",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-051_r1~fr",
@@ -10303,7 +11061,8 @@
           "twinOf": "EB01-051_r1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "EB01-051~ko",
@@ -10350,7 +11109,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895479EB01-051_01.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-051_c4961~zh-cn",
@@ -10363,7 +11123,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895481EB01-051_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -10462,7 +11223,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "NIJIMAARC"
+          "artist": "NIJIMAARC",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-052~ja",
@@ -10479,7 +11242,8 @@
           "twinOf": "EB01-052",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "otton"
         },
         {
           "id": "EB01-052_p1~ja",
@@ -10496,7 +11260,13 @@
           "twinOf": "EB01-052_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "NIJIMAARC",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-052~ko",
@@ -10513,7 +11283,8 @@
           "twinOf": "EB01-052",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "otton"
         },
         {
           "id": "EB01-052_p1~ko",
@@ -10530,7 +11301,13 @@
           "twinOf": "EB01-052_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "NIJIMAARC",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-052_c2994~zh-cn",
@@ -10547,7 +11324,8 @@
           "twinOf": "EB01-052",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "otton"
         },
         {
           "id": "EB01-052_c2995~zh-cn",
@@ -10560,7 +11338,10 @@
           "image": "https://source.windoent.com/OnePiecePc/Picture/1710816467943EB01-052P.png",
           "cardSet": "特别补充包 纪念收藏合集【EBC-01】",
           "source": "bandai",
-          "block": "2"
+          "block": "2",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -10655,7 +11436,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754221
-          }
+          },
+          "artist": "Ryuda"
         },
         {
           "id": "EB01-053~ko",
@@ -10672,7 +11454,8 @@
           "twinOf": "EB01-053",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Ryuda"
         },
         {
           "id": "EB01-053_c2996~zh-cn",
@@ -10689,7 +11472,8 @@
           "twinOf": "EB01-053",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Ryuda"
         }
       ]
     },
@@ -10781,7 +11565,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754222
-          }
+          },
+          "artist": "UGUME"
         },
         {
           "id": "EB01-054~ko",
@@ -10798,7 +11583,8 @@
           "twinOf": "EB01-054",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "UGUME"
         },
         {
           "id": "EB01-054_c2997~zh-cn",
@@ -10815,7 +11601,8 @@
           "twinOf": "EB01-054",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "UGUME"
         }
       ]
     },
@@ -10889,7 +11676,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754223
-          }
+          },
+          "artist": "Akihiro MIYANO"
         },
         {
           "id": "EB01-055~ko",
@@ -10906,7 +11694,8 @@
           "twinOf": "EB01-055",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Akihiro MIYANO"
         },
         {
           "id": "EB01-055_c2998~zh-cn",
@@ -10923,7 +11712,8 @@
           "twinOf": "EB01-055",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Akihiro MIYANO"
         }
       ]
     },
@@ -11026,7 +11816,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Norikoi"
+          "artist": "Norikoi",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-056_p2",
@@ -11034,7 +11826,7 @@
           "versionId": "358bedb8-a6a2-5753-96ff-337b7f058580",
           "illustrationId": "39b5eb97-2509-5ec6-9e02-108f6df8cd6a",
           "set": "OP10",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB01-056_p2.png",
           "cardSet": "-ROYAL BLOOD- [OP-10]",
@@ -11056,7 +11848,10 @@
           "treatments": [
             "sp"
           ],
-          "artist": "otton"
+          "artist": "otton",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-056~ja",
@@ -11073,7 +11868,8 @@
           "twinOf": "EB01-056",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Haru Miyajima"
         },
         {
           "id": "EB01-056_p1~ja",
@@ -11090,7 +11886,13 @@
           "twinOf": "EB01-056_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Norikoi",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-056_p2~ja",
@@ -11099,7 +11901,7 @@
           "illustrationId": "39b5eb97-2509-5ec6-9e02-108f6df8cd6a",
           "language": "ja",
           "set": "OP10",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB01-056_p2.png",
           "cardSet": "ブースターパック 王族の血統【OP-10】",
@@ -11110,7 +11912,14 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802160
-          }
+          },
+          "artist": "otton",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-056_p1~fr",
@@ -11119,11 +11928,20 @@
           "illustrationId": "007630eb-6fde-5157-b966-0b76c48412c4",
           "language": "fr",
           "set": "OP10",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB01-056_p1.webp",
           "cardSet": "-SANG ROYAL- [OP-10]",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-056~ko",
@@ -11140,7 +11958,8 @@
           "twinOf": "EB01-056",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Haru Miyajima"
         },
         {
           "id": "EB01-056_p1~ko",
@@ -11157,7 +11976,13 @@
           "twinOf": "EB01-056_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Norikoi",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-056_p2~ko",
@@ -11166,7 +11991,7 @@
           "illustrationId": "39b5eb97-2509-5ec6-9e02-108f6df8cd6a",
           "language": "ko",
           "set": "OP10",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260122_183950_51ba6f46a7",
           "cardSet": "[OPK-10] 부스터 팩 왕족의 혈통",
@@ -11174,7 +11999,14 @@
           "twinOf": "EB01-056_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "otton",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-056_c2999~zh-cn",
@@ -11191,7 +12023,8 @@
           "twinOf": "EB01-056",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Haru Miyajima"
         },
         {
           "id": "EB01-056_c3000~zh-cn",
@@ -11213,11 +12046,20 @@
           "illustrationId": "c35a5a5b-7cdb-5229-87f8-1f075204e31f",
           "language": "zh-cn",
           "set": "OP10",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1735798276353EB01-056_02.png",
           "cardSet": "补充包 王之血脉【OPC-10】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -11319,7 +12161,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "otton"
+          "artist": "otton",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-057_p2",
@@ -11327,7 +12171,7 @@
           "versionId": "97a75416-4969-5be9-848b-7358032af71c",
           "illustrationId": "162f438b-d0c1-5901-8bf2-828f4de1ba47",
           "set": "OP11",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB01-057_p2.png",
           "cardSet": "-A FIST OF DIVINE SPEED- [OP-11]",
@@ -11349,7 +12193,10 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Akihiro MIYANO"
+          "artist": "Akihiro MIYANO",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-057_r1",
@@ -11380,7 +12227,8 @@
             "reprint"
           ],
           "artist": "Bashikou",
-          "artOf": "EB01-057"
+          "artOf": "EB01-057",
+          "isReprint": true
         },
         {
           "id": "EB01-057~ja",
@@ -11397,7 +12245,8 @@
           "twinOf": "EB01-057",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou"
         },
         {
           "id": "EB01-057_p1~ja",
@@ -11414,7 +12263,13 @@
           "twinOf": "EB01-057_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "otton",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-057_p2~ja",
@@ -11423,7 +12278,7 @@
           "illustrationId": "162f438b-d0c1-5901-8bf2-828f4de1ba47",
           "language": "ja",
           "set": "OP11",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB01-057_p2.png",
           "cardSet": "ブースターパック 神速の拳【OP-11】",
@@ -11434,7 +12289,14 @@
           ],
           "identifiers": {
             "cardmarketProductId": 817344
-          }
+          },
+          "artist": "Akihiro MIYANO",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-057_r1~ja",
@@ -11454,7 +12316,9 @@
           ],
           "identifiers": {
             "cardmarketProductId": 838700
-          }
+          },
+          "artist": "Bashikou",
+          "isReprint": true
         },
         {
           "id": "EB01-057_p1~fr",
@@ -11463,11 +12327,20 @@
           "illustrationId": "69d829f6-12ff-5e5a-b817-0e2bce8778a4",
           "language": "fr",
           "set": "OP11",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB01-057_p1.webp",
           "cardSet": "-DES POINGS VIFS COMME L'ÉCLAIR- [OP-11]",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-057_r1~fr",
@@ -11484,7 +12357,9 @@
           "twinOf": "EB01-057_r1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou",
+          "isReprint": true
         },
         {
           "id": "EB01-057~ko",
@@ -11501,7 +12376,8 @@
           "twinOf": "EB01-057",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou"
         },
         {
           "id": "EB01-057_p1~ko",
@@ -11518,7 +12394,13 @@
           "twinOf": "EB01-057_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "otton",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-057_p2~ko",
@@ -11527,7 +12409,7 @@
           "illustrationId": "162f438b-d0c1-5901-8bf2-828f4de1ba47",
           "language": "ko",
           "set": "OP11",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260320_171504_bd13fc51e4",
           "cardSet": "[OPK-11] 부스터 팩 신속의 권",
@@ -11535,7 +12417,14 @@
           "twinOf": "EB01-057_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Akihiro MIYANO",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB01-057_c3001~zh-cn",
@@ -11552,7 +12441,8 @@
           "twinOf": "EB01-057",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou"
         },
         {
           "id": "EB01-057_c3002~zh-cn",
@@ -11565,7 +12455,10 @@
           "image": "https://source.windoent.com/OnePiecePc/Picture/1710816467947EB01-057P.png",
           "cardSet": "特别补充包 纪念收藏合集【EBC-01】",
           "source": "bandai",
-          "block": "2"
+          "block": "2",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-057_c4635~zh-cn",
@@ -11574,11 +12467,20 @@
           "illustrationId": "14a84640-a739-5713-a916-aa947b5c51a7",
           "language": "zh-cn",
           "set": "OP11",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1743991893472EB01-057_02.png",
           "cardSet": "补充包 神速之拳【OPC-11】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-057_c4962~zh-cn",
@@ -11591,7 +12493,11 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895482EB01-057_03.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -11683,7 +12589,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 754229
-          }
+          },
+          "artist": "Aidle Co. Ltd."
         },
         {
           "id": "EB01-058~ko",
@@ -11700,7 +12607,8 @@
           "twinOf": "EB01-058",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Aidle Co. Ltd."
         },
         {
           "id": "EB01-058_c3003~zh-cn",
@@ -11717,7 +12625,8 @@
           "twinOf": "EB01-058",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Aidle Co. Ltd."
         }
       ]
     },
@@ -11948,7 +12857,8 @@
               "category": "foil-pattern"
             }
           ],
-          "artOf": "EB01-060"
+          "artOf": "EB01-060",
+          "isReprint": true
         },
         {
           "id": "EB01-060_r1",
@@ -11977,7 +12887,8 @@
           "treatments": [
             "reprint"
           ],
-          "artOf": "EB01-060"
+          "artOf": "EB01-060",
+          "isReprint": true
         },
         {
           "id": "EB01-060~ja",
@@ -12014,7 +12925,14 @@
           "twinOf": "EB01-060_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "EB01-060_r1~ja",
@@ -12031,7 +12949,8 @@
           "twinOf": "EB01-060_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "EB01-060_p1~fr",
@@ -12048,7 +12967,14 @@
           "twinOf": "EB01-060_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "EB01-060_r1~fr",
@@ -12065,7 +12991,8 @@
           "twinOf": "EB01-060_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "EB01-060~ko",
@@ -12112,7 +13039,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895484EB01-060_01.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB01-060_c4964~zh-cn",
@@ -12125,7 +13053,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895486EB01-060_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -12229,7 +13158,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Sunohara"
+          "artist": "Sunohara",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-061_r1",
@@ -12260,7 +13191,8 @@
             "reprint"
           ],
           "artist": "tunbolt",
-          "artOf": "EB01-061"
+          "artOf": "EB01-061",
+          "isReprint": true
         },
         {
           "id": "EB01-061~ja",
@@ -12277,7 +13209,8 @@
           "twinOf": "EB01-061",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "tunbolt"
         },
         {
           "id": "EB01-061_p1~ja",
@@ -12294,7 +13227,13 @@
           "twinOf": "EB01-061_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Sunohara",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-061_r1~ja",
@@ -12314,7 +13253,9 @@
           ],
           "identifiers": {
             "cardmarketProductId": 838703
-          }
+          },
+          "artist": "tunbolt",
+          "isReprint": true
         },
         {
           "id": "EB01-061_r1~fr",
@@ -12331,7 +13272,9 @@
           "twinOf": "EB01-061_r1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "tunbolt",
+          "isReprint": true
         },
         {
           "id": "EB01-061~ko",
@@ -12348,7 +13291,8 @@
           "twinOf": "EB01-061",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "tunbolt"
         },
         {
           "id": "EB01-061_p1~ko",
@@ -12365,7 +13309,13 @@
           "twinOf": "EB01-061_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Sunohara",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB01-061_c3006~zh-cn",
@@ -12382,7 +13332,8 @@
           "twinOf": "EB01-061",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "tunbolt"
         },
         {
           "id": "EB01-061_c3007~zh-cn",
@@ -12395,7 +13346,10 @@
           "image": "https://source.windoent.com/OnePiecePc/Picture/1710816467948EB01-061P.png",
           "cardSet": "特别补充包 纪念收藏合集【EBC-01】",
           "source": "bandai",
-          "block": "2"
+          "block": "2",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB01-061_c4965~zh-cn",
@@ -12408,7 +13362,11 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895488EB01-061_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     }

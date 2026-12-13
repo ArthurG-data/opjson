@@ -90,7 +90,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 750532
-          }
+          },
+          "artist": "S-KINOKO"
         },
         {
           "id": "ST12-001~ko",
@@ -107,7 +108,8 @@
           "twinOf": "ST12-001",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "S-KINOKO"
         },
         {
           "id": "ST12-001_c2686~zh-cn",
@@ -124,7 +126,8 @@
           "twinOf": "ST12-001",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "S-KINOKO"
         }
       ]
     },
@@ -219,7 +222,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 750533
-          }
+          },
+          "artist": "SOWSOW"
         },
         {
           "id": "ST12-002~ko",
@@ -236,7 +240,8 @@
           "twinOf": "ST12-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "SOWSOW"
         },
         {
           "id": "ST12-002_c2687~zh-cn",
@@ -253,7 +258,8 @@
           "twinOf": "ST12-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "SOWSOW"
         }
       ]
     },
@@ -355,7 +361,8 @@
               "category": "retail"
             }
           ],
-          "block": "2"
+          "block": "2",
+          "isReprint": true
         },
         {
           "id": "ST12-003~tcg683986",
@@ -389,7 +396,9 @@
               "category": "placement"
             }
           ],
-          "block": "2"
+          "block": "2",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "ST12-003~tcg686282",
@@ -423,7 +432,9 @@
               "category": "event"
             }
           ],
-          "block": "2"
+          "block": "2",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "ST12-003~tcg686289",
@@ -454,7 +465,9 @@
               "category": "placement"
             }
           ],
-          "block": "2"
+          "block": "2",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "ST12-003~ja",
@@ -474,7 +487,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 750534
-          }
+          },
+          "artist": "Hashimoto Q"
         },
         {
           "id": "ST12-003_p1~ja",
@@ -487,7 +501,8 @@
           "block": "2",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-003_p1.png",
           "cardSet": "Vジャンプ10月特大号 応募者全員サービス",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST12-003~ko",
@@ -504,7 +519,8 @@
           "twinOf": "ST12-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q"
         },
         {
           "id": "ST12-003_c2688~zh-cn",
@@ -521,7 +537,8 @@
           "twinOf": "ST12-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q"
         },
         {
           "id": "ST12-003_c5932~zh-cn",
@@ -534,7 +551,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943029ST12-003_01.png",
           "cardSet": "航海王卡牌对战 Special Card Set vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -609,7 +627,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 750535
-          }
+          },
+          "artist": "S-KINOKO"
         },
         {
           "id": "ST12-004~ko",
@@ -626,7 +645,8 @@
           "twinOf": "ST12-004",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "S-KINOKO"
         },
         {
           "id": "ST12-004_c2689~zh-cn",
@@ -643,7 +663,8 @@
           "twinOf": "ST12-004",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "S-KINOKO"
         }
       ]
     },
@@ -732,7 +753,8 @@
             }
           ],
           "artist": "Hatori Kyoka",
-          "artOf": "ST12-005"
+          "artOf": "ST12-005",
+          "isReprint": true
         },
         {
           "id": "ST12-005_r1",
@@ -762,7 +784,8 @@
             "reprint"
           ],
           "artist": "Hatori Kyoka",
-          "artOf": "ST12-005"
+          "artOf": "ST12-005",
+          "isReprint": true
         },
         {
           "id": "ST12-005~ja",
@@ -782,7 +805,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 750536
-          }
+          },
+          "artist": "Hatori Kyoka"
         },
         {
           "id": "ST12-005_p1~ja",
@@ -799,7 +823,15 @@
           "twinOf": "ST12-005_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hatori Kyoka",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST12-005_r1~ja",
@@ -816,7 +848,9 @@
           "twinOf": "ST12-005_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Hatori Kyoka",
+          "isReprint": true
         },
         {
           "id": "ST12-005_p1~fr",
@@ -833,7 +867,15 @@
           "twinOf": "ST12-005_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hatori Kyoka",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST12-005_r1~fr",
@@ -850,7 +892,9 @@
           "twinOf": "ST12-005_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Hatori Kyoka",
+          "isReprint": true
         },
         {
           "id": "ST12-005~ko",
@@ -867,7 +911,8 @@
           "twinOf": "ST12-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Hatori Kyoka"
         },
         {
           "id": "ST12-005_c2690~zh-cn",
@@ -884,7 +929,8 @@
           "twinOf": "ST12-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Hatori Kyoka"
         },
         {
           "id": "ST12-005_c5178~zh-cn",
@@ -897,7 +943,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895746ST12-005_01.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST12-005_c5179~zh-cn",
@@ -910,7 +957,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895747ST12-005_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -1002,7 +1050,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 750537
-          }
+          },
+          "artist": "Akihiro MIYANO"
         },
         {
           "id": "ST12-006~ko",
@@ -1019,7 +1068,8 @@
           "twinOf": "ST12-006",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Akihiro MIYANO"
         },
         {
           "id": "ST12-006_c2691~zh-cn",
@@ -1036,7 +1086,8 @@
           "twinOf": "ST12-006",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Akihiro MIYANO"
         }
       ]
     },
@@ -1126,7 +1177,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 750538
-          }
+          },
+          "artist": "SOWSOW"
         },
         {
           "id": "ST12-007~ko",
@@ -1143,7 +1195,8 @@
           "twinOf": "ST12-007",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "SOWSOW"
         },
         {
           "id": "ST12-007_c2692~zh-cn",
@@ -1160,7 +1213,8 @@
           "twinOf": "ST12-007",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "SOWSOW"
         }
       ]
     },
@@ -1260,7 +1314,9 @@
               "category": "championship"
             }
           ],
-          "artist": "Anderson"
+          "artist": "Anderson",
+          "stamp": "Treasure Cup",
+          "isReprint": true
         },
         {
           "id": "ST12-008~tcg664049",
@@ -1284,7 +1340,8 @@
           "finishes": [
             "nonfoil"
           ],
-          "block": "2"
+          "block": "2",
+          "isReprint": true
         },
         {
           "id": "ST12-008~ja",
@@ -1304,7 +1361,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 750539
-          }
+          },
+          "artist": "Anderson"
         },
         {
           "id": "ST12-008~ko",
@@ -1321,7 +1379,8 @@
           "twinOf": "ST12-008",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Anderson"
         },
         {
           "id": "ST12-008_c2693~zh-cn",
@@ -1338,7 +1397,8 @@
           "twinOf": "ST12-008",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Anderson"
         }
       ]
     },
@@ -1412,7 +1472,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 750540
-          }
+          },
+          "artist": "KISUKE"
         },
         {
           "id": "ST12-009~ko",
@@ -1429,7 +1490,8 @@
           "twinOf": "ST12-009",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "KISUKE"
         },
         {
           "id": "ST12-009_c2694~zh-cn",
@@ -1446,7 +1508,8 @@
           "twinOf": "ST12-009",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "KISUKE"
         }
       ]
     },
@@ -1540,7 +1603,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 750541
-          }
+          },
+          "artist": "Denim2"
         },
         {
           "id": "ST12-010~ko",
@@ -1557,7 +1621,8 @@
           "twinOf": "ST12-010",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Denim2"
         },
         {
           "id": "ST12-010_c2695~zh-cn",
@@ -1574,7 +1639,8 @@
           "twinOf": "ST12-010",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Denim2"
         }
       ]
     },
@@ -1665,7 +1731,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 750542
-          }
+          },
+          "artist": "Ryuda"
         },
         {
           "id": "ST12-011~ko",
@@ -1682,7 +1749,8 @@
           "twinOf": "ST12-011",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Ryuda"
         },
         {
           "id": "ST12-011_c2696~zh-cn",
@@ -1699,7 +1767,8 @@
           "twinOf": "ST12-011",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Ryuda"
         }
       ]
     },
@@ -1782,7 +1851,7 @@
           "versionId": "2b90c4df-71de-5826-bf55-00750d333752",
           "illustrationId": "f7be8ad4-abda-54c6-ac87-2abf7135a410",
           "set": "OP10",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-012_p1.png",
           "cardSet": "-ROYAL BLOOD- [OP-10]",
@@ -1804,7 +1873,10 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Hashimoto Q"
+          "artist": "Hashimoto Q",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST12-012~ja",
@@ -1824,7 +1896,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 750543
-          }
+          },
+          "artist": "otton"
         },
         {
           "id": "ST12-012_p1~ja",
@@ -1833,7 +1906,7 @@
           "illustrationId": "f7be8ad4-abda-54c6-ac87-2abf7135a410",
           "language": "ja",
           "set": "OP10",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-012_p1.png",
           "cardSet": "ブースターパック 王族の血統【OP-10】",
@@ -1844,7 +1917,14 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802339
-          }
+          },
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST12-012_p1~fr",
@@ -1853,7 +1933,7 @@
           "illustrationId": "f7be8ad4-abda-54c6-ac87-2abf7135a410",
           "language": "fr",
           "set": "OP10",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-012_p1.webp",
           "cardSet": "-SANG ROYAL- [OP-10]",
@@ -1861,7 +1941,14 @@
           "twinOf": "ST12-012_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST12-012~ko",
@@ -1878,7 +1965,8 @@
           "twinOf": "ST12-012",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "otton"
         },
         {
           "id": "ST12-012_p1~ko",
@@ -1887,7 +1975,7 @@
           "illustrationId": "f7be8ad4-abda-54c6-ac87-2abf7135a410",
           "language": "ko",
           "set": "OP10",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260122_183848_4b2aa3d6eb",
           "cardSet": "[OPK-10] 부스터 팩 왕족의 혈통",
@@ -1895,7 +1983,14 @@
           "twinOf": "ST12-012_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST12-012_c2697~zh-cn",
@@ -1912,7 +2007,8 @@
           "twinOf": "ST12-012",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "otton"
         },
         {
           "id": "ST12-012_c4290~zh-cn",
@@ -1921,11 +2017,20 @@
           "illustrationId": "c0c27532-bdbd-505d-94e0-99260ee691f6",
           "language": "zh-cn",
           "set": "OP10",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1735798276557ST12-012_01.png",
           "cardSet": "补充包 王之血脉【OPC-10】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -2017,7 +2122,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 750544
-          }
+          },
+          "artist": "Studio Vigor Co. Ltd"
         },
         {
           "id": "ST12-013~ko",
@@ -2034,7 +2140,8 @@
           "twinOf": "ST12-013",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Studio Vigor Co. Ltd"
         },
         {
           "id": "ST12-013_c2698~zh-cn",
@@ -2051,7 +2158,8 @@
           "twinOf": "ST12-013",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Studio Vigor Co. Ltd"
         }
       ]
     },
@@ -2160,7 +2268,8 @@
             }
           ],
           "artist": "COGA",
-          "artOf": "ST12-014"
+          "artOf": "ST12-014",
+          "isReprint": true
         },
         {
           "id": "ST12-014_p3",
@@ -2188,7 +2297,9 @@
           },
           "treatments": [
             "full_art"
-          ]
+          ],
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST12-014_r1",
@@ -2205,7 +2316,8 @@
             "nonfoil"
           ],
           "artist": "COGA",
-          "artOf": "ST12-014"
+          "artOf": "ST12-014",
+          "isReprint": true
         },
         {
           "id": "ST12-014~ja",
@@ -2225,7 +2337,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 750545
-          }
+          },
+          "artist": "COGA"
         },
         {
           "id": "ST12-014_p1~ja",
@@ -2238,7 +2351,11 @@
           "block": "2",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-014_p1.png",
           "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST12-014_p2~ja",
@@ -2255,7 +2372,15 @@
           "twinOf": "ST12-014_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "COGA",
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST12-014_r1~ja",
@@ -2272,7 +2397,9 @@
           "twinOf": "ST12-014_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "COGA",
+          "isReprint": true
         },
         {
           "id": "ST12-014_p1~fr",
@@ -2285,7 +2412,11 @@
           "block": "2",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-014_p1.webp",
           "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST12-014_p2~fr",
@@ -2302,7 +2433,15 @@
           "twinOf": "ST12-014_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "COGA",
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST12-014_p3~fr",
@@ -2319,7 +2458,12 @@
           "twinOf": "ST12-014_p3",
           "finishes": [
             "foil"
-          ]
+          ],
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST12-014~ko",
@@ -2336,7 +2480,8 @@
           "twinOf": "ST12-014",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "COGA"
         },
         {
           "id": "ST12-014_c2699~zh-cn",
@@ -2353,7 +2498,8 @@
           "twinOf": "ST12-014",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "COGA"
         },
         {
           "id": "ST12-014_c3725~zh-cn",
@@ -2366,7 +2512,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190586ST12-014_05.png",
           "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST12-014_c3726~zh-cn",
@@ -2379,7 +2526,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190587ST12-014_06.png",
           "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST12-014_c3727~zh-cn",
@@ -2392,7 +2540,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190587ST12-014_07.png",
           "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -2466,7 +2615,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 750546
-          }
+          },
+          "artist": "SENNSU"
         },
         {
           "id": "ST12-015~ko",
@@ -2483,7 +2633,8 @@
           "twinOf": "ST12-015",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "SENNSU"
         },
         {
           "id": "ST12-015_c2700~zh-cn",
@@ -2500,7 +2651,8 @@
           "twinOf": "ST12-015",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "SENNSU"
         }
       ]
     },
@@ -2591,7 +2743,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 750547
-          }
+          },
+          "artist": "tatsuya"
         },
         {
           "id": "ST12-016~ko",
@@ -2608,7 +2761,8 @@
           "twinOf": "ST12-016",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "tatsuya"
         },
         {
           "id": "ST12-016_c2701~zh-cn",
@@ -2625,7 +2779,8 @@
           "twinOf": "ST12-016",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "tatsuya"
         }
       ]
     },
@@ -2728,7 +2883,8 @@
             }
           ],
           "artist": "akagi",
-          "artOf": "ST12-017"
+          "artOf": "ST12-017",
+          "isReprint": true
         },
         {
           "id": "ST12-017_r1",
@@ -2758,7 +2914,8 @@
             "reprint"
           ],
           "artist": "akagi",
-          "artOf": "ST12-017"
+          "artOf": "ST12-017",
+          "isReprint": true
         },
         {
           "id": "ST12-017~ja",
@@ -2778,7 +2935,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 750548
-          }
+          },
+          "artist": "akagi"
         },
         {
           "id": "ST12-017_p1~ja",
@@ -2795,7 +2953,15 @@
           "twinOf": "ST12-017_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "akagi",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST12-017_r1~ja",
@@ -2812,7 +2978,9 @@
           "twinOf": "ST12-017_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "akagi",
+          "isReprint": true
         },
         {
           "id": "ST12-017_p1~fr",
@@ -2829,7 +2997,15 @@
           "twinOf": "ST12-017_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "akagi",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST12-017_r1~fr",
@@ -2846,7 +3022,9 @@
           "twinOf": "ST12-017_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "akagi",
+          "isReprint": true
         },
         {
           "id": "ST12-017~ko",
@@ -2863,7 +3041,8 @@
           "twinOf": "ST12-017",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "akagi"
         },
         {
           "id": "ST12-017_c2702~zh-cn",
@@ -2880,7 +3059,8 @@
           "twinOf": "ST12-017",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "akagi"
         },
         {
           "id": "ST12-017_c5180~zh-cn",
@@ -2893,7 +3073,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895749ST12-017_01.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST12-017_c5181~zh-cn",
@@ -2906,7 +3087,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895750ST12-017_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     }

@@ -96,7 +96,8 @@
             "match": "image-only-candidate",
             "distance": 3
           },
-          "artist": "BISAI"
+          "artist": "BISAI",
+          "isReprint": true
         },
         {
           "id": "ST11-001~ja",
@@ -130,7 +131,9 @@
           "twinOf": "ST11-001_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI",
+          "isReprint": true
         },
         {
           "id": "ST11-001_p1~fr",
@@ -147,7 +150,9 @@
           "twinOf": "ST11-001_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI",
+          "isReprint": true
         },
         {
           "id": "ST11-001~ko",
@@ -177,7 +182,11 @@
           "block": "2",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_101632_983ddfbdfb",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST11-001_c2681~zh-cn",
@@ -190,7 +199,8 @@
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732686447054ST11-001_01.png",
           "cardSet": "豪华训练套装",
           "source": "bandai",
-          "block": "2"
+          "block": "2",
+          "isReprint": true
         }
       ]
     },
@@ -279,7 +289,8 @@
           "twinOf": "ST11-002",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Sunohara"
         },
         {
           "id": "ST11-002~ko",
@@ -296,7 +307,8 @@
           "twinOf": "ST11-002",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Sunohara"
         },
         {
           "id": "ST11-002_c2682~zh-cn",
@@ -309,7 +321,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1704855503752ST11-002.png",
           "cardSet": "特别宣传包-乌塔",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -411,7 +424,8 @@
               "category": "event"
             }
           ],
-          "artist": "sohin"
+          "artist": "sohin",
+          "isReprint": true
         },
         {
           "id": "ST11-003_p2",
@@ -437,7 +451,8 @@
             "name": "Backlight",
             "match": "image-only-candidate",
             "distance": 1
-          }
+          },
+          "isReprint": true
         },
         {
           "id": "ST11-003~tcg619204",
@@ -467,7 +482,9 @@
               "category": "program"
             }
           ],
-          "block": "2"
+          "block": "2",
+          "stamp": "Judge",
+          "isReprint": true
         },
         {
           "id": "ST11-003~ja",
@@ -504,7 +521,9 @@
           "twinOf": "ST11-003_p1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "sohin",
+          "isReprint": true
         },
         {
           "id": "ST11-003_p2~ja",
@@ -524,7 +543,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802102
-          }
+          },
+          "isReprint": true
         },
         {
           "id": "ST11-003_p1~fr",
@@ -537,7 +557,8 @@
           "block": "2",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST11-003_p1.webp",
           "cardSet": "-VERT Uta- [ST-16]",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST11-003~ko",
@@ -571,7 +592,9 @@
           "twinOf": "ST11-003_p1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "sohin",
+          "isReprint": true
         },
         {
           "id": "ST11-003_c2683~zh-cn",
@@ -584,7 +607,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1704855503753ST11-003.png",
           "cardSet": "特别宣传包-乌塔",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -686,7 +710,8 @@
               "category": "event"
             }
           ],
-          "artist": "hmng"
+          "artist": "hmng",
+          "isReprint": true
         },
         {
           "id": "ST11-004_p2",
@@ -712,7 +737,8 @@
             "name": "New Genesis",
             "match": "image-only-candidate",
             "distance": 2
-          }
+          },
+          "isReprint": true
         },
         {
           "id": "ST11-004~ja",
@@ -749,7 +775,9 @@
           "twinOf": "ST11-004_p1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "hmng",
+          "isReprint": true
         },
         {
           "id": "ST11-004_p2~ja",
@@ -769,7 +797,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802101
-          }
+          },
+          "isReprint": true
         },
         {
           "id": "ST11-004_p1~fr",
@@ -782,7 +811,8 @@
           "block": "2",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST11-004_p1.webp",
           "cardSet": "-VERT Uta- [ST-16]",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST11-004~ko",
@@ -816,7 +846,9 @@
           "twinOf": "ST11-004_p1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "hmng",
+          "isReprint": true
         },
         {
           "id": "ST11-004_c2684~zh-cn",
@@ -829,7 +861,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1704855503754ST11-004.png",
           "cardSet": "特别宣传包-乌塔",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -937,7 +970,8 @@
               "category": "event"
             }
           ],
-          "artist": "Ai Nina"
+          "artist": "Ai Nina",
+          "isReprint": true
         },
         {
           "id": "ST11-005_p2",
@@ -963,7 +997,8 @@
             "name": "I'm invincible",
             "match": "image-only-candidate",
             "distance": 1
-          }
+          },
+          "isReprint": true
         },
         {
           "id": "ST11-005~ja",
@@ -1000,7 +1035,9 @@
           "twinOf": "ST11-005_p1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Ai Nina",
+          "isReprint": true
         },
         {
           "id": "ST11-005_p2~ja",
@@ -1020,7 +1057,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802100
-          }
+          },
+          "isReprint": true
         },
         {
           "id": "ST11-005_p1~fr",
@@ -1033,7 +1071,8 @@
           "block": "2",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST11-005_p1.webp",
           "cardSet": "-VERT Uta- [ST-16]",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST11-005~ko",
@@ -1067,7 +1106,9 @@
           "twinOf": "ST11-005_p1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Ai Nina",
+          "isReprint": true
         },
         {
           "id": "ST11-005_c2685~zh-cn",
@@ -1080,7 +1121,8 @@
           "block": "2",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1704855503755ST11-005.png",
           "cardSet": "特别宣传包-乌塔",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     }

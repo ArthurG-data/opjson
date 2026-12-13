@@ -10,7 +10,7 @@ import uuids
 
 
 def bandai(pid, products=(), **extra):
-    p = {"id": pid, "set": "OP01", "image": "https://example.com/x.png", "source": "bandai"}
+    p = {"id": pid, "set": "OP01", "rarity": "R", "image": "https://example.com/x.png", "source": "bandai"}
     if pid.endswith("~ja"):
         p["language"] = "ja"
     if products:
@@ -19,7 +19,7 @@ def bandai(pid, products=(), **extra):
 
 
 def minted(pid, product):
-    return {"id": pid, "set": "OP01-PRE", "image": "https://example.com/y.jpg", "source": "tcgplayer",
+    return {"id": pid, "set": "OP01-PRE", "rarity": "R", "image": "https://example.com/y.jpg", "source": "tcgplayer",
             "identifiers": {"tcgplayerProductIds": [product]}}
 
 

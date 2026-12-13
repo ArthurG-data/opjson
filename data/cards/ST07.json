@@ -189,7 +189,8 @@
           "twinOf": "ST07-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         },
         {
           "id": "ST07-002~ko",
@@ -206,7 +207,8 @@
           "twinOf": "ST07-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         },
         {
           "id": "ST07-002_c2006~zh-cn",
@@ -223,7 +225,8 @@
           "twinOf": "ST07-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         }
       ]
     },
@@ -433,7 +436,8 @@
           "twinOf": "ST07-004",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "ST07-004~ko",
@@ -450,7 +454,8 @@
           "twinOf": "ST07-004",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "ST07-004_c2008~zh-cn",
@@ -467,7 +472,8 @@
           "twinOf": "ST07-004",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         }
       ]
     },
@@ -570,7 +576,8 @@
             "distance": 2
           },
           "artist": "kankurou",
-          "artOf": "ST07-005"
+          "artOf": "ST07-005",
+          "isReprint": true
         },
         {
           "id": "ST07-005~ja",
@@ -587,7 +594,8 @@
           "twinOf": "ST07-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "ST07-005_r1~ja",
@@ -604,7 +612,9 @@
           "twinOf": "ST07-005_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou",
+          "isReprint": true
         },
         {
           "id": "ST07-005_p1~fr",
@@ -617,7 +627,8 @@
           "block": "1",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST07-005_p1.webp",
           "cardSet": "-JAUNE Charlotte Katakuri- [ST-20]",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST07-005~ko",
@@ -634,7 +645,8 @@
           "twinOf": "ST07-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "ST07-005_c2009~zh-cn",
@@ -651,7 +663,8 @@
           "twinOf": "ST07-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         }
       ]
     },
@@ -722,7 +735,8 @@
           "twinOf": "ST07-006",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         },
         {
           "id": "ST07-006~ko",
@@ -739,7 +753,8 @@
           "twinOf": "ST07-006",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         },
         {
           "id": "ST07-006_c2010~zh-cn",
@@ -756,7 +771,8 @@
           "twinOf": "ST07-006",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         }
       ]
     },
@@ -868,7 +884,8 @@
               "category": "foil-pattern"
             }
           ],
-          "artOf": "ST07-007"
+          "artOf": "ST07-007",
+          "isReprint": true
         },
         {
           "id": "ST07-007_p3",
@@ -896,7 +913,9 @@
           },
           "treatments": [
             "full_art"
-          ]
+          ],
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST07-007_r1",
@@ -912,7 +931,8 @@
           "finishes": [
             "nonfoil"
           ],
-          "artOf": "ST07-007"
+          "artOf": "ST07-007",
+          "isReprint": true
         },
         {
           "id": "ST07-007~tcg503021",
@@ -946,7 +966,9 @@
               "category": "event"
             }
           ],
-          "block": "1"
+          "block": "1",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "ST07-007~ja",
@@ -976,7 +998,8 @@
           "block": "1",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST07-007_p1.png",
           "cardSet": "ONE PIECEカードゲーム プロモーションパックVol.5",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST07-007_p2~ja",
@@ -993,7 +1016,14 @@
           "twinOf": "ST07-007_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST07-007_p3~ja",
@@ -1010,7 +1040,12 @@
           "twinOf": "ST07-007_p3",
           "finishes": [
             "foil"
-          ]
+          ],
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST07-007_r1~ja",
@@ -1027,7 +1062,8 @@
           "twinOf": "ST07-007_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "ST07-007_p1~fr",
@@ -1040,7 +1076,11 @@
           "block": "1",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST07-007_p1.webp",
           "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST07-007_p2~fr",
@@ -1057,7 +1097,14 @@
           "twinOf": "ST07-007_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST07-007_p3~fr",
@@ -1074,7 +1121,12 @@
           "twinOf": "ST07-007_p3",
           "finishes": [
             "foil"
-          ]
+          ],
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST07-007~ko",
@@ -1104,7 +1156,8 @@
           "block": "1",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250825_154529_a16cf92a01",
           "cardSet": "【프로모션】 프로모션 팩 Vol.5",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST07-007_c2011~zh-cn",
@@ -1134,7 +1187,8 @@
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1695092445418ST07-007SP.png",
           "cardSet": "锦标赛2023 店铺预选赛 参加纪念宣传包",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST07-007_c3717~zh-cn",
@@ -1147,7 +1201,8 @@
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190583ST07-007_05.png",
           "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST07-007_c3718~zh-cn",
@@ -1160,7 +1215,8 @@
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190583ST07-007_06.png",
           "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST07-007_c3719~zh-cn",
@@ -1173,7 +1229,8 @@
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190584ST07-007_07.png",
           "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -1279,7 +1336,9 @@
               "category": "event"
             }
           ],
-          "artist": "Nekobayashi"
+          "artist": "Nekobayashi",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "ST07-008~tcg482234",
@@ -1313,7 +1372,9 @@
               "category": "placement"
             }
           ],
-          "block": "1"
+          "block": "1",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "ST07-008~tcg482235",
@@ -1344,7 +1405,9 @@
               "category": "placement"
             }
           ],
-          "block": "1"
+          "block": "1",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "ST07-008~tcg483195",
@@ -1378,7 +1441,9 @@
               "category": "event"
             }
           ],
-          "block": "1"
+          "block": "1",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "ST07-008~tcg483197",
@@ -1412,7 +1477,9 @@
               "category": "placement"
             }
           ],
-          "block": "1"
+          "block": "1",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "ST07-008~tcg483198",
@@ -1443,7 +1510,9 @@
               "category": "placement"
             }
           ],
-          "block": "1"
+          "block": "1",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "ST07-008~ja",
@@ -1477,7 +1546,9 @@
           "twinOf": "ST07-008_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nekobayashi",
+          "isReprint": true
         },
         {
           "id": "ST07-008_p3~ja",
@@ -1490,7 +1561,8 @@
           "block": "1",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST07-008_p3.png",
           "cardSet": "ジャンプGIGA 2023 SPRING 応募者全員サービス",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST07-008~ko",
@@ -1524,7 +1596,9 @@
           "twinOf": "ST07-008_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nekobayashi",
+          "isReprint": true
         },
         {
           "id": "ST07-008_c2012~zh-cn",
@@ -1554,7 +1628,8 @@
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1695091936676ST07-008SP.png",
           "cardSet": "特别宣传包 Vol.3",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -1647,7 +1722,8 @@
           "twinOf": "ST07-009",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "ST07-009~ko",
@@ -1664,7 +1740,8 @@
           "twinOf": "ST07-009",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "ST07-009_c2013~zh-cn",
@@ -1681,7 +1758,8 @@
           "twinOf": "ST07-009",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "BISAI"
         }
       ]
     },
@@ -1786,7 +1864,9 @@
               "category": "championship"
             }
           ],
-          "block": "1"
+          "block": "1",
+          "stamp": "Treasure Cup",
+          "isReprint": true
         },
         {
           "id": "ST07-010~ja",
@@ -1803,7 +1883,8 @@
           "twinOf": "ST07-010",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "ST07-010_p2~ja",
@@ -1816,7 +1897,8 @@
           "block": "1",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST07-010_p2.png",
           "cardSet": "フラッグシップバトル2023 10月ベスト8記念品",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST07-010_p1~fr",
@@ -1829,7 +1911,8 @@
           "block": "1",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST07-010_p1.webp",
           "cardSet": "Dash Pack Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST07-010~ko",
@@ -1846,7 +1929,8 @@
           "twinOf": "ST07-010",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "ST07-010_p1~ko",
@@ -1859,7 +1943,8 @@
           "block": "1",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260406_172648_9e61fea29c",
           "cardSet": "【프로모션】 플래그쉽 배틀 상위 입상 기념품 2025년 4~5월",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST07-010_c2014~zh-cn",
@@ -1876,7 +1961,8 @@
           "twinOf": "ST07-010",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "ST07-010_c4912~zh-cn",
@@ -1889,7 +1975,8 @@
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/17533510881642025%E9%94%A6%E6%A0%87%E8%B5%9B-%E5%B0%81%E9%9D%A2-%E4%B8%AD%E5%9B%BD%E5%86%85%E5%9C%B0%E5%85%AC%E5%BC%80%E8%B5%9B-%E5%8A%A03%E5%BC%A0-%E6%94%B9%E7%AB%8B%E7%BB%98-1080_1920-%E5%98%89%E5%AE%BE.png",
           "cardSet": "旗舰战 八强",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -1984,7 +2071,8 @@
           "twinOf": "ST07-011",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "ST07-011~ko",
@@ -2001,7 +2089,8 @@
           "twinOf": "ST07-011",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "ST07-011_c2015~zh-cn",
@@ -2018,7 +2107,8 @@
           "twinOf": "ST07-011",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         }
       ]
     },
@@ -2217,7 +2307,8 @@
           "twinOf": "ST07-013",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "ST07-013~ko",
@@ -2234,7 +2325,8 @@
           "twinOf": "ST07-013",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "ST07-013_c2017~zh-cn",
@@ -2251,7 +2343,8 @@
           "twinOf": "ST07-013",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         }
       ]
     },
@@ -2322,7 +2415,8 @@
           "finishes": [
             "nonfoil"
           ],
-          "artOf": "ST07-014"
+          "artOf": "ST07-014",
+          "isReprint": true
         },
         {
           "id": "ST07-014~ja",
@@ -2356,7 +2450,8 @@
           "twinOf": "ST07-014_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "ST07-014_p1~fr",
@@ -2369,7 +2464,8 @@
           "block": "1",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST07-014_p1.webp",
           "cardSet": "-JAUNE Charlotte Katakuri- [ST-20]",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST07-014~ko",

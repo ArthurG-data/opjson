@@ -93,7 +93,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802140
-          }
+          },
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST20-001~fr",
@@ -110,7 +111,8 @@
           "twinOf": "ST20-001",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST20-001~ko",
@@ -123,7 +125,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_103258_5a1372fa55",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST20-001_c4119~zh-cn",
@@ -136,7 +139,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887435ST20-001.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -237,7 +241,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802141
-          }
+          },
+          "artist": "Yamada Rokkaku."
         },
         {
           "id": "ST20-002~fr",
@@ -254,7 +259,8 @@
           "twinOf": "ST20-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Yamada Rokkaku."
         },
         {
           "id": "ST20-002~ko",
@@ -267,7 +273,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_103309_150d50adf2",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST20-002_c4120~zh-cn",
@@ -280,7 +287,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887436ST20-002.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -388,7 +396,8 @@
             }
           ],
           "artist": "Nekobayashi",
-          "artOf": "ST20-003"
+          "artOf": "ST20-003",
+          "isReprint": true
         },
         {
           "id": "ST20-003_r1",
@@ -418,7 +427,8 @@
             "reprint"
           ],
           "artist": "Nekobayashi",
-          "artOf": "ST20-003"
+          "artOf": "ST20-003",
+          "isReprint": true
         },
         {
           "id": "ST20-003~ja",
@@ -438,7 +448,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802142
-          }
+          },
+          "artist": "Nekobayashi"
         },
         {
           "id": "ST20-003_p1~ja",
@@ -455,7 +466,15 @@
           "twinOf": "ST20-003_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nekobayashi",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST20-003_r1~ja",
@@ -472,7 +491,9 @@
           "twinOf": "ST20-003_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Nekobayashi",
+          "isReprint": true
         },
         {
           "id": "ST20-003~fr",
@@ -489,7 +510,8 @@
           "twinOf": "ST20-003",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Nekobayashi"
         },
         {
           "id": "ST20-003_p1~fr",
@@ -506,7 +528,15 @@
           "twinOf": "ST20-003_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nekobayashi",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST20-003~ko",
@@ -519,7 +549,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_103319_5c338d25b6",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST20-003_c4121~zh-cn",
@@ -532,7 +563,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887437ST20-003.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST20-003_c5224~zh-cn",
@@ -545,7 +577,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895793ST20-003_01.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST20-003_c5225~zh-cn",
@@ -558,7 +591,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895794ST20-003_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -659,7 +693,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802143
-          }
+          },
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST20-004~fr",
@@ -676,7 +711,8 @@
           "twinOf": "ST20-004",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST20-004~ko",
@@ -689,7 +725,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_103331_32c162c9fd",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST20-004_c4122~zh-cn",
@@ -702,7 +739,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887439ST20-004.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -811,7 +849,9 @@
               "category": "retail"
             }
           ],
-          "block": "3"
+          "block": "3",
+          "stamp": "4th Anniversary",
+          "isReprint": true
         },
         {
           "id": "ST20-005~ja",
@@ -831,7 +871,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802144
-          }
+          },
+          "artist": "Misa Matoki"
         },
         {
           "id": "ST20-005~fr",
@@ -848,7 +889,8 @@
           "twinOf": "ST20-005",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         },
         {
           "id": "ST20-005_p1~fr",
@@ -861,7 +903,8 @@
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST20-005_p1.webp",
           "cardSet": "Promo Pack Vol.0",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST20-005_p2~fr",
@@ -874,7 +917,8 @@
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST20-005_p2.webp",
           "cardSet": "Promo Pack Vol.0",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST20-005~ko",
@@ -887,7 +931,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_103341_3b2a9517c8",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST20-005_c4123~zh-cn",
@@ -900,7 +945,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887439ST20-005.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST20-005_c7030~zh-cn",
@@ -913,7 +959,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/e5da3438cb67431692b5e45a2f3b0626.png",
           "cardSet": "宣传卡",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     }

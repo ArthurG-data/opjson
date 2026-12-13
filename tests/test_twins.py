@@ -85,7 +85,7 @@ SETS = [{"id": "OP01", "type": "booster", "releases": [
 
 def _printing(pid, **extra):
     lang = {"language": "ja"} if pid.endswith("~ja") else {}
-    return {"id": pid, **lang, "set": "OP01", "image": "https://example.com/x.png", "source": "bandai", **extra}
+    return {"id": pid, **lang, "set": "OP01", "rarity": "L", "image": "https://example.com/x.png", "source": "bandai", **extra}
 
 
 def _cards():

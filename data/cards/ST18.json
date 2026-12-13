@@ -79,7 +79,7 @@
           "versionId": "09e1e715-9aab-55b4-a5a1-7352be2317b0",
           "illustrationId": "547462bc-7eed-5e4d-8824-4a77bdbe0dc6",
           "set": "OP10",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-001_p1.png",
           "cardSet": "-ROYAL BLOOD- [OP-10]",
@@ -101,7 +101,10 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Hashimoto Q"
+          "artist": "Hashimoto Q",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST18-001_p2",
@@ -134,7 +137,8 @@
             }
           ],
           "artist": "Yasushi Yamaguchi",
-          "artOf": "ST18-001"
+          "artOf": "ST18-001",
+          "isReprint": true
         },
         {
           "id": "ST18-001_p3",
@@ -163,7 +167,10 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Misa Matoki"
+          "artist": "Misa Matoki",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST18-001_r1",
@@ -193,7 +200,8 @@
             "reprint"
           ],
           "artist": "Yasushi Yamaguchi",
-          "artOf": "ST18-001"
+          "artOf": "ST18-001",
+          "isReprint": true
         },
         {
           "id": "ST18-001~ja",
@@ -213,7 +221,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802115
-          }
+          },
+          "artist": "Yasushi Yamaguchi"
         },
         {
           "id": "ST18-001_p1~ja",
@@ -222,7 +231,7 @@
           "illustrationId": "547462bc-7eed-5e4d-8824-4a77bdbe0dc6",
           "language": "ja",
           "set": "OP10",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-001_p1.png",
           "cardSet": "ブースターパック 王族の血統【OP-10】",
@@ -233,7 +242,14 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802343
-          }
+          },
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST18-001_p2~ja",
@@ -250,7 +266,15 @@
           "twinOf": "ST18-001_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yasushi Yamaguchi",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST18-001_p3~ja",
@@ -267,7 +291,14 @@
           "twinOf": "ST18-001_p3",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Misa Matoki",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST18-001_r1~ja",
@@ -284,7 +315,9 @@
           "twinOf": "ST18-001_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Yasushi Yamaguchi",
+          "isReprint": true
         },
         {
           "id": "ST18-001~fr",
@@ -301,7 +334,8 @@
           "twinOf": "ST18-001",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Yasushi Yamaguchi"
         },
         {
           "id": "ST18-001_p1~fr",
@@ -310,7 +344,7 @@
           "illustrationId": "547462bc-7eed-5e4d-8824-4a77bdbe0dc6",
           "language": "fr",
           "set": "OP10",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-001_p1.webp",
           "cardSet": "-SANG ROYAL- [OP-10]",
@@ -318,7 +352,14 @@
           "twinOf": "ST18-001_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST18-001_p2~fr",
@@ -335,7 +376,15 @@
           "twinOf": "ST18-001_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yasushi Yamaguchi",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST18-001_p3~fr",
@@ -352,7 +401,14 @@
           "twinOf": "ST18-001_p3",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Misa Matoki",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST18-001_r1~fr",
@@ -369,7 +425,9 @@
           "twinOf": "ST18-001_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Yasushi Yamaguchi",
+          "isReprint": true
         },
         {
           "id": "ST18-001~ko",
@@ -382,7 +440,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102430_1b3372e8ca",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST18-001_p1~ko",
@@ -391,7 +450,7 @@
           "illustrationId": "547462bc-7eed-5e4d-8824-4a77bdbe0dc6",
           "language": "ko",
           "set": "OP10",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260122_183856_5a8c8a3e36",
           "cardSet": "[OPK-10] 부스터 팩 왕족의 혈통",
@@ -399,7 +458,14 @@
           "twinOf": "ST18-001_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST18-001_c4109~zh-cn",
@@ -412,7 +478,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887418ST18-001.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST18-001_c4291~zh-cn",
@@ -421,11 +488,20 @@
           "illustrationId": "580c6b45-5b20-5c39-99cb-757733853f23",
           "language": "zh-cn",
           "set": "OP10",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1735798276561ST18-005_01.png",
           "cardSet": "补充包 王之血脉【OPC-10】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST18-001_c5215~zh-cn",
@@ -438,7 +514,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895784ST18-001_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST18-001_c5216~zh-cn",
@@ -451,7 +528,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895785ST18-001_03.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST18-001_c5217~zh-cn",
@@ -464,7 +542,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895786ST18-001_04.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -573,7 +652,8 @@
             }
           ],
           "artist": "Nekobayashi",
-          "artOf": "ST18-002"
+          "artOf": "ST18-002",
+          "isReprint": true
         },
         {
           "id": "ST18-002_p2",
@@ -605,7 +685,8 @@
               "category": "retail"
             }
           ],
-          "artist": "Naruse Uroko"
+          "artist": "Naruse Uroko",
+          "isReprint": true
         },
         {
           "id": "ST18-002_r1",
@@ -635,7 +716,8 @@
             "reprint"
           ],
           "artist": "Nekobayashi",
-          "artOf": "ST18-002"
+          "artOf": "ST18-002",
+          "isReprint": true
         },
         {
           "id": "ST18-002~ja",
@@ -655,7 +737,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802116
-          }
+          },
+          "artist": "Nekobayashi"
         },
         {
           "id": "ST18-002_p1~ja",
@@ -668,7 +751,8 @@
           "block": "3",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-002_p1.png",
           "cardSet": "8パックバトル 2025年優勝記念品",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST18-002_p2~ja",
@@ -681,7 +765,11 @@
           "block": "3",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-002_p2.png",
           "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST18-002_r1~ja",
@@ -698,7 +786,9 @@
           "twinOf": "ST18-002_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Nekobayashi",
+          "isReprint": true
         },
         {
           "id": "ST18-002~fr",
@@ -715,7 +805,8 @@
           "twinOf": "ST18-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Nekobayashi"
         },
         {
           "id": "ST18-002_p1~fr",
@@ -732,7 +823,15 @@
           "twinOf": "ST18-002_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nekobayashi",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST18-002_p2~fr",
@@ -749,7 +848,9 @@
           "twinOf": "ST18-002_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Naruse Uroko",
+          "isReprint": true
         },
         {
           "id": "ST18-002_r1~fr",
@@ -766,7 +867,9 @@
           "twinOf": "ST18-002_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Nekobayashi",
+          "isReprint": true
         },
         {
           "id": "ST18-002~ko",
@@ -779,7 +882,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102448_98cb5ff779",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST18-002_p1~ko",
@@ -792,7 +896,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260429_160809_a941352bd5d84d97a07acff0cb5c9ccb",
           "cardSet": "【프로모션】 발매기념대회 우승 기념품",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST18-002_c4110~zh-cn",
@@ -805,7 +910,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887419ST18-002.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST18-002_c4724~zh-cn",
@@ -818,7 +924,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1750386594697ST18-002_01.png",
           "cardSet": "8包现开赛 优胜奖品",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST18-002_c5218~zh-cn",
@@ -831,7 +938,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895787ST18-002_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST18-002_c5219~zh-cn",
@@ -844,7 +952,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895788ST18-002_03.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -952,7 +1061,9 @@
               "category": "championship"
             }
           ],
-          "artist": "Koushi Rokushiro"
+          "artist": "Koushi Rokushiro",
+          "stamp": "Treasure Cup",
+          "isReprint": true
         },
         {
           "id": "ST18-003_p2",
@@ -985,7 +1096,8 @@
             }
           ],
           "artist": "Koushi Rokushiro",
-          "artOf": "ST18-003"
+          "artOf": "ST18-003",
+          "isReprint": true
         },
         {
           "id": "ST18-003_r1",
@@ -1015,7 +1127,8 @@
             "reprint"
           ],
           "artist": "Koushi Rokushiro",
-          "artOf": "ST18-003"
+          "artOf": "ST18-003",
+          "isReprint": true
         },
         {
           "id": "ST18-003~ja",
@@ -1035,7 +1148,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802117
-          }
+          },
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST18-003_p1~ja",
@@ -1049,7 +1163,18 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-003_p1.png",
           "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
           "source": "bandai",
-          "twinOf": "ST18-003_p2"
+          "twinOf": "ST18-003_p2",
+          "artist": "Koushi Rokushiro",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "finishes": [
+            "foil"
+          ],
+          "isReprint": true
         },
         {
           "id": "ST18-003_r1~ja",
@@ -1066,7 +1191,9 @@
           "twinOf": "ST18-003_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro",
+          "isReprint": true
         },
         {
           "id": "ST18-003~fr",
@@ -1083,7 +1210,8 @@
           "twinOf": "ST18-003",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST18-003_p1~fr",
@@ -1096,7 +1224,11 @@
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-003_p1.webp",
           "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST18-003_r1~fr",
@@ -1113,7 +1245,9 @@
           "twinOf": "ST18-003_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro",
+          "isReprint": true
         },
         {
           "id": "ST18-003~ko",
@@ -1126,7 +1260,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102456_1598f5a396",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST18-003_c4111~zh-cn",
@@ -1139,7 +1274,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887421ST18-003.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST18-003_c5220~zh-cn",
@@ -1152,7 +1288,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895789ST18-003_01.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST18-003_c5221~zh-cn",
@@ -1165,7 +1302,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895790ST18-003_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -1266,7 +1404,13 @@
             "match": "image-only-candidate",
             "distance": 7
           },
-          "artist": "Midori Matsuda"
+          "artist": "Midori Matsuda",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST18-004_p2",
@@ -1274,7 +1418,7 @@
           "versionId": "c21592e3-89ff-51a6-a64e-0b66bd0db2c3",
           "illustrationId": "a3791a4a-3b02-531d-9049-1147bf07ef3f",
           "set": "OP12",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-004_p2.png",
           "cardSet": "-LEGACY OF THE MASTER- [OP-12]",
@@ -1296,7 +1440,10 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Hashimoto Q"
+          "artist": "Hashimoto Q",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST18-004~ja",
@@ -1316,7 +1463,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802118
-          }
+          },
+          "artist": "eiji kaneda"
         },
         {
           "id": "ST18-004_p1~ja",
@@ -1325,7 +1473,7 @@
           "illustrationId": "a3791a4a-3b02-531d-9049-1147bf07ef3f",
           "language": "ja",
           "set": "OP12",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-004_p1.png",
           "cardSet": "師弟の絆【OP-12】",
@@ -1333,7 +1481,17 @@
           "twinOf": "ST18-004_p2",
           "identifiers": {
             "cardmarketProductId": 830376
-          }
+          },
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "finishes": [
+            "foil"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST18-004~fr",
@@ -1350,7 +1508,8 @@
           "twinOf": "ST18-004",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "eiji kaneda"
         },
         {
           "id": "ST18-004_p1~fr",
@@ -1359,11 +1518,20 @@
           "illustrationId": "9b1eccf4-0dcb-5bfd-b1c0-fa97fb94e238",
           "language": "fr",
           "set": "OP12",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-004_p1.webp",
           "cardSet": "-L'HÉRITAGE DU MAÎTRE- [OP-12]",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST18-004~ko",
@@ -1376,7 +1544,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102514_e59b761f56",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST18-004_p1~ko",
@@ -1385,11 +1554,20 @@
           "illustrationId": "86fb88ba-ddfa-5acc-b437-20e430b4aaf6",
           "language": "ko",
           "set": "OP12",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170135_fa3bb8faab",
           "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST18-004_c4112~zh-cn",
@@ -1402,7 +1580,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887423ST18-004.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST18-004_c4882~zh-cn",
@@ -1411,11 +1590,20 @@
           "illustrationId": "86ae4c7d-f486-5a7a-b1b9-15a8d7c9e51d",
           "language": "zh-cn",
           "set": "OP12",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1752456502782ST18-004_01.png",
           "cardSet": "补充包 师徒之绊【OPC-12】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -1498,7 +1686,7 @@
           "versionId": "493647fe-72db-5991-9827-faf027d99d0d",
           "illustrationId": "ff68c5cb-b463-5778-92dd-05003fe47d99",
           "set": "OP11",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-005_p1.png",
           "cardSet": "-A FIST OF DIVINE SPEED- [OP-11]",
@@ -1520,7 +1708,10 @@
           "treatments": [
             "sp"
           ],
-          "artist": "otton"
+          "artist": "otton",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST18-005~ja",
@@ -1540,7 +1731,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802119
-          }
+          },
+          "artist": "Yamada Rokkaku."
         },
         {
           "id": "ST18-005_p1~ja",
@@ -1549,7 +1741,7 @@
           "illustrationId": "ff68c5cb-b463-5778-92dd-05003fe47d99",
           "language": "ja",
           "set": "OP11",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-005_p1.png",
           "cardSet": "ブースターパック 神速の拳【OP-11】",
@@ -1560,7 +1752,14 @@
           ],
           "identifiers": {
             "cardmarketProductId": 817500
-          }
+          },
+          "artist": "otton",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST18-005~fr",
@@ -1577,7 +1776,8 @@
           "twinOf": "ST18-005",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yamada Rokkaku."
         },
         {
           "id": "ST18-005_p1~fr",
@@ -1590,7 +1790,8 @@
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-005_p1.webp",
           "cardSet": "Promo Pack Vol.0",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST18-005_p2~fr",
@@ -1603,7 +1804,8 @@
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-005_p2.webp",
           "cardSet": "Promo Pack Vol.0",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST18-005_p3~fr",
@@ -1612,11 +1814,20 @@
           "illustrationId": "5133d373-f4f0-5406-9974-cfbb643513bf",
           "language": "fr",
           "set": "OP11",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-005_p3.webp",
           "cardSet": "-DES POINGS VIFS COMME L'ÉCLAIR- [OP-11]",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST18-005~ko",
@@ -1629,7 +1840,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102523_c994c26d05",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST18-005_p1~ko",
@@ -1638,7 +1850,7 @@
           "illustrationId": "ff68c5cb-b463-5778-92dd-05003fe47d99",
           "language": "ko",
           "set": "OP11",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260320_171630_40fb7eb430",
           "cardSet": "[OPK-11] 부스터 팩 신속의 권",
@@ -1646,7 +1858,14 @@
           "twinOf": "ST18-005_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "otton",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST18-005_c4113~zh-cn",
@@ -1659,7 +1878,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887424ST18-005.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST18-005_c4640~zh-cn",
@@ -1668,11 +1888,20 @@
           "illustrationId": "7220a8bc-013c-56ef-94d6-b64047ec6620",
           "language": "zh-cn",
           "set": "OP11",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1743991893675ST18-005_01.png",
           "cardSet": "补充包 神速之拳【OPC-11】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     }

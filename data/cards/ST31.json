@@ -89,7 +89,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 910910
-          }
+          },
+          "artist": "Mii Akio"
         },
         {
           "id": "ST31-001~fr",
@@ -106,7 +107,8 @@
           "twinOf": "ST31-001",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Mii Akio"
         },
         {
           "id": "ST31-001_c6725~zh-cn",
@@ -123,7 +125,8 @@
           "twinOf": "ST31-001",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Mii Akio"
         }
       ]
     },
@@ -216,7 +219,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 910911
-          }
+          },
+          "artist": "Nekobayashi"
         },
         {
           "id": "ST31-002~fr",
@@ -233,7 +237,8 @@
           "twinOf": "ST31-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Nekobayashi"
         },
         {
           "id": "ST31-002_c6726~zh-cn",
@@ -250,7 +255,8 @@
           "twinOf": "ST31-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Nekobayashi"
         }
       ]
     },
@@ -342,7 +348,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 910912
-          }
+          },
+          "artist": "shosuke"
         },
         {
           "id": "ST31-003~fr",
@@ -359,7 +366,8 @@
           "twinOf": "ST31-003",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "shosuke"
         },
         {
           "id": "ST31-003_c6727~zh-cn",
@@ -376,7 +384,8 @@
           "twinOf": "ST31-003",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "shosuke"
         },
         {
           "id": "ST31-003_c6805~zh-cn",
@@ -389,7 +398,8 @@
           "block": "5",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1783303652613ST31-003_01.png",
           "cardSet": "宣传卡包",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -469,7 +479,7 @@
           "versionId": "fb00a046-1097-50e1-b33a-6c40be0836fe",
           "illustrationId": "75378ed2-aea4-5289-a8ab-4de4a55167ff",
           "set": "OP17",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "5",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST31-004_p1.png",
           "cardSet": "BOOSTER PACK -THE WORLD’S STRONGEST WARRIORS- [OP-17]",
@@ -491,7 +501,10 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Bashikou"
+          "artist": "Bashikou",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST31-004~ja",
@@ -511,7 +524,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 910913
-          }
+          },
+          "artist": "GIDORA"
         },
         {
           "id": "ST31-004_p1~ja",
@@ -520,7 +534,7 @@
           "illustrationId": "75378ed2-aea4-5289-a8ab-4de4a55167ff",
           "language": "ja",
           "set": "OP17",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "5",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST31-004_p1.png",
           "cardSet": "ブースターパック 世界最強の戦士【OP-17】",
@@ -531,7 +545,14 @@
           ],
           "identifiers": {
             "cardmarketProductId": 904998
-          }
+          },
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST31-004~fr",
@@ -548,7 +569,8 @@
           "twinOf": "ST31-004",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "GIDORA"
         },
         {
           "id": "ST31-004_p1~fr",
@@ -557,7 +579,7 @@
           "illustrationId": "75378ed2-aea4-5289-a8ab-4de4a55167ff",
           "language": "fr",
           "set": "OP17",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "5",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST31-004_p1.webp",
           "cardSet": "BOOSTER -LES GUERRIERS LES PLUS PUISSANTS AU MONDE- [OP-17]",
@@ -565,7 +587,14 @@
           "twinOf": "ST31-004_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST31-004_c6728~zh-cn",
@@ -582,7 +611,8 @@
           "twinOf": "ST31-004",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "GIDORA"
         },
         {
           "id": "ST31-004_c6990~zh-cn",
@@ -591,11 +621,20 @@
           "illustrationId": "b2577f4c-9ce1-5747-81e0-2712947a4d20",
           "language": "zh-cn",
           "set": "OP17",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "5",
           "image": "https://source.windoent.com/OnePiecePc/Picture/75b9799847054ef1a1f673f151f57982.png",
           "cardSet": "补充包 最强斗士【OP-17】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -682,7 +721,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 910914
-          }
+          },
+          "artist": "kankurou"
         },
         {
           "id": "ST31-005~fr",
@@ -699,7 +739,8 @@
           "twinOf": "ST31-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "ST31-005_c6729~zh-cn",
@@ -716,7 +757,8 @@
           "twinOf": "ST31-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         }
       ]
     }

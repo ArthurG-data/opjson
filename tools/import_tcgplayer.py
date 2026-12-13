@@ -774,8 +774,11 @@ def write_minted(cards: dict[str, dict], files: dict, minted: list[tuple], finis
         treatments, promos = classify_tags(p.label_tags(), rules)
         if role["role"] == "stamp":
             promos = sorted(set(promos) | {(role["promo"], role["category"])})
+        raw_rarity = TCGPLAYER_RARITY.get(p.extended.get("Rarity"), p.extended.get("Rarity"))
+        if raw_rarity is None and number == DON:
+            raw_rarity = "DON!!"
         printing = {"id": f"{number}~tcg{p.product_id}", "set": role["set"],
-                    "rarity": TCGPLAYER_RARITY.get(p.extended.get("Rarity"), p.extended.get("Rarity")),
+                    "rarity": raw_rarity,
                     "image": images.TCGPLAYER_IMAGE.format(product_id=p.product_id), "source": "tcgplayer",
                     "identifiers": {"tcgplayerProductIds": [p.product_id]},
                     "tcgplayer": {"name": p.name, "match": how, "distance": d}}

@@ -100,7 +100,9 @@
           },
           "treatments": [
             "alternate_art"
-          ]
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB01-001~ja",
@@ -117,7 +119,8 @@
           "twinOf": "PRB01-001",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Studio Vigor Co. Ltd"
         },
         {
           "id": "PRB01-001_p1~ja",
@@ -134,7 +137,12 @@
           "twinOf": "PRB01-001_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB01-001~fr",
@@ -151,7 +159,8 @@
           "twinOf": "PRB01-001",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Studio Vigor Co. Ltd"
         },
         {
           "id": "PRB01-001_p1~fr",
@@ -168,7 +177,12 @@
           "twinOf": "PRB01-001_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "PRB01-001~ko",
@@ -181,7 +195,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_103353_feed50760b",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "PRB01-001_p1~ko",
@@ -194,7 +209,11 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_103401_c2791adbc7",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "PRB01-001_c3410~zh-cn",

@@ -93,7 +93,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 850788
-          }
+          },
+          "artist": "Yasushi Yamaguchi"
         },
         {
           "id": "ST24-001~fr",
@@ -110,7 +111,8 @@
           "twinOf": "ST24-001",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Yasushi Yamaguchi"
         },
         {
           "id": "ST24-001~ko",
@@ -127,7 +129,8 @@
           "twinOf": "ST24-001",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Yasushi Yamaguchi"
         },
         {
           "id": "ST24-001_c4924~zh-cn",
@@ -140,7 +143,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797255ST24-001.png",
           "cardSet": "对战进阶套组2025",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -238,7 +242,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 850789
-          }
+          },
+          "artist": "Hokuyuu"
         },
         {
           "id": "ST24-002~fr",
@@ -255,7 +260,8 @@
           "twinOf": "ST24-002",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu"
         },
         {
           "id": "ST24-002~ko",
@@ -272,7 +278,8 @@
           "twinOf": "ST24-002",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu"
         },
         {
           "id": "ST24-002_c4925~zh-cn",
@@ -285,7 +292,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797256ST24-002.png",
           "cardSet": "对战进阶套组2025",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -381,7 +389,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 850791
-          }
+          },
+          "artist": "Nekobayashi"
         },
         {
           "id": "ST24-003~fr",
@@ -398,7 +407,8 @@
           "twinOf": "ST24-003",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Nekobayashi"
         },
         {
           "id": "ST24-003~ko",
@@ -415,7 +425,8 @@
           "twinOf": "ST24-003",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Nekobayashi"
         },
         {
           "id": "ST24-003_c4926~zh-cn",
@@ -428,7 +439,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797256ST24-003.png",
           "cardSet": "对战进阶套组2025",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -513,7 +525,7 @@
           "versionId": "fd726434-83cc-5467-853e-f325b3c9465b",
           "illustrationId": "7d2c786e-47d4-584e-a18d-7f5b8e745a12",
           "set": "OP18",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST24-004_p1.png",
           "cardSet": "BOOSTER PACK -THE DOMINANCE OF GOD- [OP-18]",
@@ -535,7 +547,10 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Mii Akio"
+          "artist": "Mii Akio",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST24-004~ja",
@@ -555,7 +570,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 850793
-          }
+          },
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST24-004_p1~ja",
@@ -564,7 +580,7 @@
           "illustrationId": "7d2c786e-47d4-584e-a18d-7f5b8e745a12",
           "language": "ja",
           "set": "OP18",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST24-004_p1.png",
           "cardSet": "ブースターパック 神の支配【OP-18】",
@@ -575,7 +591,14 @@
           ],
           "identifiers": {
             "cardmarketProductId": 927045
-          }
+          },
+          "artist": "Mii Akio",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST24-004~fr",
@@ -592,7 +615,8 @@
           "twinOf": "ST24-004",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST24-004_p1~fr",
@@ -601,7 +625,7 @@
           "illustrationId": "7d2c786e-47d4-584e-a18d-7f5b8e745a12",
           "language": "fr",
           "set": "OP18",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST24-004_p1.webp",
           "cardSet": "BOOSTER -LA DOMINATION DE DIEU- [OP-18]",
@@ -609,7 +633,14 @@
           "twinOf": "ST24-004_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Mii Akio",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST24-004~ko",
@@ -626,7 +657,8 @@
           "twinOf": "ST24-004",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST24-004_c4927~zh-cn",
@@ -639,7 +671,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797257ST24-004.png",
           "cardSet": "对战进阶套组2025",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST24-004_c7323~zh-cn",
@@ -652,7 +685,11 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/d179ae148e5240e796bb6d4e0d5e93a3/ST24-004_01.png",
           "cardSet": "补充包 神之支配【OP-18】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -749,7 +786,8 @@
           "artOf": "ST24-005",
           "identifiers": {
             "cardmarketProductId": 900297
-          }
+          },
+          "isReprint": true
         },
         {
           "id": "ST24-005~ja",
@@ -769,7 +807,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 850794
-          }
+          },
+          "artist": "touge369"
         },
         {
           "id": "ST24-005_r1~ja",
@@ -789,7 +828,9 @@
           ],
           "identifiers": {
             "cardmarketProductId": 910923
-          }
+          },
+          "artist": "touge369",
+          "isReprint": true
         },
         {
           "id": "ST24-005~fr",
@@ -806,7 +847,8 @@
           "twinOf": "ST24-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "touge369"
         },
         {
           "id": "ST24-005_r1~fr",
@@ -823,7 +865,9 @@
           "twinOf": "ST24-005_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "touge369",
+          "isReprint": true
         },
         {
           "id": "ST24-005~ko",
@@ -840,7 +884,8 @@
           "twinOf": "ST24-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "touge369"
         },
         {
           "id": "ST24-005_c4928~zh-cn",
@@ -853,7 +898,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797257ST24-005.png",
           "cardSet": "对战进阶套组2025",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST24-005_c6754~zh-cn",
@@ -866,7 +912,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1783250845192ST24-005_01.png",
           "cardSet": "基本卡组 绿色罗罗诺亚·佐罗&黄色尤斯塔斯·基德【STC32&36】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     }

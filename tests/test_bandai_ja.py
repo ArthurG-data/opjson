@@ -76,7 +76,7 @@ FILES = {
                         "life": 5, "attributes": ["Slash"], "colors": ["Red"], "types": ["Supernovas", "Straw Hat Crew"],
                         "printings": [
                             {"id": "OP01-001", "set": "OP01", "rarity": "L", "block": "1", "image": "https://e/1.png",
-                             "source": "bandai", "finishes": ["foil"], "identifiers": {"tcgplayerProductIds": [1]}},
+                             "source": "bandai", "finishes": ["nonfoil"], "identifiers": {"tcgplayerProductIds": [1]}},
                             {"id": "OP01-001_p1", "set": "OP01", "rarity": "L", "block": "1", "image": "https://e/2.png",
                              "source": "bandai", "finishes": ["foil"], "identifiers": {"tcgplayerProductIds": [2]}}]}]},
     "OP14": {"cards": [{"number": "OP14-001", "name": "Trafalgar Law", "category": "Leader", "power": 5000, "life": 4,
@@ -125,7 +125,7 @@ def test_merge_adds_ja_releases_printings_and_names():
     # Block and finishes come from the English printing with the same Bandai id, never a TCGplayer id.
     assert base_ja == {"id": "OP01-001~ja", "language": "ja", "set": "OP01", "rarity": "L", "block": "1",
                        "image": "https://ja/OP01-001.png", "cardSet": "ROMANCE DAWN【OP-01】", "source": "bandai",
-                       "twinOf": "OP01-001", "finishes": ["foil"]}
+                       "twinOf": "OP01-001", "finishes": ["nonfoil"]}
     assert opjson.validate(sets, files) == []
 
 
@@ -178,7 +178,7 @@ def test_the_same_id_in_another_set_is_another_printing():
     import_bandai_ja.merge(copy.deepcopy(sets), files, series, printings, {}, {})
     p1 = files["OP01"]["cards"][0]["printings"][3]
     assert p1["id"] == "OP01-001_p1~ja" and p1["set"] == "OTHER"
-    assert p1["block"] == "3" and "finishes" not in p1 and "twinOf" not in p1
+    assert p1["block"] == "3" and p1["finishes"] == ["foil"] and "twinOf" not in p1
     # The combined English set counts for the Japanese booster.
     assert import_bandai_ja._twin({"set": "OP14-EB04", "rarity": "L"}, "OP14", "L")
     assert import_bandai_ja._twin({"set": "OP14-EB04", "rarity": "L"}, "EB04", "L")
@@ -238,7 +238,7 @@ def test_set_aside_and_restore_keep_japanese_data_out_of_english_rebuilds():
     aside = opjson.set_aside_japanese(files)
     files.setdefault("P", {"cards": []})["cards"].append(
         {"number": "P-200", "name": "Nami", "names": {"en": "Nami"}, "category": "Character", "source": "tcgplayer",
-         "printings": [{"id": "P-200~tcg5", "set": "P", "image": "https://t/5.jpg", "source": "tcgplayer"}]})
+         "printings": [{"id": "P-200~tcg5", "set": "P", "rarity": "P", "image": "https://t/5.jpg", "source": "tcgplayer"}]})
     opjson.restore_japanese(files, aside)
     nami = [c for c in files["P"]["cards"] if c["number"] == "P-200"]
     assert len(nami) == 1 and nami[0]["names"] == {"en": "Nami", "ja": "ナミ"}

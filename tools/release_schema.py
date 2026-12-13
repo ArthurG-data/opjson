@@ -72,6 +72,21 @@ BANNED_PAIRS_PROP = {
 }
 
 
+IMAGE_STATUS_PROP = {
+    "enum": ["official_sample", "official_clean", "highres_scan", "placeholder", "missing"],
+    "description": "Quality and watermark status of the primary printing image.",
+}
+IMAGE_URIS_PROP = {
+    "type": "object",
+    "additionalProperties": False,
+    "properties": {
+        "official": {"type": "string", "format": "uri"},
+        "tcgplayer": {"type": "string", "format": "uri"},
+    },
+    "description": "Available image URLs by source so consumers can pick watermark-free scans or official Bandai art.",
+}
+
+
 def schemas() -> dict[str, dict]:
     """{schema file name: schema} for the four record files: AllSets.schema.json for AllSets.json, and so on."""
     sets = _source("sets.schema.json")["items"]
@@ -86,11 +101,14 @@ def schemas() -> dict[str, dict]:
                           id={**number, "description": "The card number, the card's key."},
                           legalities=LEGALITIES_PROP,
                           bannedPairs=BANNED_PAIRS_PROP)
-    printing = _record("printingRecord", defs["printing"], ["card", "cardUuid", "uuid", "oracleId"],
+    printing = _record("printingRecord", defs["printing"],
+                       ["card", "cardUuid", "uuid", "oracleId", "illustrationId", "imageStatus", "imageUris"],
                        card={**number, "description": "The number of the printing's card, its key in AllCards.json."},
                        cardUuid={**UUID, "description": "The UUID of the printing's card."},
                        oracleId=card["properties"]["oracleId"],
-                       legalities=LEGALITIES_PROP)
+                       legalities=LEGALITIES_PROP,
+                       imageStatus=IMAGE_STATUS_PROP,
+                       imageUris=IMAGE_URIS_PROP)
 
     product = copy.deepcopy(_source("sealed.schema.json")["properties"]["products"]["items"])
     item = product["properties"]["contents"]["properties"]["cards"]["items"]

@@ -21,11 +21,12 @@ def doc_of(sets, files, sealed_, registry):
     return uuids_file.document(flat, registry, META), flat
 
 
-def test_the_document_validates_and_holds_the_four_required_kinds_and_no_other():
+def test_the_document_validates_and_holds_the_required_kinds_and_illustrations():
     doc, flat = doc_of(*world())
     assert uuids_file.errors(doc, flat) == []
     assert doc["meta"] == {**META, "uuidsVersion": 1}
-    assert set(doc) == {"meta", "data"} and set(doc["data"]) == {"printings", "oracles", "sets", "products"}
+    assert set(doc) == {"meta", "data"}
+    assert set(doc["data"]) == {"printings", "oracles", "sets", "products", "illustrations"}
 
 
 def test_every_live_record_is_in_it_once_with_its_id_and_a_printing_with_its_oracle_id():

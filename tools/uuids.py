@@ -44,12 +44,13 @@ import opjson
 NAMESPACE = opjson.NAMESPACE
 REGISTRY = opjson.ROOT / "data" / "uuids.json"
 SETTLEMENTS = opjson.ROOT / "mappings" / "uuid_settlements.json"
-KINDS = ("sets", "printings", "versions", "cards", "oracles", "products")
-# The field each kind's UUID is stamped as, and the field it follows. Versions and oracles are stamped on their
-# members: a version's on each printing, an oracle's on its card.
+KINDS = ("sets", "printings", "versions", "illustrations", "cards", "oracles", "products")
+# The field each kind's UUID is stamped as, and the field it follows. Versions, illustrations and oracles are stamped
+# on their members: a version's or illustration's on each printing, an oracle's on its card.
 FIELD = {"sets": ("uuid", "id"), "printings": ("uuid", "id"), "versions": ("versionId", "uuid"),
+         "illustrations": ("illustrationId", "versionId"),
          "cards": ("uuid", "number"), "oracles": ("oracleId", "uuid"), "products": ("uuid", "id")}
-MEMBERS = {"versions": "printings", "oracles": "cards"}
+MEMBERS = {"versions": "printings", "illustrations": "printings", "oracles": "cards"}
 
 
 class Conflict(Exception):
@@ -103,7 +104,7 @@ def _products(record: dict) -> list[int]:
 
 def identity(kind: str, record: dict) -> str:
     """The key a record's UUID belongs to: what the record is, which outlives its id."""
-    if kind in ("versions", "oracles"):
+    if kind in ("versions", "illustrations", "oracles"):
         return record["id"]
     if kind == "cards":
         return f"id:{record['number']}"
@@ -122,11 +123,10 @@ def identity(kind: str, record: dict) -> str:
 def _aliases(kind: str, record: dict) -> list[str]:
     """Every key the record answers to: its identity, its id, its TCGplayer products, a set's groups and series, the
     UUIDs of a version's or a card's printings, of an oracle's cards."""
-    if kind == "versions":
-        # A version's key is already its English printing's UUID, which follows the printing through any re-key.
-        # A Japanese member's UUID must not lead to it: it would hand its version-of-its-own's UUID to the version
-        # its twin later starts, and a split (a correction that says they are not twins) would then put two live
-        # versions on one UUID.
+    if kind in ("versions", "illustrations"):
+        # A version's or illustration's key is already its canonical root printing's UUID, which follows the printing
+        # through any re-key. Member UUIDs must not bridge to it: a future split (correction removing a twinOf or
+        # artOf link) would otherwise put two live clusters on one UUID.
         return [identity(kind, record)]
     if kind == "oracles":
         return [identity(kind, record), *sorted(f"card:{c['uuid']}" for c in record["cards"])]
@@ -209,6 +209,34 @@ def _versions(files: dict[str, dict]) -> dict[str, dict]:
     return out
 
 
+def _art_root(p: dict, by_id: dict[str, dict]) -> dict:
+    """Follow twinOf and artOf edges to the canonical art-owner printing for p."""
+    cur, seen = p, set()
+    while cur["id"] not in seen:
+        seen.add(cur["id"])
+        nxt = cur.get("twinOf") or cur.get("artOf")
+        if nxt and nxt in by_id:
+            cur = by_id[nxt]
+        else:
+            break
+    return cur
+
+
+def _illustrations(files: dict[str, dict]) -> dict[str, dict]:
+    """{illustration key: {"id": key, "printings": [...]}}: every printing across sets, stamps, and languages that
+    depicts the same illustration (connected via twinOf and artOf). The key is ``<lang>:<root printing's UUID>``,
+    so it is read after the printings are stamped."""
+    out: dict[str, dict] = {}
+    for body in files.values():
+        for card in body["cards"]:
+            by_id = {p["id"]: p for p in card["printings"]}
+            for p in card["printings"]:
+                root = _art_root(p, by_id)
+                key = f"{opjson.language(root)}:{root.get('uuid')}"
+                out.setdefault(key, {"id": key, "printings": []})["printings"].append(p)
+    return out
+
+
 def _oracles(files: dict[str, dict]) -> dict[str, dict]:
     """{"number:<number>": {"id": key, "cards": [card]}}: one oracle per card number."""
     return {f"number:{c['number']}": {"id": f"number:{c['number']}", "cards": [c]}
@@ -216,14 +244,16 @@ def _oracles(files: dict[str, dict]) -> dict[str, dict]:
 
 
 def _records(kind: str, sets: list[dict], files: dict[str, dict], sealed: dict[str, dict]) -> dict[str, dict]:
-    """{record id: record} for the live records of kind. A version's key reads its printings' UUIDs, so versions
-    are built only once the printings are stamped."""
+    """{record id: record} for the live records of kind. A version's or illustration's key reads its printings'
+    UUIDs, so they are built only once the printings are stamped."""
     if kind == "sets":
         return {s["id"]: s for s in sets}
     if kind == "printings":
         return {p["id"]: p for b in files.values() for c in b["cards"] for p in c["printings"]}
     if kind == "versions":
         return _versions(files)
+    if kind == "illustrations":
+        return _illustrations(files)
     if kind == "cards":
         return {c["number"]: c for b in files.values() for c in b["cards"]}
     if kind == "oracles":
@@ -239,8 +269,8 @@ def _live(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict]) -> 
 def assign(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], registry: dict,
            settlements: dict[str, dict[str, str]] | None = None) -> None:
     """Stamp every record of sets, files and sealed with its UUID, in place, and record them in ``registry``. Each
-    kind goes after the ones its aliases name: printings before versions and cards, cards before oracles.
-    ``settlements`` (load_settlements) settles two live records on one UUID."""
+    kind goes after the ones its aliases name: printings before versions, illustrations and cards, cards before
+    oracles. ``settlements`` (load_settlements) settles two live records on one UUID."""
     for kind in KINDS:
         records = _records(kind, sets, files, sealed)
         out = _assign(registry, kind, records, (settlements or {}).get(kind))
@@ -251,7 +281,7 @@ def assign(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], re
 
 
 def _held(kind: str, record: dict) -> set[str]:
-    """The UUIDs a live record holds: its own, or for a version or an oracle what its members carry."""
+    """The UUIDs a live record holds: its own, or for a version, illustration or oracle what its members carry."""
     field = FIELD[kind][0]
     targets = record[MEMBERS[kind]] if kind in MEMBERS else [record]
     return {t[field] for t in targets if field in t}
@@ -270,7 +300,7 @@ def errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], re
             if kind in MEMBERS:
                 for member in record[MEMBERS[kind]]:
                     if member.get(field) != keys.get(key):
-                        name = f"printing {member['id']}" if kind == "versions" else f"card {member['number']}"
+                        name = f"printing {member['id']}" if kind in ("versions", "illustrations") else f"card {member['number']}"
                         found.append(f"{name}: {field} {member.get(field)} is not the one data/uuids.json gives "
                                      f"{key}, {keys.get(key)}: run tools/uuids.py after the whole import chain")
                 every.update(_held(kind, record))
@@ -283,7 +313,7 @@ def errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], re
                 found.append(f"{name} {rid}: uuid {record[field]} is not the one data/uuids.json gives {key}, "
                              f"{keys.get(key)}: run tools/uuids.py after the whole import chain")
             every[record[field]] += 1
-        what = {"versions": "versions", "oracles": "oracles"}.get(kind, "records")
+        what = {"versions": "versions", "illustrations": "illustrations", "oracles": "oracles"}.get(kind, "records")
         found += [f"{'uuid' if kind not in MEMBERS else field} {u} is on {n} {what}"
                   for u, n in sorted(every.items()) if n > 1]
     return found

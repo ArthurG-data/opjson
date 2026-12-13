@@ -32,7 +32,7 @@ from jsonschema import Draft202012Validator, FormatChecker
 
 import release_schema
 
-KINDS = ("printings", "oracles", "sets", "products")
+KINDS = ("printings", "oracles", "sets", "products", "illustrations")
 MAX_ERRORS = release_schema.MAX_ERRORS
 # {kind: its key in opjson.flatten}
 RECORDS = {"printings": "printings", "sets": "sets", "products": "products"}
@@ -49,6 +49,16 @@ def live(flat: dict[str, dict]) -> dict[str, dict[str, dict]]:
         out[kind] = {r["uuid"]: {"id": rid, **({"oracleId": r["oracleId"]} if kind == "printings" else {})}
                      for rid, r in flat[key].items() if "uuid" in r}
     out["oracles"] = {c["oracleId"]: {"id": c["id"]} for c in flat["cards"].values() if "oracleId" in c}
+    illus: dict[str, list[dict]] = collections.defaultdict(list)
+    for r in flat["printings"].values():
+        if "illustrationId" in r:
+            illus[r["illustrationId"]].append(r)
+    out["illustrations"] = {}
+    for u, members in illus.items():
+        # Prefer the canonical art-owner printing (neither twinOf nor artOf); fall back to first id.
+        root = next((m for m in members if "twinOf" not in m and "artOf" not in m),
+                    min(members, key=lambda m: m["id"]))
+        out["illustrations"][u] = {"id": root["id"]}
     return out
 
 
@@ -134,7 +144,7 @@ def errors(doc: dict, flat: dict[str, dict]) -> list[str]:
     data, expected = doc["data"], live(flat)
     out: list[str] = []
     for kind in KINDS:
-        entries, mine = data[kind], []
+        entries, mine = data.get(kind, {}), []
         for u, want in sorted(expected[kind].items(), key=lambda kv: kv[1]["id"]):
             entry, label = entries.get(u), _label(kind, want)
             if entry is None:
@@ -152,12 +162,12 @@ def errors(doc: dict, flat: dict[str, dict]) -> list[str]:
         out += _capped(mine)
     where: dict[str, list[str]] = collections.defaultdict(list)
     for kind in KINDS:
-        for u in data[kind]:
+        for u in data.get(kind, {}):
             where[u].append(kind)
     out += _capped([f"Uuids.json: uuid {u} is in {' and '.join(sorted(k))}"
                     for u, k in sorted(where.items()) if len(k) > 1])
     for kind in KINDS:
-        entries = data[kind]
+        entries = data.get(kind, {})
         out += _capped([f"Uuids.json {kind}: {u} has the successor {s}, which is not a uuid of {kind}"
                         for u, e in sorted(entries.items()) for s in e.get("successors", []) if s not in entries])
         count = collections.Counter(x for e in entries.values()

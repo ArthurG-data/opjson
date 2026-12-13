@@ -232,9 +232,11 @@ def merge(sets: list[dict], files: dict[str, dict], series: list[bandai.Series],
         names = [types.get(t) for t in base.facts["types"]]
         facts = {**_facts(base, corrections), "types": [e or t for t, e in zip(base.facts["types"], names)]}
         facts = {k: v for k, v in facts.items() if v not in (None, [])}
+        ja_text = {k: v for k, v in (("effect", base.effect), ("trigger", base.trigger)) if v}
         if card is None:
             untranslated.update(t for t, e in zip(base.facts["types"], names) if e is None)
-            card = {"number": number, "name": base.name, "names": {"ja": base.name}, **facts, "printings": []}
+            extra = {"texts": {"ja": ja_text}} if ja_text else {}
+            card = {"number": number, "name": base.name, "names": {"ja": base.name}, **facts, **extra, "printings": []}
             body = files.setdefault(import_bandai.card_file(number), {"cards": []})
             body["cards"].append(card)
             body["cards"].sort(key=lambda c: c["number"])
@@ -248,6 +250,10 @@ def merge(sets: list[dict], files: dict[str, dict], series: list[bandai.Series],
                 if "types" in missing:
                     untranslated.update(t for t, e in zip(base.facts["types"], names) if e is None)
                 _add_before_printings(card, missing)
+            if ja_text:
+                texts = dict(card.get("texts", {}))
+                texts["ja"] = ja_text
+                _add_before_printings(card, {"texts": texts})
         for p in group:
             twin = _twin(english.get(p.printing_id), code_of[p.series_id], p.rarity)
             printing_id = p.printing_id + "~ja"

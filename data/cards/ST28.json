@@ -23,6 +23,17 @@
         "Land of Wano",
         "The Akazaya Nine"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If your Leader has the {Land of Wano} type and your opponent has 3 or more Life cards, K.O. up to 1 of your opponent's Characters with a base cost of 5 or less."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダーが特徴《ワノ国》を持ち、相手のライフが3枚以上の場合、相手の元々のコスト5以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST28-001",
@@ -89,6 +100,20 @@
       "types": [
         "Land of Wano",
         "Former Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x2] This Character gains [Blocker].\n[On Play] Your {Land of Wano} type Leader gains [Banish] during this turn."
+        },
+        "ja": {
+          "effect": "【ドン‼×2】このキャラは【ブロッカー】を得る。\n【登場時】自分の特徴《ワノ国》を持つリーダーは、このターン中、【バニッシュ】を得る。"
+        }
+      },
+      "keywords": [
+        "Banish",
+        "Blocker",
+        "DON!! x",
+        "On Play"
       ],
       "printings": [
         {
@@ -157,6 +182,17 @@
         "Land of Wano",
         "The Akazaya Nine"
       ],
+      "texts": {
+        "en": {
+          "trigger": "[Trigger] If your Leader has the {Land of Wano} type and your opponent has 3 or less Life cards, play this card."
+        },
+        "ja": {
+          "trigger": "【トリガー】自分のリーダーが特徴《ワノ国》を持ち、相手のライフが3枚以下の場合、このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST28-003",
@@ -223,6 +259,20 @@
         "Land of Wano",
         "Kouzuki Clan"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] If you have 2 or less Life cards, your Leader gains +1000 power.\n[Activate: Main] [Once Per Turn] You may return 2 total of your currently given DON!! cards to your cost area rested: This Character gains [Rush] and +1000 power during this turn.\n(This card can attack on the turn in which it is played.)"
+        },
+        "ja": {
+          "effect": "【自分のターン中】自分のライフが2枚以下の場合、自分のリーダーのパワー+1000。\n【起動メイン】【ターン1回】自分の付与されているドン‼合計2枚をコストエリアにレストで戻すことができる：このキャラは、このターン中、【速攻】を得て、パワー+1000。\n(このカードは登場したターンにアタックできる)"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Once Per Turn",
+        "Rush",
+        "Your Turn"
+      ],
       "printings": [
         {
           "id": "ST28-004",
@@ -287,6 +337,19 @@
       ],
       "types": [
         "Land of Wano"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x2] [Your Turn] This Character gains +3000 power.\n[On Play] Look at 5 cards from the top of your deck; reveal up to 1 {Land of Wano} type card with a cost of 2 or more and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+        },
+        "ja": {
+          "effect": "【ドン‼×2】【自分のターン中】このキャラのパワー+3000。\n【登場時】自分のデッキの上から5枚を見て、コスト2以上の特徴《ワノ国》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "On Play",
+        "Your Turn"
       ],
       "printings": [
         {

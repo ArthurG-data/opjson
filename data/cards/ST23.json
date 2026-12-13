@@ -22,6 +22,17 @@
       "types": [
         "FILM"
       ],
+      "texts": {
+        "en": {
+          "effect": "If you have a Character with 10000 power or more, give this card in your hand −4 cost.\n[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "手札のこのカードは、自分のパワー10000以上のキャラがいる場合、コスト-4。\n【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
+      ],
       "printings": [
         {
           "id": "ST23-001",
@@ -100,6 +111,17 @@
         "The Four Emperors",
         "Red-Haired Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "If your opponent has a Character with 8000 base power or more, give this card in your hand −3 cost.\n[On Play] If your Leader has the {Red-Haired Pirates} type or is [Uta], your Leader gains +2000 power until the end of your opponent's next End Phase."
+        },
+        "ja": {
+          "effect": "手札のこのカードは、相手の元々のパワー8000以上のキャラがいる場合、コスト-3。\n【登場時】自分のリーダーが特徴《赤髪海賊団》を持つか「ウタ」の場合、自分のリーダーを、次の相手のエンドフェイズ終了時まで、パワー+2000。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST23-002",
@@ -165,6 +187,17 @@
       ],
       "types": [
         "Red-Haired Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may trash 1 card from your hand: If your Leader has the {Red-Haired Pirates} type, K.O. up to 1 of your opponent's Characters with 4000 base power or less."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札1枚を捨てることができる：自分のリーダーが特徴《赤髪海賊団》を持つ場合、相手の元々のパワー4000以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -233,6 +266,17 @@
         "FILM",
         "Supernovas",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest 1 of your DON!! cards and this Character: Give up to 1 of your opponent's Characters −1000 power during this turn."
+        },
+        "ja": {
+          "effect": "【起動メイン】自分のドン‼1枚とこのキャラをレストにできる：相手のキャラ1枚までを、このターン中、パワー-1000。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
       ],
       "printings": [
         {
@@ -331,6 +375,18 @@
       ],
       "types": [
         "Red-Haired Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] Give up to 1 rested DON!! card to your Leader or 1 of your Characters."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】自分のリーダーかキャラ1枚にレストのドン!!1枚までを、付与する。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Once Per Turn"
       ],
       "printings": [
         {

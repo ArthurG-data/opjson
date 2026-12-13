@@ -22,7 +22,11 @@ from pathlib import Path
 
 import opjson
 
-SITES = {"en": "https://en.onepiece-cardgame.com", "ja": "https://www.onepiece-cardgame.com"}
+SITES = {
+    "en": "https://en.onepiece-cardgame.com",
+    "ja": "https://www.onepiece-cardgame.com",
+    "asia-en": "https://asia-en.onepiece-cardgame.com",
+}
 BASE = SITES["en"]
 CARDLIST = BASE + "/cardlist/?series={series}"
 USER_AGENT = opjson.USER_AGENT
@@ -34,7 +38,11 @@ _CARD = re.compile(r'<dl class="modalCol" id="([^"]+)">(.*?)</dl>', re.S)
 _INFO = re.compile(r'<div class="infoCol">\s*<span>([^<]*)</span>\s*\|\s*<span>([^<]*)</span>\s*\|\s*<span>([^<]*)</span>')
 _NAME = re.compile(r'<div class="cardName">(.*?)</div>', re.S)
 _IMAGE = re.compile(r'data-src="\.\./images/cardlist/card/([^"?]+)')
-_SET_CODE = {"en": re.compile(r"\[([A-Z0-9-]+)\]\s*$"), "ja": re.compile(r"【([A-Z0-9-]+)】\s*$")}
+_SET_CODE = {
+    "en": re.compile(r"\[([A-Z0-9-]+)\]\s*$"),
+    "ja": re.compile(r"【([A-Z0-9-]+)】\s*$"),
+    "asia-en": re.compile(r"\[([A-Z0-9-]+)\]\s*$"),
+}
 _PRODUCT = re.compile(r'<a href="(/products/[^"]+)" class="getInfoBtn">')
 # The Japanese list's words for the closed vocabularies, and its labels for the box that holds a cost or a life.
 JA_COLORS = {"赤": "Red", "緑": "Green", "青": "Blue", "紫": "Purple", "黒": "Black", "黄": "Yellow"}
@@ -68,11 +76,20 @@ class Printing:
     card_set: str | None  # what "Card Set(s)" says, e.g. "-ROMANCE DAWN- [OP01]"
     facts: dict = field(default_factory=dict)
     product: str | None = None  # the Japanese list's link to the product page of the printing's set
+    effect: str | None = None  # official rules/effect text from Bandai's card list
+    trigger: str | None = None  # official Trigger text from Bandai's card list
 
 
 def _text(fragment: str) -> str:
     fragment = re.sub(r"<br\s*/?>", " ", fragment)
     return html.unescape(re.sub(r"<[^>]+>", "", fragment)).strip()
+
+
+def _multiline_text(fragment: str) -> str:
+    fragment = re.sub(r"<br\s*/?>", "\n", fragment, flags=re.I)
+    text = html.unescape(re.sub(r"<[^>]+>", "", fragment)).replace("\u00a0", " ")
+    lines = [re.sub(r"[ \t]+", " ", line).strip() for line in text.splitlines()]
+    return "\n".join(line for line in lines if line).strip()
 
 
 def cardlist(series: str, language: str = "en") -> str:
@@ -99,6 +116,14 @@ def _field(block: str, css: str) -> str | None:
         return None
     # The Japanese card set is followed by its buttons (カードリスト, 商品情報), which are not part of it.
     value = _text(m.group(1).split('<div class="getInfoBtnCol">')[0])
+    return None if value in ("", "-") else value
+
+
+def _multiline_field(block: str, css: str) -> str | None:
+    m = re.search(rf'<div class="{css}">\s*<h3>.*?</h3>(.*?)</div>', block, re.S)
+    if not m:
+        return None
+    value = _multiline_text(m.group(1))
     return None if value in ("", "-") else value
 
 
@@ -161,6 +186,8 @@ def parse_cards(page: str, series_id: str, language: str = "en") -> list[Printin
                 "types": _split(_field(block, "feature")),
             },
             product=SITES[language] + product.group(1) if product and language == "ja" else None,
+            effect=_multiline_field(block, "text"),
+            trigger=_multiline_field(block, "trigger"),
         ))
     return out
 

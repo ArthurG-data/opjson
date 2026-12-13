@@ -21,6 +21,17 @@
       "types": [
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may trash 1 black {Navy} type card from your hand: Up to 2 of your opponent's Characters with a cost of 4 or less cannot attack until the end of your opponent's next turn."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札から黒の特徴《海軍》を持つカード1枚を捨てることができる：相手のコスト4以下のキャラ2枚までは、次の相手のターン終了時まで、アタックできない。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST19-001",
@@ -86,6 +97,17 @@
       ],
       "types": [
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may trash 2 black {Navy} type cards from your hand: If your Leader has the {Navy} type, draw 3 cards."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札から黒の特徴《海軍》を持つカード2枚を捨てることができる：自分のリーダーが特徴《海軍》を持つ場合、カード3枚を引く。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -319,6 +341,19 @@
       "types": [
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If your Leader is [Smoker], give up to 1 of your opponent's Characters −4 cost during this turn.\n[Activate: Main] [Once Per Turn] If this Character was played on this turn, trash up to 1 of your opponent's Characters with a cost of 0."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダーが「スモーカー」の場合、相手のキャラ1枚までを、このターン中、コスト-4。\n【起動メイン】【ターン1回】このキャラが登場したターンの場合、相手のコスト0のキャラ1枚までを、トラッシュに置く。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "On Play",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "ST19-003",
@@ -383,6 +418,20 @@
       ],
       "types": [
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [Opponent's Turn] This Character gains +4 cost.\n[Activate: Main] [Once Per Turn] You may place 1 card from your trash at the bottom of your deck: Give up to 1 rested DON!! card to your Leader or 1 of your Characters."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【相手のターン中】このキャラのコスト+4。\n【起動メイン】【ターン1回】自分のトラッシュのカード1枚をデッキの下に置くことができる：自分のリーダーかキャラ1枚にレストのドン‼1枚までを、付与する。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "DON!! x",
+        "Once Per Turn",
+        "Opponent's Turn"
       ],
       "printings": [
         {
@@ -449,6 +498,19 @@
       ],
       "types": [
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[Activate: Main] [Once Per Turn] You may place 1 card from your trash at the bottom of your deck: Give up to 1 of your opponent's Characters −1 cost during this turn."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【起動メイン】【ターン1回】自分のトラッシュのカード1枚をデッキの下に置くことができる：相手のキャラ1枚までを、このターン中、コスト-1。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Blocker",
+        "Once Per Turn"
       ],
       "printings": [
         {

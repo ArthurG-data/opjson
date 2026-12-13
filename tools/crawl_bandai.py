@@ -15,7 +15,7 @@ import bandai
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / ".cache" / "bandai"
 # The series each language's crawl starts from: its OP-01 page, whose selector lists every series.
-FIRST_SERIES = {"en": "569101", "ja": "550101"}
+FIRST_SERIES = {"en": "569101", "ja": "550101", "asia-en": "556101"}
 
 
 def cache(language: str = "en") -> Path:

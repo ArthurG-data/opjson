@@ -22,6 +22,17 @@
       "types": [
         "Cross Guild"
       ],
+      "texts": {
+        "en": {
+          "effect": "If you have 2 or more Characters with a base cost of 5 or more, this Character gains +1 cost.\n[On Play] If your Leader is [Buggy], draw 3 cards and trash 2 cards from your hand."
+        },
+        "ja": {
+          "effect": "自分の元々のコスト5以上のキャラが2枚以上いる場合、このキャラのコスト+1。\n【登場時】自分のリーダーが「バギー」の場合、カード3枚を引き、自分の手札2枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST25-001",
@@ -87,6 +98,18 @@
       ],
       "types": [
         "Cross Guild"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If you have 2 or more Characters with a base cost of 5 or more, this Character gains [Blocker] and +1 cost.\n(After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[Opponent's Turn] This Character gains +5000 power."
+        },
+        "ja": {
+          "effect": "自分の元々のコスト5以上のキャラが2枚以上いる場合、このキャラは【ブロッカー】を得て、コスト+1。\n(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【相手のターン中】このキャラのパワー+5000。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "Opponent's Turn"
       ],
       "printings": [
         {
@@ -155,6 +178,18 @@
         "Cross Guild",
         "Former Baroque Works"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Draw 2 cards and trash 1 card from your hand. Then, play up to 1 {Cross Guild} type Character card with a cost of 4 or less from your hand.\n[Once Per Turn] If your {Cross Guild} type Character would be removed from the field by your opponent's effect, you may trash 1 card from your hand instead."
+        },
+        "ja": {
+          "effect": "【登場時】カード2枚を引き、自分の手札1枚を捨てる。その後、自分の手札からコスト4以下の特徴《クロスギルド》を持つキャラカード1枚までを、登場させる。\n【ターン1回】自分の特徴《クロスギルド》を持つキャラが相手の効果で場を離れる場合、代わりに自分の手札1枚を捨てることができる。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "ST25-003",
@@ -222,6 +257,17 @@
         "The Four Emperors",
         "Cross Guild"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may trash 1 card from your hand and trash this Character: If your Leader is [Buggy], play up to 1 {Cross Guild} type Character card with a cost of 6 or less from your hand."
+        },
+        "ja": {
+          "effect": "【起動メイン】自分の手札1枚を捨て、このキャラをトラッシュに置くことができる：自分のリーダーが「バギー」の場合、自分の手札からコスト6以下の特徴《クロスギルド》を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
+      ],
       "printings": [
         {
           "id": "ST25-004",
@@ -287,6 +333,18 @@
       ],
       "types": [
         "Cross Guild"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If you have 2 or more Characters with a base cost of 5 or more, this Character gains [Blocker] and +1 cost.\n(After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On K.O.] If your Leader is [Buggy] and you have 3 or less cards in your hand, draw 1 card."
+        },
+        "ja": {
+          "effect": "自分の元々のコスト5以上のキャラが2枚以上いる場合、このキャラは【ブロッカー】を得て、コスト+1。\n(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【KO時】自分のリーダーが「バギー」で、自分の手札が3枚以下の場合、カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On K.O."
       ],
       "printings": [
         {

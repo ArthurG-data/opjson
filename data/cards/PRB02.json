@@ -23,6 +23,18 @@
         "Navy",
         "SWORD"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Opponent's Turn] If your Leader has the {Navy} type, this Character gains +1000 power.\n[When Attacking] K.O. up to 1 of your opponent's Characters with 3000 base power or less. Then, if you have 6 or less cards in your hand, draw 1 card."
+        },
+        "ja": {
+          "effect": "【相手のターン中】自分のリーダーが特徴《海軍》を持つ場合、このキャラのパワー+1000。\n【アタック時】相手の元々のパワー3000以下のキャラ1枚までを、KOする。その後、自分の手札が6枚以下の場合、カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "Opponent's Turn",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "PRB02-001",
@@ -135,6 +147,18 @@
         "The Seven Warlords of the Sea",
         "Heart Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Once Per Turn] If this Character would be removed from the field by your opponent's effect, you may give this Character −2000 power during this turn instead.\n[When Attacking] Give up to 1 of your opponent's Characters −2000 power during this turn."
+        },
+        "ja": {
+          "effect": "【ターン1回】このキャラが相手の効果で場を離れる場合、代わりにこのキャラを、このターン中、パワー-2000できる。\n【アタック時】相手のキャラ1枚までを、このターン中、パワー-2000。"
+        }
+      },
+      "keywords": [
+        "Once Per Turn",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "PRB02-002",
@@ -244,6 +268,18 @@
       ],
       "types": [
         "Red-Haired Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] You may trash 1 Character card with 6000 power or more from your hand: Draw 2 cards."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】自分の手札からパワー6000以上のキャラカード1枚を捨てることができる：カード2枚を引く。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
       ],
       "printings": [
         {
@@ -356,6 +392,19 @@
         "Supernovas",
         "Bonney Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Your Opponent's Attack] [Once Per Turn] Set up to 1 of your DON!! cards as active."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【相手のアタック時】【ターン1回】自分のドン‼1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Your Opponent's Attack",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "PRB02-004",
@@ -466,6 +515,18 @@
       "types": [
         "Supernovas",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] [On Play] If your Leader is multicolored and your opponent has 7 or less DON!! cards on their field, your opponent rests 1 of their active DON!! cards at the start of their next Main Phase."
+        },
+        "ja": {
+          "effect": "【自分のターン中】【登場時】自分のリーダーが多色で、相手の場のドン‼が7枚以下の場合、次の相手のメインフェイズ開始時、相手は自身のアクティブのドン‼1枚をレストにする。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Your Turn"
       ],
       "printings": [
         {
@@ -680,6 +741,18 @@
         "Supernovas",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Opponent's Turn] If this Character would be rested by your opponent's Character's effect, you may rest 1 of your other Characters instead.\n[Blocker]"
+        },
+        "ja": {
+          "effect": "【相手のターン中】このキャラが相手のキャラの効果でレストになる場合、代わりに自分の他のキャラ1枚をレストにできる。\n【ブロッカー】"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "Opponent's Turn"
+      ],
       "printings": [
         {
           "id": "PRB02-006",
@@ -892,6 +965,18 @@
         "The Seven Warlords of the Sea",
         "The Sun Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at 5 cards from the top of your deck; reveal up to 1 {The Seven Warlords of the Sea} type card other than [Jinbe] and add it to your hand. Then, place the rest at the bottom of your deck in any order.\n[When Attacking] Place up to 1 Character with a cost of 1 or less at the bottom of the owner's deck."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から5枚を見て、「ジンベエ」以外の特徴《王下七武海》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。\n【アタック時】コスト1以下のキャラ1枚までを、持ち主のデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "PRB02-007",
@@ -1001,6 +1086,18 @@
       "types": [
         "Land of Wano",
         "Former Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On K.O.] Draw 2 cards."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【KO時】カード2枚を引く。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On K.O."
       ],
       "printings": [
         {
@@ -1113,6 +1210,17 @@
         "Cross Guild",
         "Former Baroque Works"
       ],
+      "texts": {
+        "en": {
+          "effect": "This effect can be activated when this Character is rested by your opponent's effect. You may trash this Character and draw 2 cards.\n[Blocker]"
+        },
+        "ja": {
+          "effect": "このキャラが相手の効果でレストになった時、発動できる。このキャラをトラッシュに置き、カード2枚を引くことができる。\n【ブロッカー】"
+        }
+      },
+      "keywords": [
+        "Blocker"
+      ],
       "printings": [
         {
           "id": "PRB02-009",
@@ -1222,6 +1330,18 @@
       ],
       "types": [
         "Big Mom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −2: If your Leader has the {Big Mom Pirates} type and your opponent has 6 or more DON!! cards on their field, draw 2 cards. Then, play up to 1 {Big Mom Pirates} type Character card with 6000 to 8000 power from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】ドン‼-2：自分のリーダーが特徴《ビッグ・マム海賊団》を持ち、相手の場のドン‼が6枚以上ある場合、カード2枚を引く。その後、自分の手札からパワー6000から8000の特徴《ビッグ・マム海賊団》を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play"
       ],
       "printings": [
         {
@@ -1334,6 +1454,18 @@
         "The Seven Warlords of the Sea",
         "Donquixote Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker]\n[On Play] If your Leader is multicolored, add up to 1 DON!! card from your DON!! deck and rest it."
+        },
+        "ja": {
+          "effect": "【ブロッカー】\n【登場時】自分のリーダーが多色の場合、ドン‼デッキからドン‼1枚までを、レストで追加する。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "PRB02-011",
@@ -1443,6 +1575,20 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at 5 cards from the top of your deck; reveal up to 1 {Straw Hat Crew} type card other than [Nami] and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から5枚を見て、「ナミ」以外の特徴《麦わらの一味》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Trigger"
       ],
       "printings": [
         {
@@ -1582,6 +1728,17 @@
         "The Seven Warlords of the Sea",
         "Thriller Bark Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If your Leader has the {Thriller Bark Pirates} type, play up to 1 Character card with a cost of 4 or less from your trash rested. Then, give up to 1 rested DON!! card to your Leader or 1 of your Characters."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダーが特徴《スリラーバーク海賊団》を持つ場合、自分のトラッシュからコスト4以下のキャラカード1枚までを、レストで登場させる。その後、自分のリーダーかキャラ1枚にレストのドン‼1枚までを、付与する。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "PRB02-013",
@@ -1692,6 +1849,17 @@
       "types": [
         "Dressrosa",
         "Revolutionary Army"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If you have 15 or more cards in your trash, give this card in your hand −3 cost.\n[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "手札のこのカードは、自分のトラッシュが15枚以上ある場合、コスト-3。\n【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
       ],
       "printings": [
         {
@@ -1847,6 +2015,18 @@
       "types": [
         "Blackbeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "If your Leader has the {Blackbeard Pirates} type, this Character gains [Blocker] and +4 cost.\n[On K.O.] If your Leader has the {Blackbeard Pirates} type, K.O. up to 1 of your opponent's Characters with a base cost of 4 or less."
+        },
+        "ja": {
+          "effect": "自分のリーダーが特徴《黒ひげ海賊団》を持つ場合、このキャラは【ブロッカー】を得て、コスト+4。\n【KO時】自分のリーダーが特徴《黒ひげ海賊団》を持つ場合、相手の元々のコスト4以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On K.O."
+      ],
       "printings": [
         {
           "id": "PRB02-015",
@@ -1955,6 +2135,20 @@
       ],
       "types": [
         "Land of Wano"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest this Character and add 1 card from the top or bottom of your Life cards to your hand: Up to 1 of your Leader or Character cards gains +3000 power during this turn.",
+          "trigger": "[Trigger] Rest up to 1 of your opponent's Characters with a cost of 4 or less."
+        },
+        "ja": {
+          "effect": "【起動メイン】このキャラをレストにし、自分のライフの上か下から1枚を手札に加えることができる：自分のリーダーかキャラ1枚までを、このターン中、パワー+3000。",
+          "trigger": "【トリガー】相手のコスト4以下のキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Trigger"
       ],
       "printings": [
         {
@@ -2067,6 +2261,20 @@
         "The Seven Warlords of the Sea",
         "Kuja Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may trash 1 card with a [Trigger] from your hand: Your opponent's rested Leader or up to 1 of your opponent's Characters other than [Monkey.D.Luffy] cannot attack until the end of your opponent's next End Phase.",
+          "trigger": "[Trigger] K.O. up to 1 of your opponent's Characters with a cost of 4 or less."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札から【トリガー】を持つカード1枚を捨てることができる：相手のレストのリーダーか、「モンキー・Ｄ・ルフィ」以外の相手のキャラ1枚までは、次の相手のエンドフェイズ終了時まで、アタックできない。",
+          "trigger": "【トリガー】相手のコスト4以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "PRB02-017",
@@ -2175,6 +2383,17 @@
       ],
       "types": [
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If you have a face-up Life card, play up to 1 [Sabo], [Portgas.D.Ace], or [Monkey.D.Luffy] with a cost of 2 from your hand or trash."
+        },
+        "ja": {
+          "effect": "【登場時】自分の表向きのライフがある場合、自分の手札かトラッシュからコスト2の、「サボ」か「ポートガス・D・エース」か「モンキー・Ｄ・ルフィ」1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {

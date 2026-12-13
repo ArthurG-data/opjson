@@ -22,6 +22,17 @@
         "The Four Emperors",
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[End of Your Turn] Add 1 card from the top of your Life cards to your hand."
+        },
+        "ja": {
+          "effect": "【自分のターン終了時】自分のライフの上から1枚を手札に加える。"
+        }
+      },
+      "keywords": [
+        "End of Your Turn"
+      ],
       "printings": [
         {
           "id": "OP02-001",
@@ -207,6 +218,17 @@
       ],
       "types": [
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] When this Leader or any of your Characters is given a DON!! card, give up to 1 of your opponent's Characters with a cost of 7 or less −1 cost during this turn."
+        },
+        "ja": {
+          "effect": "【自分のターン中】このリーダーか自分のキャラにドン‼が付与された時、相手のコスト7以下のキャラ1枚までを、このターン中、コスト-1。"
+        }
+      },
+      "keywords": [
+        "Your Turn"
       ],
       "printings": [
         {
@@ -411,6 +433,19 @@
       "types": [
         "The Four Emperors",
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Up to 1 of your Leader gains +2000 power until the start of your next turn. Then, you cannot add Life cards to your hand using your own effects during this turn.\n[DON!! x2] [When Attacking] K.O. up to 1 of your opponent's Characters with 3000 power or less."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダー1枚までを、次の自分のターン開始時まで、パワー+2000。その後、自分は、このターン中、自分の効果でライフを手札に加えられない。\n【ドン‼×2】【アタック時】相手のパワー3000以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "On Play",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -690,6 +725,17 @@
       ],
       "types": [
         "Mountain Bandits"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at up to 5 cards from the top of your deck; reveal up to 1 red Character with a cost of 1 and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から5枚までを見て、コスト1の赤のキャラ1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -1126,6 +1172,18 @@
       "types": [
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] If you have 2 or less Life cards and your Leader's type includes \"Whitebeard Pirates\", this Character gains [Rush].\n(This card can attack on the turn in which it is played.)"
+        },
+        "ja": {
+          "effect": "【ドン‼×1】自分のライフが2枚以下でかつ、自分のリーダーが『白ひげ海賊団』を含む特徴を持つ場合、このキャラは【速攻】を得る。\n(このカードは登場したターンにアタックできる)"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "Rush"
+      ],
       "printings": [
         {
           "id": "OP02-008",
@@ -1333,6 +1391,17 @@
       "types": [
         "Whitebeard Pirates Allies"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If your Leader's type includes \"Whitebeard Pirates\", give up to 1 of your opponent's Characters −4000 power during this turn and add 1 card from the top of your Life cards to your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダーが『白ひげ海賊団』を含む特徴を持つ場合、相手のキャラ1枚までを、このターン中、パワー-4000し、自分のライフの上から1枚を手札に加える。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP02-009",
@@ -1476,6 +1545,17 @@
       "types": [
         "Mountain Bandits"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest this Character: Play up to 1 red Character other than [Dogura] with a cost of 1 from your hand."
+        },
+        "ja": {
+          "effect": "【起動メイン】このキャラをレストにできる：自分の手札から「ドグラ」以外のコスト1の赤のキャラ1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
+      ],
       "printings": [
         {
           "id": "OP02-010",
@@ -1572,6 +1652,17 @@
       "types": [
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] K.O. up to 1 of your opponent's Characters with 3000 power or less."
+        },
+        "ja": {
+          "effect": "【登場時】相手のパワー3000以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP02-011",
@@ -1636,6 +1727,17 @@
       ],
       "types": [
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
       ],
       "printings": [
         {
@@ -1731,6 +1833,18 @@
       ],
       "types": [
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Give up to 2 of your opponent's Characters −3000 power during this turn. Then, if your Leader's type includes \"Whitebeard Pirates\", this Character gains [Rush] during this turn.\n(This card can attack on the turn in which it is played.)"
+        },
+        "ja": {
+          "effect": "【登場時】相手のキャラ2枚までを、このターン中、パワー-3000。その後、自分のリーダーが『白ひげ海賊団』を含む特徴を持つ場合、このキャラは、このターン中、【速攻】を得る。\n(このカードは登場したターンにアタックできる)"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Rush"
       ],
       "printings": [
         {
@@ -2029,6 +2143,17 @@
       "types": [
         "Whitebeard Pirates Allies"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] This Character can also attack your opponent's active Characters."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】このキャラは相手のアクティブのキャラにもアタックできる。"
+        }
+      },
+      "keywords": [
+        "DON!! x"
+      ],
       "printings": [
         {
           "id": "OP02-014",
@@ -2123,6 +2248,17 @@
       ],
       "types": [
         "Windmill Village"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest this Character: Up to 1 of your red Characters with a cost of 1 gains +3000 power during this turn."
+        },
+        "ja": {
+          "effect": "【起動メイン】このキャラをレストにできる：自分のコスト1の赤のキャラ1枚までを、このターン中、パワー+3000。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
       ],
       "printings": [
         {
@@ -2401,6 +2537,17 @@
       "types": [
         "Mountain Bandits"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Up to 1 of your red Characters with a cost of 1 gains +3000 power during this turn."
+        },
+        "ja": {
+          "effect": "【登場時】自分のコスト1の赤のキャラ1枚までを、このターン中、パワー+3000。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP02-016",
@@ -2496,6 +2643,18 @@
       ],
       "types": [
         "Spade Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x2] [When Attacking] K.O. up to 1 of your opponent's Characters with 2000 power or less."
+        },
+        "ja": {
+          "effect": "【ドン‼×2】【アタック時】相手のパワー2000以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -2604,6 +2763,18 @@
       ],
       "types": [
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On K.O.] You may trash 1 card with a type including \"Whitebeard Pirates\" from your hand: If you have 2 or less Life cards, play this Character card from your trash rested."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【KO時】自分の手札から『白ひげ海賊団』を含む特徴を持つカード1枚を捨てることができる：自分のライフが2枚以下の場合、このキャラカードをトラッシュからレストで登場させる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On K.O."
       ],
       "printings": [
         {
@@ -2988,6 +3159,18 @@
       "types": [
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [Your Turn] All of your Characters with a type including \"Whitebeard Pirates\" gain +1000 power."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【自分のターン中】自分の『白ひげ海賊団』を含む特徴を持つキャラすべてを、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "Your Turn"
+      ],
       "printings": [
         {
           "id": "OP02-019",
@@ -3219,6 +3402,20 @@
         "The Four Emperors",
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] If your Leader's type includes \"Whitebeard Pirates\", K.O. up to 1 of your opponent's Characters with 3000 power or less.",
+          "trigger": "[Trigger] Give up to 1 of your opponent's Leader or Character cards −3000 power during this turn."
+        },
+        "ja": {
+          "effect": "【メイン】自分のリーダーが『白ひげ海賊団』を含む特徴を持つ場合、相手のパワー3000以下のキャラ1枚までを、KOする。",
+          "trigger": "【トリガー】相手のリーダーかキャラ1枚までを、このターン中、パワー-3000。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP02-021",
@@ -3278,6 +3475,20 @@
       ],
       "types": [
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Look at 5 cards from the top of your deck; reveal up to 1 Character card with a type including \"Whitebeard Pirates\" and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+          "trigger": "[Trigger] Activate this card's [Main] effect."
+        },
+        "ja": {
+          "effect": "【メイン】自分のデッキの上から5枚を見て、『白ひげ海賊団』を含む特徴を持つキャラカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。",
+          "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
       ],
       "printings": [
         {
@@ -3435,6 +3646,20 @@
         "The Four Emperors",
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] If you have 3 or less Life cards, you cannot add Life cards to your hand using your own effects during this turn.",
+          "trigger": "[Trigger] Up to 1 of your Leader gains +1000 power during this turn."
+        },
+        "ja": {
+          "effect": "【メイン】自分のライフが3以下の場合、自分は、このターン中、自分の効果でライフを手札に加えられない。",
+          "trigger": "【トリガー】自分のリーダー1枚までを、このターン中、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP02-023",
@@ -3555,6 +3780,20 @@
       "types": [
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] If you have 1 or less Life cards, your [Edward.Newgate] and all your Characters with a type including \"Whitebeard Pirates\" gain +2000 power.",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【自分のターン中】自分のライフが1枚以下の場合、自分の「エドワード・ニューゲート」と『白ひげ海賊団』を含む特徴を持つキャラすべてを、パワー+2000。",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "Trigger",
+        "Your Turn"
+      ],
       "printings": [
         {
           "id": "OP02-024",
@@ -3648,6 +3887,18 @@
       "types": [
         "Land of Wano",
         "The Akazaya Nine"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] If you have 1 or less Characters, the next time you play a {Land of Wano} type Character card with a cost of 3 or more from your hand during this turn, the cost will be reduced by 1."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】自分のキャラが1枚以下の場合、このターン中、次に自分が手札から登場させるコスト3以上の特徴《ワノ国》を持つキャラカードの支払うコストは1少なくなる。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Once Per Turn"
       ],
       "printings": [
         {
@@ -3756,6 +4007,17 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Once Per Turn] When you play a Character with no base effect from your hand, if you have 3 or less Characters, set up to 2 of your DON!! cards as active."
+        },
+        "ja": {
+          "effect": "【ターン1回】自分が元々の効果のないキャラを手札から登場させた時、自分のキャラが3枚以下の場合、自分のドン‼2枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "Once Per Turn"
       ],
       "printings": [
         {
@@ -3867,6 +4129,14 @@
         "Land of Wano",
         "The Akazaya Nine"
       ],
+      "texts": {
+        "en": {
+          "effect": "If all of your DON!! cards are rested, this Character cannot be removed from the field by your opponent's effects."
+        },
+        "ja": {
+          "effect": "自分のドン‼すべてがレストの場合、このキャラは相手の効果で場を離れない。"
+        }
+      },
       "printings": [
         {
           "id": "OP02-027",
@@ -4083,6 +4353,17 @@
       "types": [
         "Minks"
       ],
+      "texts": {
+        "en": {
+          "effect": "[End of Your Turn] Set up to 1 of your DON!! cards as active."
+        },
+        "ja": {
+          "effect": "【自分のターン終了時】自分のドン‼1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "End of Your Turn"
+      ],
       "printings": [
         {
           "id": "OP02-029",
@@ -4160,6 +4441,19 @@
       "types": [
         "Land of Wano",
         "Kouzuki Clan"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] ③ (You may rest the specified number of DON!! cards in your cost area.): Set this Character as active.\n[On K.O.] Play up to 1 green {Land of Wano} type Character card with a cost of 3 from your deck. Then, shuffle your deck."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】③(コストエリアのドン‼を指定の数レストにできる)：このキャラをアクティブにする。\n【KO時】自分のデッキからコスト3の緑の特徴《ワノ国》を持つキャラカード1枚までを、登場させる。その後、デッキをシャッフルする。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "On K.O.",
+        "Once Per Turn"
       ],
       "printings": [
         {
@@ -4270,6 +4564,17 @@
       "types": [
         "Land of Wano",
         "Kouzuki Clan"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If you have a [Kouzuki Oden] Character, this Character gains [Blocker].\n(After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "自分のキャラの「光月おでん」がいる場合、このキャラは【ブロッカー】を得る。\n(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
       ],
       "printings": [
         {
@@ -4413,6 +4718,17 @@
       ],
       "types": [
         "Minks"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] ② (You may rest the specified number of DON!! cards in your cost area.): Set up to 1 of your {Minks} type Characters with a cost of 5 or less as active."
+        },
+        "ja": {
+          "effect": "【登場時】②(コストエリアのドン‼を指定の数レストにできる)：自分のコスト5以下の特徴《ミンク族》を持つキャラ1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -4632,6 +4948,18 @@
         "FILM",
         "Animal",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] Rest up to 1 of your opponent's Characters with a cost of 2 or less."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【アタック時】相手のコスト2以下のキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -4864,6 +5192,17 @@
         "FILM",
         "Supernovas",
         "Heart Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] ➀ (You may rest the specified number of DON!! cards in your cost area.) You may return this Character to the owner's hand: Play up to 1 Character with a cost of 3 from your hand."
+        },
+        "ja": {
+          "effect": "【起動メイン】➀(コストエリアのドン‼を指定の数レストにできる)，このキャラを持ち主の手札に戻すことができる：自分の手札からコスト3のキャラ1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
       ],
       "printings": [
         {
@@ -5189,6 +5528,18 @@
         "FILM",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play]/[When Attacking] ➀ (You may rest the specified number of DON!! cards in your cost area.): Look at 3 cards from the top of your deck; reveal up to 1 {FILM} type card other than [Nami] and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+        },
+        "ja": {
+          "effect": "【登場時】/【アタック時】➀(コストエリアのドン‼を指定の数レストにできる)：自分のデッキの上から3枚を見て、「ナミ」以外の特徴《FILM》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP02-036",
@@ -5341,6 +5692,17 @@
         "FILM",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Play up to 1 {FILM} or {Straw Hat Crew} type Character card with a cost of 2 or less from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札からコスト2以下の特徴《FILM》か《麦わらの一味》を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP02-037",
@@ -5460,6 +5822,17 @@
         "Minks",
         "Land of Wano",
         "The Akazaya Nine"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
       ],
       "printings": [
         {
@@ -5678,6 +6051,17 @@
         "FILM",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Play up to 1 {FILM} or {Straw Hat Crew} type Character card with a cost of 3 or less from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札からコスト3以下の特徴《FILM》か《麦わらの一味》を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP02-040",
@@ -5798,6 +6182,18 @@
         "FILM",
         "Supernovas",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] Play up to 1 {FILM} or {Straw Hat Crew} type Character card with a cost of 4 or less from your hand."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】自分の手札からコスト4以下の特徴《FILM》か《麦わらの一味》を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
       ],
       "printings": [
         {
@@ -5933,6 +6329,17 @@
       ],
       "types": [
         "Land of Wano"
+      ],
+      "texts": {
+        "en": {
+          "effect": "Also treat this card's name as [Kouzuki Oden] according to the rules.\n[On Play] Rest up to 1 of your opponent's Characters with a cost of 6 or less."
+        },
+        "ja": {
+          "effect": "ルール上、このカードはカード名を「光月おでん」としても扱う。\n【登場時】相手のコスト6以下のキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -6149,6 +6556,17 @@
       "types": [
         "Minks"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Play up to 1 {Minks} type Character card other than [Wanda] with a cost of 3 or less from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札から「ワンダ」以外のコスト3以下の特徴《ミンク族》を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP02-044",
@@ -6241,6 +6659,20 @@
         "FILM",
         "Supernovas",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your Leader or Character cards gains +6000 power during this battle. Then, play up to 1 Character card with a cost of 3 or less and no base effect from your hand.",
+          "trigger": "[Trigger] Rest up to 1 of your opponent's Leader or Character cards with a cost of 5 or less."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+6000。その後、自分の手札からコスト3以下の元々の効果のないキャラカード1枚までを、登場させる。",
+          "trigger": "【トリガー】相手のリーダーかコスト5以下のキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
       ],
       "printings": [
         {
@@ -6357,6 +6789,20 @@
         "FILM",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] K.O. up to 1 of your opponent's rested Characters with a cost of 4 or less.",
+          "trigger": "[Trigger] Play up to 1 Character card with a cost of 4 or less and no base effect from your hand."
+        },
+        "ja": {
+          "effect": "【メイン】相手のレストのコスト4以下のキャラ1枚までを、KOする。",
+          "trigger": "【トリガー】自分の手札からコスト4以下の元々の効果のないキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP02-046",
@@ -6447,6 +6893,20 @@
         "Land of Wano",
         "Kouzuki Clan"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Rest up to 1 of your opponent's Characters with a cost of 4 or less.",
+          "trigger": "[Trigger] K.O. up to 1 of your opponent's rested Characters with a cost of 3 or less."
+        },
+        "ja": {
+          "effect": "【メイン】相手のコスト4以下のキャラ1枚までを、レストにする。",
+          "trigger": "【トリガー】相手のレストのコスト3以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP02-047",
@@ -6506,6 +6966,17 @@
       ],
       "types": [
         "Land of Wano"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may trash 1 {Land of Wano} type card from your hand and rest this Stage: Set up to 1 of your DON!! cards as active."
+        },
+        "ja": {
+          "effect": "【起動メイン】自分の手札から特徴《ワノ国》を持つカード1枚を捨て、このステージをレストにできる：自分のドン‼1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
       ],
       "printings": [
         {
@@ -6600,6 +7071,17 @@
       "types": [
         "Impel Down",
         "Revolutionary Army"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[End of Your Turn] If you have 0 cards in your hand, draw 2 cards."
+        },
+        "ja": {
+          "effect": "【自分のターン終了時】自分の手札が0枚の場合、カード2枚を引く。"
+        }
+      },
+      "keywords": [
+        "End of Your Turn"
       ],
       "printings": [
         {
@@ -6710,6 +7192,17 @@
         "Impel Down",
         "Revolutionary Army"
       ],
+      "texts": {
+        "en": {
+          "effect": "If you have 1 or less cards in your hand, this Character gains +2000 power.\n[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "自分の手札が1枚以下の場合、このキャラはパワー+2000。\n【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
+      ],
       "printings": [
         {
           "id": "OP02-050",
@@ -6775,6 +7268,17 @@
       "types": [
         "Impel Down",
         "Revolutionary Army"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Draw card(s) so that you have 3 cards in your hand and then play up to 1 blue {Impel Down} type Character card with a cost of 6 or less from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札が3枚になるようにカードを引き、自分の手札から、コスト6以下の青の特徴《インペルダウン》を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -6885,6 +7389,17 @@
       ],
       "types": [
         "Buggy Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If you have [Mohji], draw 2 cards and trash 1 card from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分の「モージ」がいる場合、カード2枚を引き、自分の手札1枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -7500,6 +8015,19 @@
         "The Seven Warlords of the Sea",
         "Donquixote Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at 3 cards from the top of your deck and place them at the top or bottom of the deck in any order.\n[DON!! x1] [When Attacking] You may trash 1 card from your hand: Place up to 1 of your opponent's Characters with a cost of 1 or less at the bottom of the owner's deck."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から3枚を見て、好きな順番に並び替え、デッキの上か下に置く。\n【ドン‼×1】【アタック時】自分の手札1枚を捨てることができる：相手のコスト1以下のキャラ1枚までを、持ち主のデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "On Play",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP02-056",
@@ -7596,6 +8124,17 @@
       "types": [
         "The Seven Warlords of the Sea",
         "Revolutionary Army"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at 2 cards from the top of your deck; reveal up to 1 {The Seven Warlords of the Sea} type card and add it to your hand. Then, place the rest at the top or bottom of the deck in any order."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から2枚を見て、特徴《王下七武海》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番に並び替え、デッキの上か下に置く。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -7736,6 +8275,17 @@
         "Impel Down",
         "Buggy Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at 5 cards from the top of your deck; reveal up to 1 blue {Impel Down} type card other than [Buggy] and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から5枚を見て、「バギー」以外の青の特徴《インペルダウン》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP02-058",
@@ -7847,6 +8397,17 @@
         "Impel Down",
         "The Seven Warlords of the Sea",
         "Kuja Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[When Attacking] Draw 1 card and trash 1 card from your hand. Then, trash up to 3 cards from your hand."
+        },
+        "ja": {
+          "effect": "【アタック時】カード1枚を引き、自分の手札1枚を捨てる。その後、自分の手札3枚までを捨てる。"
+        }
+      },
+      "keywords": [
+        "When Attacking"
       ],
       "printings": [
         {
@@ -8167,6 +8728,18 @@
         "Giant",
         "Revolutionary Army"
       ],
+      "texts": {
+        "en": {
+          "effect": "[When Attacking] If you have 1 or less cards in your hand, your opponent cannot activate the [Blocker] of any Character with a cost of 5 or less during this battle."
+        },
+        "ja": {
+          "effect": "【アタック時】自分の手札が1枚以下の場合、相手は、このバトル中、コスト5以下のキャラの【ブロッカー】を発動できない。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP02-061",
@@ -8262,6 +8835,19 @@
       "types": [
         "Impel Down",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play]/[When Attacking] You may trash 2 cards from your hand: Return up to 1 Character with a cost of 4 or less to the owner's hand. Then, this Character gains [Double Attack] during this turn.\n(This card deals 2 damage.)"
+        },
+        "ja": {
+          "effect": "【登場時】/【アタック時】自分の手札2枚を捨てることができる：コスト4以下のキャラ1枚までを、持ち主の手札に戻す。その後、このキャラは、このターン中、【ダブルアタック】を得る。\n(このカードが与えるダメージは2になる)"
+        }
+      },
+      "keywords": [
+        "Double Attack",
+        "On Play",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -8373,6 +8959,17 @@
       "types": [
         "Impel Down",
         "Former Baroque Works"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Add up to 1 blue Event card with a cost of 1 from your trash to your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分のトラッシュからコスト1の青のイベント1枚までを、手札に加える。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -8665,6 +9262,18 @@
         "Impel Down",
         "Former Baroque Works"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] You may trash 1 card from your hand: Place up to 1 Character with a cost of 2 or less at the bottom of the owner's deck. Then, at the end of this battle, place this Character at the bottom of the owner's deck."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【アタック時】自分の手札1枚を捨てることができる：コスト2以下のキャラ1枚までを、持ち主のデッキの下に置く。その後、このバトル終了時、このキャラを持ち主のデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP02-064",
@@ -8732,6 +9341,18 @@
         "Impel Down",
         "Former Baroque Works"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[End of Your Turn] You may trash 1 card from your hand: Set this Character as active."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【自分のターン終了時】自分の手札1枚を捨てることができる：このキャラをアクティブにする。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "End of Your Turn"
+      ],
       "printings": [
         {
           "id": "OP02-065",
@@ -8792,6 +9413,20 @@
       ],
       "types": [
         "Impel Down"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] You may trash 2 cards from your hand: If your Leader has the {Impel Down} type, draw up to 2 cards.",
+          "trigger": "[Trigger] Draw 2 cards."
+        },
+        "ja": {
+          "effect": "【メイン】自分の手札2枚を捨てることができる：自分のリーダーが特徴《インペルダウン》を持つ場合、カード2枚までを引く。",
+          "trigger": "【トリガー】カード2枚を引く。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
       ],
       "printings": [
         {
@@ -8883,6 +9518,20 @@
         "Fish-Man",
         "Impel Down"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Return up to 1 Character with a cost of 4 or less to the owner's hand.",
+          "trigger": "[Trigger] Activate this card's [Main] effect."
+        },
+        "ja": {
+          "effect": "【メイン】コスト4以下のキャラ1枚までを、持ち主の手札に戻す。",
+          "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP02-067",
@@ -8971,6 +9620,20 @@
       "types": [
         "Impel Down",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] You may trash 1 card from your hand: Up to 1 of your Leader or Character cards gains +3000 power during this battle.",
+          "trigger": "[Trigger] Return up to 1 Character with a cost of 2 or less to the owner's hand."
+        },
+        "ja": {
+          "effect": "【カウンター】自分の手札1枚を捨てることができる：自分のリーダーかキャラ1枚までを、このバトル中、パワー+3000。",
+          "trigger": "【トリガー】コスト2以下のキャラ1枚までを、持ち主の手札に戻す。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
       ],
       "printings": [
         {
@@ -9133,6 +9796,20 @@
         "Impel Down",
         "Revolutionary Army"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your Leader or Character cards gains +6000 power during this battle. Then, draw cards so that you have 2 cards in your hand.",
+          "trigger": "[Trigger] Return up to 1 Character with a cost of 7 or less to the owner's hand."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+6000。その後、自分の手札が2枚になるようにカードを引く。",
+          "trigger": "【トリガー】コスト7以下のキャラ1枚までを、持ち主の手札に戻す。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP02-069",
@@ -9221,6 +9898,17 @@
       ],
       "types": [
         "Impel Down"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest this Stage: If your Leader is [Emporio.Ivankov], draw 1 card and trash 1 card from your hand. Then, trash up to 3 cards from your hand."
+        },
+        "ja": {
+          "effect": "【起動メイン】このステージをレストにできる：自分のリーダーが「エンポリオ・イワンコフ」の場合、カード1枚を引き、自分の手札1枚を捨てる。その後、自分の手札3枚までを捨てる。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
       ],
       "printings": [
         {
@@ -9315,6 +10003,18 @@
       "types": [
         "Impel Down"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] [Once Per Turn] When a DON!! card on the field is returned to your DON!! deck, this Leader gains +1000 power during this turn."
+        },
+        "ja": {
+          "effect": "【自分のターン中】【ターン1回】場のドン‼がドン‼デッキに戻された時、このリーダーは、このターン中、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "Once Per Turn",
+        "Your Turn"
+      ],
       "printings": [
         {
           "id": "OP02-071",
@@ -9338,7 +10038,8 @@
             "name": "Magellan (071)",
             "match": "image",
             "distance": 5
-          }
+          },
+          "printedText": "[Your Turn] [Once Per Turn] When a DON!! card on your field is returned to your DON!! deck, this Leader gains +1000 power during this turn."
         },
         {
           "id": "OP02-071_p1",
@@ -9365,7 +10066,8 @@
           },
           "treatments": [
             "alternate_art"
-          ]
+          ],
+          "printedText": "[Your Turn] [Once Per Turn] When a DON!! card on your field is returned to your DON!! deck, this Leader gains +1000 power during this turn."
         },
         {
           "id": "OP02-071~ja",
@@ -9423,6 +10125,18 @@
       "types": [
         "FILM",
         "Neo Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[When Attacking] DON!! −4 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. up to 1 of your opponent's Characters with a cost of 3 or less. Then, this Leader gains +1000 power during this turn."
+        },
+        "ja": {
+          "effect": "【アタック時】ドン‼-4(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手のコスト3以下のキャラ1枚までを、KOする。その後、このリーダーは、このターン中、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -9531,6 +10245,17 @@
       ],
       "types": [
         "Impel Down"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Play up to 1 {Jailer Beast} type Character card from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札から特徴《獄卒獣》を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -9670,6 +10395,17 @@
       "types": [
         "Impel Down"
       ],
+      "texts": {
+        "en": {
+          "effect": "Your [Blugori] gains [Blocker].\n(After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "自分の「ブルゴリ」は【ブロッカー】を得る。\n(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
+      ],
       "printings": [
         {
           "id": "OP02-074",
@@ -9767,6 +10503,18 @@
         "FILM",
         "Golden Lion Pirates"
       ],
+      "texts": {
+        "en": {
+          "trigger": "[Trigger] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Play this card."
+        },
+        "ja": {
+          "trigger": "【トリガー】ドン‼-1(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP02-075",
@@ -9832,6 +10580,18 @@
       ],
       "types": [
         "Impel Down"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. up to 1 of your opponent's Characters with a cost of 1 or less."
+        },
+        "ja": {
+          "effect": "【登場時】ドン‼-1(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手のコスト1以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play"
       ],
       "printings": [
         {
@@ -9996,6 +10756,18 @@
         "Animal Kingdom Pirates",
         "SMILE"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −2 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Play up to 1 {SMILE} type Character card other than [Daifugo] with a cost of 3 or less from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】ドン‼-2(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：自分の手札から「ダイフゴー」以外のコスト3以下の特徴《SMILE》を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP02-078",
@@ -10092,6 +10864,18 @@
       "types": [
         "FILM",
         "The Pirates Fest"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Rest up to 1 of your opponent's Characters with a cost of 4 or less."
+        },
+        "ja": {
+          "effect": "【登場時】ドン‼-1(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手のコスト4以下のキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play"
       ],
       "printings": [
         {
@@ -10286,6 +11070,17 @@
       "types": [
         "Impel Down"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
+      ],
       "printings": [
         {
           "id": "OP02-081",
@@ -10381,6 +11176,18 @@
       "types": [
         "World Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] DON!! −8 (You may return the specified number of DON!! cards from your field to your DON!! deck.): This Character gains +792000 power during this turn."
+        },
+        "ja": {
+          "effect": "【起動メイン】ドン‼-8(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：このキャラは、このターン中、パワー+792000。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "DON!! -"
+      ],
       "printings": [
         {
           "id": "OP02-082",
@@ -10474,6 +11281,17 @@
       ],
       "types": [
         "Impel Down"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at 5 cards from the top of your deck; reveal up to 1 purple {Impel Down} type card other than [Hannyabal] and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から5枚を見て、「ハンニャバル」以外の紫の特徴《インペルダウン》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -10637,6 +11455,19 @@
       "types": [
         "Impel Down"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Your opponent returns 1 DON!! card from their field to their DON!! deck.\n[Opponent's Turn] When this Character is K.O.'d, your opponent returns 2 DON!! cards from their field to their DON!! deck."
+        },
+        "ja": {
+          "effect": "【登場時】ドン‼-1(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手は自身の場のドン‼1枚をドン‼デッキに戻す。\n【相手のターン中】このキャラがKOされた時、相手は自身の場のドン‼2枚をドン‼デッキに戻す。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play",
+        "Opponent's Turn"
+      ],
       "printings": [
         {
           "id": "OP02-085",
@@ -10791,6 +11622,18 @@
         "Impel Down",
         "Jailer Beast"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On K.O.] If your Leader has the {Impel Down} type, add up to 1 DON!! card from your DON!! deck and rest it."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【KO時】自分のリーダーが特徴《インペルダウン》を持つ場合、ドン‼デッキからドン‼1枚までをレストで追加する。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On K.O."
+      ],
       "printings": [
         {
           "id": "OP02-086",
@@ -10934,6 +11777,18 @@
       "types": [
         "Impel Down",
         "Jailer Beast"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Double Attack] (This card deals 2 damage.)\n[On K.O.] If your Leader has the {Impel Down} type, add up to 1 DON!! card from your DON!! deck and rest it."
+        },
+        "ja": {
+          "effect": "【ダブルアタック】(このカードが与えるダメージは2になる)\n【KO時】自分のリーダーが特徴《インペルダウン》を持つ場合、ドン‼デッキからドン‼1枚までをレストで追加する。"
+        }
+      },
+      "keywords": [
+        "Double Attack",
+        "On K.O."
       ],
       "printings": [
         {
@@ -11122,6 +11977,21 @@
       ],
       "types": [
         "Impel Down"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Give up to a total of 2 of your opponent's Leader or Character cards −3000 power during this turn.",
+          "trigger": "[Trigger] If your opponent has 6 or more DON!! cards on their field, your opponent returns 1 DON!! card from their field to their DON!! deck."
+        },
+        "ja": {
+          "effect": "【カウンター】ドン‼-1(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手のリーダーかキャラ合計2枚までを、このターン中、パワー-3000。",
+          "trigger": "【トリガー】相手の場にドン‼が6枚以上ある場合、相手は自身の場のドン‼1枚をドン‼デッキに戻す。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "DON!! -",
+        "Trigger"
       ],
       "printings": [
         {
@@ -11341,6 +12211,21 @@
       "types": [
         "Impel Down"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Give up to 1 of your opponent's Characters −3000 power during this turn.",
+          "trigger": "[Trigger] If your opponent has 6 or more DON!! cards on their field, your opponent returns 1 DON!! card from their field to their DON!! deck."
+        },
+        "ja": {
+          "effect": "【メイン】ドン‼-1(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手のキャラ1枚までを、このターン中、パワー-3000。",
+          "trigger": "【トリガー】相手の場にドン‼が6枚以上ある場合、相手は自身の場のドン‼1枚をドン‼デッキに戻す。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP02-090",
@@ -11430,6 +12315,20 @@
       "types": [
         "Impel Down"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Add up to 1 DON!! card from your DON!! deck and set it as active.",
+          "trigger": "[Trigger] If your opponent has 6 or more DON!! cards on their field, your opponent returns 1 DON!! card from their field to their DON!! deck."
+        },
+        "ja": {
+          "effect": "【メイン】ドン‼デッキからドン‼1枚までをアクティブで追加する。",
+          "trigger": "【トリガー】相手の場にドン‼が6枚以上ある場合、相手は自身の場のドン‼1枚をドン‼デッキに戻す。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP02-091",
@@ -11518,6 +12417,17 @@
       ],
       "types": [
         "Impel Down"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may trash 1 card from your hand and rest this Stage: Look at 3 cards from the top of your deck; reveal up to 1 {Impel Down} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+        },
+        "ja": {
+          "effect": "【起動メイン】自分の手札1枚を捨て、このステージをレストにできる：自分のデッキの上から3枚を見て、特徴《インペルダウン》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
       ],
       "printings": [
         {
@@ -11611,6 +12521,19 @@
       ],
       "types": [
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [Activate: Main] [Once Per Turn] Give up to 1 of your opponent's Characters −1 cost during this turn. Then, if there is a Character with a cost of 0, this Leader gains +1000 power during this turn."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【起動メイン】【ターン1回】相手のキャラ1枚までを、このターン中、コスト-1。その後、コスト0のキャラがいる場合、このリーダーは、このターン中、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "DON!! x",
+        "Once Per Turn"
       ],
       "printings": [
         {
@@ -11761,6 +12684,18 @@
       "types": [
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [Once Per Turn] When this Character battles and K.O.'s your opponent's Character, set this Character as active."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【ターン1回】このキャラのバトルによって相手のキャラをKOした時、このキャラをアクティブにする。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "OP02-094",
@@ -11854,6 +12789,17 @@
       ],
       "types": [
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If there is a Character with a cost of 0, this Character gains [Banish].\n(When this card deals damage, the target card is trashed without activating its Trigger.)"
+        },
+        "ja": {
+          "effect": "コスト0のキャラがいる場合、このキャラは【バニッシュ】を得る。\n(このカードがダメージを与えた場合、トリガーは発動せずそのカードはトラッシュに置かれる)"
+        }
+      },
+      "keywords": [
+        "Banish"
       ],
       "printings": [
         {
@@ -11949,6 +12895,18 @@
       ],
       "types": [
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Draw 1 card.\n[When Attacking] Give up to 1 of your opponent's Characters −4 cost during this turn."
+        },
+        "ja": {
+          "effect": "【登場時】カード1枚を引く。\n【アタック時】相手のキャラ1枚までを、このターン中、コスト-4。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -12281,6 +13239,17 @@
       ],
       "types": [
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may trash 1 card from your hand: K.O. up to 1 of your opponent's Characters with a cost of 3 or less."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札1枚を捨てることができる：相手のコスト3以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -12662,6 +13631,17 @@
       "types": [
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may trash 1 card from your hand: K.O. up to 1 of your opponent's Characters with a cost of 5 or less."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札1枚を捨てることができる：相手のコスト5以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP02-099",
@@ -12939,6 +13919,14 @@
       "types": [
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "If you have [Fullbody], this Character cannot be K.O.'d in battle."
+        },
+        "ja": {
+          "effect": "自分の「フルボディ」がいる場合、このキャラはバトルでKOされない。"
+        }
+      },
       "printings": [
         {
           "id": "OP02-100",
@@ -13033,6 +14021,18 @@
       ],
       "types": [
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[When Attacking] If there is a Character with a cost of 0, your opponent cannot activate the [Blocker] of any Character with a cost of 5 or less during this battle."
+        },
+        "ja": {
+          "effect": "【アタック時】コスト0のキャラがいる場合、相手は、このバトル中、コスト5以下のキャラの【ブロッカー】を発動できない。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -13130,6 +14130,17 @@
       "types": [
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "This Character cannot be K.O.'d by effects.\n[When Attacking] If there is a Character with a cost of 0, this Character gains +2000 power during this battle."
+        },
+        "ja": {
+          "effect": "このキャラは効果でKOされない。\n【アタック時】コスト0のキャラがいる場合、このキャラは、このバトル中、パワー+2000。"
+        }
+      },
+      "keywords": [
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP02-102",
@@ -13196,6 +14207,18 @@
       "types": [
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] Give up to 1 of your opponent's Characters −2 cost during this turn."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【アタック時】相手のキャラ1枚までを、このターン中、コスト-2。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP02-103",
@@ -13261,6 +14284,17 @@
       ],
       "types": [
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "Trigger"
       ],
       "printings": [
         {
@@ -13356,6 +14390,18 @@
       ],
       "types": [
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] Give up to 1 of your opponent's Characters −3 cost during this turn."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【アタック時】相手のキャラ1枚までを、このターン中、コスト-3。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -13510,6 +14556,17 @@
       ],
       "types": [
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Give up to 1 of your opponent's Characters −2 cost during this turn."
+        },
+        "ja": {
+          "effect": "【登場時】相手のキャラ1枚までを、このターン中、コスト-2。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -14020,6 +15077,17 @@
         "Navy",
         "Donquixote Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
+      ],
       "printings": [
         {
           "id": "OP02-108",
@@ -14416,6 +15484,18 @@
       "types": [
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Block] Select up to 1 of your opponent's Characters with a cost of 6 or less. The selected Character cannot attack during this turn."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【ブロック時】相手のコスト6以下のキャラ1枚までを選ぶ。選んだキャラは、このターン中、アタックできない。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Block"
+      ],
       "printings": [
         {
           "id": "OP02-110",
@@ -14481,6 +15561,17 @@
       ],
       "types": [
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[When Attacking] If you have [Jango], this card gains +3000 power during this battle."
+        },
+        "ja": {
+          "effect": "【アタック時】自分の「ジャンゴ」がいる場合、このバトル中、このカードのパワー+3000。"
+        }
+      },
+      "keywords": [
+        "When Attacking"
       ],
       "printings": [
         {
@@ -14578,6 +15669,17 @@
       "types": [
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest this Character: Give up to 1 of your opponent's Characters −1 cost during this turn. Then, up to 1 of your Leader or Character cards gains +1000 power during this turn."
+        },
+        "ja": {
+          "effect": "【起動メイン】このキャラをレストにできる：相手のキャラ1枚までを、このターン中、コスト-1。その後、自分のリーダーかキャラ1枚までを、このターン中、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
+      ],
       "printings": [
         {
           "id": "OP02-112",
@@ -14673,6 +15775,20 @@
       ],
       "types": [
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[When Attacking] Give up to 1 of your opponent's Characters −2 cost during this turn. Then, if there is a Character with a cost of 0, this Character gains +2000 power during this battle.",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【アタック時】相手のキャラ1枚までを、このターン中、コスト-2。その後、コスト0のキャラがいる場合、このキャラは、このバトル中、パワー+2000。",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "Trigger",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -14811,6 +15927,18 @@
       ],
       "types": [
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Opponent's Turn] This Character gains +1000 power and cannot be K.O.'d by effects.\n[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "【相手のターン中】このキャラは効果でKOされず、パワー+1000。\n【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "Opponent's Turn"
       ],
       "printings": [
         {
@@ -15047,6 +16175,18 @@
       ],
       "types": [
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x2] [When Attacking] K.O. up to 1 of your opponent's Characters with a cost of 0."
+        },
+        "ja": {
+          "effect": "【ドン‼×2】【アタック時】相手のコスト0のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -15290,6 +16430,20 @@
       ],
       "types": [
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Give up to 1 of your opponent's Characters −5 cost during this turn.",
+          "trigger": "[Trigger] K.O. up to 1 of your opponent's Characters with a cost of 3 or less."
+        },
+        "ja": {
+          "effect": "【メイン】相手のキャラ1枚までを、このターン中、コスト-5。",
+          "trigger": "【トリガー】相手のコスト3以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
       ],
       "printings": [
         {
@@ -15572,6 +16726,20 @@
       "types": [
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] You may trash 1 card from your hand: Select up to 1 of your Characters. The selected Character cannot be K.O.'d during this battle.",
+          "trigger": "[Trigger] K.O. up to 1 of your opponent's Stages with a cost of 3 or less."
+        },
+        "ja": {
+          "effect": "【カウンター】自分の手札1枚を捨てることができる：自分のキャラ1枚までを選ぶ。選んだキャラは、このバトル中、KOされない。",
+          "trigger": "【トリガー】相手のコスト3以下のステージ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP02-118",
@@ -15661,6 +16829,20 @@
       "types": [
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] K.O. up to 1 of your opponent's Characters with a cost of 1 or less.",
+          "trigger": "[Trigger] Draw 2 cards and trash 1 card from your hand."
+        },
+        "ja": {
+          "effect": "【メイン】相手のコスト1以下のキャラ1枚までを、KOする。",
+          "trigger": "【トリガー】カード2枚を引き、自分の手札1枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP02-119",
@@ -15724,6 +16906,18 @@
       ],
       "types": [
         "FILM"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −2 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Your Leader and all of your Characters gain +1000 power until the start of your next turn."
+        },
+        "ja": {
+          "effect": "【登場時】ドン‼-2(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：自分のリーダーとキャラすべてを、次の自分のターン開始時まで、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play"
       ],
       "printings": [
         {
@@ -15916,6 +17110,18 @@
       ],
       "types": [
         "Former Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] Give all of your opponent's Characters −5 cost.\n[On Play] K.O. up to 1 of your opponent's Characters with a cost of 0."
+        },
+        "ja": {
+          "effect": "【自分のターン中】相手のキャラすべてをコスト-5。\n【登場時】相手のコスト0のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Your Turn"
       ],
       "printings": [
         {

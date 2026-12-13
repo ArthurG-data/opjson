@@ -1,0 +1,46 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ArthurG-data/opjson/schema/rulings.schema.json",
+  "title": "opjson official Q&A rulings",
+  "description": "rules/rulings.json: official Bandai FAQ / Card Q&A documents and extracted rulings keyed by card number or general rules.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["source", "documents", "rulings"],
+  "properties": {
+    "fetchedThrough": {"type": "string", "format": "date"},
+    "source": {"type": "string", "format": "uri"},
+    "documents": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "title", "url"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "title": {"type": "string", "minLength": 1},
+          "set": {"type": "string", "minLength": 1},
+          "updated": {"type": "string", "format": "date"},
+          "url": {"type": "string", "format": "uri"}
+        }
+      }
+    },
+    "rulings": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "document", "question", "answer", "source"],
+        "properties": {
+          "id": {"type": "string", "minLength": 1},
+          "card": {"type": "string", "pattern": "^([A-Z]+[0-9]*-[0-9]{3}|DON)$"},
+          "category": {"type": "string", "minLength": 1},
+          "document": {"type": "string", "minLength": 1},
+          "date": {"type": "string", "format": "date"},
+          "question": {"type": "string", "minLength": 1},
+          "answer": {"type": "string", "minLength": 1},
+          "source": {"type": "string", "format": "uri"}
+        }
+      }
+    }
+  }
+}

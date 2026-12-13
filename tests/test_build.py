@@ -108,7 +108,7 @@ def test_meta_date_is_the_utc_day_of_the_last_commit_that_changed_the_data(tmp_p
 def test_meta_date_refuses_a_history_without_a_data_commit(tmp_path):
     repo = git_repo(tmp_path)
     git_commit(repo, "tools/build.py", "2026-03-05T12:00:00+00:00")
-    with pytest.raises(build.Invalid, match="no commit changed sets/, data/ or legality/"):
+    with pytest.raises(build.Invalid, match="no commit changed sets/, data/, legality/ or rules/"):
         build.data_date(repo)
 
 

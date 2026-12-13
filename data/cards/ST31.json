@@ -22,6 +22,19 @@
       "types": [
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x2] This Character gains [Rush].\n(This card can attack on the turn in which it is played.)\n[On Play] Draw 1 card and play up to 1 {Straw Hat Crew} type Character card with a cost of 5 or less other than [Sanji] from your hand."
+        },
+        "ja": {
+          "effect": "【ドン!!×2】このキャラは【速攻】を得る。\n(このカードは登場したターンにアタックできる)\n【登場時】カード1枚を引き、自分の手札から「サンジ」以外のコスト5以下の特徴《麦わらの一味》を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "On Play",
+        "Rush"
+      ],
       "printings": [
         {
           "id": "ST31-001",
@@ -89,6 +102,18 @@
         "Fish-Man",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] Draw 1 card and play up to 1 {Straw Hat Crew} type card with a cost of 1 from your hand."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】カード1枚を引き、自分の手札からコスト1の特徴《麦わらの一味》を持つカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST31-002",
@@ -155,6 +180,18 @@
       "types": [
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Opponent's Turn] If you have a total of 3 or more given DON!! cards, this Character gains [Blocker] and +3000 power.\n(After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "【相手のターン中】自分の付与されているドン!!が合計3枚以上ある場合、このキャラは【ブロッカー】を得て、パワー+3000。\n(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "Opponent's Turn"
+      ],
       "printings": [
         {
           "id": "ST31-003",
@@ -220,6 +257,18 @@
       "types": [
         "The Four Emperors",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If you have a total of 3 or more given DON!! cards, this Character gains [Rush].\n(This card can attack on the turn in which it is played.)\n[On Play] For every {Straw Hat Crew} type card on your field, give up to 1 of your opponent's Characters −1000 power during this turn."
+        },
+        "ja": {
+          "effect": "自分の付与されているドン!!が合計3枚以上ある場合、このキャラは【速攻】を得る。\n(このカードは登場したターンにアタックできる)\n【登場時】自分の場の特徴《麦わらの一味》を持つカード1枚につき、相手のキャラ1枚までを、このターン中、パワー-1000。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Rush"
       ],
       "printings": [
         {
@@ -325,6 +374,18 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at 5 cards from the top of your deck; reveal up to 1 {Straw Hat Crew} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order.\n[Activate: Main] You may rest this Stage: Give up to 1 rested DON!! card to 1 of your [Monkey.D.Luffy] cards."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から5枚を見て、特徴《麦わらの一味》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。\n【起動メイン】このステージをレストにできる：自分の「モンキー・Ｄ・ルフィ」1枚にレストのドン!!1枚までを、付与する。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "On Play"
       ],
       "printings": [
         {

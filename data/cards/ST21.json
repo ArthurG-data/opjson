@@ -22,6 +22,19 @@
         "The Four Emperors",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [Activate: Main] [Once Per Turn] Give up to 2 rested DON!! cards to 1 of your Characters."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【起動メイン】【ターン1回】自分のキャラ1枚にレストのドン!!2枚までを、付与する。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "DON!! x",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "ST21-001",
@@ -213,6 +226,18 @@
       "types": [
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x2] [Opponent's Turn] This Character gains +2000 power."
+        },
+        "ja": {
+          "effect": "【ドン‼×2】【相手のターン中】このキャラのパワー+2000。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "Opponent's Turn"
+      ],
       "printings": [
         {
           "id": "ST21-002",
@@ -322,6 +347,18 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Select up to 1 of your {Straw Hat Crew} type Characters with 6000 power or more. If the selected Character attacks during this turn, your opponent cannot activate [Blocker]."
+        },
+        "ja": {
+          "effect": "【登場時】自分のパワー6000以上の特徴《麦わらの一味》を持つキャラ1枚までを選ぶ。相手は、このターン中、選んだキャラがアタックする場合【ブロッカー】を発動できない。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
       ],
       "printings": [
         {
@@ -620,6 +657,18 @@
       "types": [
         "Egghead",
         "Bonney Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x2] [On K.O.] Draw 1 card."
+        },
+        "ja": {
+          "effect": "【ドン‼×2】【KO時】カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "On K.O."
       ],
       "printings": [
         {
@@ -953,6 +1002,17 @@
         "Egghead",
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
+      ],
       "printings": [
         {
           "id": "ST21-007",
@@ -1196,6 +1256,18 @@
       "types": [
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] Give up to 2 rested DON!! cards to 1 of your {Straw Hat Crew} type Leader or Character cards."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】自分の特徴《麦わらの一味》を持つ、リーダーかキャラ1枚にレストのドン!!2枚までを、付与する。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "ST21-009",
@@ -1305,6 +1377,18 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x2] [When Attacking] K.O. up to 1 of your opponent's Characters with 4000 power or less."
+        },
+        "ja": {
+          "effect": "【ドン‼×2】【アタック時】相手のパワー4000以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -1437,6 +1521,18 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x2] [Opponent's Turn] All of your {Straw Hat Crew} type Characters with 4000 base power or less gain +1000 power."
+        },
+        "ja": {
+          "effect": "【ドン‼×2】【相手のターン中】自分の元々のパワー4000以下の特徴《麦わらの一味》を持つキャラすべてを、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "Opponent's Turn"
       ],
       "printings": [
         {
@@ -1575,6 +1671,17 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[When Attacking] Give up to 2 rested DON!! cards to your Leader or 1 of your Characters."
+        },
+        "ja": {
+          "effect": "【アタック時】自分のリーダーかキャラ1枚にレストのドン!!2枚までを、付与する。"
+        }
+      },
+      "keywords": [
+        "When Attacking"
       ],
       "printings": [
         {
@@ -1797,6 +1904,18 @@
         "The Four Emperors",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Rush] (This card can attack on the turn in which it is played.)\n[When Attacking] Give up to 1 rested DON!! card to your Leader or 1 of your Characters."
+        },
+        "ja": {
+          "effect": "【速攻】(このカードは登場したターンにアタックできる)\n【アタック時】自分のリーダーかキャラ1枚にレストのドン!!1枚までを、付与する。"
+        }
+      },
+      "keywords": [
+        "Rush",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "ST21-014",
@@ -1973,6 +2092,19 @@
       "types": [
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x2] This Character gains [Rush].\n[On K.O.] Play up to 1 red Character card with 6000 power or less other than [Roronoa Zoro] from your hand."
+        },
+        "ja": {
+          "effect": "【ドン‼×2】このキャラは【速攻】を得る。\n【KO時】自分の手札から「ロロノア・ゾロ」以外のパワー6000以下の赤のキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "On K.O.",
+        "Rush"
+      ],
       "printings": [
         {
           "id": "ST21-015",
@@ -2139,6 +2271,21 @@
         "The Four Emperors",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Up to 1 of your Leader or Character cards gains +1000 power during this turn. Then, up to 1 of your opponent's Characters with 4000 power or less cannot activate [Blocker] during this turn.",
+          "trigger": "[Trigger] K.O. up to 1 of your opponent's Characters with 4000 power or less."
+        },
+        "ja": {
+          "effect": "【メイン】自分のリーダーかキャラ1枚までを、このターン中、パワー+1000。その後、相手のパワー4000以下のキャラ1枚までは、このターン中、【ブロッカー】を発動できない。",
+          "trigger": "【トリガー】相手のパワー4000以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST21-016",
@@ -2199,6 +2346,20 @@
       "types": [
         "The Four Emperors",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Give up to 1 of your opponent's Characters −5000 power during this turn. Then, if you have a Character with 6000 power or more, K.O. up to 1 of your opponent's Characters with 2000 power or less.",
+          "trigger": "[Trigger] Activate this card's [Main] effect."
+        },
+        "ja": {
+          "effect": "【メイン】相手のキャラ1枚までを、このターン中、パワー-5000。その後、自分のパワー6000以上のキャラがいる場合、相手のパワー2000以下のキャラ1枚までを、KOする。",
+          "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
       ],
       "printings": [
         {

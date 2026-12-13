@@ -22,6 +22,17 @@
       "types": [
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[When Attacking] If your Leader is [Edward.Newgate], you cannot add Life cards to your hand using your own effects during this turn."
+        },
+        "ja": {
+          "effect": "【アタック時】自分のリーダーが「エドワード・ニューゲート」の場合、自分は、このターン中、自分の効果でライフを手札に加えられない。"
+        }
+      },
+      "keywords": [
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "ST15-001",
@@ -87,6 +98,18 @@
       "types": [
         "The Four Emperors",
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Give up to 1 rested DON!! card to your Leader or 1 of your Characters.\n[Activate: Main] You may rest this Character: K.O. up to 1 of your opponent's Characters with 5000 power or less."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダーかキャラ1枚にレストのドン!!1枚までを、付与する。\n【起動メイン】このキャラをレストにできる：相手のパワー5000以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "On Play"
       ],
       "printings": [
         {
@@ -319,6 +342,18 @@
       "types": [
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[Opponent's Turn] When this Character is K.O.'d by an effect, up to 1 of your Leader gains +2000 power during this turn."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【相手のターン中】このキャラが効果でKOされた時、自分のリーダー1枚までを、このターン中、パワー+2000。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "Opponent's Turn"
+      ],
       "printings": [
         {
           "id": "ST15-003",
@@ -406,6 +441,17 @@
       ],
       "types": [
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If your Leader's type includes \"Whitebeard Pirates\", give up to 1 of your opponent's Characters −2000 power during this turn. Then, add 1 card from the top of your Life cards to your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダーが『白ひげ海賊団』を含む特徴を持つ場合、相手のキャラ1枚までを、このターン中、パワー-2000。その後、自分のライフの上から1枚を手札に加える。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -528,6 +574,18 @@
       ],
       "types": [
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If your Leader's type includes \"Whitebeard Pirates\", this Character gains [Rush].\n(This card can attack on the turn in which it is played.)\n[Once Per Turn] If this Character would be removed from the field by your opponent's effect, you may give this Character −2000 power during this turn instead."
+        },
+        "ja": {
+          "effect": "自分のリーダーが『白ひげ海賊団』を含む特徴を持つ場合、このキャラは【速攻】を得る。\n(このカードは登場したターンにアタックできる)\n【ターン1回】このキャラが相手の効果で場を離れる場合、代わりにこのキャラを、このターン中、パワー-2000できる。"
+        }
+      },
+      "keywords": [
+        "Once Per Turn",
+        "Rush"
       ],
       "printings": [
         {

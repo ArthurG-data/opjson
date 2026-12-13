@@ -22,6 +22,19 @@
         "The Four Emperors",
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] DON!! −7 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Trash up to 1 of your opponent's Life cards."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】ドン!!-7(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：相手のライフ1枚までをトラッシュに置く。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "DON!! -",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "ST04-001",
@@ -166,6 +179,18 @@
       ],
       "types": [
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Play up to 1 [Page One] card with a cost of 4 or less from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：自分の手札のコスト4以下の「ページワン」1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play"
       ],
       "printings": [
         {
@@ -330,6 +355,19 @@
       "types": [
         "The Four Emperors",
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −5 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. up to 1 of your opponent's Characters with a cost of 6 or less. This Character gains [Rush] during this turn.\n(This card can attack on the turn in which it is played.)"
+        },
+        "ja": {
+          "effect": "【登場時】ドン!!-5(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：相手のコスト6以下のキャラ1枚までを、KOし、このキャラは、このターン中、【速攻】を得る。\n(このカードは登場したターンにアタックできる)"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play",
+        "Rush"
       ],
       "printings": [
         {
@@ -763,6 +801,18 @@
       "types": [
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. up to 1 of your opponent's Characters with a cost of 4 or less."
+        },
+        "ja": {
+          "effect": "【登場時】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：相手のコスト4以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST04-004",
@@ -880,6 +930,19 @@
       ],
       "types": [
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Draw 2 cards and trash 1 card from your hand."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：カード2枚を引き、自分の手札1枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "DON!! -",
+        "On Play"
       ],
       "printings": [
         {
@@ -1201,6 +1264,18 @@
       "types": [
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Draw 1 card."
+        },
+        "ja": {
+          "effect": "【登場時】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST04-006",
@@ -1389,6 +1464,17 @@
       ],
       "types": [
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may trash 1 card from your hand: Add up to 1 DON!! card from your DON!! deck and set it as active."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札1枚を捨てることができる：ドン!!デッキからドン!!1枚までをアクティブで追加する。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -1841,6 +1927,21 @@
       "types": [
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. up to 1 of your opponent's Characters with a cost of 3 or less.",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【登場時】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：相手のコスト3以下のキャラ1枚までを、KOする。",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST04-010",
@@ -2068,6 +2169,17 @@
       ],
       "types": [
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
       ],
       "printings": [
         {
@@ -2506,6 +2618,20 @@
       "types": [
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Draw 1 card, then add up to 1 DON!! card from your DON!! deck and set it as active.",
+          "trigger": "[Trigger] Activate this card's [Main] effect."
+        },
+        "ja": {
+          "effect": "【メイン】カード1枚を引き、ドン!!デッキからドン!!1枚までをアクティブで追加する。",
+          "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST04-014",
@@ -2617,6 +2743,20 @@
       ],
       "types": [
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] K.O. up to 1 of your opponent's Characters with a cost of 6 or less, then add up to 1 DON!! card from your DON!! deck and set it as active.",
+          "trigger": "[Trigger] Add up to 1 DON!! card from your DON!! deck and set it as active."
+        },
+        "ja": {
+          "effect": "【メイン】相手のコスト6以下のキャラ1枚までを、KOし、ドン!!デッキからドン!!1枚までをアクティブで追加する。",
+          "trigger": "【トリガー】ドン!!デッキからドン!!1枚までをアクティブで追加する。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
       ],
       "printings": [
         {
@@ -2730,6 +2870,18 @@
       "types": [
         "The Four Emperors",
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Up to 1 of your Leader or Character cards gains +4000 power during this battle."
+        },
+        "ja": {
+          "effect": "【カウンター】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "DON!! -"
       ],
       "printings": [
         {
@@ -3004,6 +3156,17 @@
       ],
       "types": [
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest this Stage: If your Leader has the {Animal Kingdom Pirates} type, add up to 1 DON!! card from your DON!! deck and rest it."
+        },
+        "ja": {
+          "effect": "【起動メイン】このステージをレストにできる：自分のリーダーが特徴《百獣海賊団》を持つ場合、ドン!!デッキからドン!!1枚までをレストで追加する。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
       ],
       "printings": [
         {

@@ -21,6 +21,17 @@
       "types": [
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] When a Character is K.O.'d, give up to 1 rested DON!! card to this Leader."
+        },
+        "ja": {
+          "effect": "【自分のターン中】キャラがKOされた時、このリーダーにレストのドン!!1枚までを、付与する。"
+        }
+      },
+      "keywords": [
+        "Your Turn"
+      ],
       "printings": [
         {
           "id": "ST08-001",
@@ -85,6 +96,17 @@
       ],
       "types": [
         "FILM"
+      ],
+      "texts": {
+        "en": {
+          "effect": "This Character cannot be K.O.'d in battle by Leaders.\n[Activate: Main] You may rest this Character: Give up to 1 of your opponent's Characters −2 cost during this turn."
+        },
+        "ja": {
+          "effect": "このキャラはリーダーとのバトルでKOされない。\n【起動メイン】このキャラをレストにできる：相手のキャラ1枚までを、このターン中、コスト-2。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
       ],
       "printings": [
         {
@@ -258,6 +280,17 @@
       "types": [
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest this Character: K.O. up to 1 of your opponent's Characters with a cost of 2 or less."
+        },
+        "ja": {
+          "effect": "【起動メイン】このキャラをレストにできる：相手のコスト2以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
+      ],
       "printings": [
         {
           "id": "ST08-004",
@@ -323,6 +356,17 @@
       "types": [
         "Red-Haired Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may trash 1 card from your hand: K.O. all Characters with a cost of 1 or less."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札1枚を捨てることができる：コスト1以下のキャラすべてを、KOする。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST08-005",
@@ -387,6 +431,18 @@
       ],
       "types": [
         "Merfolk"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] Give up to 1 of your opponent's Characters −4 cost during this turn."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】相手のキャラ1枚までを、このターン中、コスト-4。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
       ],
       "printings": [
         {
@@ -454,6 +510,20 @@
       "types": [
         "Alabasta"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST08-007",
@@ -520,6 +590,17 @@
       "types": [
         "Mountain Bandits"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Give up to 1 of your opponent's Characters −2 cost during this turn."
+        },
+        "ja": {
+          "effect": "【登場時】相手のキャラ1枚までを、このターン中、コスト-2。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST08-008",
@@ -584,6 +665,17 @@
       ],
       "types": [
         "Windmill Village"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If there is a Character with a cost of 0, draw 1 card."
+        },
+        "ja": {
+          "effect": "【登場時】コスト0のキャラがいる場合、カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -848,6 +940,17 @@
       "types": [
         "Former Baroque Works"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] At the end of a battle in which this Character battles your opponent's Character, you may K.O. the opponent’s Character you battled with. If you do, K.O. this Character."
+        },
+        "ja": {
+          "effect": "【ドン!!×1】このキャラが相手のキャラとバトルしたバトル終了時、バトルした相手のキャラをKOしてもよい。そうした場合、このキャラをKOする。"
+        }
+      },
+      "keywords": [
+        "DON!! x"
+      ],
       "printings": [
         {
           "id": "ST08-013",
@@ -909,6 +1012,20 @@
       "types": [
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] You may add 1 card from the top of your Life cards to your hand: Give up to 1 of your opponent's Characters −7 cost during this turn.",
+          "trigger": "[Trigger] Add up to 1 black Character card with a cost of 2 or less from your trash to your hand."
+        },
+        "ja": {
+          "effect": "【メイン】自分のライフの上から1枚を手札に加えることができる：相手のキャラ1枚までを、このターン中、コスト-7。",
+          "trigger": "【トリガー】自分のトラッシュのコスト2以下の黒のキャラカード1枚までを、手札に加える。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST08-014",
@@ -968,6 +1085,20 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] K.O. up to 1 of your opponent's Characters with a cost of 2 or less.",
+          "trigger": "[Trigger] Draw 1 card."
+        },
+        "ja": {
+          "effect": "【メイン】相手のコスト2以下のキャラ1枚までを、KOする。",
+          "trigger": "【トリガー】カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
       ],
       "printings": [
         {

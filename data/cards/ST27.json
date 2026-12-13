@@ -22,6 +22,19 @@
       "types": [
         "Blackbeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] You may rest 1 of your [Fullalead] cards: If your Leader has the {Blackbeard Pirates} type, this Character gains +4000 power during this turn.\n[On K.O.] Draw 1 card."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】自分の「ハチノス」1枚をレストにできる：自分のリーダーが特徴《黒ひげ海賊団》を持つ場合、このキャラは、このターン中、パワー+4000。\n【KO時】カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "On K.O.",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "ST27-001",
@@ -87,6 +100,18 @@
       ],
       "types": [
         "Blackbeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may trash this Character: If your Leader has the {Blackbeard Pirates} type, give up to 1 of your opponent's Characters −1 cost during this turn.\n[On K.O.] Draw 1 card."
+        },
+        "ja": {
+          "effect": "【起動メイン】このキャラをトラッシュに置くことができる：自分のリーダーが特徴《黒ひげ海賊団》を持つ場合、相手のキャラ1枚までを、このターン中、コスト-1。\n【KO時】カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "On K.O."
       ],
       "printings": [
         {
@@ -155,6 +180,18 @@
         "Blackbeard Pirates",
         "Former Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On K.O.] Play up to 1 {Blackbeard Pirates} type Character card with a cost of 5 or less from your trash rested."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【KO時】自分のトラッシュからコスト5以下の特徴《黒ひげ海賊団》を持つキャラカード1枚までを、レストで登場させる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On K.O."
+      ],
       "printings": [
         {
           "id": "ST27-003",
@@ -222,6 +259,18 @@
         "Giant",
         "Blackbeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "If your Leader has the {Blackbeard Pirates} type, this Character gains [Blocker] and +1 cost for every 4 cards in your trash.\n(After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] Trash 1 card from your hand."
+        },
+        "ja": {
+          "effect": "自分のリーダーが特徴《黒ひげ海賊団》を持つ場合、このキャラは【ブロッカー】を得て、自分のトラッシュ4枚につき、コスト+1。\n(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】自分の手札1枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST27-004",
@@ -287,6 +336,18 @@
       "types": [
         "The Four Emperors",
         "Blackbeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest this Character: K.O. up to 1 Character with a cost of 3 or less.\n[On K.O.] Add up to 1 black card from your trash to your hand."
+        },
+        "ja": {
+          "effect": "【起動メイン】このキャラをレストにできる：コスト3以下のキャラ1枚までを、KOする。\n【KO時】自分のトラッシュから黒のカード1枚までを、手札に加える。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "On K.O."
       ],
       "printings": [
         {

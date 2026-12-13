@@ -21,6 +21,18 @@
       "types": [
         "Land of Wano"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [Opponent's Turn] If you have 2 or less Life cards, this Leader gains +1000 power."
+        },
+        "ja": {
+          "effect": "【ドン!!×1】【相手のターン中】自分のライフが2枚以下の場合、このリーダーはパワー+1000。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "Opponent's Turn"
+      ],
       "printings": [
         {
           "id": "ST09-001",
@@ -86,6 +98,17 @@
       ],
       "types": [
         "Land of Wano"
+      ],
+      "texts": {
+        "en": {
+          "trigger": "[Trigger] Rest up to 1 of your opponent's Characters with a cost of 2 or less and add this card to your hand."
+        },
+        "ja": {
+          "trigger": "【トリガー】相手のコスト2以下のキャラ1枚までを、レストにし、このカードを手札に加える。"
+        }
+      },
+      "keywords": [
+        "Trigger"
       ],
       "printings": [
         {
@@ -220,6 +243,17 @@
         "The Four Emperors",
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] If you have 2 or less Life cards, this Character cannot be K.O.'d in battle."
+        },
+        "ja": {
+          "effect": "【ドン!!×1】自分のライフが2枚以下の場合、このキャラはバトルでKOされない。"
+        }
+      },
+      "keywords": [
+        "DON!! x"
+      ],
       "printings": [
         {
           "id": "ST09-004",
@@ -285,6 +319,19 @@
       "types": [
         "Land of Wano",
         "Kouzuki Clan"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] This Character gains [Double Attack].\n(This card deals 2 damage.)\n[On K.O.] You may trash 2 cards from your hand: Add up to 1 card from the top of your deck to the top of your Life cards."
+        },
+        "ja": {
+          "effect": "【ドン!!×1】このキャラは【ダブルアタック】を得る。\n(このカードが与えるダメージは2になる)\n【KO時】自分の手札2枚を捨てることができる：自分のデッキの上から1枚までを、ライフの上に加える。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "Double Attack",
+        "On K.O."
       ],
       "printings": [
         {
@@ -418,6 +465,18 @@
       "types": [
         "Land of Wano"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Block] You may add 1 card from the top or bottom of your Life cards to your hand: This Character gains +4000 power during this battle."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【ブロック時】自分のライフの上か下から1枚を手札に加えることができる：このキャラは、このバトル中、パワー+4000。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Block"
+      ],
       "printings": [
         {
           "id": "ST09-007",
@@ -482,6 +541,18 @@
       ],
       "types": [
         "Land of Wano"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] You may add 1 card from the top or bottom of your Life cards to your hand: Play up to 1 yellow {Land of Wano} type Character card with a cost of 4 or less from your hand."
+        },
+        "ja": {
+          "effect": "【ドン!!×1】【アタック時】自分のライフの上か下から1枚を手札に加えることができる：自分の手札からコスト4以下の黄の特徴《ワノ国》を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -549,6 +620,17 @@
       "types": [
         "Land of Wano"
       ],
+      "texts": {
+        "en": {
+          "trigger": "[Trigger] K.O. up to 1 of your opponent's Characters with a cost of 1 or less and add this card to your hand."
+        },
+        "ja": {
+          "trigger": "【トリガー】相手のコスト1以下のキャラ1枚までを、KOし、このカードを手札に加える。"
+        }
+      },
+      "keywords": [
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST09-009",
@@ -614,6 +696,17 @@
       "types": [
         "Land of Wano",
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Once Per Turn] If this Character would be K.O.'d, you may trash 1 card from the top or bottom of your Life cards instead."
+        },
+        "ja": {
+          "effect": "【ターン1回】このキャラがKOされる場合、代わりに自分のライフの上か下から1枚をトラッシュに置くことができる。"
+        }
+      },
+      "keywords": [
+        "Once Per Turn"
       ],
       "printings": [
         {
@@ -747,6 +840,17 @@
       ],
       "types": [
         "Land of Wano"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[When Attacking] You may add 1 card from the top or bottom of your Life cards to your hand: This Character gains +2000 power until the start of your next turn."
+        },
+        "ja": {
+          "effect": "【アタック時】自分のライフの上か下から1枚を手札に加えることができる：このキャラは、次の自分のターン開始時まで、パワー+2000。"
+        }
+      },
+      "keywords": [
+        "When Attacking"
       ],
       "printings": [
         {
@@ -916,6 +1020,20 @@
       ],
       "types": [
         "Land of Wano"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] If you have 2 or less Life cards, give up to 1 of your opponent's Leader or Character cards −3000 power during this turn.",
+          "trigger": "[Trigger] You may trash 2 cards from your hand: Add up to 1 card from the top of your deck to the top of your Life cards."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のライフが2枚以下の場合、相手のリーダーかキャラ1枚までを、このターン中、パワー-3000。",
+          "trigger": "【トリガー】自分の手札2枚を捨てることができる：自分のデッキの上から1枚までを、ライフの上に加える。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
       ],
       "printings": [
         {
@@ -1097,6 +1215,20 @@
       ],
       "types": [
         "Land of Wano"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your Leader or Character cards gains +4000 power during this battle. Then, if you have 2 or less Life cards, add up to 1 of your opponent's Characters with a cost of 3 or less to the top or bottom of the owner's Life cards face-up.",
+          "trigger": "[Trigger] Draw 1 card."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。その後、自分のライフが2枚以下の場合、相手のコスト3以下のキャラ1枚までを、持ち主のライフの上か下に表向きで加える。",
+          "trigger": "【トリガー】カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
       ],
       "printings": [
         {

@@ -25,6 +25,17 @@
         "Whitebeard Pirates",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "If you have a Character with 7000 base power or more, give this Leader −2000 power.\n[Opponent's Turn] All of your [Portgas.D.Ace] and [Monkey.D.Luffy] cards gain +3000 power."
+        },
+        "ja": {
+          "effect": "自分の元々のパワー7000以上のキャラがいる場合、このリーダーのパワー-2000。\n【相手のターン中】自分の「ポートガス・Ｄ・エース」と「モンキー・Ｄ・ルフィ」すべてを、パワー+3000。"
+        }
+      },
+      "keywords": [
+        "Opponent's Turn"
+      ],
       "printings": [
         {
           "id": "ST30-001",
@@ -133,6 +144,17 @@
       "types": [
         "Impel Down",
         "Revolutionary Army"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at 5 cards from the top of your deck; reveal up to 1 Character card with 6000 power and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から5枚を見て、パワー6000のキャラカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -245,6 +267,17 @@
         "The Four Emperors",
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] All of your Characters with 6000 base power gain +1000 power."
+        },
+        "ja": {
+          "effect": "【自分のターン中】自分の元々のパワー6000のキャラすべてを、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "Your Turn"
+      ],
       "printings": [
         {
           "id": "ST30-003",
@@ -355,6 +388,17 @@
       "types": [
         "Impel Down",
         "Revolutionary Army"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may reveal 2 Character cards with 6000 power from your hand: Draw 3 cards and trash 2 cards from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札からパワー6000のキャラカード2枚を公開できる：カード3枚を引き、自分の手札2枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -578,6 +622,17 @@
         "Impel Down",
         "The Sun Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may trash 1 Character card with 6000 power from your hand: Draw 2 cards."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札からパワー6000のキャラカード1枚を捨てることができる：カード2枚を引く。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST30-006",
@@ -686,6 +741,19 @@
       ],
       "types": [
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may rest 1 of your DON!! cards: This Character gains [Rush] during this turn.\n(This card can attack on the turn in which it is played.)\n[When Attacking] Give up to 1 of your opponent's Characters −1000 power during this turn."
+        },
+        "ja": {
+          "effect": "【登場時】自分のドン!!1枚をレストにできる：このキャラは、このターン中、【速攻】を得る。\n(このカードは登場したターンにアタックできる)\n【アタック時】相手のキャラ1枚までを、このターン中、パワー-1000。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Rush",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -796,6 +864,18 @@
       ],
       "types": [
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On K.O.] You may trash 1 Character card with 6000 power from your hand: Play this Character card from your trash rested."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【KO時】自分の手札からパワー6000のキャラカード1枚を捨てることができる：このキャラカードをトラッシュからレストで登場させる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On K.O."
       ],
       "printings": [
         {
@@ -908,6 +988,14 @@
         "Giant",
         "Whitebeard Pirates Allies"
       ],
+      "texts": {
+        "en": {
+          "effect": "If your Character with 6000 base power would be removed from the field by your opponent's effect, you may trash this Character and draw 1 card instead."
+        },
+        "ja": {
+          "effect": "自分の元々のパワー6000のキャラが相手の効果で場を離れる場合、代わりにこのキャラをトラッシュに置き、カード1枚を引くことができる。"
+        }
+      },
       "printings": [
         {
           "id": "ST30-009",
@@ -1018,6 +1106,18 @@
       "types": [
         "Impel Down",
         "Former Baroque Works"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] Up to 1 of your opponent's rested Characters will not become active in your opponent's next Refresh Phase."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】相手のレストのキャラ1枚までは、次の相手のリフレッシュフェイズでアクティブにならない。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
       ],
       "printings": [
         {
@@ -1130,6 +1230,17 @@
         "Impel Down",
         "Buggy Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "If your Character with 6000 base power would be removed from the field by your opponent's effect, you may rest this Character instead.\n[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "自分の元々のパワー6000のキャラが相手の効果で場を離れる場合、代わりにこのキャラをレストにできる。\n【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
+      ],
       "printings": [
         {
           "id": "ST30-011",
@@ -1239,6 +1350,20 @@
       "types": [
         "Impel Down",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may rest 1 of your DON!! cards: This Character gains [Rush] during this turn.\n(This card can attack on the turn in which it is played.)\n[When Attacking] Rest up to 1 of your opponent's [Blocker] Characters."
+        },
+        "ja": {
+          "effect": "【登場時】自分のドン!!枚をレストにできる：このキャラは、このターン中、【速攻】を得る。\n(このカードは登場したターンにアタックできる)\n【アタック時】相手の【ブロッカー】を持つキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play",
+        "Rush",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -1474,6 +1599,17 @@
         "Impel Down",
         "Former Baroque Works"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest this Character: Give up to 2 of your Characters with 6000 base power up to 2 rested DON!! cards each."
+        },
+        "ja": {
+          "effect": "【起動メイン】このキャラをレストにできる：自分の元々のパワー6000のキャラ2枚までにレストのドン!!2枚ずつまでを、付与する。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
+      ],
       "printings": [
         {
           "id": "ST30-014",
@@ -1579,6 +1715,20 @@
       "types": [
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] If you have 2 or more Characters with 6000 base power, up to 1 of your Leader or Character cards gains +4000 power during this battle.",
+          "trigger": "[Trigger] K.O. up to 1 of your opponent's Characters with 6000 power or less."
+        },
+        "ja": {
+          "effect": "【カウンター】自分の元々のパワー6000のキャラが2枚以上いる場合、自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。",
+          "trigger": "【トリガー】相手のパワー6000以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST30-015",
@@ -1683,6 +1833,17 @@
         "Whitebeard Pirates",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your Leader or Character cards gains +3000 power during this battle. Then, if you have [Portgas.D.Ace] and [Monkey.D.Luffy] Characters with 6000 base power, draw 1 card."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+3000。その後、自分の元々のパワー6000のキャラの、「ポートガス・Ｄ・エース」と「モンキー・D・ルフィ」がいる場合、カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "Counter"
+      ],
       "printings": [
         {
           "id": "ST30-016",
@@ -1785,6 +1946,20 @@
       ],
       "types": [
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Look at 5 cards from the top of your deck; reveal up to 1 Character card with 6000 power and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+          "trigger": "[Trigger] Activate this card's [Main] effect."
+        },
+        "ja": {
+          "effect": "【メイン】自分のデッキの上から5枚を見て、パワー6000のキャラカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。",
+          "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
       ],
       "printings": [
         {

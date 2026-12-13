@@ -22,6 +22,18 @@
         "The Four Emperors",
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Your Opponent's Attack] [Once Per Turn] You may trash 1 card from your hand: Up to 1 of your Leader or Characters gains +4000 power during this battle."
+        },
+        "ja": {
+          "effect": "【相手のアタック時】【ターン1回】自分の手札1枚を捨てることができる：自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。"
+        }
+      },
+      "keywords": [
+        "On Your Opponent's Attack",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "OP17-001",
@@ -130,6 +142,17 @@
       "types": [
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Opponent's Turn] This Character gains +3000 power."
+        },
+        "ja": {
+          "effect": "【相手のターン中】このキャラのパワー+3000。"
+        }
+      },
+      "keywords": [
+        "Opponent's Turn"
+      ],
       "printings": [
         {
           "id": "OP17-002",
@@ -226,6 +249,18 @@
         "Land of Wano",
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Rush: Character]\n[On Play] If your Leader is [Edward.Newgate] or has the {Land of Wano} type, give up to 1 of your opponent's rested Characters −6000 power during this turn."
+        },
+        "ja": {
+          "effect": "【速攻：キャラ】\n【登場時】自分のリーダーが「エドワード・ニューゲート」か特徴《ワノ国》を持つ場合、相手のレストのキャラ1枚までを、このターン中、パワー-6000。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Rush: Character"
+      ],
       "printings": [
         {
           "id": "OP17-003",
@@ -293,6 +328,18 @@
         "Minks",
         "Land of Wano",
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Up to 1 of your {Land of Wano} type Characters or up to 1 of your Characters with a type including \"Whitebeard Pirates\" gains [Rush] during this turn.\n(This card can attack on the turn in which it is played.)"
+        },
+        "ja": {
+          "effect": "【登場時】自分の特徴《ワノ国》か『白ひげ海賊団』を含む特徴を持つキャラ1枚までは、このターン中、【速攻】を得る。\n(このカードは登場したターンにアタックできる)"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Rush"
       ],
       "printings": [
         {
@@ -389,6 +436,17 @@
       "types": [
         "The Four Emperors",
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If your opponent has a Character with 10000 power or more, give this card in your hand −4 cost.\n[On Play] Your monocolored Leader's base power becomes 8000 until the end of your opponent's next End Phase."
+        },
+        "ja": {
+          "effect": "手札のこのカードは、相手のパワー10000以上のキャラがいる場合、コスト-4。\n【登場時】自分の単色のリーダーを、次の相手のエンドフェイズ終了時まで、元々のパワー8000にする。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -681,6 +739,17 @@
         "Kouzuki Clan",
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If your Leader is [Edward.Newgate] or has the {Land of Wano} type, play up to 1 {Land of Wano} type Character card or Character card with a type including \"Whitebeard Pirates\" with 6000 power or less from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダーが「エドワード・ニューゲート」か特徴《ワノ国》を持つ場合、自分の手札からパワー6000以下の、特徴《ワノ国》か『白ひげ海賊団』を含む特徴を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-007",
@@ -745,6 +814,17 @@
       ],
       "types": [
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Your [Edward.Newgate] Leader's base power becomes 8000 until the end of your opponent's next End Phase."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダー「エドワード・ニューゲート」を、次の相手のエンドフェイズ終了時まで、元々のパワー8000にする。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -811,6 +891,18 @@
       ],
       "types": [
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Opponent's Turn] This Character gains +3000 power.\n[On Play] K.O. up to 1 of your opponent's Characters with 2000 base power or less."
+        },
+        "ja": {
+          "effect": "【相手のターン中】このキャラのパワー+3000。\n【登場時】相手の元々のパワー2000以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Opponent's Turn"
       ],
       "printings": [
         {
@@ -906,6 +998,19 @@
       ],
       "types": [
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] If your opponent has a Character with 10000 power or more and you have no other [Fossa], this Character gains [Blocker] and +2000 power until the end of your opponent's next End Phase."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】相手のパワー10000以上のキャラがいて、自分の他の「フォッサ」がいない場合、このキャラは、次の相手のエンドフェイズ終了時まで、【ブロッカー】を得て、パワー+2000。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Blocker",
+        "Once Per Turn"
       ],
       "printings": [
         {
@@ -1003,6 +1108,18 @@
       "types": [
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x2] [When Attacking] Give up to 1 of your opponent's Characters −4000 power during this turn."
+        },
+        "ja": {
+          "effect": "【ドン!!×2】【アタック時】相手のキャラ1枚までを、このターン中、パワー-4000。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP17-011",
@@ -1098,6 +1215,18 @@
       ],
       "types": [
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On K.O.] Play up to 1 card with a cost of 1 and a type including \"Whitebeard Pirates\" from your hand."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【KO時】自分の手札からコスト1の『白ひげ海賊団』を含む特徴を持つカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On K.O."
       ],
       "printings": [
         {
@@ -1195,6 +1324,17 @@
       "types": [
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "If your opponent has a Character with 10000 power or more, give this card in your hand −2 cost.\n[On Play] If your Leader is [Edward.Newgate], give up to 1 of your opponent's rested Characters −6000 power during this turn."
+        },
+        "ja": {
+          "effect": "手札のこのカードは、相手のパワー10000以上のキャラがいる場合、コスト-2。\n【登場時】自分のリーダーが「エドワード・ニューゲート」の場合、相手のレストのキャラ1枚までを、このターン中、パワー-6000。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-013",
@@ -1290,6 +1430,18 @@
       ],
       "types": [
         "Whitebeard Pirates Allies"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] K.O. up to 1 of your opponent's Characters with 2000 base power or less.\n[On Your Opponent's Attack] You may trash this Character: Your Leader gains +1000 power during this battle."
+        },
+        "ja": {
+          "effect": "【登場時】相手の元々のパワー2000以下のキャラ1枚までを、KOする。\n【相手のアタック時】このキャラをトラッシュに置くことができる：自分のリーダーを、このバトル中、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "On Your Opponent's Attack"
       ],
       "printings": [
         {
@@ -1387,6 +1539,17 @@
       "types": [
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "If one of your Characters would be removed from the field by your opponent's effect, you may K.O. this Character instead.\n[On K.O.] You may trash 1 card with a type including \"Whitebeard Pirates\" from your hand: Play this Character card from your trash."
+        },
+        "ja": {
+          "effect": "自分のキャラが相手の効果で場を離れる場合、代わりにこのキャラをKOできる。\n【KO時】自分の手札から『白ひげ海賊団』を含む特徴を持つカード1枚を捨てることができる：このキャラカードをトラッシュから登場させる。"
+        }
+      },
+      "keywords": [
+        "On K.O."
+      ],
       "printings": [
         {
           "id": "OP17-015",
@@ -1483,6 +1646,17 @@
       "types": [
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] K.O. up to 2 of your opponent's Characters with 2000 base power or less."
+        },
+        "ja": {
+          "effect": "【登場時】相手の元々のパワー2000以下のキャラ2枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-016",
@@ -1575,6 +1749,17 @@
         "The Four Emperors",
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your Leader with a type including \"Whitebeard Pirates\" or up to 1 of your Characters with a type including \"Whitebeard Pirates\" gains +2000 power during this battle. Then, give up to 1 of your opponent's Leader or Characters −2000 power during this turn."
+        },
+        "ja": {
+          "effect": "【カウンター】自分の『白ひげ海賊団』を含む特徴を持つ、リーダーかキャラ1枚までを、このバトル中、パワー+2000。その後、相手のリーダーかキャラ1枚までを、このターン中、パワー-2000。"
+        }
+      },
+      "keywords": [
+        "Counter"
+      ],
       "printings": [
         {
           "id": "OP17-017",
@@ -1664,6 +1849,18 @@
       "types": [
         "The Four Emperors",
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] You may rest 2 of your DON!! cards: K.O. up to 1 of your opponent's Stages.\n[Counter] If you have 2 or more Characters with 8000 base power or more, up to 1 of your Leader or Characters gains +4000 power during this battle."
+        },
+        "ja": {
+          "effect": "【メイン】自分のドン!!2枚をレストにできる：相手のステージ1枚までを、KOする。\n【カウンター】自分の元々のパワー8000以上のキャラが2枚以上いる場合、自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Main"
       ],
       "printings": [
         {
@@ -1755,6 +1952,20 @@
         "The Four Emperors",
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Look at 5 cards from the top of your deck; reveal up to 1 card with a type including \"Whitebeard Pirates\" and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+          "trigger": "[Trigger] Your Leader gains +1000 power during this turn."
+        },
+        "ja": {
+          "effect": "【メイン】自分のデッキの上から5枚を見て、『白ひげ海賊団』を含む特徴を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。",
+          "trigger": "【トリガー】自分のリーダーを、このターン中、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP17-019",
@@ -1819,6 +2030,18 @@
       "types": [
         "The Four Emperors",
         "Red-Haired Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] You may trash 1 card from your hand or rest 1 of your DON!! cards: Up to 1 of your opponent's rested Characters will not become active in your opponent's next Refresh Phase."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】自分の手札1枚を捨てるか、自分のドン!!1枚をレストにできる：相手のレストのキャラ1枚までは、次の相手のリフレッシュフェイズでアクティブにならない。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Once Per Turn"
       ],
       "printings": [
         {
@@ -1928,6 +2151,14 @@
       "types": [
         "Red-Haired Pirates Allies"
       ],
+      "texts": {
+        "en": {
+          "effect": "If your Character with a type including \"Red-Haired Pirates\" would be removed from the field by your opponent's effect, you may rest 1 of your cards instead."
+        },
+        "ja": {
+          "effect": "自分の『赤髪海賊団』を含む特徴を持つキャラが相手の効果で場を離れる場合、代わりに自分のカード1枚をレストにできる。"
+        }
+      },
       "printings": [
         {
           "id": "OP17-021",
@@ -2023,6 +2254,18 @@
       "types": [
         "The Four Emperors",
         "Red-Haired Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Rush] (This card can attack on the turn in which it is played.)\n[On Play] Set up to 2 of your DON!! cards as active. Then, rest all of your opponent's Characters."
+        },
+        "ja": {
+          "effect": "【速攻】(このカードは登場したターンにアタックできる)\n【登場時】自分のドン!!2枚までを、アクティブにする。その後、相手のキャラすべてを、レストにする。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Rush"
       ],
       "printings": [
         {
@@ -2178,6 +2421,14 @@
         "East Blue",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "If one of your {East Blue} or {Straw Hat Crew} type Characters would be K.O.'d, you may rest this Character instead."
+        },
+        "ja": {
+          "effect": "自分の特徴《東の海》か《麦わらの一味》を持つキャラがKOされる場合、代わりにこのキャラをレストにできる。"
+        }
+      },
       "printings": [
         {
           "id": "OP17-023",
@@ -2274,6 +2525,18 @@
       "types": [
         "Red-Haired Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Banish] (When this card deals damage, the target card is trashed without activating its Trigger.)\n[On Play] Rest up to 1 of your opponent's Characters."
+        },
+        "ja": {
+          "effect": "【バニッシュ】(このカードがダメージを与えた場合、トリガーは発動せずそのカードはトラッシュに置かれる)\n【登場時】相手のキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "Banish",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-024",
@@ -2369,6 +2632,19 @@
       ],
       "types": [
         "Red-Haired Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On K.O.] K.O. up to 1 of your opponent's rested Characters with a cost of 6 or less.\n[Activate: Main] [Once Per Turn] Give up to 1 rested DON!! card to your [Shanks] Leader."
+        },
+        "ja": {
+          "effect": "【KO時】相手のレストのコスト6以下のキャラ1枚までを、KOする。\n【起動メイン】【ターン1回】自分のリーダー「シャンクス」にレストのドン!!1枚までを、付与する。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "On K.O.",
+        "Once Per Turn"
       ],
       "printings": [
         {
@@ -2507,6 +2783,18 @@
       "types": [
         "Red-Haired Pirates Allies"
       ],
+      "texts": {
+        "en": {
+          "effect": "[When Attacking] If your Leader has the {Red-Haired Pirates} type, rest up to 1 of your opponent's Characters with a cost of 2 or less.\n[On K.O.] Draw 1 card."
+        },
+        "ja": {
+          "effect": "【アタック時】自分のリーダーが特徴《赤髪海賊団》を持つ場合、相手のコスト2以下のキャラ1枚までを、レストにする。\n【KO時】カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "On K.O.",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP17-026",
@@ -2601,6 +2889,18 @@
       ],
       "types": [
         "Red-Haired Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Rush: Character] (This card can attack Characters on the turn in which it is played.)\n[On Play] If your Leader has the {Red-Haired Pirates} type, draw 1 card and rest up to 2 of your opponent's Characters."
+        },
+        "ja": {
+          "effect": "【速攻：キャラ】(このカードは登場したターンにキャラへアタックできる)\n【登場時】自分のリーダーが特徴《赤髪海賊団》を持つ場合、カード1枚を引き、相手のキャラ2枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Rush: Character"
       ],
       "printings": [
         {
@@ -2725,6 +3025,18 @@
         "Animal",
         "Red-Haired Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] K.O. up to 1 of your opponent's rested Characters with a cost of 6 or less."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】相手のレストのコスト6以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-028",
@@ -2821,6 +3133,18 @@
       "types": [
         "Red-Haired Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker]\n[On Play] Set up to 1 of your DON!! cards as active. Then, rest up to 2 of your opponent's Characters with a cost of 2 or less."
+        },
+        "ja": {
+          "effect": "【ブロッカー】\n【登場時】自分のドン!!1枚までを、アクティブにする。その後、相手のコスト2以下のキャラ2枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-029",
@@ -2887,6 +3211,20 @@
       "types": [
         "East Blue",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may rest 1 of your DON!! cards: This Character gains [Rush] during this turn.\n[Activate: Main] [Once Per Turn] If you have 5 or less cards in your hand, set up to 1 of your DON!! cards as active."
+        },
+        "ja": {
+          "effect": "【登場時】自分のドン!!1枚をレストにできる：このキャラは、このターン中、【速攻】を得る。\n【起動メイン】【ターン1回】自分の手札が5枚以下の場合、自分のドン!!1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "On Play",
+        "Once Per Turn",
+        "Rush"
       ],
       "printings": [
         {
@@ -2983,6 +3321,18 @@
       ],
       "types": [
         "Red-Haired Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Draw 1 card and rest up to 1 of your opponent's Characters with a cost of 8 or less.\n[End of Your Turn] Set up to 1 of your Characters with a type including \"Red-Haired Pirates\" as active."
+        },
+        "ja": {
+          "effect": "【登場時】カード1枚を引き、相手のコスト8以下のキャラ1枚までを、レストにする。\n【自分のターン終了時】自分の『赤髪海賊団』を含む特徴を持つキャラ1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "End of Your Turn",
+        "On Play"
       ],
       "printings": [
         {
@@ -3094,6 +3444,17 @@
       "types": [
         "Red-Haired Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at 3 cards from the top of your deck; reveal up to 1 card with a type including \"Red-Haired Pirates\" and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から3枚を見て、『赤髪海賊団』を含む特徴を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-032",
@@ -3159,6 +3520,18 @@
       ],
       "types": [
         "Red-Haired Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at 3 cards from the top of your deck; reveal up to 1 card with a type including \"Red-Haired Pirates\" and add it to your hand. Then, place the rest at the bottom of your deck in any order.\n[On Your Opponent's Attack] You may trash this Character: Rest up to 1 of your opponent's Leader or Characters."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から3枚を見て、『赤髪海賊団』を含む特徴を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。\n【相手のアタック時】このキャラをトラッシュに置くことができる：相手のリーダーかキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "On Your Opponent's Attack"
       ],
       "printings": [
         {
@@ -3237,6 +3610,18 @@
       ],
       "types": [
         "Red-Haired Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] If your opponent's Leader has 6000 power or more, set up to 1 of your DON!! cards as active. Then, your {Red-Haired Pirates} type Leader's base power becomes 6000 until the end of your opponent's next End Phase."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】相手のリーダーのパワーが6000以上の場合、自分のドン!!1枚までを、アクティブにする。その後、自分の特徴《赤髪海賊団》を持つリーダーを、次の相手のエンドフェイズ終了時まで、元々のパワー6000にする。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Once Per Turn"
       ],
       "printings": [
         {
@@ -3427,6 +3812,18 @@
         "The Four Emperors",
         "Red-Haired Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] You may rest 6 of your DON!! cards: Rest up to 1 of your opponent's Characters. Then, K.O. up to 2 of your opponent's rested Characters with a cost of 6 or less.\n[Counter] Up to 1 of your [Shanks] gains +4000 power during this battle."
+        },
+        "ja": {
+          "effect": "【メイン】自分のドン!!6枚をレストにできる：相手のキャラ1枚までを、レストにする。その後、相手のレストのコスト6以下のキャラ2枚までを、KOする。\n【カウンター】自分の「シャンクス」1枚までを、このバトル中、パワー+4000。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Main"
+      ],
       "printings": [
         {
           "id": "OP17-036",
@@ -3516,6 +3913,18 @@
       "types": [
         "The Four Emperors",
         "Red-Haired Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Look at 5 cards from the top of your deck; reveal up to 1 card with a type including \"Red-Haired Pirates\" and add it to your hand. Then, place the rest at the bottom of your deck in any order.\n[Counter] You may rest 1 of your cards: Up to 1 of your Leader or Characters gains +3000 power during this battle."
+        },
+        "ja": {
+          "effect": "【メイン】自分のデッキの上から5枚を見て、『赤髪海賊団』を含む特徴を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。\n【カウンター】自分のカード1枚をレストにできる：自分のリーダーかキャラ1枚までを、このバトル中、パワー+3000。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Main"
       ],
       "printings": [
         {
@@ -3619,6 +4028,18 @@
       "types": [
         "Red-Haired Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] You may rest 4 of your cards: Rest up to 1 of your opponent's Characters.\n[Counter] You may trash 1 card from your hand: Up to 1 of your Leader or Characters gains +3000 power during this battle."
+        },
+        "ja": {
+          "effect": "【メイン】自分のカード4枚をレストにできる：相手のキャラ1枚までを、レストにする。\n【カウンター】自分の手札1枚を捨てることができる：自分のリーダーかキャラ1枚までを、このバトル中、パワー+3000。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Main"
+      ],
       "printings": [
         {
           "id": "OP17-038",
@@ -3711,6 +4132,17 @@
       ],
       "types": [
         "Rocks Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[When Attacking] You may trash 1 card from your hand: Reveal 1 card from the top of your deck. If the revealed card's type includes \"Rocks Pirates\", draw 2 cards."
+        },
+        "ja": {
+          "effect": "【アタック時】自分の手札1枚を捨てることができる：自分のデッキの上から1枚を公開する。公開したカードが『ロックス海賊団』を含む特徴を持つ場合、カード2枚を引く。"
+        }
+      },
+      "keywords": [
+        "When Attacking"
       ],
       "printings": [
         {
@@ -3819,6 +4251,18 @@
       ],
       "types": [
         "Rocks Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Draw 1 card.\n[Once Per Turn] When your Leader with a type including \"Rocks Pirates\" attacks or is attacked, you may trash 1 card from your hand to activate this effect. Your Leader gains +3000 power during this battle."
+        },
+        "ja": {
+          "effect": "【登場時】カード1枚を引く。\n【ターン1回】自分の『ロックス海賊団』を含む特徴を持つリーダーがアタックした時かアタックされた時、自分の手札1枚を捨てて発動できる。自分のリーダーを、このバトル中、パワー+3000。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Once Per Turn"
       ],
       "printings": [
         {
@@ -3950,6 +4394,18 @@
       "types": [
         "Rocks Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker]\n[On Play] You may trash 1 card from your hand: Place all of your opponent's Characters with a base cost of 1 at the bottom of the owner's deck in any order of the owner's choosing."
+        },
+        "ja": {
+          "effect": "【ブロッカー】\n【登場時】自分の手札1枚を捨てることができる：相手の元々のコスト1のキャラすべてを、持ち主が好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-041",
@@ -4045,6 +4501,18 @@
       "types": [
         "Rocks Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker]\n[On Play] You may reveal 3 cards with a type including \"Rocks Pirates\" from your hand: Give up to 1 of your opponent's Characters −3000 power during this turn."
+        },
+        "ja": {
+          "effect": "【ブロッカー】\n【登場時】自分の手札から『ロックス海賊団』を含む特徴を持つカード3枚を公開できる：相手のキャラ1枚までを、このターン中、パワー-3000。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-042",
@@ -4109,6 +4577,17 @@
       ],
       "types": [
         "Rocks Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If this Character would be removed from the field, you may trash 2 cards from your hand instead.\n[On Play] Your Leader's base power becomes 6000 until the end of your opponent's next End Phase."
+        },
+        "ja": {
+          "effect": "このキャラが場を離れる場合、代わりに自分の手札2枚を捨てることができる。\n【登場時】自分のリーダーを、次の相手のエンドフェイズ終了時まで、元々のパワー6000にする。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -4204,6 +4683,17 @@
       ],
       "types": [
         "Rocks Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If your Leader's type includes \"Rocks Pirates\" and this Character is rested, your opponent cannot attack any card other than the Character [Captain John].\n[Activate: Main] You may rest this Character: Draw 1 card and trash 1 card from your hand."
+        },
+        "ja": {
+          "effect": "自分のリーダーが『ロックス海賊団』を含む特徴を持ち、このキャラがレストの場合、相手はキャラの「キャプテン・ジョン」以外にアタックできない。\n【起動メイン】このキャラをレストにできる：カード1枚を引き、自分の手札1枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
       ],
       "printings": [
         {
@@ -4311,6 +4801,17 @@
       ],
       "types": [
         "Rocks Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If one of your Characters would be removed from the field by your opponent's effect, you may trash 2 cards from your hand instead.\n[On Play] Draw 1 card."
+        },
+        "ja": {
+          "effect": "自分のキャラが相手の効果で場を離れる場合、代わりに自分の手札2枚を捨てることができる。\n【登場時】カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -4448,6 +4949,18 @@
         "Amazon Lily",
         "Rocks Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] Place up to 1 Character with a cost of 5 or less at the bottom of the owner's deck."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】コスト5以下のキャラ1枚までを、持ち主のデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-046",
@@ -4559,6 +5072,17 @@
         "Impel Down",
         "Golden Lion Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[End of Your Turn] If you have 2 or less cards in your hand, your opponent places 1 card from their hand at the bottom of their deck."
+        },
+        "ja": {
+          "effect": "【自分のターン終了時】自分の手札が2枚以下の場合、相手は自身の手札1枚をデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "End of Your Turn"
+      ],
       "printings": [
         {
           "id": "OP17-047",
@@ -4653,6 +5177,20 @@
       ],
       "types": [
         "Rocks Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Rush: Character]\n[When Attacking]/[On Your Opponent's Attack] [Once Per Turn] You may trash 1 card with a type including \"Rocks Pirates\" from your hand: Give up to 1 of your opponent's Characters −3000 power during this turn."
+        },
+        "ja": {
+          "effect": "【速攻：キャラ】\n【アタック時】/【相手のアタック時】【ターン1回】自分の手札から『ロックス海賊団』を含む特徴を持つカード1枚を捨てることができる：相手のキャラ1枚までを、このターン中、パワー-3000。"
+        }
+      },
+      "keywords": [
+        "On Your Opponent's Attack",
+        "Once Per Turn",
+        "Rush: Character",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -4775,6 +5313,19 @@
       "types": [
         "Rocks Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Your opponent chooses one:\n• Draw 2 cards.\n• Your opponent trashes 2 cards from their hand.\n[On Your Opponent's Attack] [Once Per Turn] You may trash 1 card from your hand: Up to 1 of your Leader or Characters gains +1000 power during this battle."
+        },
+        "ja": {
+          "effect": "【登場時】相手は以下から1つを選ぶ。\n・カード2枚を引く。\n・相手は自身の手札2枚を捨てる。\n【相手のアタック時】【ターン1回】自分の手札1枚を捨てることができる：自分のリーダーかキャラ1枚までを、このバトル中、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "On Your Opponent's Attack",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "OP17-049",
@@ -4883,6 +5434,17 @@
       ],
       "types": [
         "Rocks Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at 2 cards from the top of your deck, reorganize them in any order and place them at the top or bottom of your deck. Then, draw 1 card."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から2枚を見て、好きな順番に並び替え、デッキの上か下に置く。その後、カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -5077,6 +5639,17 @@
       "types": [
         "Rocks Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Add up to 1 blue Event with a cost of 0 from your trash to your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分のトラッシュからコスト0の青のイベント1枚までを、手札に加える。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-052",
@@ -5173,6 +5746,19 @@
         "Fish-Man",
         "Rocks Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On K.O.] Your opponent places 2 cards from their hand at the bottom of their deck in any order.\n[Activate: Main] [Once Per Turn] You may trash 1 card from your hand: This Character gains +3000 power during this turn."
+        },
+        "ja": {
+          "effect": "【KO時】相手は自身の手札2枚を好きな順番でデッキの下に置く。\n【起動メイン】【ターン1回】自分の手札1枚を捨てることができる：このキャラは、このターン中、パワー+3000。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "On K.O.",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "OP17-053",
@@ -5267,6 +5853,18 @@
       ],
       "types": [
         "Rocks Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Up to 1 of your opponent's Characters with a base cost of 6 or less cannot attack until the end of your opponent's next End Phase.\n[Activate: Main] You may rest 3 of your DON!! cards and this Character: Up to 1 of your opponent's Characters cannot attack until the end of your opponent's next End Phase."
+        },
+        "ja": {
+          "effect": "【登場時】相手の元々のコスト6以下のキャラ1枚までは、次の相手のエンドフェイズ終了時まで、アタックできない。\n【起動メイン】自分のドン!!3枚とこのキャラをレストにできる：相手のキャラ1枚までは、次の相手のエンドフェイズ終了時まで、アタックできない。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "On Play"
       ],
       "printings": [
         {
@@ -5384,6 +5982,19 @@
       "types": [
         "Rocks Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] You may rest 1 of your DON!! cards: Up to 1 of your [Rocks.D.Xebec] gains [Unblockable] during this turn.\n[Counter] Up to 1 of your Leader with a type including \"Rocks Pirates\" or up to 1 of your Character with a type including \"Rocks Pirates\" gains +2000 power during this battle."
+        },
+        "ja": {
+          "effect": "【メイン】自分のドン!!1枚をレストにできる：自分の「ロックス・Ｄ・ジーベック」1枚までは、このターン中、【ブロック不可】を得る。\n【カウンター】自分の『ロックス海賊団』を含む特徴を持つ、リーダーかキャラ1枚までを、このバトル中、パワー+2000。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Main",
+        "Unblockable"
+      ],
       "printings": [
         {
           "id": "OP17-055",
@@ -5442,6 +6053,18 @@
       ],
       "types": [
         "Rocks Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] You may rest 5 of your DON!! cards: Return up to 1 Character with a cost of 6 or less to the owner's hand.\n[Counter] Up to 1 of your Leader with a type including \"Rocks Pirates\" or up to 1 of your Characters with a type including \"Rocks Pirates\" gains +2000 power during this battle."
+        },
+        "ja": {
+          "effect": "【メイン】自分のドン!!5枚をレストにできる：コスト6以下のキャラ1枚までを、持ち主の手札に戻す。\n【カウンター】自分の『ロックス海賊団』を含む特徴を持つ、リーダーかキャラ1枚までを、このバトル中、パワー+2000。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Main"
       ],
       "printings": [
         {
@@ -5531,6 +6154,17 @@
       ],
       "types": [
         "Rocks Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Your Opponent's Attack] You may rest this Stage and trash 1 card from your hand: Up to 1 of your Leader with a type including \"Rocks Pirates\" or up to 1 of your Characters with a type including \"Rocks Pirates\" gains +1000 power during this battle."
+        },
+        "ja": {
+          "effect": "【相手のアタック時】このステージをレストにし、自分の手札1枚を捨てることができる：自分の『ロックス海賊団』を含む特徴を持つ、リーダーかキャラ1枚までを、このバトル中、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "On Your Opponent's Attack"
       ],
       "printings": [
         {
@@ -5625,6 +6259,20 @@
       "types": [
         "The Four Emperors",
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[When Attacking]/[On Your Opponent's Attack] [Once Per Turn] DON!! −1: Give up to 1 of your opponent's Characters −2000 power during this turn."
+        },
+        "ja": {
+          "effect": "【アタック時】/【相手のアタック時】【ターン1回】ドン!!-1：相手のキャラ1枚までを、このターン中、パワー-2000。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Your Opponent's Attack",
+        "Once Per Turn",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -5735,6 +6383,19 @@
         "Admiral",
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] DON!! −1: Draw 1 card and K.O. up to 2 of your opponent's Characters with a cost of 2 or less."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】ドン!!-1：カード1枚を引き、相手のコスト2以下のキャラ2枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "DON!! -",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-059",
@@ -5831,6 +6492,17 @@
       "types": [
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If your Leader has the {Animal Kingdom Pirates} type, add up to 1 DON!! card as active from your DON!! deck. Then, K.O. up to 1 of your opponent's Characters with 3000 power or less."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダーが特徴《百獣海賊団》を持つ場合、ドン!!デッキからドン!!1枚までを、アクティブで追加する。その後、相手のパワー3000以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-060",
@@ -5897,6 +6569,19 @@
       "types": [
         "Fish-Man",
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −1: If your Leader has the {Animal Kingdom Pirates} type, add up to 1 card from the top of your deck to the top of your Life cards.\n[Activate: Main] You may trash this Character: Play up to 1 [King], [Queen], or [Jack] from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】ドン!!-1：自分のリーダーが特徴《百獣海賊団》を持つ場合、自分のデッキの上から1枚までを、ライフの上に加える。\n【起動メイン】このキャラをトラッシュに置くことができる：自分の手札から「キング」か「クイーン」か「ジャック」1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "DON!! -",
+        "On Play"
       ],
       "printings": [
         {
@@ -6007,6 +6692,19 @@
       "types": [
         "The Four Emperors",
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker]\n[Your Turn] [Once Per Turn] When a DON!! card on your field is returned to your DON!! deck, add up to 1 DON!! card as active from your DON!! deck. Then, set up to 1 of your DON!! cards as active."
+        },
+        "ja": {
+          "effect": "【ブロッカー】\n【自分のターン中】【ターン1回】自分の場のドン!!がドン!!デッキに戻された時、ドン!!デッキからドン!!1枚までを、アクティブで追加する。その後、自分のドン!!1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "Once Per Turn",
+        "Your Turn"
       ],
       "printings": [
         {
@@ -6205,6 +6903,19 @@
         "The Four Emperors",
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "All Character cards in your hand without a Counter have a +1000 Counter.\n[Activate: Main] [Once Per Turn] DON!! −1: If this Character was played on this turn, negate the effect of up to 1 of your opponent's Characters with a cost of 6 or less during this turn, and K.O. it."
+        },
+        "ja": {
+          "effect": "自分の手札のカウンターを持たないキャラカードすべては、カウンター+1000を持つ。\n【起動メイン】【ターン1回】ドン!!-1：このキャラが登場したターンの場合、相手のコスト6以下のキャラ1枚までを、このターン中、効果を無効にし、KOする。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "DON!! -",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "OP17-063",
@@ -6315,6 +7026,19 @@
         "Lunarian",
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker]\n[On Your Opponent's Attack] [Once Per Turn] You may trash 1 card from your hand: Up to 1 of your Leader or Characters gains +2000 power during this battle."
+        },
+        "ja": {
+          "effect": "【ブロッカー】\n【相手のアタック時】【ターン1回】自分の手札1枚を捨てることができる：自分のリーダーかキャラ1枚までを、このバトル中、パワー+2000。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Your Opponent's Attack",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "OP17-064",
@@ -6409,6 +7133,19 @@
       ],
       "types": [
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Banish]\n[On Play] DON!! −1: Draw 1 card, and up to 2 of your opponent's Characters with a cost of 5 or less cannot attack until the end of your opponent's next End Phase."
+        },
+        "ja": {
+          "effect": "【バニッシュ】\n【登場時】ドン!!-1：カード1枚を引き、相手のコスト5以下のキャラ2枚までは、次の相手のエンドフェイズ終了時まで、アタックできない。"
+        }
+      },
+      "keywords": [
+        "Banish",
+        "DON!! -",
+        "On Play"
       ],
       "printings": [
         {
@@ -6505,6 +7242,18 @@
       "types": [
         "Land of Wano",
         "Kurozumi Clan"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −1: If you have a Character with a cost of 10 or more, draw 2 cards and trash 1 card from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】ドン!!-1：自分のコスト10以上のキャラがいる場合、カード2枚を引き、自分の手札1枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play"
       ],
       "printings": [
         {
@@ -6603,6 +7352,18 @@
         "Land of Wano",
         "Kurozumi Clan"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −1: If you have a Character with a cost of 10 or more, rest up to 1 of your opponent's Characters."
+        },
+        "ja": {
+          "effect": "【登場時】ドン!!-1：自分のコスト10以上のキャラがいる場合、相手のキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-067",
@@ -6699,6 +7460,17 @@
       "types": [
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[When Attacking] You may trash 2 cards from your hand: If your Leader has the {Animal Kingdom Pirates} type, add up to 2 DON!! cards as rested from your DON!! deck."
+        },
+        "ja": {
+          "effect": "【アタック時】自分の手札2枚を捨てることができる：自分のリーダーが特徴《百獣海賊団》を持つ場合、ドン!!デッキからドン!!2枚までを、レストで追加する。"
+        }
+      },
+      "keywords": [
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP17-068",
@@ -6794,6 +7566,19 @@
       "types": [
         "Fish-Man",
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Rush: Character] (This card can attack Characters on the turn in which it is played.)\n[On Play] DON!! −1: If your Leader has the {Animal Kingdom Pirates} type, give up to 1 of your opponent's Characters −2000 power during this turn."
+        },
+        "ja": {
+          "effect": "【速攻：キャラ】(このカードは登場したターンにキャラへアタックできる)\n【登場時】ドン!!-1：自分のリーダーが特徴《百獣海賊団》を持つ場合、相手のキャラ1枚までを、このターン中、パワー-2000。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play",
+        "Rush: Character"
       ],
       "printings": [
         {
@@ -7030,6 +7815,21 @@
         "Animal Kingdom Pirates",
         "Former CP9"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −1: K.O. up to 2 of your opponent's Characters with a cost of 2 or less.",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【登場時】ドン!!-1：相手のコスト2以下のキャラ2枚までを、KOする。",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP17-071",
@@ -7125,6 +7925,19 @@
       ],
       "types": [
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker]\n[On Your Opponent's Attack] [Once Per Turn] You may trash 1 card from your hand: Up to 1 of your Leader or Characters gains +1000 power during this battle."
+        },
+        "ja": {
+          "effect": "【ブロッカー】\n【相手のアタック時】【ターン1回】自分の手札1枚を捨てることができる：自分のリーダーかキャラ1枚までを、このバトル中、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Your Opponent's Attack",
+        "Once Per Turn"
       ],
       "printings": [
         {
@@ -7223,6 +8036,17 @@
         "Animal Kingdom Pirates",
         "Hawkins Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may trash 1 card from your hand: If your Leader has the {Animal Kingdom Pirates} type, add up to 1 DON!! card as active from your DON!! deck."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札1枚を捨てることができる：自分のリーダーが特徴《百獣海賊団》を持つ場合、ドン!!デッキからドン!!1枚までを、アクティブで追加する。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-073",
@@ -7319,6 +8143,18 @@
       "types": [
         "Land of Wano"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] Add up to 1 DON!! card as rested from your DON!! deck."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】ドン!!デッキからドン!!1枚までを、レストで追加する。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-074",
@@ -7386,6 +8222,18 @@
         "Navy",
         "Drake Pirates",
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −2: Trash 1 card from your opponent's hand."
+        },
+        "ja": {
+          "effect": "【登場時】ドン!!-2：相手の手札1枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play"
       ],
       "printings": [
         {
@@ -7478,6 +8326,21 @@
         "The Four Emperors",
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] You may trash 1 card from your hand: Up to 1 of your Leader or Charactes gains +3000 power during this battle.",
+          "trigger": "[Trigger] DON!! −1: Draw 2 cards."
+        },
+        "ja": {
+          "effect": "【カウンター】自分の手札1枚を捨てることができる：自分のリーダーかキャラ1枚までを、このバトル中、パワー+3000。",
+          "trigger": "【トリガー】ドン!!-1：カード2枚を引く。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "DON!! -",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP17-076",
@@ -7538,6 +8401,19 @@
       "types": [
         "The Four Emperors",
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] You may rest 3 of your DON!! cards and trash 2 cards from your hand: If your Leader has the {Animal Kingdom Pirates} type, add up to 3 DON!! cards as rested from your DON!! deck.\n[Counter] DON!! −1: Your Leader gains +4000 power during this battle."
+        },
+        "ja": {
+          "effect": "【メイン】自分のドン!!3枚をレストにし、自分の手札2枚を捨てることができる：自分のリーダーが特徴《百獣海賊団》を持つ場合、ドン!!デッキからドン!!3枚までを、レストで追加する。\n【カウンター】ドン!!-1：自分のリーダーを、このバトル中、パワー+4000。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "DON!! -",
+        "Main"
       ],
       "printings": [
         {
@@ -7628,6 +8504,18 @@
       "types": [
         "The Four Emperors",
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] You may rest 2 of your DON!! cards and trash 2 cards from your hand: If your Leader has the {Animal Kingdom Pirates} type, add up to 3 DON!! cards as rested from your DON!! deck.\n[Counter] Up to 1 of your Leader or Characters gains +4000 power during this battle."
+        },
+        "ja": {
+          "effect": "【メイン】自分のドン!!2枚をレストにし、自分の手札2枚を捨てることができる：自分のリーダーが特徴《百獣海賊団》を持つ場合、ドン!!デッキからドン!!3枚までを、レストで追加する。\n【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Main"
       ],
       "printings": [
         {
@@ -7723,6 +8611,17 @@
         "Elbaph",
         "The Four Emperors",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "All of your Characters with a cost of 12 or more gain [Blocker].\n(After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "自分のコスト12以上のキャラすべては、【ブロッカー】を得る。\n(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
       ],
       "printings": [
         {
@@ -7877,6 +8776,17 @@
         "Elbaph",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "If there is a Character with a cost of 12 or more, this Character gains +3000 power.\n[On Play] Look at 3 cards from the top of your deck; reveal up to 1 {Elbaph} type card and add it to your hand. Then, trash the rest."
+        },
+        "ja": {
+          "effect": "コスト12以上のキャラがいる場合、このキャラのパワー+3000。\n【登場時】自分のデッキの上から3枚を見て、特徴《エルバフ》を持つカード1枚までを公開し、手札に加える。その後、残りをトラッシュに置く。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-080",
@@ -7989,6 +8899,17 @@
         "Elbaph",
         "New Giant Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "If your Leader has the {Elbaph} type, this Character gains +12 cost.\n[On Play] You may trash 1 card from your hand: Add up to 1 Character card with a cost of 8 or less other than [Gerd] from your trash to your hand."
+        },
+        "ja": {
+          "effect": "自分のリーダーが特徴《エルバフ》を持つ場合、このキャラのコスト+12。\n【登場時】自分の手札1枚を捨てることができる：自分のトラッシュから「ゲルズ」以外のコスト8以下のキャラカード1枚までを、手札に加える。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-081",
@@ -8100,6 +9021,17 @@
         "Elbaph",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "If there is a Character with a cost of 12 or more, this Character gains +3000 power.\n[On Play] Draw 2 cards and trash 2 cards from your hand."
+        },
+        "ja": {
+          "effect": "コスト12以上のキャラがいる場合、このキャラのパワー+3000。\n【登場時】カード2枚を引き、自分の手札2枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-082",
@@ -8197,6 +9129,17 @@
         "Fish-Man",
         "Elbaph",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If there is a Character with a cost of 12 or more, this Character gains [Blocker] and +3000 power.\n(After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "コスト12以上のキャラがいる場合、このキャラは【ブロッカー】を得て、パワー+3000。\n(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
       ],
       "printings": [
         {
@@ -8296,6 +9239,18 @@
         "Elbaph",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If there is a Character with a cost of 12 or more, up to 1 of your Characters gains [Unblockable] during this turn.\n(This card cannot be blocked.)"
+        },
+        "ja": {
+          "effect": "【登場時】コスト12以上のキャラがいる場合、自分のキャラ1枚までは、このターン中、【ブロック不可】を得る。\n(このカードはブロックされない)"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Unblockable"
+      ],
       "printings": [
         {
           "id": "OP17-084",
@@ -8394,6 +9349,17 @@
         "Elbaph",
         "Giant Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "This Character gains +12 cost.\n[On Play] If your Leader has the {Elbaph} type, play up to 1 [Brogy] with a cost of 5 or less from your hand or trash. Then, you cannot play Character cards during this turn."
+        },
+        "ja": {
+          "effect": "このキャラのコスト+12。\n【登場時】自分のリーダーが特徴《エルバフ》を持つ場合、自分の手札かトラッシュからコスト5以下の「ブロギー」1枚までを、登場させる。その後、自分は、このターン中、キャラカードを登場できない。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-085",
@@ -8491,6 +9457,17 @@
         "Elbaph",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may trash 1 {Elbaph} type card from your hand: Draw 2 cards."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札から特徴《エルバフ》を持つカード1枚を捨てることができる：カード2枚を引く。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-086",
@@ -8587,6 +9564,17 @@
       "types": [
         "Elbaph",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If there is a Character with a cost of 12 or more, this Character gains +3000 power.\n[On Play] If there is a Character with a cost of 12 or more, give up to 1 of your opponent's Characters −3000 power during this turn."
+        },
+        "ja": {
+          "effect": "コスト12以上のキャラがいる場合、このキャラのパワー+3000。\n【登場時】コスト12以上のキャラがいる場合、相手のキャラ1枚までを、このターン中、パワー-3000。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -8838,6 +9826,17 @@
         "Elbaph",
         "Former Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "This Character gains +12 cost.\n[On Play] Look at 3 cards from the top of your deck; reveal up to 1 {Elbaph} type card and add it to your hand. Then, trash the rest."
+        },
+        "ja": {
+          "effect": "このキャラのコスト+12。\n【登場時】自分のデッキの上から3枚を見て、特徴《エルバフ》を持つカード1枚までを公開し、手札に加える。その後、残りをトラッシュに置く。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-089",
@@ -8904,6 +9903,17 @@
       "types": [
         "Elbaph",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If there is a Character with a cost of 12 or more, this Character gains +3000 power.\n[On Play] If there is a Character with a cost of 12 or more, K.O. up to 1 of your opponent's Characters with a cost of 2 or less."
+        },
+        "ja": {
+          "effect": "コスト12以上のキャラがいる場合、このキャラのパワー+3000。\n【登場時】コスト12以上のキャラがいる場合、相手のコスト2以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -9014,6 +10024,17 @@
         "Elbaph",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "If there is a Character with a cost of 12 or more, this Character gains +3000 power.\n[On Play] If there is a Character with a cost of 12 or more, your opponent trashes 1 card from their hand."
+        },
+        "ja": {
+          "effect": "コスト12以上のキャラがいる場合、このキャラのパワー+3000。\n【登場時】コスト12以上のキャラがいる場合、相手は自身の手札1枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-091",
@@ -9112,6 +10133,17 @@
         "Elbaph",
         "Giant Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "This Character gains +12 cost.\n[On Play] If your Leader has the {Elbaph} type, play up to 1 [Dorry] with a cost of 5 or less from your hand or trash. Then, you cannot play Character cards during this turn."
+        },
+        "ja": {
+          "effect": "このキャラのコスト+12。\n【登場時】自分のリーダーが特徴《エルバフ》を持つ場合、自分の手札かトラッシュからコスト5以下の「ドリー」1枚までを、登場させる。その後、自分は、このターン中、キャラカードを登場できない。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-092",
@@ -9208,6 +10240,18 @@
         "Elbaph",
         "The Four Emperors",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If there is a Character with a cost of 12 or more, this Character gains [Rush].\n[On Play] Draw 1 card and play up to 1 Character card with a cost of 2 or less from your trash."
+        },
+        "ja": {
+          "effect": "コスト12以上のキャラがいる場合、このキャラは【速攻】を得る。\n【登場時】カード1枚を引き、自分のトラッシュからコスト2以下のキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Rush"
       ],
       "printings": [
         {
@@ -9321,6 +10365,14 @@
         "Elbaph",
         "New Giant Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "If your Leader has the {Elbaph} type, this Character gains +12 cost."
+        },
+        "ja": {
+          "effect": "自分のリーダーが特徴《エルバフ》を持つ場合、このキャラのコスト+12。"
+        }
+      },
       "printings": [
         {
           "id": "OP17-094",
@@ -9418,6 +10470,14 @@
         "Elbaph",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "If there is a Character with a cost of 12 or more, this Character gains +3000 power.\nIf one of your Characters would be removed from the field by your opponent's effect, you may place 3 cards from your trash at the bottom of your deck in any order instead."
+        },
+        "ja": {
+          "effect": "コスト12以上のキャラがいる場合、このキャラのパワー+3000。\n自分のキャラが相手の効果で場を離れる場合、代わりに自分のトラッシュからカード3枚を好きな順番でデッキの下に置くことができる。"
+        }
+      },
       "printings": [
         {
           "id": "OP17-095",
@@ -9511,6 +10571,20 @@
         "The Four Emperors",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] If there is a Character with a cost of 12 or more, up to 1 of your Leader or Characters gains +4000 power during this battle.",
+          "trigger": "[Trigger] Add up to 1 {Elbaph} type card from your trash to your hand."
+        },
+        "ja": {
+          "effect": "【カウンター】コスト12以上のキャラがいる場合、自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。",
+          "trigger": "【トリガー】自分のトラッシュから特徴《エルバフ》を持つカード1枚までを、手札に加える。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP17-096",
@@ -9571,6 +10645,18 @@
       "types": [
         "Giant",
         "Elbaph"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Give all of your opponent's Characters −1 cost during this turn.\n[Counter] Your Leader gains +3000 power during this battle."
+        },
+        "ja": {
+          "effect": "【メイン】相手のキャラすべてを、このターン中、コスト-1。\n【カウンター】自分のリーダーを、このバトル中、パワー+3000。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Main"
       ],
       "printings": [
         {
@@ -9662,6 +10748,18 @@
         "Elbaph",
         "The Four Emperors",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] You may rest 6 of your DON!! cards: If there is a Character with a cost of 12 or more, K.O. up to 2 of your opponent's Characters with a cost of 6 or less.\n[Counter] Your Leader gains +3000 power during this battle."
+        },
+        "ja": {
+          "effect": "【メイン】自分のドン!!6枚をレストにできる：コスト12以上のキャラがいる場合、相手のコスト6以下のキャラ2枚までを、KOする。\n【カウンター】自分のリーダーを、このバトル中、パワー+3000。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Main"
       ],
       "printings": [
         {
@@ -9756,6 +10854,17 @@
       "types": [
         "The Four Emperors",
         "Big Mom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[When Attacking] You may trash 1 card from your hand: Your opponent chooses one:\n• Trash 1 card from your hand. Then, add up to 1 card from the top of your deck to the top of your Life cards.\n• Trash 1 card from your opponent's hand."
+        },
+        "ja": {
+          "effect": "【アタック時】自分の手札1枚を捨てることができる：相手は以下から1つを選ぶ。\n・自分の手札1枚を捨てる。その後、自分のデッキの上から1枚までを、ライフの上に加える。\n・相手の手札1枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "When Attacking"
       ],
       "printings": [
         {
@@ -9964,6 +11073,21 @@
         "Supernovas",
         "Caribou Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] You may add 1 card from the top of your Life cards to your hand: Give up to 1 of your opponent's Characters −3000 power during this turn.",
+          "trigger": "[Trigger] You may trash 1 card from your hand: K.O. up to 1 of your opponent's Characters with a cost of 5 or less."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】自分のライフの上から1枚を手札に加えることができる：相手のキャラ1枚までを、このターン中、パワー-3000。",
+          "trigger": "【トリガー】自分の手札1枚を捨てることができる：相手のコスト5以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Once Per Turn",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP17-101",
@@ -10059,6 +11183,20 @@
       ],
       "types": [
         "Big Mom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On K.O.] Play up to 1 Character card with 4000 power or less other than [Charlotte Oven] from your trash.",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【KO時】自分のトラッシュから「シャーロット・オーブン」以外のパワー4000以下のキャラカード1枚までを、登場させる。",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "On K.O.",
+        "Trigger"
       ],
       "printings": [
         {
@@ -10156,6 +11294,21 @@
       "types": [
         "Big Mom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] [On Play] If your Leader has the {Big Mom Pirates} type, add up to 1 card from the top of your deck to the top of your Life cards. Then, give up to 1 of your opponent's Characters −3000 power during this turn.",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【自分のターン中】【登場時】自分のリーダーが特徴《ビッグ・マム海賊団》を持つ場合、自分のデッキの上から1枚までを、ライフの上に加える。その後、相手のキャラ1枚までを、このターン中、パワー-3000。",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Trigger",
+        "Your Turn"
+      ],
       "printings": [
         {
           "id": "OP17-103",
@@ -10251,6 +11404,21 @@
       ],
       "types": [
         "Big Mom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] [On Play] You may rest 2 of your DON!! cards: If your Leader has the {Big Mom Pirates} type, add up to 1 card from the top of your deck to the top of your Life cards.",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【自分のターン中】【登場時】自分のドン!!2枚をレストにできる：自分のリーダーが特徴《ビッグ・マム海賊団》を持つ場合、自分のデッキの上から1枚までを、ライフの上に加える。",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Trigger",
+        "Your Turn"
       ],
       "printings": [
         {
@@ -10348,6 +11516,18 @@
         "Firetank Pirates",
         "Former Big Mom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may trash 1 card with a [Trigger] from your hand: Return up to 1 of your opponent's Characters with a [Trigger] to the owner's hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札から【トリガー】を持つカード1枚を捨てることができる：相手の【トリガー】を持つキャラ1枚までを、持ち主の手札に戻す。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP17-105",
@@ -10444,6 +11624,21 @@
       "types": [
         "Big Mom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] [On Play] You may rest 2 of your DON!! cards: Add up to 1 card from the top of your deck to the top of your Life cards. Then, your opponent trashes 1 card from their hand.",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【自分のターン中】【登場時】自分のドン!!2枚をレストにできる：自分のデッキの上から1枚までを、ライフの上に加える。その後、相手は自身の手札1枚を捨てる。",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Trigger",
+        "Your Turn"
+      ],
       "printings": [
         {
           "id": "OP17-106",
@@ -10539,6 +11734,17 @@
       ],
       "types": [
         "Big Mom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "Trigger"
       ],
       "printings": [
         {
@@ -10675,6 +11881,20 @@
       "types": [
         "Big Mom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)",
+          "trigger": "[Trigger] Rest up to 1 of your opponent's Characters with a cost of 6 or less."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)",
+          "trigger": "【トリガー】相手のコスト6以下のキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP17-108",
@@ -10770,6 +11990,20 @@
       ],
       "types": [
         "Big Mom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may trash 1 card with a [Trigger] from your hand: Draw 3 cards.",
+          "trigger": "[Trigger] Look at 5 cards from the top of your deck; reveal up to 1 {Big Mom Pirates} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札から【トリガー】を持つカード1枚を捨てることができる：カード3枚を引く。",
+          "trigger": "【トリガー】自分のデッキの上から5枚を見て、特徴《ビッグ・マム海賊団》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Trigger"
       ],
       "printings": [
         {
@@ -10881,6 +12115,22 @@
       "types": [
         "Big Mom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] [On Play] Play up to 1 {Big Mom Pirates} type Character card with a cost of 6 or less from your hand. Then, this Character gains [Rush] during this turn.",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【自分のターン中】【登場時】自分の手札からコスト6以下の特徴《ビッグ・マム海賊団》を持つキャラカード1枚までを、登場させる。その後、このキャラは、このターン中、【速攻】を得る。",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Rush",
+        "Trigger",
+        "Your Turn"
+      ],
       "printings": [
         {
           "id": "OP17-110",
@@ -10977,6 +12227,20 @@
       "types": [
         "Big Mom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may reveal 2 cards with a [Trigger] from your hand: K.O. up to 2 of your opponent's Characters with a cost of 1 or less.",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札から【トリガー】を持つカード2枚を公開できる：相手のコスト1以下のキャラ2枚までを、KOする。",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP17-111",
@@ -11072,6 +12336,19 @@
       "types": [
         "The Four Emperors",
         "Big Mom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] The base power of all of your Characters with a [Trigger] and 4000 base power becomes 8000.\n[On Play] Draw 1 card, then choose one:\n• Add up to 1 card from the top of your deck to the top of your Life cards.\n• Add up to 1 card from the top of your opponent's Life cards to the owner's hand."
+        },
+        "ja": {
+          "effect": "【自分のターン中】自分の元々のパワー4000の【トリガー】を持つキャラすべてを、元々のパワー8000にする。\n【登場時】カード1枚を引き、以下から1つを選ぶ。\n・自分のデッキの上から1枚までを、ライフの上に加える。\n・相手のライフの上から1枚までを、持ち主の手札に加える。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Trigger",
+        "Your Turn"
       ],
       "printings": [
         {
@@ -11226,6 +12503,17 @@
       "types": [
         "Big Mom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at 3 cards from the top of your deck; reveal up to 1 {Big Mom Pirates} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から3枚を見て、特徴《ビッグ・マム海賊団》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP17-113",
@@ -11292,6 +12580,21 @@
       ],
       "types": [
         "Big Mom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] [On Play] You may rest 2 of your DON!! cards: Draw 1 card and add up to 1 card from the top of your deck to the top of your Life cards. Then, give up to 2 of your opponent's Characters −3000 power during this turn.",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【自分のターン中】【登場時】自分のドン!!2枚をレストにできる：カード1枚を引き、自分のデッキの上から1枚までを、ライフの上に加える。その後、相手のキャラ2枚までを、このターン中、パワー-3000。",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Trigger",
+        "Your Turn"
       ],
       "printings": [
         {
@@ -11399,6 +12702,19 @@
         "The Four Emperors",
         "Big Mom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Your [Charlotte Linlin] Leader gains [Unblockable] during this turn.\n[Counter] Up to 1 of your [Charlotte Linlin] gains +4000 power during this battle."
+        },
+        "ja": {
+          "effect": "【メイン】自分のリーダー「シャーロット・リンリン」は、このターン中、【ブロック不可】を得る。\n【カウンター】自分の「シャーロット・リンリン」1枚までを、このバトル中、パワー+4000。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Main",
+        "Unblockable"
+      ],
       "printings": [
         {
           "id": "OP17-115",
@@ -11459,6 +12775,19 @@
       "types": [
         "The Four Emperors",
         "Big Mom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] You may rest 2 of your DON!! cards: K.O. up to 1 of your opponent's Stages.\n[Counter] If you have 2 or more Characters with a [Trigger], up to 1 of your Leader or Characters gains +4000 power during this battle."
+        },
+        "ja": {
+          "effect": "【メイン】自分のドン!!2枚をレストにできる：相手のステージ1枚までを、KOする。\n【カウンター】自分の【トリガー】を持つキャラが2枚以上いる場合、自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Main",
+        "Trigger"
       ],
       "printings": [
         {
@@ -11549,6 +12878,20 @@
       "types": [
         "The Four Emperors",
         "Big Mom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your [Charlotte Linlin] gains +3000 power during this battle.",
+          "trigger": "[Trigger] Your opponent may trash 3 cards from their hand. If they do not, K.O. up to 1 of your opponent's Characters with a cost of 6 or less."
+        },
+        "ja": {
+          "effect": "【カウンター】自分の「シャーロット・リンリン」1枚までを、このバトル中、パワー+3000。",
+          "trigger": "【トリガー】相手は自身の手札3枚を捨ててもよい。そうしなかった場合、相手のコスト6以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
       ],
       "printings": [
         {
@@ -11642,6 +12985,17 @@
       ],
       "types": [
         "Rocks Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If you only have Characters without a Counter, this card in your hand has a +2000 Counter.\n[On Play] Draw 1 card and play up to 2 {Rocks Pirates} type cards with different card names and a total cost of 9 or less from your hand."
+        },
+        "ja": {
+          "effect": "手札のこのカードは、自分のキャラがカウンターを持たないキャラのみの場合、カウンター+2000を持つ。\n【登場時】カード1枚を引き、自分の手札からカード名の異なる特徴《ロックス海賊団》を持つカード2枚までを、コストの合計が9以下になるように登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -11795,6 +13149,17 @@
       "types": [
         "Giant",
         "Elbaph"
+      ],
+      "texts": {
+        "en": {
+          "effect": "This Character gains +12 cost, and if it is your opponent's turn, this Character gains +3000 power.\n[On Play] K.O. your opponent's Characters with a total cost of 4 or less."
+        },
+        "ja": {
+          "effect": "このキャラのコスト+12し、相手のターン中の場合、このキャラのパワー+3000。\n【登場時】相手のキャラを、コストの合計が4以下になるようにKOする。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {

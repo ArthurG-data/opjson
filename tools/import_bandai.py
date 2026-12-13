@@ -15,6 +15,7 @@ from pathlib import Path
 
 import bandai
 import crawl_bandai
+import keywords
 
 ROOT = Path(__file__).resolve().parents[1]
 SETS = ROOT / "sets" / "sets.json"
@@ -112,6 +113,12 @@ def build(series: list[bandai.Series], printings: list[bandai.Printing],
                 conflicts.append(f"{number}: {key} differs between printings: {sorted(values)}")
             facts[key] = fixed.get(key, _fact(base, key))
         facts = {"name": facts["name"], "names": {"en": facts["name"]}, **facts}
+        en_text = {k: v for k, v in (("effect", base.effect), ("trigger", base.trigger)) if v}
+        if en_text:
+            facts["texts"] = {"en": en_text}
+            kws = keywords.extract(base.effect, base.trigger)
+            if kws:
+                facts["keywords"] = kws
         card = {"number": number, **{k: v for k, v in facts.items() if v not in (None, [])}, "printings": [
             {k: v for k, v in {
                 "id": p.printing_id,

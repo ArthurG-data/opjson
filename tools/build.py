@@ -33,7 +33,7 @@ import uuids
 import uuids_file
 
 DIST = opjson.ROOT / "dist"
-DATA_PATHS = ("sets", "data", "legality")
+DATA_PATHS = ("sets", "data", "legality", "rules")
 
 
 class Invalid(Exception):
@@ -41,18 +41,23 @@ class Invalid(Exception):
 
 
 def outputs(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], formats: dict, designations: dict,
-            bans: dict, meta: dict, registry: dict) -> dict[str, dict]:
-    """{file name: document} for the seven data files and the release schemas of the four record files. Raises
-    Invalid, listing every problem, when the cards, their UUIDs or the legality data are invalid, or a record file
-    breaks its release schema, so that a build writes every file or none."""
+            bans: dict, meta: dict, registry: dict, rules: dict[str, dict] | None = None) -> dict[str, dict]:
+    """{file name: document} for the release data files and their release schemas. Raises
+    Invalid, listing every problem, when the cards, their UUIDs, the legality data or the rules data are invalid, or a
+    file breaks its release schema, so that a build writes every file or none."""
     errors = opjson.validate(sets, files, sealed) or uuids.errors(sets, files, sealed, registry)
     flat = opjson.flatten(sets, files, sealed)
     if not errors:
         errors = legality.validate(formats, designations, bans, set(flat["cards"]))
+    if not errors and rules is not None:
+        errors = opjson.validate_rules(rules, set(flat["cards"]))
     docs = release_schema.documents(flat, meta)
     uuids_doc = uuids_file.document(flat, registry, meta) if not errors else {}
+    rules_doc = {"meta": meta, "data": rules} if (not errors and rules is not None) else None
     if not errors:
         errors = release_schema.errors(docs) or uuids_file.errors(uuids_doc, flat)
+    if not errors and rules_doc is not None:
+        errors = release_schema.rules_errors(rules_doc)
     if errors:
         raise Invalid("\n".join(errors))
     docs["Uuids.json"] = uuids_doc
@@ -61,7 +66,11 @@ def outputs(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], f
         "formats": formats["formats"],
         "blockDesignations": [{"source": designations["source"], **d} for d in designations["designations"]],
         "bans": bans["events"]}}
-    return docs | release_schema.schemas()
+    extra_schemas: dict[str, dict] = {}
+    if rules_doc is not None:
+        docs["AllRules.json"] = rules_doc
+        extra_schemas["AllRules.schema.json"] = release_schema.rules_schema()
+    return docs | release_schema.schemas() | extra_schemas
 
 
 def assets(docs: dict[str, dict]) -> dict[str, bytes]:
@@ -85,15 +94,15 @@ def write(files: dict[str, bytes], dist: Path = DIST) -> None:
 
 
 def data_date(root: Path = opjson.ROOT) -> str:
-    """meta.date: the UTC day of the last commit that changed sets/, data/ or legality/. Refuses a shallow clone,
-    where the oldest commit fetched looks as if it added every file."""
+    """meta.date: the UTC day of the last commit that changed sets/, data/, legality/ or rules/. Refuses a shallow
+    clone, where the oldest commit fetched looks as if it added every file."""
     def git(*args: str) -> str:
         return subprocess.run(["git", *args], cwd=root, capture_output=True, text=True, check=True).stdout.strip()
     if git("rev-parse", "--is-shallow-repository") == "true":
         raise Invalid("meta.date needs the whole git history, and this clone is shallow (git fetch --unshallow)")
     stamp = git("log", "-1", "--format=%ct", "--", *DATA_PATHS)
     if not stamp:
-        raise Invalid("meta.date: no commit changed sets/, data/ or legality/")
+        raise Invalid("meta.date: no commit changed sets/, data/, legality/ or rules/")
     return datetime.datetime.fromtimestamp(int(stamp), datetime.UTC).date().isoformat()
 
 
@@ -104,15 +113,16 @@ def main() -> None:
     try:
         meta = {"version": args.version, "date": data_date()}
         docs = outputs(opjson.load_sets(), opjson.load_cards(), opjson.load_sealed(), *legality.load(), meta,
-                       uuids.load())
+                       uuids.load(), rules=opjson.load_rules())
     except Invalid as e:
         sys.exit(f"refusing to build:\n{e}")
     files = assets(docs)
     write(files)
     data = {name: len(docs[name]["data"]) for name in release_schema.RECORD_FILES}
+    extras = ", AllRules.json" if "AllRules.json" in docs else ""
     print(f"dist/ written, {len(files)} files dated {meta['date']}: {data['AllSets.json']} sets, "
           f"{data['AllCards.json']} cards, {data['AllPrintings.json']} printings, {data['AllProducts.json']} sealed "
-          "products, Uuids.json, AllUuids.json, Legality.json, the schemas, their gzip copies and SHA256SUMS")
+          f"products, Uuids.json, AllUuids.json, Legality.json{extras}, the schemas, their gzip copies and SHA256SUMS")
 
 
 if __name__ == "__main__":

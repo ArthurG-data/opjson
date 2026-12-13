@@ -23,6 +23,17 @@
         "Land of Wano",
         "The Akazaya Nine"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may rest your attribute Leader or 1 of your DON!! cards: Draw 2 cards and trash 1 card from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分の、属性(斬)を持つリーダーかドン!!1枚をレストにできる：カード2枚を引き、自分の手札1枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST32-001",
@@ -101,6 +112,17 @@
       "types": [
         "Land of Wano",
         "Kouzuki Clan"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Draw 1 card and up to 1 of your opponent's Characters with a base cost of 6 or less cannot be rested until the end of your opponent's next End Phase."
+        },
+        "ja": {
+          "effect": "【登場時】カード1枚を引き、相手の元々のコスト6以下のキャラ1枚までは、次の相手のエンドフェイズ終了時まで、レストにできない。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -212,6 +234,18 @@
         "Muggy Kingdom",
         "The Seven Warlords of the Sea"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] When this Character becomes rested, draw 1 card and trash 1 card from your hand.\n[On Play] If your Leader has the attribute, play up to 1 Character card with a cost of 5 or less that is either [Perona] or has the attribute from your hand."
+        },
+        "ja": {
+          "effect": "【自分のターン中】このキャラがレストになった時、カード1枚を引き、自分の手札1枚を捨てる。\n【登場時】自分のリーダーが属性(斬)を持つ場合、自分の手札からコスト5以下の、「ペローナ」か属性(斬)を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Your Turn"
+      ],
       "printings": [
         {
           "id": "ST32-003",
@@ -290,6 +324,18 @@
       "types": [
         "Former Roger Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "If your Leader has the attribute, this Character gains [Rush: Character].\n(This card can attack Characters on the turn in which it is played.)\n[On Play] Rest up to 2 of your opponent's Characters with a cost of 2 or less."
+        },
+        "ja": {
+          "effect": "自分のリーダーが属性(斬)を持つ場合、このキャラは【速攻：キャラ】を得る。\n(このカードは登場したターンにキャラへアタックできる)\n【登場時】相手のコスト2以下のキャラ2枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Rush: Character"
+      ],
       "printings": [
         {
           "id": "ST32-004",
@@ -356,6 +402,18 @@
       "types": [
         "Supernovas",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Rush: Character] (This card can attack Characters on the turn in which it is played.)\n[On Play] If your Leader has the attribute, rest up to 1 of your opponent's Characters with a cost of 2 or less."
+        },
+        "ja": {
+          "effect": "【速攻：キャラ】(このカードは登場したターンにキャラへアタックできる)\n【登場時】自分のリーダーが属性(斬)を持つ場合、相手のコスト2以下のキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Rush: Character"
       ],
       "printings": [
         {

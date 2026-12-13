@@ -116,6 +116,7 @@ def test_merge_adds_ja_releases_printings_and_names():
     sets, files, review = merged()
     op01 = next(s for s in sets if s["id"] == "OP01")
     assert op01["releases"][1] == {"language": "ja", "name": "ROMANCE DAWN", "releaseDate": "2022-07-22",
+                                   "bandaiSeriesId": "550101",
                                    "source": "https://www.onepiece-cardgame.com/cardlist/?series=550101"}
     zoro = files["OP01"]["cards"][0]
     assert list(zoro)[:3] == ["number", "name", "names"]
@@ -132,7 +133,8 @@ def test_a_set_only_japan_has_is_a_set_of_its_own_with_its_block():
     sets, files, _ = merged()
     op14 = next(s for s in sets if s["id"] == "OP14")
     assert op14 == {"id": "OP14", "type": "booster", "releases": [
-        {"language": "ja", "name": "蒼海の七傑", "source": "https://www.onepiece-cardgame.com/cardlist/?series=550114"}],
+        {"language": "ja", "name": "蒼海の七傑", "bandaiSeriesId": "550114",
+         "source": "https://www.onepiece-cardgame.com/cardlist/?series=550114"}],
         "block": "4"}
     law = files["OP14"]["cards"][0]["printings"]
     assert [(p["id"], p["set"]) for p in law] == [("OP14-001", "OP14-EB04"), ("OP14-001~ja", "OP14")]
@@ -211,13 +213,13 @@ def test_validate_checks_the_japanese_fields():
 
     assert any("has a ja printing (OP01-001~ja) but no ja name" in e
                for e in broken(lambda s, f: f["OP01"]["cards"][0]["names"].pop("ja")))
-    assert any("a ~ja id must have language ja" in e
+    assert any("must not carry a non-English language suffix" in e
                for e in broken(lambda s, f: f["OP01"]["cards"][0]["printings"][2].pop("language")))
     assert any("set OP01 has no ja release" in e
                for e in broken(lambda s, f: s[0]["releases"].pop()))
-    assert any("name must be its English name" in e
+    assert any("name must match canonical language priority" in e
                for e in broken(lambda s, f: f["OP01"]["cards"][0].update(name="ロロノア・ゾロ")))
-    assert any("a Japanese printing has no TCGplayer product" in e
+    assert any("a ja printing has no TCGplayer product" in e
                for e in broken(lambda s, f: f["OP01"]["cards"][0]["printings"][2].update(
                    identifiers={"tcgplayerProductIds": [99]})))
     assert zoro["printings"][2]["id"] == "OP01-001~ja"

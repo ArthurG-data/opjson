@@ -7,7 +7,9 @@
       "name": "Monkey.D.Luffy",
       "names": {
         "en": "Monkey.D.Luffy",
-        "ja": "モンキー・D・ルフィ"
+        "ja": "モンキー・D・ルフィ",
+        "ko": "몽키 D. 루피",
+        "zh-cn": "蒙奇·D·路飞"
       },
       "category": "Leader",
       "power": 5000,
@@ -27,6 +29,12 @@
         },
         "ja": {
           "effect": "【自分のターン中】キャラがKOされた時、このリーダーにレストのドン!!1枚までを、付与する。"
+        },
+        "ko": {
+          "effect": "【자신의 턴 동안】캐릭터가 KO 당했을 때, 이 리더에게 레스트 상태인 두웅!!을 1장까지 부여한다."
+        },
+        "zh-cn": {
+          "effect": "【我方的回合中】当角色被KO时，赋予此领袖最多1张休息状态的咚!!。"
         }
       },
       "keywords": [
@@ -73,6 +81,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST08-001~ko",
+          "uuid": "1b4f93ca-90a8-507c-b261-9ce9bb5161ec",
+          "versionId": "62aebd3e-2838-5c9c-a9d5-757fd6d776fd",
+          "language": "ko",
+          "set": "ST08",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202409041038457847",
+          "cardSet": "[STK-08] 스타트 덱 Side 몽키 D. 루피",
+          "source": "bandai",
+          "twinOf": "ST08-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST08-001_c2355~zh-cn",
+          "uuid": "abdeebb1-fdbb-5042-a071-e9b01919e9d3",
+          "versionId": "62aebd3e-2838-5c9c-a9d5-757fd6d776fd",
+          "language": "zh-cn",
+          "set": "ST08",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139631934ST08-001.png",
+          "cardSet": "基本卡组 第五个海上皇帝【STC-08】",
+          "source": "bandai",
+          "twinOf": "ST08-001",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -83,7 +123,9 @@
       "name": "Uta",
       "names": {
         "en": "Uta",
-        "ja": "ウタ"
+        "ja": "ウタ",
+        "ko": "우타",
+        "zh-cn": "乌塔"
       },
       "category": "Character",
       "cost": 2,
@@ -103,6 +145,12 @@
         },
         "ja": {
           "effect": "このキャラはリーダーとのバトルでKOされない。\n【起動メイン】このキャラをレストにできる：相手のキャラ1枚までを、このターン中、コスト-2。"
+        },
+        "ko": {
+          "effect": "이 캐릭터는 리더와의 배틀에서는 KO 당하지 않는다.\n【기동: 메인】이 캐릭터를 레스트 할 수 있다: 이번 턴 동안, 상대의 캐릭터 1장까지의 코스트 -2."
+        },
+        "zh-cn": {
+          "effect": "此角色在与领袖的战斗中不会被KO。\n【启动主要】可以将此角色转为休息状态：本回合中，对方最多1张角色费用-2。"
         }
       },
       "keywords": [
@@ -189,6 +237,50 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST08-002_p2.png",
           "cardSet": "プレミアムカードコレクション-ウタ-",
           "source": "bandai"
+        },
+        {
+          "id": "ST08-002~ko",
+          "uuid": "47e95797-9a9d-5d98-9144-350dd03c469f",
+          "versionId": "c80c1271-f59e-51bb-91eb-8a59e3f85354",
+          "language": "ko",
+          "set": "ST08",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202409041038589493",
+          "cardSet": "[STK-08] 스타트 덱 Side 몽키 D. 루피",
+          "source": "bandai",
+          "twinOf": "ST08-002",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST08-002_c2356~zh-cn",
+          "uuid": "558967f6-31fb-573c-a4e1-a9f90c5720b4",
+          "versionId": "c80c1271-f59e-51bb-91eb-8a59e3f85354",
+          "language": "zh-cn",
+          "set": "ST08",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139631938ST08-002.png",
+          "cardSet": "基本卡组 第五个海上皇帝【STC-08】",
+          "source": "bandai",
+          "twinOf": "ST08-002",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST08-002_c2875~zh-cn",
+          "uuid": "f9ed22fc-3d2f-552b-ab6b-c16ce3c2aa41",
+          "versionId": "605e62ad-ab1f-5d29-ba5b-a2cbed096060",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1709192446311ST08-002UT.png",
+          "cardSet": "豪华卡牌收藏 -新纪元的歌姬-",
+          "source": "bandai"
         }
       ]
     },
@@ -199,7 +291,9 @@
       "name": "Gaimon",
       "names": {
         "en": "Gaimon",
-        "ja": "ガイモン"
+        "ja": "ガイモン",
+        "ko": "가이몬",
+        "zh-cn": "盖蒙"
       },
       "category": "Character",
       "cost": 2,
@@ -255,6 +349,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST08-003~ko",
+          "uuid": "8ad31a21-a18e-5a9a-8832-7119a6bf3e2b",
+          "versionId": "74033f88-f391-5cbf-b4c9-1b4ac8f48690",
+          "language": "ko",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202409041039084922",
+          "cardSet": "[STK-08] 스타트 덱 Side 몽키 D. 루피",
+          "source": "bandai",
+          "twinOf": "ST08-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST08-003_c2357~zh-cn",
+          "uuid": "ce680518-c69d-519a-aeb7-1990245d9ca9",
+          "versionId": "74033f88-f391-5cbf-b4c9-1b4ac8f48690",
+          "language": "zh-cn",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139631940ST08-003.png",
+          "cardSet": "基本卡组 第五个海上皇帝【STC-08】",
+          "source": "bandai",
+          "twinOf": "ST08-003",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -265,7 +391,9 @@
       "name": "Koby",
       "names": {
         "en": "Koby",
-        "ja": "コビー"
+        "ja": "コビー",
+        "ko": "코비",
+        "zh-cn": "可比"
       },
       "category": "Character",
       "cost": 4,
@@ -286,6 +414,12 @@
         },
         "ja": {
           "effect": "【起動メイン】このキャラをレストにできる：相手のコスト2以下のキャラ1枚までを、KOする。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】 이 캐릭터를 레스트 할 수 있다: 상대의 코스트 2 이하인 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以将此角色转为休息状态：将对方最多1张费用不高于2的角色KO。"
         }
       },
       "keywords": [
@@ -332,6 +466,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST08-004~ko",
+          "uuid": "0d12607c-194b-5523-8ee2-4261d2ed532c",
+          "versionId": "1b5772fb-4e3b-5055-808f-4bb82238e396",
+          "language": "ko",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202409041039257762",
+          "cardSet": "[STK-08] 스타트 덱 Side 몽키 D. 루피",
+          "source": "bandai",
+          "twinOf": "ST08-004",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST08-004_c2358~zh-cn",
+          "uuid": "4126f7d7-ca46-56d9-8490-5091ca4f2b01",
+          "versionId": "1b5772fb-4e3b-5055-808f-4bb82238e396",
+          "language": "zh-cn",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139631941ST08-004.png",
+          "cardSet": "基本卡组 第五个海上皇帝【STC-08】",
+          "source": "bandai",
+          "twinOf": "ST08-004",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -342,7 +508,9 @@
       "name": "Shanks",
       "names": {
         "en": "Shanks",
-        "ja": "シャンクス"
+        "ja": "シャンクス",
+        "ko": "샹크스",
+        "zh-cn": "杰克斯"
       },
       "category": "Character",
       "cost": 9,
@@ -362,6 +530,12 @@
         },
         "ja": {
           "effect": "【登場時】自分の手札1枚を捨てることができる：コスト1以下のキャラすべてを、KOする。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 패 1장을 버릴 수 있다: 코스트 1 이하인 모든 캐릭터를 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】可以丢弃我方的1张手牌：将所有费用不高于1的角色KO。"
         }
       },
       "keywords": [
@@ -408,6 +582,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST08-005~ko",
+          "uuid": "ed207f3b-d9a1-5f67-b99a-50bbe27760bb",
+          "versionId": "2db82db9-68dc-5ce1-8b7e-8de83cb99468",
+          "language": "ko",
+          "set": "ST08",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202409041039361278",
+          "cardSet": "[STK-08] 스타트 덱 Side 몽키 D. 루피",
+          "source": "bandai",
+          "twinOf": "ST08-005",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST08-005_c2359~zh-cn",
+          "uuid": "22e45040-5dfc-5e69-a158-75062100f02e",
+          "versionId": "2db82db9-68dc-5ce1-8b7e-8de83cb99468",
+          "language": "zh-cn",
+          "set": "ST08",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139631942ST08-005.png",
+          "cardSet": "基本卡组 第五个海上皇帝【STC-08】",
+          "source": "bandai",
+          "twinOf": "ST08-005",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -418,7 +624,9 @@
       "name": "Shirahoshi",
       "names": {
         "en": "Shirahoshi",
-        "ja": "しらほし"
+        "ja": "しらほし",
+        "ko": "시라호시",
+        "zh-cn": "白星"
       },
       "category": "Character",
       "cost": 4,
@@ -438,6 +646,12 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】相手のキャラ1枚までを、このターン中、コスト-4。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【등장 시】이번 턴 동안, 상대의 캐릭터 1장까지의 코스트 -4."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】本回合中，对方最多1张角色费用-4"
         }
       },
       "keywords": [
@@ -485,6 +699,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST08-006~ko",
+          "uuid": "8a5b0ed6-d49e-5868-9b45-5efef3afb06b",
+          "versionId": "3932838b-39e9-5206-afda-89f82b85b682",
+          "language": "ko",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202409041039470402",
+          "cardSet": "[STK-08] 스타트 덱 Side 몽키 D. 루피",
+          "source": "bandai",
+          "twinOf": "ST08-006",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST08-006_c2360~zh-cn",
+          "uuid": "c82d69ec-9c13-5c23-b46d-0d4232c46130",
+          "versionId": "3932838b-39e9-5206-afda-89f82b85b682",
+          "language": "zh-cn",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139631942ST08-006.png",
+          "cardSet": "基本卡组 第五个海上皇帝【STC-08】",
+          "source": "bandai",
+          "twinOf": "ST08-006",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -495,7 +741,9 @@
       "name": "Nefeltari Vivi",
       "names": {
         "en": "Nefeltari Vivi",
-        "ja": "ネフェルタリ・ビビ"
+        "ja": "ネフェルタリ・ビビ",
+        "ko": "네펠타리 비비",
+        "zh-cn": "奈菲特·薇薇"
       },
       "category": "Character",
       "cost": 3,
@@ -518,6 +766,14 @@
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)",
           "trigger": "【トリガー】このカードを登場させる。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)",
+          "trigger": "이 카드를 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）",
+          "trigger": "【触发】此卡牌登场。"
         }
       },
       "keywords": [
@@ -565,6 +821,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST08-007~ko",
+          "uuid": "1079c733-36ad-57c7-9d2a-436d202b1c5e",
+          "versionId": "50e79418-a9ae-5d54-ae30-56da0cb27a6e",
+          "language": "ko",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202409041039590609",
+          "cardSet": "[STK-08] 스타트 덱 Side 몽키 D. 루피",
+          "source": "bandai",
+          "twinOf": "ST08-007",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST08-007_c2361~zh-cn",
+          "uuid": "fcb8bc46-f2ac-571d-b76f-fd579efdd354",
+          "versionId": "50e79418-a9ae-5d54-ae30-56da0cb27a6e",
+          "language": "zh-cn",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139631942ST08-007.png",
+          "cardSet": "基本卡组 第五个海上皇帝【STC-08】",
+          "source": "bandai",
+          "twinOf": "ST08-007",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -575,7 +863,9 @@
       "name": "Higuma",
       "names": {
         "en": "Higuma",
-        "ja": "ヒグマ"
+        "ja": "ヒグマ",
+        "ko": "히그마",
+        "zh-cn": "日熊"
       },
       "category": "Character",
       "cost": 1,
@@ -596,6 +886,12 @@
         },
         "ja": {
           "effect": "【登場時】相手のキャラ1枚までを、このターン中、コスト-2。"
+        },
+        "ko": {
+          "effect": "【등장 시】이번 턴 동안, 상대의 캐릭터 1장까지의 코스트 -2."
+        },
+        "zh-cn": {
+          "effect": "【登场时】本回合中，对方最多1张角色费用-2。"
         }
       },
       "keywords": [
@@ -642,6 +938,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST08-008~ko",
+          "uuid": "59bc0ca3-857c-57af-bbc4-50d4cf816416",
+          "versionId": "bb956c8b-ccb6-5493-9364-302a08c6308d",
+          "language": "ko",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202409041040125882",
+          "cardSet": "[STK-08] 스타트 덱 Side 몽키 D. 루피",
+          "source": "bandai",
+          "twinOf": "ST08-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST08-008_c2362~zh-cn",
+          "uuid": "cdd1e49b-f97e-54cb-a6bc-bdfe9143a722",
+          "versionId": "bb956c8b-ccb6-5493-9364-302a08c6308d",
+          "language": "zh-cn",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139631942ST08-008.png",
+          "cardSet": "基本卡组 第五个海上皇帝【STC-08】",
+          "source": "bandai",
+          "twinOf": "ST08-008",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -652,7 +980,9 @@
       "name": "Makino",
       "names": {
         "en": "Makino",
-        "ja": "マキノ"
+        "ja": "マキノ",
+        "ko": "마키노",
+        "zh-cn": "卷乃"
       },
       "category": "Character",
       "cost": 2,
@@ -672,6 +1002,12 @@
         },
         "ja": {
           "effect": "【登場時】コスト0のキャラがいる場合、カード1枚を引く。"
+        },
+        "ko": {
+          "effect": "【등장 시】코스트 0인 캐릭터가 있을 경우, 카드를 1장 뽑는다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】场上存在费用为0的角色的场合，抽取1张卡牌。"
         }
       },
       "keywords": [
@@ -718,6 +1054,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST08-009~ko",
+          "uuid": "ec5a1e8f-0c19-5098-8ca4-ed4cd1e2292d",
+          "versionId": "05f63822-d472-5253-9833-c6e3346c6b8b",
+          "language": "ko",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202409041040212234",
+          "cardSet": "[STK-08] 스타트 덱 Side 몽키 D. 루피",
+          "source": "bandai",
+          "twinOf": "ST08-009",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST08-009_c2363~zh-cn",
+          "uuid": "25ddf7fd-fab2-5963-a014-3a6f913cf9de",
+          "versionId": "05f63822-d472-5253-9833-c6e3346c6b8b",
+          "language": "zh-cn",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139631943ST08-009.png",
+          "cardSet": "基本卡组 第五个海上皇帝【STC-08】",
+          "source": "bandai",
+          "twinOf": "ST08-009",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -728,7 +1096,9 @@
       "name": "Monkey.D.Garp",
       "names": {
         "en": "Monkey.D.Garp",
-        "ja": "モンキー・D・ガープ"
+        "ja": "モンキー・D・ガープ",
+        "ko": "몽키 D. 가프",
+        "zh-cn": "蒙奇·D·戈普"
       },
       "category": "Character",
       "cost": 5,
@@ -784,6 +1154,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST08-010~ko",
+          "uuid": "4d58e11c-83f3-5994-9d6a-9dacf19ea42a",
+          "versionId": "a2e2d486-da83-5b40-b2c3-c7f4002d51c7",
+          "language": "ko",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202409041040325534",
+          "cardSet": "[STK-08] 스타트 덱 Side 몽키 D. 루피",
+          "source": "bandai",
+          "twinOf": "ST08-010",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST08-010_c2364~zh-cn",
+          "uuid": "f5ff6784-9fb1-512d-b40c-fb0e31ecd0d8",
+          "versionId": "a2e2d486-da83-5b40-b2c3-c7f4002d51c7",
+          "language": "zh-cn",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139631943ST08-010.png",
+          "cardSet": "基本卡组 第五个海上皇帝【STC-08】",
+          "source": "bandai",
+          "twinOf": "ST08-010",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -794,7 +1196,9 @@
       "name": "Monkey.D.Luffy",
       "names": {
         "en": "Monkey.D.Luffy",
-        "ja": "モンキー・D・ルフィ"
+        "ja": "モンキー・D・ルフィ",
+        "ko": "몽키 D. 루피",
+        "zh-cn": "蒙奇·D·路飞"
       },
       "category": "Character",
       "cost": 3,
@@ -850,6 +1254,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST08-011~ko",
+          "uuid": "b3bbb49a-ccd1-5a06-a9d4-f3a4cbe95977",
+          "versionId": "d77471ba-61e2-5ef8-bc84-a61a1a7de976",
+          "language": "ko",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202409041040450730",
+          "cardSet": "[STK-08] 스타트 덱 Side 몽키 D. 루피",
+          "source": "bandai",
+          "twinOf": "ST08-011",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST08-011_c2365~zh-cn",
+          "uuid": "749a2f1c-b477-519d-a9a8-2ba349389a45",
+          "versionId": "d77471ba-61e2-5ef8-bc84-a61a1a7de976",
+          "language": "zh-cn",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139631943ST08-011.png",
+          "cardSet": "基本卡组 第五个海上皇帝【STC-08】",
+          "source": "bandai",
+          "twinOf": "ST08-011",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -860,7 +1296,9 @@
       "name": "Laboon",
       "names": {
         "en": "Laboon",
-        "ja": "ラブーン"
+        "ja": "ラブーン",
+        "ko": "라분",
+        "zh-cn": "拉布"
       },
       "category": "Character",
       "cost": 4,
@@ -916,6 +1354,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST08-012~ko",
+          "uuid": "cf9df058-9b58-57c1-afc7-b433cea9c8bd",
+          "versionId": "7979dfb6-c26b-5328-a08b-8957df66de80",
+          "language": "ko",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202409041040547139",
+          "cardSet": "[STK-08] 스타트 덱 Side 몽키 D. 루피",
+          "source": "bandai",
+          "twinOf": "ST08-012",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST08-012_c2366~zh-cn",
+          "uuid": "7100751b-6d3b-53a6-ae49-65c902ff45b0",
+          "versionId": "7979dfb6-c26b-5328-a08b-8957df66de80",
+          "language": "zh-cn",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139631943ST08-012.png",
+          "cardSet": "基本卡组 第五个海上皇帝【STC-08】",
+          "source": "bandai",
+          "twinOf": "ST08-012",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -926,7 +1396,9 @@
       "name": "Mr.2.Bon.Kurei(Bentham)",
       "names": {
         "en": "Mr.2.Bon.Kurei(Bentham)",
-        "ja": "Mr.2・ボン・クレー(ベンサム)"
+        "ja": "Mr.2・ボン・クレー(ベンサム)",
+        "ko": "Mr.2 봉쿠레(벤담)",
+        "zh-cn": "Mr.2·盆·岁末（本萨姆）"
       },
       "category": "Character",
       "cost": 5,
@@ -946,6 +1418,12 @@
         },
         "ja": {
           "effect": "【ドン!!×1】このキャラが相手のキャラとバトルしたバトル終了時、バトルした相手のキャラをKOしてもよい。そうした場合、このキャラをKOする。"
+        },
+        "ko": {
+          "effect": "【두웅!!×1】이 캐릭터가 상대의 캐릭터와 배틀한 배틀 종료 시, 배틀한 상대의 캐릭터를 KO 시킬 수 있다. 이 경우, 이 캐릭터를 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×1】当此角色与对方角色进行战斗的战斗结束时，可以将进行战斗的对方角色KO。那样做的场合，将此角色KO。"
         }
       },
       "keywords": [
@@ -992,6 +1470,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST08-013~ko",
+          "uuid": "e771ecdc-4bea-534e-8abf-dc7b8a72ed35",
+          "versionId": "18b24e95-2c8d-5e9a-91b0-0886b4654e82",
+          "language": "ko",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202409041041097985",
+          "cardSet": "[STK-08] 스타트 덱 Side 몽키 D. 루피",
+          "source": "bandai",
+          "twinOf": "ST08-013",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST08-013_c2367~zh-cn",
+          "uuid": "6015dbab-57f2-55e8-9393-835cbf95bf49",
+          "versionId": "18b24e95-2c8d-5e9a-91b0-0886b4654e82",
+          "language": "zh-cn",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139631944ST08-013.png",
+          "cardSet": "基本卡组 第五个海上皇帝【STC-08】",
+          "source": "bandai",
+          "twinOf": "ST08-013",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1002,7 +1512,9 @@
       "name": "Gum-Gum Bell",
       "names": {
         "en": "Gum-Gum Bell",
-        "ja": "ゴムゴムの鐘"
+        "ja": "ゴムゴムの鐘",
+        "ko": "고무고무 종",
+        "zh-cn": "橡皮橡皮钟"
       },
       "category": "Event",
       "cost": 2,
@@ -1020,6 +1532,14 @@
         "ja": {
           "effect": "【メイン】自分のライフの上から1枚を手札に加えることができる：相手のキャラ1枚までを、このターン中、コスト-7。",
           "trigger": "【トリガー】自分のトラッシュのコスト2以下の黒のキャラカード1枚までを、手札に加える。"
+        },
+        "ko": {
+          "effect": "【메인】 자신의 라이프 위에서 1장을 패에 더 할 수 있다: 이번 턴 동안, 상대의 캐릭터 1장까지의 코스트 -7.",
+          "trigger": "자신의 트래시에서 코스트 2 이하인 흑색 캐릭터 카드를 1장까지 패에 더한다."
+        },
+        "zh-cn": {
+          "effect": "【主要】可以将我方生命区最上方的1张卡牌加入手牌：本回合中，对方最多1张角色费用-7。",
+          "trigger": "【触发】将我方废弃区中最多1张费用不高于2的黑色角色卡牌加入手牌。"
         }
       },
       "keywords": [
@@ -1066,6 +1586,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST08-014~ko",
+          "uuid": "215e5327-9f60-562c-a86a-78da53e73c61",
+          "versionId": "cd4880cd-1516-5f78-b5ee-d52cceb3388d",
+          "language": "ko",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202409041041221871",
+          "cardSet": "[STK-08] 스타트 덱 Side 몽키 D. 루피",
+          "source": "bandai",
+          "twinOf": "ST08-014",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST08-014_c2368~zh-cn",
+          "uuid": "ee6c0ad9-508d-5d36-9b32-e0a9013f4bcd",
+          "versionId": "cd4880cd-1516-5f78-b5ee-d52cceb3388d",
+          "language": "zh-cn",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139631944ST08-014.png",
+          "cardSet": "基本卡组 第五个海上皇帝【STC-08】",
+          "source": "bandai",
+          "twinOf": "ST08-014",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1076,7 +1628,9 @@
       "name": "Gum-Gum Pistol",
       "names": {
         "en": "Gum-Gum Pistol",
-        "ja": "ゴムゴムの銃"
+        "ja": "ゴムゴムの銃",
+        "ko": "고무고무 총",
+        "zh-cn": "橡皮橡皮枪"
       },
       "category": "Event",
       "cost": 3,
@@ -1094,6 +1648,14 @@
         "ja": {
           "effect": "【メイン】相手のコスト2以下のキャラ1枚までを、KOする。",
           "trigger": "【トリガー】カード1枚を引く。"
+        },
+        "ko": {
+          "effect": "【메인】 상대의 코스트 2 이하인 캐릭터를 1장까지 KO 시킨다.",
+          "trigger": "카드를 1장 뽑는다."
+        },
+        "zh-cn": {
+          "effect": "【主要】将对方最多1张费用不高于2的角色KO。",
+          "trigger": "【触发】抽取1张卡牌。"
         }
       },
       "keywords": [
@@ -1135,6 +1697,38 @@
           "block": "1",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST08-015.png",
           "cardSet": "Side モンキー・D・ルフィ【ST-08】",
+          "source": "bandai",
+          "twinOf": "ST08-015",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST08-015~ko",
+          "uuid": "586654b7-51ec-5018-8c66-d57c540d3d8e",
+          "versionId": "680dc6b2-96c5-536a-b980-bff4194f9d6f",
+          "language": "ko",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202409041041370065",
+          "cardSet": "[STK-08] 스타트 덱 Side 몽키 D. 루피",
+          "source": "bandai",
+          "twinOf": "ST08-015",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST08-015_c2369~zh-cn",
+          "uuid": "2e77885a-ca0d-51b3-a9eb-6bd530673bf5",
+          "versionId": "680dc6b2-96c5-536a-b980-bff4194f9d6f",
+          "language": "zh-cn",
+          "set": "ST08",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139631944ST08-015.png",
+          "cardSet": "基本卡组 第五个海上皇帝【STC-08】",
           "source": "bandai",
           "twinOf": "ST08-015",
           "finishes": [

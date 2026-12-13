@@ -7,7 +7,9 @@
       "name": "Crocodile",
       "names": {
         "en": "Crocodile",
-        "ja": "クロコダイル"
+        "ja": "クロコダイル",
+        "ko": "크로커다일",
+        "zh-cn": "克洛克达尔"
       },
       "category": "Leader",
       "power": 5000,
@@ -28,6 +30,12 @@
         },
         "ja": {
           "effect": "【起動メイン】【ターン1回】ドン!!-4(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：コスト5以下のキャラ1枚までを、持ち主の手札に戻す。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】 【턴 1회】두웅!!-4(자신 필드의 두웅!!을 지정된 수만큼 두웅!!덱으로 되돌릴 수 있다): 코스트 5 이하인 캐릭터를 1장까지 주인의 패로 되돌린다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】【每回合1次】咚!!-4（可以将我方场上指定张数的咚‼放回咚‼卡组）：将最多1张费用不高于5的角色放回其持有者的手牌。"
         }
       },
       "keywords": [
@@ -154,6 +162,50 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST03-001~ko",
+          "uuid": "d7e0367b-022f-5fc0-b240-4e03d8ee86c2",
+          "versionId": "0dc5d660-79d2-5b95-bf22-35c2e0b71f74",
+          "language": "ko",
+          "set": "ST03",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090728054556",
+          "cardSet": "[STK-03] 스타트 덱 왕의 부하 칠무해",
+          "source": "bandai",
+          "twinOf": "ST03-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST03-001_c1748~zh-cn",
+          "uuid": "d9e57d28-98d5-5e42-9725-133db1f4e03a",
+          "versionId": "0dc5d660-79d2-5b95-bf22-35c2e0b71f74",
+          "language": "zh-cn",
+          "set": "ST03",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722328424ST03-001.png",
+          "cardSet": "基本卡组 王下七武海【STC-03】",
+          "source": "bandai",
+          "twinOf": "ST03-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST03-001_c4139~zh-cn",
+          "uuid": "35a92eac-c16d-5e16-a01c-4915ddc1c233",
+          "versionId": "da4e03bf-a1ac-5406-b323-fe2564ae1d21",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1734597502914ST03-001.jpg",
+          "cardSet": "航海王卡牌对战 2024万代卡牌节限定卡册",
+          "source": "bandai"
         }
       ]
     },
@@ -164,7 +216,10 @@
       "name": "Edward Weevil",
       "names": {
         "en": "Edward Weevil",
-        "ja": "エドワード・ウィーブル"
+        "ja": "エドワード・ウィーブル",
+        "fr": "Edward Weeble",
+        "ko": "애드워드 위블",
+        "zh-cn": "爱德华·维布鲁"
       },
       "category": "Character",
       "cost": 3,
@@ -279,6 +334,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST03-002_p1~fr",
+          "uuid": "b790f592-b039-51d1-aa2d-d8a477a17e56",
+          "versionId": "125d924b-dfe6-511c-9236-6b386b64878f",
+          "language": "fr",
+          "set": "ST17",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST03-002_p1.webp",
+          "cardSet": "–BLEU Don Quijote Doflamingo- [ST-17]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-002~ko",
+          "uuid": "1b4706f6-9c79-5267-bb0e-273bfa90e191",
+          "versionId": "abb48316-ed09-52fd-9b19-206a30eb122d",
+          "language": "ko",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090727441046",
+          "cardSet": "[STK-03] 스타트 덱 왕의 부하 칠무해",
+          "source": "bandai",
+          "twinOf": "ST03-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-002_c1749~zh-cn",
+          "uuid": "c8adee2e-bf7f-5005-9ddb-3cd1c6b7c144",
+          "versionId": "abb48316-ed09-52fd-9b19-206a30eb122d",
+          "language": "zh-cn",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722328426ST03-002.png",
+          "cardSet": "基本卡组 王下七武海【STC-03】",
+          "source": "bandai",
+          "twinOf": "ST03-002",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -289,7 +388,9 @@
       "name": "Crocodile",
       "names": {
         "en": "Crocodile",
-        "ja": "クロコダイル"
+        "ja": "クロコダイル",
+        "ko": "크로커다일",
+        "zh-cn": "克洛克达尔"
       },
       "category": "Character",
       "cost": 5,
@@ -310,6 +411,12 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【ドン!!×1】【ブロック時】コスト2以下のキャラ1枚までを、持ち主のデッキの下に置く。"
+        },
+        "ko": {
+          "effect": "【블록커】(상대의 어택 선언 후, 이 카드를 레스트하고 어택 대상을 이 카드로 할 수 있다)\n【두웅!!×1】 【블록 시】코스트 2 이하인 캐릭터를 1장까지 주인의 덱 맨 아래로 되돌린다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【咚!!×1】【阻挡时】将最多1张费用不高于2的角色放回其持有者的卡组最下方。"
         }
       },
       "keywords": [
@@ -512,6 +619,66 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST03-003_p2.png",
           "cardSet": "スタンダードバトルパックVol.5",
           "source": "bandai"
+        },
+        {
+          "id": "ST03-003~ko",
+          "uuid": "92022de6-d7fa-537d-8cdd-a88c350241ca",
+          "versionId": "92a248fb-f7ca-5fc4-bb74-f568c3df2d0a",
+          "language": "ko",
+          "set": "ST03",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090727304770",
+          "cardSet": "[STK-03] 스타트 덱 왕의 부하 칠무해",
+          "source": "bandai",
+          "twinOf": "ST03-003",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST03-003_p1~ko",
+          "uuid": "2678098e-09f7-57ad-9b7c-5100db5ffb76",
+          "versionId": "bdf9bfb4-2722-5494-a245-637cddb51181",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250527_181644_99383bf989",
+          "cardSet": "【프로모션】 스탠다드 배틀 팩 Vol.5&6",
+          "source": "bandai",
+          "twinOf": "ST03-003_p1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-003_c1750~zh-cn",
+          "uuid": "8f229e2a-51f2-5846-880c-bcaf0fb7ebac",
+          "versionId": "92a248fb-f7ca-5fc4-bb74-f568c3df2d0a",
+          "language": "zh-cn",
+          "set": "ST03",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722328427ST03-003.png",
+          "cardSet": "基本卡组 王下七武海【STC-03】",
+          "source": "bandai",
+          "twinOf": "ST03-003",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST03-003_c2676~zh-cn",
+          "uuid": "da61a3da-9310-5e99-8924-6423744be182",
+          "versionId": "b3895c4e-e50e-5cc8-8ccf-f48b08ddaf7a",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1701311311987ST03-003OP.png",
+          "cardSet": "标准对战包Vol.5",
+          "source": "bandai"
         }
       ]
     },
@@ -522,7 +689,10 @@
       "name": "Gecko Moria",
       "names": {
         "en": "Gecko Moria",
-        "ja": "ゲッコー・モリア"
+        "ja": "ゲッコー・モリア",
+        "fr": "Gecko Moria",
+        "ko": "겟코 모리아",
+        "zh-cn": "月光·莫利亚"
       },
       "category": "Character",
       "cost": 4,
@@ -544,6 +714,15 @@
         },
         "ja": {
           "effect": "【登場時】自分のトラッシュの「ゲッコー・モリア」以外のコスト4以下の特徴《王下七武海》か《スリラーバーク海賊団》を持つキャラカード1枚までを、手札に加える。"
+        },
+        "fr": {
+          "effect": "[Jouée] Ajoutez à votre main jusqu'à 1 carte Personnage de type {Sept grands corsaires} ou {Équipage de Thriller Bark} de votre Défausse ayant un coût de 4 ou moins autre que [Gecko Moria]."
+        },
+        "ko": {
+          "effect": "【등장 시】자신 트래시에서 「겟코 모리아」이외의 코스트 4 이하인 《왕의 부하 칠무해》 또는 《스릴러 바크 해적단》특징을 가진 캐릭터 카드를 1장까지 패에 더한다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】将我方废弃区中最多1张“月光·莫利亚”以外的费用不高于4且拥有《王下七武海》或《恐怖之船海盗团》特征的角色卡牌加入手牌。"
         }
       },
       "keywords": [
@@ -808,6 +987,98 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST03-004_p1~fr",
+          "uuid": "8b962d1d-8677-52d5-9feb-a6a46024b817",
+          "versionId": "5908274a-31e1-51c0-bd49-42848e2a1ce7",
+          "language": "fr",
+          "set": "ST17",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST03-004_p1.webp",
+          "cardSet": "–BLEU Don Quijote Doflamingo- [ST-17]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-004~ko",
+          "uuid": "a9128e91-11ea-51d3-82a8-203833378f70",
+          "versionId": "08438998-c3bc-56c7-959f-b147216cf956",
+          "language": "ko",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090727138133",
+          "cardSet": "[STK-03] 스타트 덱 왕의 부하 칠무해",
+          "source": "bandai",
+          "twinOf": "ST03-004",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-004_p1~ko",
+          "uuid": "0e04847f-a191-5aa3-8a18-15acfba4f8e7",
+          "versionId": "9b0b53fe-e229-5738-b542-8b2164dbd907",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250825_154517_e19d95f3df",
+          "cardSet": "【프로모션】 프로모션 팩 Vol.5",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-004_p2~ko",
+          "uuid": "03533c4b-e12a-559d-b5f1-a53f27abee6c",
+          "versionId": "18422195-38ac-50f6-974d-c86f63bbf88b",
+          "language": "ko",
+          "set": "OP08",
+          "rarity": "SP CARD",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250918_215547_b82801fbcb",
+          "cardSet": "[OPK-08] 부스터 팩 두 전설",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-004_c1751~zh-cn",
+          "uuid": "5b08dd5b-f09c-57b6-88ee-b933f36881b0",
+          "versionId": "08438998-c3bc-56c7-959f-b147216cf956",
+          "language": "zh-cn",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722328428ST03-004.png",
+          "cardSet": "基本卡组 王下七武海【STC-03】",
+          "source": "bandai",
+          "twinOf": "ST03-004",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-004_c2441~zh-cn",
+          "uuid": "4410ae00-bc8f-5ca6-8d8a-9fa7ac7bf437",
+          "versionId": "a4ae3ac4-eb66-53d6-8684-154ae497003a",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1695092379411ST03-004SP.png",
+          "cardSet": "锦标赛2023 店铺预选赛 参加纪念宣传包",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-004_c3360~zh-cn",
+          "uuid": "735ceb3a-4b34-5928-bf79-12f823035404",
+          "versionId": "ca815f31-9c89-5a70-bf4e-c094de4b0418",
+          "language": "zh-cn",
+          "set": "OP08",
+          "rarity": "SP CARD",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1720666299300ST03-004_03.png",
+          "cardSet": "补充包 传说的强者【OPC-08】",
+          "source": "bandai"
         }
       ]
     },
@@ -818,7 +1089,10 @@
       "name": "Dracule Mihawk",
       "names": {
         "en": "Dracule Mihawk",
-        "ja": "ジュラキュール・ミホーク"
+        "ja": "ジュラキュール・ミホーク",
+        "fr": "Dracule Mihawk",
+        "ko": "쥬라큘 미호크",
+        "zh-cn": "杰拉基尔·米霍克"
       },
       "category": "Character",
       "cost": 4,
@@ -839,6 +1113,15 @@
         },
         "ja": {
           "effect": "【ドン!!×1】【アタック時】カード2枚を引き、自分の手札2枚を捨てる。"
+        },
+        "fr": {
+          "effect": "[DON!! x1] [En attaquant] Piochez 2 cartes et défaussez 2 cartes de votre main."
+        },
+        "ko": {
+          "effect": "【두웅!!×1】 【어택 시】카드를 2장 뽑고, 자신의 패를 2장 버린다."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×1】【攻击时】抽取2张卡牌，丢弃我方的2张手牌。"
         }
       },
       "keywords": [
@@ -1185,6 +1468,190 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST03-005_p1~fr",
+          "uuid": "a0aeffe3-8c7a-5ff0-816b-ae68a3f4aed1",
+          "versionId": "6aef9e92-3b37-5292-9edc-56e7ae31e12d",
+          "language": "fr",
+          "set": "ST17",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST03-005_p1.webp",
+          "cardSet": "–BLEU Don Quijote Doflamingo- [ST-17]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-005_p2~fr",
+          "uuid": "9109ee98-f308-5234-9d43-26b214696001",
+          "versionId": "0f9fd665-f96e-5089-b467-a2df02aa4738",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST03-005_p2.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-005_p3~fr",
+          "uuid": "5ab57985-4f7c-5f77-9a5f-f85d6b7ac3ad",
+          "versionId": "dc90c872-18cb-5f63-b947-144067176f39",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST03-005_p3.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-005_p4~fr",
+          "uuid": "9f8ad4fd-cd75-5fad-9964-36416c14950d",
+          "versionId": "26a516c2-5fc0-546a-b97d-3d7705c70111",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST03-005_p4.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST03-005_p4",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST03-005~ko",
+          "uuid": "9cf9eb98-c5d1-5249-aaa4-8f360beeb162",
+          "versionId": "3ea90023-e5bd-536e-8d4a-c15372465d3d",
+          "language": "ko",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090726522604",
+          "cardSet": "[STK-03] 스타트 덱 왕의 부하 칠무해",
+          "source": "bandai",
+          "twinOf": "ST03-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-005_p1~ko",
+          "uuid": "c045ff40-1d81-55a3-8db9-2ed576fa3e6e",
+          "versionId": "16086753-fb0f-57a9-a263-faac61114348",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202411040430216436",
+          "cardSet": "【프로모션】 스탠다드 배틀 2024 Vol.3",
+          "source": "bandai",
+          "twinOf": "ST03-005_p1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-005_p2~ko",
+          "uuid": "7668614d-019f-5561-82bd-d42c20c5c009",
+          "versionId": "2f1f8394-689c-5cf4-98eb-dfcc6db1bf34",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202411040430547580",
+          "cardSet": "【프로모션】 스탠다드 배틀 2024 Vol.3 우승 기념팩",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-005_c1752~zh-cn",
+          "uuid": "636c5b80-8758-57f8-af4d-72aca151251b",
+          "versionId": "3ea90023-e5bd-536e-8d4a-c15372465d3d",
+          "language": "zh-cn",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722328429ST03-005.png",
+          "cardSet": "基本卡组 王下七武海【STC-03】",
+          "source": "bandai",
+          "twinOf": "ST03-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-005_c2192~zh-cn",
+          "uuid": "ed1cf659-9984-52ee-b765-b02c297abf75",
+          "versionId": "276fcde1-063b-592e-81e2-fae5d112f339",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1686120482502ST03-005.png",
+          "cardSet": "标准对战包Vol.3",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-005_c2193~zh-cn",
+          "uuid": "2f190667-6f4e-5a98-af62-442ed23e71b0",
+          "versionId": "213af49d-aacd-5158-ac87-6112c98a47d4",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1686120555086ST03-005_win.png",
+          "cardSet": "标准对战会 优胜纪念品",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-005_c2642~zh-cn",
+          "uuid": "3597484a-4bcd-5289-9a80-a18c01b39121",
+          "versionId": "a6f92c0f-3271-50c1-a68d-69eda88ba563",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1700013910181ST03-005OP.png",
+          "cardSet": "一周年纪念赛 64强纪念品",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-005_c3693~zh-cn",
+          "uuid": "0bfb3a40-bf9d-5e60-81cd-5dd55baf0ff3",
+          "versionId": "327e9015-441b-513a-9dca-f54a86eb2dad",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190570ST03-005_05.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-005_c3694~zh-cn",
+          "uuid": "064c5d1b-c065-5e0d-ab33-46730ca6ed62",
+          "versionId": "b55c9816-e58e-570a-bccf-1495e858a9a1",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190570ST03-005_06.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-005_c3695~zh-cn",
+          "uuid": "9a236f51-ffbd-5e75-ae12-18e91d3eb7c1",
+          "versionId": "dccc45c9-85c0-54e8-9822-47b55f5218de",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190571ST03-005_07.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
         }
       ]
     },
@@ -1195,7 +1662,9 @@
       "name": "Jinbe",
       "names": {
         "en": "Jinbe",
-        "ja": "ジンベエ"
+        "ja": "ジンベエ",
+        "ko": "징베",
+        "zh-cn": "甚平"
       },
       "category": "Character",
       "cost": 2,
@@ -1281,6 +1750,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST03-006~ko",
+          "uuid": "d4816efc-f9a8-53bb-84cd-3d4ba330c17d",
+          "versionId": "5a451f5b-860a-52af-8f68-f4c5469c27c4",
+          "language": "ko",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090726390147",
+          "cardSet": "[STK-03] 스타트 덱 왕의 부하 칠무해",
+          "source": "bandai",
+          "twinOf": "ST03-006",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-006_c1753~zh-cn",
+          "uuid": "567f7089-4c72-5681-8260-c31f301a0b8b",
+          "versionId": "5a451f5b-860a-52af-8f68-f4c5469c27c4",
+          "language": "zh-cn",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722328429ST03-006.png",
+          "cardSet": "基本卡组 王下七武海【STC-03】",
+          "source": "bandai",
+          "twinOf": "ST03-006",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1291,7 +1792,9 @@
       "name": "Sentomaru",
       "names": {
         "en": "Sentomaru",
-        "ja": "戦桃丸"
+        "ja": "戦桃丸",
+        "ko": "센토마루",
+        "zh-cn": "战桃丸"
       },
       "category": "Character",
       "cost": 3,
@@ -1312,6 +1815,12 @@
         },
         "ja": {
           "effect": "【ドン!!×1】【起動メイン】【ターン1回】②(コストエリアのドン!!を指定の数レストにできる)：自分のデッキからコスト4以下の「パシフィスタ」1枚までを、登場させ、デッキをシャッフルする。"
+        },
+        "ko": {
+          "effect": "【두웅!!×1】 【기동: 메인】 【턴 1회】② (코스트 에리어의 두웅!!을 지정된 수만큼 레스트 할 수 있다): 자신의 덱에서 코스트 4 이하인 「파시피스타」를 1장까지 등장시키고 덱을 섞는다."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×1】【启动主要】【每回合1次】②（可以将费用区中指定数量的咚‼转为休息状态）：从我方的卡组中将最多1张费用不高于4的“和平主义者”登场，并切洗卡组。"
         }
       },
       "keywords": [
@@ -1557,6 +2066,78 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST03-007~ko",
+          "uuid": "04fabb80-97c7-5fc1-b7f4-2eefaff3d08d",
+          "versionId": "5e6315ea-098f-51f4-96a3-da15bcc46b8f",
+          "language": "ko",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090726097112",
+          "cardSet": "[STK-03] 스타트 덱 왕의 부하 칠무해",
+          "source": "bandai",
+          "twinOf": "ST03-007",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-007_p1~ko",
+          "uuid": "24b0e9c9-1535-5184-8af4-5387146f8728",
+          "versionId": "dc14ab0f-d192-521c-a61c-5b8b4e839ab8",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202407131019073995",
+          "cardSet": "【프로모션】 스탠다드 배틀 팩 2024 Vol.2",
+          "source": "bandai",
+          "twinOf": "ST03-007_p1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-007_c1754~zh-cn",
+          "uuid": "0b305c0b-77ec-5787-9b6b-508476a42d11",
+          "versionId": "5e6315ea-098f-51f4-96a3-da15bcc46b8f",
+          "language": "zh-cn",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722328429ST03-007.png",
+          "cardSet": "基本卡组 王下七武海【STC-03】",
+          "source": "bandai",
+          "twinOf": "ST03-007",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-007_c1997~zh-cn",
+          "uuid": "ac2e0f0b-0396-532b-b7e3-f4081f7e5529",
+          "versionId": "0ab0a4b9-330c-5f38-8e9a-b61188f70ec2",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1677222046672ST03-007_D.png",
+          "cardSet": "标准对战包Vol.2",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-007_c3012~zh-cn",
+          "uuid": "ca51a57d-8bd9-5b23-a7a9-de5798ee9050",
+          "versionId": "ba5a3132-d20a-51c7-9f8c-4c114d07f248",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1711006740547ST03-007_d.png",
+          "cardSet": "锦标赛2024",
+          "source": "bandai"
         }
       ]
     },
@@ -1567,7 +2148,10 @@
       "name": "Trafalgar Law",
       "names": {
         "en": "Trafalgar Law",
-        "ja": "トラファルガー・ロー"
+        "ja": "トラファルガー・ロー",
+        "fr": "Trafalgar Law",
+        "ko": "트라팔가 로",
+        "zh-cn": "特拉法尔加·罗"
       },
       "category": "Character",
       "cost": 1,
@@ -1588,6 +2172,15 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)"
+        },
+        "ko": {
+          "effect": "【블록커】(상대의 어택 선언 후, 이 카드를 레스트하고 어택 대상을 이 카드로 할 수 있다)"
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）"
         }
       },
       "keywords": [
@@ -2272,6 +2865,198 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST03-008_p1~fr",
+          "uuid": "05c5ed2c-85d3-5f81-ae62-2142bfa0f38b",
+          "versionId": "aeb93e26-2552-52e3-9da7-ff2d581ca1a4",
+          "language": "fr",
+          "set": "ST17",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST03-008_p1.webp",
+          "cardSet": "–BLEU Don Quijote Doflamingo- [ST-17]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-008_p2~fr",
+          "uuid": "18fb656b-d5ca-5364-a3aa-7b47d11f73fc",
+          "versionId": "27ded5f6-8b77-5328-9af7-b6f944c87ceb",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST03-008_p2.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-008_p3~fr",
+          "uuid": "bae816d7-c395-5469-8dec-1d8c0541742c",
+          "versionId": "3dfc7736-7033-504b-94d5-4d39fd81473f",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST03-008_p3.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-008_p4~fr",
+          "uuid": "42f63b23-c9b8-5939-9054-edf89a7fee5e",
+          "versionId": "e02c4574-d7e0-5d57-a984-863d909a63df",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST03-008_p4.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-008~ko",
+          "uuid": "277b0bea-21df-5585-b9b5-0a574fb68c15",
+          "versionId": "01ac11ee-f83b-5c49-8332-05efb990ac35",
+          "language": "ko",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090725536178",
+          "cardSet": "[STK-03] 스타트 덱 왕의 부하 칠무해",
+          "source": "bandai",
+          "twinOf": "ST03-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-008_p1~ko",
+          "uuid": "b7057895-d154-5062-9c33-bb80204d500d",
+          "versionId": "0fd48d3a-dc19-55c8-a3fc-177a2bfa000a",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_122840_a902f087d7",
+          "cardSet": "【프로모션】 프로모션 카드 세트",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-008_p2~ko",
+          "uuid": "78f9608d-517d-55d3-9ec1-a352704a889b",
+          "versionId": "c86ba514-0ae8-5277-bbdf-82d80ac921cf",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20251209_122255_a28c3f9a6d",
+          "cardSet": "【프로모션】 프로모션 팩 EX",
+          "source": "bandai",
+          "twinOf": "ST03-008_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST03-008_c1755~zh-cn",
+          "uuid": "39cc194d-6796-57a2-8900-ecb594c7c36c",
+          "versionId": "01ac11ee-f83b-5c49-8332-05efb990ac35",
+          "language": "zh-cn",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722328429ST03-008.png",
+          "cardSet": "基本卡组 王下七武海【STC-03】",
+          "source": "bandai",
+          "twinOf": "ST03-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-008_c2452~zh-cn",
+          "uuid": "ab957bcf-f31e-5312-beca-87d42de90ed3",
+          "versionId": "f74e6641-2e7c-5b6b-bad5-ac26eb3b1b1b",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1695093101835ST03-008-YX.png",
+          "cardSet": "中国内地冠军赛套装2022（特拉法尔加·罗、杰克斯）",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-008_c2670~zh-cn",
+          "uuid": "259720ef-eeaa-57d2-8025-73243f3ce998",
+          "versionId": "58a5e249-4cff-59f8-86a4-50ea9bd1568b",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1700100679313ST03-008HP.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-008_c3379~zh-cn",
+          "uuid": "9be383f0-e9b3-551e-9e2d-4e7762ba6d46",
+          "versionId": "8bab6c89-a935-5bc3-9b69-6d11bb6ba758",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1722421291525ST03-008_04.png",
+          "cardSet": "中国内地公开赛",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-008_c3696~zh-cn",
+          "uuid": "29ff9940-473e-58a9-90da-c533580c3baa",
+          "versionId": "fce128b2-b2a8-5201-b221-f84c7198d80c",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190572ST03-008_05.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-008_c3697~zh-cn",
+          "uuid": "57fa863a-2e24-57e5-a26a-99017d409592",
+          "versionId": "2ee159d0-d620-515c-957a-718159cce2fd",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190572ST03-008_06.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-008_c3698~zh-cn",
+          "uuid": "45147c9d-bca1-52d5-9a97-a7b31b97ff95",
+          "versionId": "43a6de3f-74d2-5075-98f4-bddbb8345835",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190573ST03-008_07.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-008_c3736~zh-cn",
+          "uuid": "2f1ca8f0-0681-5457-84d7-cdc849c709c3",
+          "versionId": "9ac9d7f3-b1d5-5d3f-a2a9-5c7af9fa3e54",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1727243361263ST03-008.png",
+          "cardSet": "锦标赛2024 地区预选赛入场包",
+          "source": "bandai"
         }
       ]
     },
@@ -2282,7 +3067,9 @@
       "name": "Donquixote Doflamingo",
       "names": {
         "en": "Donquixote Doflamingo",
-        "ja": "ドンキホーテ・ドフラミンゴ"
+        "ja": "ドンキホーテ・ドフラミンゴ",
+        "ko": "돈키호테 도플라밍고",
+        "zh-cn": "堂吉诃德・多弗拉门戈"
       },
       "category": "Character",
       "cost": 7,
@@ -2303,6 +3090,12 @@
         },
         "ja": {
           "effect": "【登場時】コスト7以下のキャラ1枚までを、持ち主の手札に戻す。"
+        },
+        "ko": {
+          "effect": "【등장 시】코스트 7 이하인 캐릭터를 1장까지 주인의 패로 되돌린다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】将最多1张费用不高于7的角色放回其持有者的手牌。"
         }
       },
       "keywords": [
@@ -2443,6 +3236,66 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST03-009~ko",
+          "uuid": "673a354d-0f8b-5662-84ab-13488372d324",
+          "versionId": "99467e35-fefb-5d97-b1f6-7cbe02cd1171",
+          "language": "ko",
+          "set": "ST03",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090725336953",
+          "cardSet": "[STK-03] 스타트 덱 왕의 부하 칠무해",
+          "source": "bandai",
+          "twinOf": "ST03-009",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST03-009_p1~ko",
+          "uuid": "ca0348e2-d7f1-58e5-85f2-c680cc837891",
+          "versionId": "48c60ef5-9fca-5199-9793-c7d339f5871f",
+          "language": "ko",
+          "set": "OP03",
+          "rarity": "SP CARD",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202410240504293139",
+          "cardSet": "[OPK-03] 부스터 팩 강대한 적",
+          "source": "bandai",
+          "twinOf": "ST03-009_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST03-009_c1756~zh-cn",
+          "uuid": "02582850-5b6c-56bc-9dfc-6738c358b097",
+          "versionId": "99467e35-fefb-5d97-b1f6-7cbe02cd1171",
+          "language": "zh-cn",
+          "set": "ST03",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722328430ST03-009.jpg",
+          "cardSet": "基本卡组 王下七武海【STC-03】",
+          "source": "bandai",
+          "twinOf": "ST03-009",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST03-009_c2174~zh-cn",
+          "uuid": "c4a07049-5c65-5209-a759-d85c42346223",
+          "versionId": "e4e9b999-1baf-52f9-a5a6-5f0d7332aa42",
+          "language": "zh-cn",
+          "set": "OP03",
+          "rarity": "SP CARD",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682589336160ST03-009SP.png",
+          "cardSet": "补充包 强大的敌人【OPC-03】",
+          "source": "bandai"
         }
       ]
     },
@@ -2453,7 +3306,9 @@
       "name": "Bartholomew Kuma",
       "names": {
         "en": "Bartholomew Kuma",
-        "ja": "バーソロミュー・くま"
+        "ja": "バーソロミュー・くま",
+        "ko": "바솔로뮤 쿠마",
+        "zh-cn": "巴索罗缪·大熊"
       },
       "category": "Character",
       "cost": 2,
@@ -2476,6 +3331,14 @@
         "ja": {
           "effect": "【登場時】自分のデッキの上から3枚を見て、好きな順番に並び変え、デッキの上か下に置く。",
           "trigger": "【トリガー】このカードを登場させる。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 덱 위에서 3장을 보고, 원하는 순서대로 덱의 맨 위나 아래로 되돌린다.",
+          "trigger": "이 카드를 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】确认我方卡组最上方的3张卡牌，将其自选顺序排列并放置到卡组的最上方或最下方。",
+          "trigger": "【触发】此卡牌登场。"
         }
       },
       "keywords": [
@@ -2551,6 +3414,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST03-010~ko",
+          "uuid": "0aa368db-1259-5a67-a573-9a83c2910f91",
+          "versionId": "6cfa00fd-9b53-5c9a-a446-09466a86a45f",
+          "language": "ko",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090725172577",
+          "cardSet": "[STK-03] 스타트 덱 왕의 부하 칠무해",
+          "source": "bandai",
+          "twinOf": "ST03-010",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-010_c1757~zh-cn",
+          "uuid": "25a8bf51-baf2-5034-9a52-fee9b28e291b",
+          "versionId": "6cfa00fd-9b53-5c9a-a446-09466a86a45f",
+          "language": "zh-cn",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722328430ST03-010.png",
+          "cardSet": "基本卡组 王下七武海【STC-03】",
+          "source": "bandai",
+          "twinOf": "ST03-010",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -2561,7 +3456,9 @@
       "name": "Buggy",
       "names": {
         "en": "Buggy",
-        "ja": "バギー"
+        "ja": "バギー",
+        "ko": "버기",
+        "zh-cn": "巴奇"
       },
       "category": "Character",
       "cost": 1,
@@ -2646,6 +3543,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST03-011~ko",
+          "uuid": "1b39f06e-0f73-554f-99c6-1848f04f86a3",
+          "versionId": "e4680e59-b405-5b69-9826-9ebe4946b95e",
+          "language": "ko",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090725015949",
+          "cardSet": "[STK-03] 스타트 덱 왕의 부하 칠무해",
+          "source": "bandai",
+          "twinOf": "ST03-011",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-011_c1758~zh-cn",
+          "uuid": "68658220-35e5-5f8c-88c9-aedb29a2c9a1",
+          "versionId": "e4680e59-b405-5b69-9826-9ebe4946b95e",
+          "language": "zh-cn",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722328430ST03-011.png",
+          "cardSet": "基本卡组 王下七武海【STC-03】",
+          "source": "bandai",
+          "twinOf": "ST03-011",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -2656,7 +3585,9 @@
       "name": "Pacifista",
       "names": {
         "en": "Pacifista",
-        "ja": "パシフィスタ"
+        "ja": "パシフィスタ",
+        "ko": "파시피스타",
+        "zh-cn": "和平主义者"
       },
       "category": "Character",
       "cost": 4,
@@ -2784,6 +3715,50 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST03-012_p2.png",
           "cardSet": "プレミアムカードコレクション - ベストセレクションvol.1 -",
           "source": "bandai"
+        },
+        {
+          "id": "ST03-012~ko",
+          "uuid": "6e80301f-736a-5983-a3fe-b607be869f62",
+          "versionId": "2dabfec5-38bb-5d73-8662-2f884f890864",
+          "language": "ko",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090724486360",
+          "cardSet": "[STK-03] 스타트 덱 왕의 부하 칠무해",
+          "source": "bandai",
+          "twinOf": "ST03-012",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-012_c1759~zh-cn",
+          "uuid": "e1cd3a4e-f6f4-5302-a190-d174c12349df",
+          "versionId": "2dabfec5-38bb-5d73-8662-2f884f890864",
+          "language": "zh-cn",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722328430ST03-012.png",
+          "cardSet": "基本卡组 王下七武海【STC-03】",
+          "source": "bandai",
+          "twinOf": "ST03-012",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-012_c2884~zh-cn",
+          "uuid": "03227277-9813-56ce-90e5-5b15718a403b",
+          "versionId": "383121ce-e35a-5024-9d12-8067855a073c",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1709193707413ST03-012.png",
+          "cardSet": "豪华卡牌收藏 精选套装 Vol.1",
+          "source": "bandai"
         }
       ]
     },
@@ -2794,7 +3769,10 @@
       "name": "Boa Hancock",
       "names": {
         "en": "Boa Hancock",
-        "ja": "ボア・ハンコック"
+        "ja": "ボア・ハンコック",
+        "fr": "Boa Hancock",
+        "ko": "보아 행콕",
+        "zh-cn": "波尔·汉库珂"
       },
       "category": "Character",
       "cost": 3,
@@ -2818,6 +3796,18 @@
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)",
           "trigger": "【トリガー】このカードを登場させる。"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)",
+          "trigger": "[Déclenchement] Jouez cette carte."
+        },
+        "ko": {
+          "effect": "【블록커】(상대의 어택 선언 후, 이 카드를 레스트하고 어택 대상을 이 카드로 할 수 있다)",
+          "trigger": "이 카드를 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）",
+          "trigger": "【触发】此卡牌登场。"
         }
       },
       "keywords": [
@@ -3098,6 +4088,170 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST03-013_p1~fr",
+          "uuid": "a74b6948-3c3a-571b-97bd-145206c53787",
+          "versionId": "2659aa1a-00e4-5fd9-993b-dbe251c46626",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST03-013_p1.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-013_p2~fr",
+          "uuid": "b357ea49-90a3-5b01-8fe7-0b84c6329e5a",
+          "versionId": "3d4a3d6a-364c-5629-ac3d-a4d0a4f69ad0",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST03-013_p2.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST03-013_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST03-013_p3~fr",
+          "uuid": "e642f835-1727-5251-bcdb-340ca7605e50",
+          "versionId": "e96accd2-9983-5a8b-8353-18938e790fc5",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST03-013_p3.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST03-013_p3",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST03-013_p4~fr",
+          "uuid": "65666ccb-d562-5fdb-aad4-f84b4f998d92",
+          "versionId": "1e05cc05-69de-5e0e-9ce6-ab442e14ee27",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST03-013_p4.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST03-013_p4",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST03-013~ko",
+          "uuid": "ab5ddefb-67bd-5ba0-87b9-cdbf833d77b1",
+          "versionId": "c371627f-77e5-521e-8da0-61d2972e2f82",
+          "language": "ko",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090724301454",
+          "cardSet": "[STK-03] 스타트 덱 왕의 부하 칠무해",
+          "source": "bandai",
+          "twinOf": "ST03-013",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-013_c1760~zh-cn",
+          "uuid": "2a8d508c-ade5-5f4f-a84d-bacc49cd10af",
+          "versionId": "c371627f-77e5-521e-8da0-61d2972e2f82",
+          "language": "zh-cn",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722328431ST03-013.png",
+          "cardSet": "基本卡组 王下七武海【STC-03】",
+          "source": "bandai",
+          "twinOf": "ST03-013",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-013_c2847~zh-cn",
+          "uuid": "23f07839-5093-56b6-95b6-364b269bf5f8",
+          "versionId": "b9bc1a22-bdb2-58d7-8c74-94a0d453e07f",
+          "language": "zh-cn",
+          "set": "OP06",
+          "rarity": "TR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1705891765204ST03-013TR.png",
+          "cardSet": "补充包 双璧的霸者【OPC-06】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-013_c3394~zh-cn",
+          "uuid": "0f8dc389-0a9d-5b5d-a4de-80ce02b8b362",
+          "versionId": "a97f29fe-1d4e-59f1-9063-31ebb661bf9d",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/ce42cc1d5cc9442f80c43c86bfeba9b6/ST03-013_04.png",
+          "cardSet": "豪华卡牌收藏 精选套装 Vol.2",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-013_c3699~zh-cn",
+          "uuid": "49347129-7455-5333-8220-26b2fc40c97a",
+          "versionId": "1a433139-b709-588e-a3a9-98b882b203fb",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1733812833556ST03-013_05.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-013_c3700~zh-cn",
+          "uuid": "4950439a-a92c-59f9-980f-35be7ef3c8af",
+          "versionId": "096b061c-597d-5588-85d5-966a68952817",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190574ST03-013_06.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-013_c3701~zh-cn",
+          "uuid": "4837aca1-5b7e-5bdb-884f-bd0ea44dae20",
+          "versionId": "938a37cd-82bc-5712-ac0e-ffcd141bfaeb",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190575ST03-013_07.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-013_c3702~zh-cn",
+          "uuid": "f8896d6b-431f-5bce-ae9a-0cc3b7017be0",
+          "versionId": "cc100369-bdb1-5df1-8a0c-40a8db469570",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190575ST03-013_08.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
         }
       ]
     },
@@ -3108,7 +4262,9 @@
       "name": "Marshall.D.Teach",
       "names": {
         "en": "Marshall.D.Teach",
-        "ja": "マーシャル・D・ティーチ"
+        "ja": "マーシャル・D・ティーチ",
+        "ko": "마샬 D. 티치",
+        "zh-cn": "马歇尔·D·提奇"
       },
       "category": "Character",
       "cost": 4,
@@ -3130,6 +4286,12 @@
         },
         "ja": {
           "effect": "【登場時】コスト3以下のキャラ1枚までを、持ち主の手札に戻す。"
+        },
+        "ko": {
+          "effect": "【등장 시】코스트 3 이하인 캐릭터를 1장까지 주인의 패로 되돌린다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】将最多1张费用不高于3的角色放回其持有者的手牌。"
         }
       },
       "keywords": [
@@ -3460,6 +4622,66 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST03-014~ko",
+          "uuid": "e5d0df22-4d3d-5fbb-aca3-006db20c8600",
+          "versionId": "1787db51-b32f-549e-b07c-d1a6ab1a741c",
+          "language": "ko",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090724163826",
+          "cardSet": "[STK-03] 스타트 덱 왕의 부하 칠무해",
+          "source": "bandai",
+          "twinOf": "ST03-014",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-014_p1~ko",
+          "uuid": "49b9bb36-1bae-5c8e-904b-a34cf0dca2ef",
+          "versionId": "031b5e70-0c4e-5062-9cd2-905684627593",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503070530565769",
+          "cardSet": "【프로모션】 프로모션 팩 Vol.3",
+          "source": "bandai",
+          "twinOf": "ST03-014_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST03-014_c1761~zh-cn",
+          "uuid": "74e2e858-ee23-5dfb-aa32-08d74d120703",
+          "versionId": "1787db51-b32f-549e-b07c-d1a6ab1a741c",
+          "language": "zh-cn",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722328431ST03-014.png",
+          "cardSet": "基本卡组 王下七武海【STC-03】",
+          "source": "bandai",
+          "twinOf": "ST03-014",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-014_c2434~zh-cn",
+          "uuid": "7d6afe14-d63a-556b-afcc-684ea358ae8d",
+          "versionId": "5639977f-f166-5a5c-ac6a-ae01efeb5a4b",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1695091816741ST03-014SP.png",
+          "cardSet": "特别宣传包 Vol.3",
+          "source": "bandai"
         }
       ]
     },
@@ -3470,7 +4692,9 @@
       "name": "Sables",
       "names": {
         "en": "Sables",
-        "ja": "砂嵐"
+        "ja": "砂嵐",
+        "ko": "모래 폭풍",
+        "zh-cn": "沙尘暴"
       },
       "category": "Event",
       "cost": 4,
@@ -3489,6 +4713,14 @@
         "ja": {
           "effect": "【メイン】コスト7以下のキャラ1枚までを、持ち主の手札に戻す。",
           "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        },
+        "ko": {
+          "effect": "【메인】코스트 7 이하인 캐릭터를 1장까지 주인의 패로 되돌린다.",
+          "trigger": "이 카드의 【메인】효과를 발동한다."
+        },
+        "zh-cn": {
+          "effect": "【主要】将最多1张费用不高于7的角色放回其持有者的手牌。",
+          "trigger": "【触发】发动此卡牌的【主要】效果。"
         }
       },
       "keywords": [
@@ -3587,6 +4819,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST03-015~ko",
+          "uuid": "ad276ce2-f840-5d47-8a55-79841036b5ae",
+          "versionId": "17da2b94-70af-509d-b300-3613abbc67d9",
+          "language": "ko",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090724011992",
+          "cardSet": "[STK-03] 스타트 덱 왕의 부하 칠무해",
+          "source": "bandai",
+          "twinOf": "ST03-015",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-015_c1762~zh-cn",
+          "uuid": "a8c0dbb5-6049-54d2-becf-4e54f077b7aa",
+          "versionId": "17da2b94-70af-509d-b300-3613abbc67d9",
+          "language": "zh-cn",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722328431ST03-015.png",
+          "cardSet": "基本卡组 王下七武海【STC-03】",
+          "source": "bandai",
+          "twinOf": "ST03-015",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -3597,7 +4861,9 @@
       "name": "Thrust Pad Cannon",
       "names": {
         "en": "Thrust Pad Cannon",
-        "ja": "つっぱり圧力砲"
+        "ja": "つっぱり圧力砲",
+        "ko": "밀쳐내기 압력포",
+        "zh-cn": "压力炮"
       },
       "category": "Event",
       "cost": 2,
@@ -3616,6 +4882,14 @@
         "ja": {
           "effect": "【カウンター】コスト3以下のキャラ1枚までを、持ち主の手札に戻す。",
           "trigger": "【トリガー】このカードの【カウンター】効果を発動する。"
+        },
+        "ko": {
+          "effect": "【카운터】코스트 3 이하인 캐릭터를 1장까지 주인의 패로 되돌린다.",
+          "trigger": "이 카드의 【카운터】효과를 발동한다."
+        },
+        "zh-cn": {
+          "effect": "【反击】将最多1张费用不高于3的角色放回其持有者的手牌。",
+          "trigger": "【触发】发动此卡牌的【反击】效果。"
         }
       },
       "keywords": [
@@ -3714,6 +4988,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST03-016~ko",
+          "uuid": "bec4e4f5-0f7f-5106-b207-fc85cd014d91",
+          "versionId": "f64fcc73-9cca-5621-bcd9-7a9c49803f4e",
+          "language": "ko",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090723396862",
+          "cardSet": "[STK-03] 스타트 덱 왕의 부하 칠무해",
+          "source": "bandai",
+          "twinOf": "ST03-016",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-016_c1763~zh-cn",
+          "uuid": "19803f7e-ce8e-574b-9436-fb99b3056cfb",
+          "versionId": "f64fcc73-9cca-5621-bcd9-7a9c49803f4e",
+          "language": "zh-cn",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722328431ST03-016.png",
+          "cardSet": "基本卡组 王下七武海【STC-03】",
+          "source": "bandai",
+          "twinOf": "ST03-016",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -3724,7 +5030,9 @@
       "name": "Love-Love Mellow",
       "names": {
         "en": "Love-Love Mellow",
-        "ja": "メロメロ甘風"
+        "ja": "メロメロ甘風",
+        "ko": "매료매료 멜로우",
+        "zh-cn": "颓靡甜风"
       },
       "category": "Event",
       "cost": 2,
@@ -3741,6 +5049,12 @@
         },
         "ja": {
           "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。その後、自分の手札が3枚以下の場合、カード1枚を引く。"
+        },
+        "ko": {
+          "effect": "【카운터】이번 배틀 중, 자신의 리더 또는 캐릭터 1장까지의 파워 +4000. 그후, 자신의 패가 3장 이하인 경우, 카드를 1장 뽑는다."
+        },
+        "zh-cn": {
+          "effect": "【反击】本次战斗中，我方最多1张领袖或角色力量+4000。之后，我方的手牌不多于3张的场合，抽取1张卡牌。"
         }
       },
       "keywords": [
@@ -3880,6 +5194,50 @@
           "block": "1",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST03-017_p2.png",
           "cardSet": "プレミアムカードコレクション - ベストセレクションvol.1 -",
+          "source": "bandai"
+        },
+        {
+          "id": "ST03-017~ko",
+          "uuid": "8a0b75c6-3ee0-533a-a379-2bc5fb9d6116",
+          "versionId": "5a7dbd00-a6e8-5305-bda5-bb7fa9b98963",
+          "language": "ko",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090723236076",
+          "cardSet": "[STK-03] 스타트 덱 왕의 부하 칠무해",
+          "source": "bandai",
+          "twinOf": "ST03-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-017_c1764~zh-cn",
+          "uuid": "6b7d7c6a-c135-5748-8ccc-9d926c1ceb82",
+          "versionId": "5a7dbd00-a6e8-5305-bda5-bb7fa9b98963",
+          "language": "zh-cn",
+          "set": "ST03",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722328432ST03-017.png",
+          "cardSet": "基本卡组 王下七武海【STC-03】",
+          "source": "bandai",
+          "twinOf": "ST03-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST03-017_c2885~zh-cn",
+          "uuid": "7b28cff5-a3ff-51ec-92e5-5dd84681a399",
+          "versionId": "c73997a3-231a-5b8f-a5dd-8e156538c91b",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1709193758091ST03-017.png",
+          "cardSet": "豪华卡牌收藏 精选套装 Vol.1",
           "source": "bandai"
         }
       ]

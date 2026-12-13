@@ -7,7 +7,9 @@
       "name": "Monkey.D.Luffy",
       "names": {
         "en": "Monkey.D.Luffy",
-        "ja": "モンキー・D・ルフィ"
+        "ja": "モンキー・D・ルフィ",
+        "ko": "몽키 D. 루피",
+        "zh-cn": "蒙奇·D·路飞"
       },
       "category": "Leader",
       "power": 5000,
@@ -28,6 +30,12 @@
         },
         "ja": {
           "effect": "【起動メイン】【ターン1回】このリーダーか自分のキャラ1枚にレストのドン!!1枚までを付与する。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】 【턴1회】 이 리더 또는 자신의 캐릭터 1장에게 레스트 상태인 두웅!!을 1장까지 부여한다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】【每回合1次】赋予此领袖或我方1张角色最多1张休息状态的咚‼。"
         }
       },
       "keywords": [
@@ -184,6 +192,62 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST01-001_p4.png",
           "cardSet": "週刊少年ジャンプ応募者全員サービス",
           "source": "bandai"
+        },
+        {
+          "id": "ST01-001~ko",
+          "uuid": "2adfed00-c88f-5673-b06f-28b8aabc621d",
+          "versionId": "9abade33-7794-582d-ad54-5a0218605bac",
+          "language": "ko",
+          "set": "ST01",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211048520168",
+          "cardSet": "[STK-01] 스타트 덱 밀짚모자 일당",
+          "source": "bandai",
+          "twinOf": "ST01-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST01-001_p1~ko",
+          "uuid": "558aef5b-1eb5-5d02-adff-b29a57b31273",
+          "versionId": "90911734-3704-5bff-a22a-492f06c4b1f2",
+          "language": "ko",
+          "set": "P",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202407050550150960",
+          "cardSet": "【프로모션】 2024년 상반기 플래그쉽 배틀 우승 기념품",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-001_c1782~zh-cn",
+          "uuid": "cc8d97bf-edbd-5a6a-b974-067d3dd95422",
+          "versionId": "9abade33-7794-582d-ad54-5a0218605bac",
+          "language": "zh-cn",
+          "set": "ST01",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722375061ST01-001.png",
+          "cardSet": "基本卡组 草帽一伙【STC-01】",
+          "source": "bandai",
+          "twinOf": "ST01-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST01-001_c2449~zh-cn",
+          "uuid": "60c595b6-898a-5f9a-810b-6e4d989de19d",
+          "versionId": "74efc56d-663e-5619-91d2-793ec1a486f4",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1695092920717ST01-001OP.png",
+          "cardSet": "中国内地冠军赛预选赛 优胜奖品",
+          "source": "bandai"
         }
       ]
     },
@@ -194,7 +258,9 @@
       "name": "Usopp",
       "names": {
         "en": "Usopp",
-        "ja": "ウソップ"
+        "ja": "ウソップ",
+        "ko": "우솝",
+        "zh-cn": "撒谎布"
       },
       "category": "Character",
       "cost": 2,
@@ -217,6 +283,14 @@
         "ja": {
           "effect": "【ドン!!×2】【アタック時】相手は、このバトル中、パワー5000以上のキャラの【ブロッカー】を発動できない。",
           "trigger": "【トリガー】このカードを登場させる。"
+        },
+        "ko": {
+          "effect": "【두웅!!x2】【어택 시】이번 배틀 중, 상대는 파워 5000 이상인 캐릭터의 【블로커】를 발동할 수 없다.",
+          "trigger": "이 카드를 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×2】【攻击时】本次战斗中，对方力量5000或更高的角色不能发动【阻挡者】效果。",
+          "trigger": "【触发】此卡牌登场。"
         }
       },
       "keywords": [
@@ -410,6 +484,74 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST01-002~ko",
+          "uuid": "114fb6f0-f713-585a-b06c-f0b865a9074b",
+          "versionId": "af065686-9555-5117-b0ad-c1a4dd66a7bb",
+          "language": "ko",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211049073688",
+          "cardSet": "[STK-01] 스타트 덱 밀짚모자 일당",
+          "source": "bandai",
+          "twinOf": "ST01-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-002_p1~ko",
+          "uuid": "cd53be8b-aec0-577b-beb0-24f581f62e23",
+          "versionId": "1ff43f88-8d55-5c2b-ac32-a868dbb7f3ac",
+          "language": "ko",
+          "set": "OP04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202412190312065538",
+          "cardSet": "[OPK-04] 부스터 팩 모략의 왕국",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-002_c1783~zh-cn",
+          "uuid": "42feb324-50fd-59d2-a7b1-2dc7d6c5542a",
+          "versionId": "af065686-9555-5117-b0ad-c1a4dd66a7bb",
+          "language": "zh-cn",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722375063ST01-002.png",
+          "cardSet": "基本卡组 草帽一伙【STC-01】",
+          "source": "bandai",
+          "twinOf": "ST01-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-002_c2186~zh-cn",
+          "uuid": "d10feaac-8a43-5e96-b503-0e82b098a460",
+          "versionId": "48ec6d02-f244-524e-94fa-b5d07f4497e1",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1683777158980ST01-002SP.png",
+          "cardSet": "航海王卡牌对战 官方25周年纪念卡册",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-002_c2420~zh-cn",
+          "uuid": "1ba76e4f-3e1a-57b7-b5ce-c83b759d784c",
+          "versionId": "3cb7516f-3a31-5945-abf0-f55d3919e7fa",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1695004529530ST01-002P.png",
+          "cardSet": "航海王卡牌对战 豪华卡牌收藏 红发歌姬",
+          "source": "bandai"
         }
       ]
     },
@@ -420,7 +562,9 @@
       "name": "Karoo",
       "names": {
         "en": "Karoo",
-        "ja": "カルー"
+        "ja": "カルー",
+        "ko": "카루",
+        "zh-cn": "卡鲁"
       },
       "category": "Character",
       "cost": 1,
@@ -520,6 +664,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST01-003~ko",
+          "uuid": "cfc16ea8-6405-531d-b972-ba3d5928306b",
+          "versionId": "07d2b68c-06dc-5f17-904e-4bc64c09a35e",
+          "language": "ko",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211049196083",
+          "cardSet": "[STK-01] 스타트 덱 밀짚모자 일당",
+          "source": "bandai",
+          "twinOf": "ST01-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-003_c1784~zh-cn",
+          "uuid": "cad69a8e-0e80-53b2-99e4-9853126a6640",
+          "versionId": "07d2b68c-06dc-5f17-904e-4bc64c09a35e",
+          "language": "zh-cn",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722375064ST01-003.png",
+          "cardSet": "基本卡组 草帽一伙【STC-01】",
+          "source": "bandai",
+          "twinOf": "ST01-003",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -530,7 +706,9 @@
       "name": "Sanji",
       "names": {
         "en": "Sanji",
-        "ja": "サンジ"
+        "ja": "サンジ",
+        "ko": "상디",
+        "zh-cn": "山智"
       },
       "category": "Character",
       "cost": 2,
@@ -550,6 +728,12 @@
         },
         "ja": {
           "effect": "【ドン!!×2】このキャラは【速攻】を得る。\n(このカードは登場したターンにアタックできる)"
+        },
+        "ko": {
+          "effect": "【두웅!!×2】이 캐릭터는 【속공】을 얻는다.\n(이 카드는 등장한 턴에 어택할 수 있다)"
+        },
+        "zh-cn": {
+          "effect": "【咚!!×2】此角色获得【速攻】效果。（此卡牌在登场的回合中可以进行攻击）"
         }
       },
       "keywords": [
@@ -903,6 +1087,78 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST01-004~ko",
+          "uuid": "55f96f39-b85b-5794-aa6e-93040078b909",
+          "versionId": "ac894c72-a1b3-52a6-95fd-2327232e55fe",
+          "language": "ko",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211049295786",
+          "cardSet": "[STK-01] 스타트 덱 밀짚모자 일당",
+          "source": "bandai",
+          "twinOf": "ST01-004",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-004_p1~ko",
+          "uuid": "f5cffc2f-49ac-5ea4-8476-61b7bed16804",
+          "versionId": "56ef655c-d4cf-5ba3-a74c-cb61f9ea95b7",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503070530003563",
+          "cardSet": "【프로모션】 프로모션 팩 Vol.3",
+          "source": "bandai",
+          "twinOf": "ST01-004_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST01-004_c1785~zh-cn",
+          "uuid": "15514907-7cab-56eb-9681-73d75bf9e26a",
+          "versionId": "ac894c72-a1b3-52a6-95fd-2327232e55fe",
+          "language": "zh-cn",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722375066ST01-004.png",
+          "cardSet": "基本卡组 草帽一伙【STC-01】",
+          "source": "bandai",
+          "twinOf": "ST01-004",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-004_c2421~zh-cn",
+          "uuid": "c4324354-180e-58ab-acbc-7335f0ac71d7",
+          "versionId": "976edbf9-17cb-5f94-84ac-be071169bb6a",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1695004582865ST01-004P.png",
+          "cardSet": "航海王卡牌对战 豪华卡牌收藏 红发歌姬",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-004_c2433~zh-cn",
+          "uuid": "bee20c77-e296-5364-a174-bc332e81d9ab",
+          "versionId": "0f1ce8cd-fec1-54d3-a173-95b6a4eb6d8d",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1695091746271ST01-004SP.png",
+          "cardSet": "特别宣传包 Vol.3",
+          "source": "bandai"
         }
       ]
     },
@@ -913,7 +1169,9 @@
       "name": "Jinbe",
       "names": {
         "en": "Jinbe",
-        "ja": "ジンベエ"
+        "ja": "ジンベエ",
+        "ko": "징베",
+        "zh-cn": "甚平"
       },
       "category": "Character",
       "cost": 3,
@@ -934,6 +1192,12 @@
         },
         "ja": {
           "effect": "【ドン!!×1】【アタック時】このキャラ以外の自分のリーダーかキャラ1枚までを、このターン中、パワー+1000。"
+        },
+        "ko": {
+          "effect": "【두웅!!x1】【어택 시】이번 턴 동안, 이 캐릭터 이외의 자신의 리더 또는 캐릭터 1장까지의 파워 +1000."
+        },
+        "zh-cn": {
+          "effect": "【咚‼×1】【攻击时】本回合中，我方最多1张此角色以外的领袖或角色力量+1000。"
         }
       },
       "keywords": [
@@ -1154,6 +1418,86 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST01-005~ko",
+          "uuid": "6d89f2d7-951d-5202-bb49-03bd6699bd84",
+          "versionId": "be174b21-7e96-5b24-ac92-a2eee785fa5a",
+          "language": "ko",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211049387568",
+          "cardSet": "[STK-01] 스타트 덱 밀짚모자 일당",
+          "source": "bandai",
+          "twinOf": "ST01-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-005_p1~ko",
+          "uuid": "b8f8558c-2486-5d3c-a4bf-076f20bb4641",
+          "versionId": "00dc5d53-3388-56cb-be16-362254358667",
+          "language": "ko",
+          "set": "OP04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202412190312151906",
+          "cardSet": "[OPK-04] 부스터 팩 모략의 왕국",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-005_p2~ko",
+          "uuid": "57813f81-6ecc-55bd-b391-b954a052b9f3",
+          "versionId": "e36c67f5-c087-5a7b-8b25-9220de3e78a7",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_122716_0f3efc07ff",
+          "cardSet": "【프로모션】 프로모션 카드 세트",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-005_c1786~zh-cn",
+          "uuid": "b11cfbbb-bb53-5ec3-b704-c5e7947888e0",
+          "versionId": "be174b21-7e96-5b24-ac92-a2eee785fa5a",
+          "language": "zh-cn",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722375066ST01-005.png",
+          "cardSet": "基本卡组 草帽一伙【STC-01】",
+          "source": "bandai",
+          "twinOf": "ST01-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-005_c2187~zh-cn",
+          "uuid": "a82321c9-086e-51da-a803-901e09556a16",
+          "versionId": "0b7ef1ff-deb5-531f-ad10-70883459138c",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1683777459109ST01-005SP.png",
+          "cardSet": "航海王卡牌对战 官方25周年纪念卡册",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-005_c2666~zh-cn",
+          "uuid": "af00e7ae-64a8-5866-8b52-0f69001398be",
+          "versionId": "400aa01f-9828-5895-97de-6a9dc1b03aba",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1700100408979ST01-005HP.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai"
         }
       ]
     },
@@ -1164,7 +1508,10 @@
       "name": "Tony Tony.Chopper",
       "names": {
         "en": "Tony Tony.Chopper",
-        "ja": "トニートニー・チョッパー"
+        "ja": "トニートニー・チョッパー",
+        "fr": "Tony-Tony Chopper",
+        "ko": "토니토니 쵸파",
+        "zh-cn": "托尼托尼·乔巴"
       },
       "category": "Character",
       "cost": 1,
@@ -1185,6 +1532,15 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트하고 어택 대상을 이 카드로 할 수 있다)"
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）"
         }
       },
       "keywords": [
@@ -1743,6 +2099,230 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST01-006_p1~fr",
+          "uuid": "56974432-be3a-5909-9f4a-ec7c13fdf61c",
+          "versionId": "fbd5dc59-1ab4-59ac-bb7d-90e4a2d076f0",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST01-006_p1.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-006_p2~fr",
+          "uuid": "ce926be1-ee42-53fd-8ebb-d7643a984b63",
+          "versionId": "fef45e20-32dc-54b2-82fc-37b15f4334fd",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST01-006_p2.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-006_p3~fr",
+          "uuid": "2b3b828f-88a0-5a9c-9ee9-bdc6b17a76fe",
+          "versionId": "fed8321c-fc52-5cf6-b8b4-c8f1df264177",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST01-006_p3.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-006_p4~fr",
+          "uuid": "bee66071-f3c1-51d6-b758-d7705825c053",
+          "versionId": "f4ade10a-23ed-5204-a20c-0c0b04299152",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST01-006_p4.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-006~ko",
+          "uuid": "365240d4-a41a-5273-abac-9eef7f5436ae",
+          "versionId": "c5fdb73f-30c8-5110-b6ed-7344d7569a61",
+          "language": "ko",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211049474108",
+          "cardSet": "[STK-01] 스타트 덱 밀짚모자 일당",
+          "source": "bandai",
+          "twinOf": "ST01-006",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-006_p1~ko",
+          "uuid": "b1771ced-981e-5386-b7b6-8296d0734a2a",
+          "versionId": "89c9cf57-7711-5edd-948d-f085cf0ce970",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202407050550240866",
+          "cardSet": "【프로모션】 2024년 상반기 플래그쉽 배틀 TOP 8 기념품",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-006_p2~ko",
+          "uuid": "e8fd0bf1-95b0-5042-adca-b4ecb64feadf",
+          "versionId": "63300364-d7bc-5caf-8d2f-fa8e7032ea7e",
+          "language": "ko",
+          "set": "OP04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202412190312260058",
+          "cardSet": "[OPK-04] 부스터 팩 모략의 왕국",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-006_p3~ko",
+          "uuid": "42b21517-ed38-5e13-b33d-2ed77692e956",
+          "versionId": "39d1119d-5e7c-5fb9-9781-9a92e9e7c8ac",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_122735_c1e12441e1",
+          "cardSet": "【프로모션】 프로모션 카드 세트",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-006_c1787~zh-cn",
+          "uuid": "3225f482-856d-5855-b304-fb16cce3b0fa",
+          "versionId": "c5fdb73f-30c8-5110-b6ed-7344d7569a61",
+          "language": "zh-cn",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722375066ST01-006.png",
+          "cardSet": "基本卡组 草帽一伙【STC-01】",
+          "source": "bandai",
+          "twinOf": "ST01-006",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-006_c2188~zh-cn",
+          "uuid": "df825997-e1a5-50a5-9f69-c5dd705d1534",
+          "versionId": "f638e7bb-eca4-52c0-8205-d81451f5cf84",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1683777521997ST01-006SP.png",
+          "cardSet": "航海王卡牌对战 官方25周年纪念卡册",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-006_c2422~zh-cn",
+          "uuid": "b014a28e-b169-5f8d-acb4-d4d0edb76b49",
+          "versionId": "80400892-9c8d-5967-acff-b3db179f8f37",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1695004637068ST01-006SSP.png",
+          "cardSet": "航海王卡牌对战 豪华卡牌收藏 红发歌姬",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-006_c2450~zh-cn",
+          "uuid": "6a8c63ca-bd54-5ab6-9dcc-2ba24fd89c5f",
+          "versionId": "80380568-7803-5de0-852c-0e01a3a8ff8a",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1695092977480ST01-006OP.png",
+          "cardSet": "旗舰战 八强",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-006_c2667~zh-cn",
+          "uuid": "e6227e5e-10c3-5da7-9fab-90fa9efe99ec",
+          "versionId": "12c5dccf-17ce-5940-9b47-a663f8230b07",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1700100483676ST01-006HP.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-006_c3191~zh-cn",
+          "uuid": "240c907d-29de-572a-8ce0-e537bdf92982",
+          "versionId": "33ff278f-5934-5227-9e58-980ba5c645bb",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1717555064680ST01-006_05.png",
+          "cardSet": "航海王卡牌对战 一周年纪念限定套装",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-006_c3682~zh-cn",
+          "uuid": "16312ed5-faf9-56c9-84a9-68082535544e",
+          "versionId": "fb6a6f40-9fb6-50d2-91ec-3ac8c8ec8c8b",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190566ST01-006_05.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-006_c3683~zh-cn",
+          "uuid": "319c7d1c-a01c-508b-9957-41a32b87fa8a",
+          "versionId": "34971fae-7e5a-5947-8c07-76e0b1f883bc",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190566ST01-006_06.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-006_c3684~zh-cn",
+          "uuid": "b566d0de-acaf-5e74-a8eb-23c9a8e1433c",
+          "versionId": "2e1982e8-b43e-5c9c-8ea6-3443573f6f3b",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190567ST01-006_07.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-006_c3685~zh-cn",
+          "uuid": "424b9138-8928-519b-8ab0-de62667b0166",
+          "versionId": "b9507fdc-4785-57ca-986f-2907efdd1cbd",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190567ST01-006_08.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
         }
       ]
     },
@@ -1753,7 +2333,10 @@
       "name": "Nami",
       "names": {
         "en": "Nami",
-        "ja": "ナミ"
+        "ja": "ナミ",
+        "fr": "Nami",
+        "ko": "나미",
+        "zh-cn": "奈美"
       },
       "category": "Character",
       "cost": 1,
@@ -1774,6 +2357,15 @@
         },
         "ja": {
           "effect": "【起動メイン】【ターン1回】自分のリーダーかキャラ1枚にレストのドン!!1枚までを付与する。"
+        },
+        "fr": {
+          "effect": "[Activation : Principale] [Une fois par tour] Donnez jusqu'à 1 carte DON!! épuisée à votre Leader ou à 1 de vos Personnages."
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】자신의 리더 또는 캐릭터 1장에게 레스트 상태인 두웅!!을 1장까지 부여한다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】【每回合1次】赋予我方1张领袖或角色最多1张休息状态的咚‼。"
         }
       },
       "keywords": [
@@ -2183,6 +2775,138 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST01-007_p1~fr",
+          "uuid": "b82efcda-62b2-550d-a9a2-72c7d4e5d887",
+          "versionId": "5d594c6d-e6d9-5090-ad1b-00de7ed593f1",
+          "language": "fr",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST01-007_p1.webp",
+          "cardSet": "Dash Pack Vol.1",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-007~ko",
+          "uuid": "ba09f87e-559f-5863-b82e-b973173d2008",
+          "versionId": "d3c3d1c5-31d4-54f3-8bf3-b3fe006a4052",
+          "language": "ko",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211049563711",
+          "cardSet": "[STK-01] 스타트 덱 밀짚모자 일당",
+          "source": "bandai",
+          "twinOf": "ST01-007",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-007_p1~ko",
+          "uuid": "3b0218e8-c428-5e0b-a070-2c9645eea51e",
+          "versionId": "7924492f-fffc-5a22-be3d-25db00534e20",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202407120357153118",
+          "cardSet": "【프로모션】 스탠다드 배틀 팩 2024 Vol.2",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-007_p2~ko",
+          "uuid": "d6c02c6b-dc4e-51e0-ab18-e96e60b15b29",
+          "versionId": "28104623-bff6-53a1-a1c7-616f7b7dd057",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202407120357245984",
+          "cardSet": "【프로모션】 스탠다드 배틀 Vol.2 우승 기념팩",
+          "source": "bandai",
+          "twinOf": "ST01-007_p2",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-007_c1788~zh-cn",
+          "uuid": "247f491d-5a57-51cc-b7bd-71d74b425caf",
+          "versionId": "d3c3d1c5-31d4-54f3-8bf3-b3fe006a4052",
+          "language": "zh-cn",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722375066ST01-007.png",
+          "cardSet": "基本卡组 草帽一伙【STC-01】",
+          "source": "bandai",
+          "twinOf": "ST01-007",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-007_c1994~zh-cn",
+          "uuid": "70eb040f-7737-5c0e-88a5-2774f47b4df0",
+          "versionId": "343dd632-d80a-540b-949a-416536ba01dd",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1677221730549ST01-007_D.png",
+          "cardSet": "标准对战包Vol.2",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-007_c1995~zh-cn",
+          "uuid": "3ffa31ae-6cf8-5e8c-87ff-e6bee3e2cab6",
+          "versionId": "a7df20d8-b471-54ec-9981-9a73baeb28de",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1677221785285ST01-007_win_D.png",
+          "cardSet": "标准对战会 优胜纪念品",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-007_c2423~zh-cn",
+          "uuid": "4f6869e9-6903-5f4f-920f-0d9db4d2887a",
+          "versionId": "2d6b8307-f722-53f3-8d36-8864c459c710",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1695004686634ST01-007SSP.png",
+          "cardSet": "航海王卡牌对战 豪华卡牌收藏 红发歌姬",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-007_c2641~zh-cn",
+          "uuid": "960bad0a-5658-5963-9016-95900bddb96b",
+          "versionId": "48bcada4-86f9-5e22-8bc3-a69c48e53931",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1700013770784ST01-007OP.png",
+          "cardSet": "一周年纪念赛 64强纪念品",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-007_c4298~zh-cn",
+          "uuid": "29397fe5-909d-5a7c-98f7-85d424ca1ac4",
+          "versionId": "a582c269-783c-55ed-af6c-36a1633cdf02",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1736149165473ST01-007_02.png",
+          "cardSet": "5包现开赛特典包",
+          "source": "bandai"
         }
       ]
     },
@@ -2193,7 +2917,9 @@
       "name": "Nico Robin",
       "names": {
         "en": "Nico Robin",
-        "ja": "ニコ・ロビン"
+        "ja": "ニコ・ロビン",
+        "ko": "니코 로빈",
+        "zh-cn": "妮古·罗宾"
       },
       "category": "Character",
       "cost": 3,
@@ -2408,6 +3134,86 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST01-008~ko",
+          "uuid": "508c2782-998b-5b68-a4a2-3c911b8d59c2",
+          "versionId": "07e2ecbc-050b-51a0-8818-b7faefc4098a",
+          "language": "ko",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211050061899",
+          "cardSet": "[STK-01] 스타트 덱 밀짚모자 일당",
+          "source": "bandai",
+          "twinOf": "ST01-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-008_p1~ko",
+          "uuid": "9151e9ce-2651-5fb4-bb4a-39176f4bfab7",
+          "versionId": "57c39da7-323a-5fe2-9b73-9e21a7295001",
+          "language": "ko",
+          "set": "OP04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202412190313035527",
+          "cardSet": "[OPK-04] 부스터 팩 모략의 왕국",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-008_p2~ko",
+          "uuid": "c949abe2-fda8-535d-923c-ed56350272b4",
+          "versionId": "a8b035bd-4235-5484-b033-8d0ceac5e773",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_122801_b8d911d975",
+          "cardSet": "【프로모션】 프로모션 카드 세트",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-008_c1789~zh-cn",
+          "uuid": "f885409b-432f-5396-8c50-1bea1ce1d02e",
+          "versionId": "07e2ecbc-050b-51a0-8818-b7faefc4098a",
+          "language": "zh-cn",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722375067ST01-008.png",
+          "cardSet": "基本卡组 草帽一伙【STC-01】",
+          "source": "bandai",
+          "twinOf": "ST01-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-008_c2189~zh-cn",
+          "uuid": "6877650b-e1e5-52b5-ab24-d4411c418863",
+          "versionId": "8284e3f9-0f50-5b82-97f0-5c83d0ce39d0",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1683777574454ST01-008SP.png",
+          "cardSet": "航海王卡牌对战 官方25周年纪念卡册",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-008_c2668~zh-cn",
+          "uuid": "cb275fba-1e98-55e7-acd2-b8262ba8cebd",
+          "versionId": "9a024106-6946-5826-a45d-c8bc782f2724",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1700100550400ST01-008HP.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai"
         }
       ]
     },
@@ -2418,7 +3224,9 @@
       "name": "Nefeltari Vivi",
       "names": {
         "en": "Nefeltari Vivi",
-        "ja": "ネフェルタリ・ビビ"
+        "ja": "ネフェルタリ・ビビ",
+        "ko": "네펠타리 비비",
+        "zh-cn": "奈菲特·薇薇"
       },
       "category": "Character",
       "cost": 2,
@@ -2600,6 +3408,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST01-009~ko",
+          "uuid": "c0bf40a1-ec80-5101-8ffc-2f9d3e71ef4c",
+          "versionId": "e2476032-9c47-5b7b-8fd0-cde0ab9c6f60",
+          "language": "ko",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211050143133",
+          "cardSet": "[STK-01] 스타트 덱 밀짚모자 일당",
+          "source": "bandai",
+          "twinOf": "ST01-009",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-009_c1790~zh-cn",
+          "uuid": "a00f4ffe-5f55-5822-b235-ede202a6126b",
+          "versionId": "e2476032-9c47-5b7b-8fd0-cde0ab9c6f60",
+          "language": "zh-cn",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722375067ST01-009.png",
+          "cardSet": "基本卡组 草帽一伙【STC-01】",
+          "source": "bandai",
+          "twinOf": "ST01-009",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-009_c2180~zh-cn",
+          "uuid": "ff7e2aff-c068-5075-8bdf-a5ece962ca55",
+          "versionId": "465e45e1-216b-5c41-b136-9a01b58566b8",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "P",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1683339612457ST01-009P.png",
+          "cardSet": "旗舰战 参加纪念宣传包Vol.2",
+          "source": "bandai"
         }
       ]
     },
@@ -2610,7 +3462,9 @@
       "name": "Franky",
       "names": {
         "en": "Franky",
-        "ja": "フランキー"
+        "ja": "フランキー",
+        "ko": "프랑키",
+        "zh-cn": "弗兰奇"
       },
       "category": "Character",
       "cost": 4,
@@ -2809,6 +3663,62 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST01-010~ko",
+          "uuid": "4773731d-b89a-53fd-8a4f-9210be6a638e",
+          "versionId": "7dab593c-82a2-5025-8db1-9928029bae4a",
+          "language": "ko",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211050239094",
+          "cardSet": "[STK-01] 스타트 덱 밀짚모자 일당",
+          "source": "bandai",
+          "twinOf": "ST01-010",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-010_p1~ko",
+          "uuid": "93616ac8-7493-5b10-86c0-b175f235cd7c",
+          "versionId": "83d61deb-8806-5824-ac57-94ecf582a737",
+          "language": "ko",
+          "set": "OP04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202412190313533248",
+          "cardSet": "[OPK-04] 부스터 팩 모략의 왕국",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-010_c1791~zh-cn",
+          "uuid": "c3f857f2-04e7-58ce-802d-253cc9db491f",
+          "versionId": "7dab593c-82a2-5025-8db1-9928029bae4a",
+          "language": "zh-cn",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722375068ST01-010.png",
+          "cardSet": "基本卡组 草帽一伙【STC-01】",
+          "source": "bandai",
+          "twinOf": "ST01-010",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-010_c2190~zh-cn",
+          "uuid": "f8505b4d-b918-5995-9625-e03b4d478c74",
+          "versionId": "034d1fbb-1286-5839-b43b-15a3e322f9e4",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1683777673401ST01-010SP.png",
+          "cardSet": "航海王卡牌对战 官方25周年纪念卡册",
+          "source": "bandai"
         }
       ]
     },
@@ -2819,7 +3729,10 @@
       "name": "Brook",
       "names": {
         "en": "Brook",
-        "ja": "ブルック"
+        "ja": "ブルック",
+        "fr": "Brook",
+        "ko": "브룩",
+        "zh-cn": "布鲁克"
       },
       "category": "Character",
       "cost": 2,
@@ -2840,6 +3753,15 @@
         },
         "ja": {
           "effect": "【登場時】自分のリーダーかキャラ1枚にレストのドン!!2枚までを付与する。"
+        },
+        "fr": {
+          "effect": "[Jouée] Donnez jusqu'à 2 cartes DON!! épuisées à votre Leader ou à 1 de vos Personnages."
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 리더 또는 캐릭터 1장에게 레스트 상태인 두웅!!을 2장까지 부여한다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】赋予我方1张领袖或角色最多2张休息状态的咚‼。"
         }
       },
       "keywords": [
@@ -3284,6 +4206,138 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST01-011_p1~fr",
+          "uuid": "001ef365-9362-53ab-998d-c661fdde5b8a",
+          "versionId": "5f266654-6513-5f83-9b07-ee8185db3e93",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST01-011_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-011_r1~fr",
+          "uuid": "57cc0740-0de9-559b-a14d-8a13928604eb",
+          "versionId": "92fb9667-7f29-5747-a148-3fe85d565018",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST01-011_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST01-011_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-011~ko",
+          "uuid": "a51861e5-feae-5895-8f01-d11d8ef3b6fa",
+          "versionId": "b0c8f5b8-fe9c-511d-b837-581369ed0c1d",
+          "language": "ko",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211050337755",
+          "cardSet": "[STK-01] 스타트 덱 밀짚모자 일당",
+          "source": "bandai",
+          "twinOf": "ST01-011",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-011_p1~ko",
+          "uuid": "8affe15b-cc38-562c-942e-727454ccc18c",
+          "versionId": "8083a0f4-401c-5c01-8a9c-0e3ce82d80fa",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202411040429581945",
+          "cardSet": "【프로모션】 스탠다드 배틀 2024 Vol.3",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-011_c1792~zh-cn",
+          "uuid": "e69feb5b-021a-59a6-bdff-41a143284357",
+          "versionId": "b0c8f5b8-fe9c-511d-b837-581369ed0c1d",
+          "language": "zh-cn",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722375068ST01-011.png",
+          "cardSet": "基本卡组 草帽一伙【STC-01】",
+          "source": "bandai",
+          "twinOf": "ST01-011",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-011_c2191~zh-cn",
+          "uuid": "55b7bdf9-615e-5d40-a8e0-011579885adf",
+          "versionId": "128c539e-88fb-5352-9a54-faf782afc377",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1686120316553ST01-011.png",
+          "cardSet": "标准对战包Vol.3",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-011_c2424~zh-cn",
+          "uuid": "c5d53db6-1365-59b5-865b-8917135bfa2a",
+          "versionId": "51521f2b-3307-5b69-a77c-52cbe194240e",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1695004737833ST01-011SP.png",
+          "cardSet": "航海王卡牌对战 豪华卡牌收藏 红发歌姬",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-011_c3011~zh-cn",
+          "uuid": "e54617a1-7d79-5ad1-a638-854853bf7ee6",
+          "versionId": "ffc17b44-2cc0-5ae4-9b61-991a1c538b91",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1711006674397ST01-011_d.png",
+          "cardSet": "锦标赛2024",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-011_c5168~zh-cn",
+          "uuid": "f9564661-fc17-5639-9cac-8e8fc7703cbc",
+          "versionId": "0dac5416-868c-5bc5-967c-04a21d147eae",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895737ST01-011_03.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-011_c5169~zh-cn",
+          "uuid": "c513fba9-0b45-57df-a04b-16b7b8de1006",
+          "versionId": "843b1cac-c2b9-5ce4-8c48-88c500b1609b",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895738ST01-011_04.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -3294,7 +4348,10 @@
       "name": "Monkey.D.Luffy",
       "names": {
         "en": "Monkey.D.Luffy",
-        "ja": "モンキー・D・ルフィ"
+        "ja": "モンキー・D・ルフィ",
+        "fr": "Monkey D. Luffy",
+        "ko": "몽키 D. 루피",
+        "zh-cn": "蒙奇·D·路飞"
       },
       "category": "Character",
       "cost": 5,
@@ -3315,6 +4372,15 @@
         },
         "ja": {
           "effect": "【速攻】(このカードは登場したターンにアタックできる)\n【ドン!!×2】【アタック時】相手は、このバトル中、【ブロッカー】を発動できない。"
+        },
+        "fr": {
+          "effect": "[Initiative] (Cette carte peut attaquer durant le tour où elle est jouée.)\n[DON!! x2] [En attaquant] Votre adversaire ne peut pas activer [Bloqueur] pour tout le combat."
+        },
+        "ko": {
+          "effect": "【속공】(이 카드는 등장한 턴에 어택할 수 있다)\n【두웅!!×2】【어택 시】이번 배틀 중, 상대는 【블로커】를 발동할 수 없다."
+        },
+        "zh-cn": {
+          "effect": "【速攻】（此卡牌在登场的回合中可以进行攻击）\n【咚!!×2】【攻击时】本次战斗中，对方不能发动【阻挡者】效果。"
         }
       },
       "keywords": [
@@ -3740,6 +4806,211 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST01-012_r1.png",
           "cardSet": "ファミリーデッキセット",
           "source": "bandai"
+        },
+        {
+          "id": "ST01-012_p1~fr",
+          "uuid": "b871c2b3-ad0c-5abb-b71f-19caf9277261",
+          "versionId": "88a4301a-36b9-5a9c-a2dd-1c4a22366703",
+          "language": "fr",
+          "set": "P",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST01-012_p1.webp",
+          "cardSet": "Événement du Troisième Anniversaire",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-012_p2~fr",
+          "uuid": "3b24107e-6e57-58a5-bb3a-9d86c25bdddc",
+          "versionId": "d1f35e3f-fc17-56d6-8849-cf0f583ec4d7",
+          "language": "fr",
+          "set": "P",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST01-012_p2.webp",
+          "cardSet": "Événement du Troisième Anniversaire",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-012~ko",
+          "uuid": "6088fbd4-a5eb-5448-b747-88e5ae53c125",
+          "versionId": "1f5cfbde-7009-5591-8a5f-2186db738df9",
+          "language": "ko",
+          "set": "ST01",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211050425684",
+          "cardSet": "[STK-01] 스타트 덱 밀짚모자 일당",
+          "source": "bandai",
+          "twinOf": "ST01-012",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST01-012_p1~ko",
+          "uuid": "192848f8-61ae-544a-8afc-badda680c10b",
+          "versionId": "5d6cfa6e-64a9-5e51-bc16-f10df77928a2",
+          "language": "ko",
+          "set": "OP03",
+          "rarity": "SP CARD",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202410240504156653",
+          "cardSet": "[OPK-03] 부스터 팩 강대한 적",
+          "source": "bandai",
+          "twinOf": "ST01-012_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST01-012_p2~ko",
+          "uuid": "bcb902dc-1661-5b48-bb41-e90ad2415b3e",
+          "versionId": "36db9264-ec74-57aa-aaf3-f1e3af98704e",
+          "language": "ko",
+          "set": "OP05",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202502270737364795",
+          "cardSet": "[OPK-05] 부스터 팩 신시대의 주역",
+          "source": "bandai",
+          "twinOf": "ST01-012_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST01-012_p3~ko",
+          "uuid": "828fdcab-395d-5821-98de-e3815786fec3",
+          "versionId": "bb1d423e-3130-509b-ba4a-59649771d100",
+          "language": "ko",
+          "set": "OP05",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202502270737420850",
+          "cardSet": "[OPK-05] 부스터 팩 신시대의 주역",
+          "source": "bandai",
+          "twinOf": "ST01-012_p3",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST01-012_p4~ko",
+          "uuid": "e2286447-11ed-5cd4-bce5-fc7091d7db12",
+          "versionId": "d1b62f68-c1ec-5866-85ed-26ef17068695",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202504101137531251",
+          "cardSet": "【프로모션】 스탠다드 배틀 팩 Vol.5&6",
+          "source": "bandai",
+          "twinOf": "ST01-012_p4",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-012_p5~ko",
+          "uuid": "1794a7e5-25d1-5250-bd6e-554548834f50",
+          "versionId": "6b55249b-77d5-5543-afea-f600015c8962",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202504101150535820",
+          "cardSet": "【프로모션】 스탠다드 배틀 팩 Vol.5&6 우승 기념품",
+          "source": "bandai",
+          "twinOf": "ST01-012_p5"
+        },
+        {
+          "id": "ST01-012_c1793~zh-cn",
+          "uuid": "37eeaf8d-e23d-55bb-89fe-2bc0ccc9a174",
+          "versionId": "1f5cfbde-7009-5591-8a5f-2186db738df9",
+          "language": "zh-cn",
+          "set": "ST01",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722375069ST01-012.png",
+          "cardSet": "基本卡组 草帽一伙【STC-01】",
+          "source": "bandai",
+          "twinOf": "ST01-012",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST01-012_c2172~zh-cn",
+          "uuid": "07b66079-c2ab-5d6e-9dff-7c8448dd92f4",
+          "versionId": "62bb674e-52ef-53dd-b67c-d72baf4f53cc",
+          "language": "zh-cn",
+          "set": "OP03",
+          "rarity": "SP CARD",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682589336160ST01-012SP.png",
+          "cardSet": "补充包 强大的敌人【OPC-03】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-012_c2601~zh-cn",
+          "uuid": "6aba8630-0d80-5703-952a-879abed081b2",
+          "versionId": "c42ff6f4-0738-5d63-bd3a-597bbb8ab1b2",
+          "language": "zh-cn",
+          "set": "OP05",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1697799658855ST01-012P-SR.png",
+          "cardSet": "补充包 新纪元的主角【OPC-05】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-012_c2602~zh-cn",
+          "uuid": "79ea480a-2036-528f-b75a-05f47664ba2a",
+          "versionId": "58a54f07-e7ab-5772-b4a1-6af6635a9b3f",
+          "language": "zh-cn",
+          "set": "OP05",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1697799658855ST01-012SP-SR.png",
+          "cardSet": "补充包 新纪元的主角【OPC-05】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-012_c2673~zh-cn",
+          "uuid": "c8473b6c-ffc7-5d97-acff-c42f9f30006f",
+          "versionId": "2b321877-32f8-5f2d-bbd3-fe729e4bf1f4",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1701308709199ST01-012OP.png",
+          "cardSet": "标准对战包Vol.5",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-012_c2674~zh-cn",
+          "uuid": "923da50a-eb1b-52b3-8132-84e5331db057",
+          "versionId": "60ab609e-0b10-5953-919a-399a128ac66c",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704866309752ST01-012Win.png",
+          "cardSet": "标准对战会 优胜纪念品",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-012_c5931~zh-cn",
+          "uuid": "21f9fcb7-fac0-51a6-8e16-1f94353076aa",
+          "versionId": "879169b8-7e21-5464-b1a6-27e6091fd30a",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943029ST01-012_07.png",
+          "cardSet": "航海王卡牌对战 Special Card Set vol.1",
+          "source": "bandai"
         }
       ]
     },
@@ -3750,7 +5021,9 @@
       "name": "Roronoa Zoro",
       "names": {
         "en": "Roronoa Zoro",
-        "ja": "ロロノア・ゾロ"
+        "ja": "ロロノア・ゾロ",
+        "ko": "롤로노아 조로",
+        "zh-cn": "罗罗诺亚·佐罗"
       },
       "category": "Character",
       "cost": 3,
@@ -3771,6 +5044,12 @@
         },
         "ja": {
           "effect": "【ドン!!×1】このキャラのパワー+1000。"
+        },
+        "ko": {
+          "effect": "【두웅!!x1】이 캐릭터의 파워 +1000."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×1】此角色的力量+1000。"
         }
       },
       "keywords": [
@@ -4048,6 +5327,110 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST01-013_r1.png",
           "cardSet": "ファミリーデッキセット",
           "source": "bandai"
+        },
+        {
+          "id": "ST01-013~ko",
+          "uuid": "dba732e7-8fe1-5748-a659-e214bf012fd4",
+          "versionId": "7e13b803-c911-5dce-9111-d21f8541c72e",
+          "language": "ko",
+          "set": "ST01",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211050513932",
+          "cardSet": "[STK-01] 스타트 덱 밀짚모자 일당",
+          "source": "bandai",
+          "twinOf": "ST01-013",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST01-013_p1~ko",
+          "uuid": "63a4a838-7676-587d-ada1-e413c340a7e3",
+          "versionId": "802d5cd4-0f9c-5f0d-bbe7-422e47f91ab7",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202407120545551656",
+          "cardSet": "【프로모션】 챔피언십 베스트 8 기념품",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-013_p2~ko",
+          "uuid": "bc340722-90d1-50a7-8cfe-24ebb4b3e6a4",
+          "versionId": "860cc73f-1af6-55b1-af66-282ae19ebab3",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_122823_76a21c4e74",
+          "cardSet": "【프로모션】 프로모션 카드 세트",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-013_c1794~zh-cn",
+          "uuid": "bf2a0645-40d8-5495-ab2f-1ad4a4d7657e",
+          "versionId": "7e13b803-c911-5dce-9111-d21f8541c72e",
+          "language": "zh-cn",
+          "set": "ST01",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722375069ST01-013.png",
+          "cardSet": "基本卡组 草帽一伙【STC-01】",
+          "source": "bandai",
+          "twinOf": "ST01-013",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST01-013_c2425~zh-cn",
+          "uuid": "cfa3fc7b-e484-5152-8c26-2de23fb6025e",
+          "versionId": "260a3c49-0880-52ce-af18-8004f1cf5d4f",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1695004788243ST01-013P.png",
+          "cardSet": "航海王卡牌对战 豪华卡牌收藏 红发歌姬",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-013_c2451~zh-cn",
+          "uuid": "65c66e6f-b899-5d71-99c5-058d5d72380f",
+          "versionId": "1e78e087-80fe-5679-ad65-8cfe5becb24e",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1695093035457ST01-013OP.png",
+          "cardSet": "中国内地冠军赛预选赛 8强",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-013_c2669~zh-cn",
+          "uuid": "a6b9b047-9ed0-5711-9efd-4f1e4a384a65",
+          "versionId": "528b71ca-39b1-5f30-937b-9491a9489261",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1700100619049ST01-013HP.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-013_c3017~zh-cn",
+          "uuid": "ee07bfad-7c8f-5f92-a28c-8959e34cbdaa",
+          "versionId": "97da4fa1-4d55-54b6-9766-99b058eeb316",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1711007075014ST01-013NY.png",
+          "cardSet": "新年活动",
+          "source": "bandai"
         }
       ]
     },
@@ -4058,7 +5441,10 @@
       "name": "Guard Point",
       "names": {
         "en": "Guard Point",
-        "ja": "毛皮強化"
+        "ja": "毛皮強化",
+        "fr": "Guard Point",
+        "ko": "모피 강화",
+        "zh-cn": "毛皮强化"
       },
       "category": "Event",
       "cost": 1,
@@ -4077,6 +5463,18 @@
         "ja": {
           "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+3000。",
           "trigger": "【トリガー】自分のリーダーかキャラ1枚までを、このターン中、パワー+1000。"
+        },
+        "fr": {
+          "effect": "[Contre] Jusqu'à 1 de vos Leaders ou Personnages gagne +3000 de puissance pour tout le combat.",
+          "trigger": "[Déclenchement] Jusqu'à 1 de vos Leaders ou Personnages gagne +1000 de puissance pour tout le tour."
+        },
+        "ko": {
+          "effect": "【카운터】이번 배틀 중, 자신의 리더 또는 캐릭터 1장까지의 파워 +3000.",
+          "trigger": "이번 턴 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +1000."
+        },
+        "zh-cn": {
+          "effect": "【反击】本次战斗中，我方最多1张领袖或角色力量+3000。",
+          "trigger": "【触发】本回合中，我方最多1张领袖或角色力量+1000。"
         }
       },
       "keywords": [
@@ -4336,6 +5734,118 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST01-014_p1~fr",
+          "uuid": "64ea8c54-93ad-5623-849e-699d6f2980cf",
+          "versionId": "8548b29c-2c11-5d54-ba2d-2bdbdb1d2797",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST01-014_p1.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-014_p2~fr",
+          "uuid": "94e7ef26-d075-5e4b-9ba6-5a364a0553fc",
+          "versionId": "21056500-3713-5cc8-ab85-0c28ece982c2",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST01-014_p2.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST01-014_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST01-014_p3~fr",
+          "uuid": "1399487c-1a79-51e4-8a15-bf35b78bd867",
+          "versionId": "c099831e-3fa6-54c9-97af-615c3983c654",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST01-014_p3.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST01-014_p3",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST01-014~ko",
+          "uuid": "47c063be-a1c8-545e-83f3-0d2ece866d7a",
+          "versionId": "f2f01d45-eb5c-511e-8b46-a1b4cb96afdd",
+          "language": "ko",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211050594980",
+          "cardSet": "[STK-01] 스타트 덱 밀짚모자 일당",
+          "source": "bandai",
+          "twinOf": "ST01-014",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-014_c1795~zh-cn",
+          "uuid": "bf815bc2-d9ce-56ef-bc44-e85ecfd4d21f",
+          "versionId": "f2f01d45-eb5c-511e-8b46-a1b4cb96afdd",
+          "language": "zh-cn",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722375070ST01-014.png",
+          "cardSet": "基本卡组 草帽一伙【STC-01】",
+          "source": "bandai",
+          "twinOf": "ST01-014",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-014_c3686~zh-cn",
+          "uuid": "7f5c08dd-81d9-529d-bd67-581a5a1e1389",
+          "versionId": "16c191b5-0fe6-5ddc-8ae1-a32fbd406bda",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190567ST01-014_05.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-014_c3687~zh-cn",
+          "uuid": "87b98f5a-cece-5a15-a1c5-cf98708a4a53",
+          "versionId": "d2a49dd7-16ae-5ce8-b59b-cb96849b3663",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190568ST01-014_06.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-014_c3688~zh-cn",
+          "uuid": "14869ea7-fed1-56f7-b209-041d832eab1a",
+          "versionId": "32b0e573-b42a-5132-9977-c459192f46c8",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190568ST01-014_07.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
         }
       ]
     },
@@ -4346,7 +5856,9 @@
       "name": "Gum-Gum Jet Pistol",
       "names": {
         "en": "Gum-Gum Jet Pistol",
-        "ja": "ゴムゴムのJET銃"
+        "ja": "ゴムゴムのJET銃",
+        "ko": "고무고무 JET 총",
+        "zh-cn": "橡皮橡皮JET枪"
       },
       "category": "Event",
       "cost": 4,
@@ -4365,6 +5877,14 @@
         "ja": {
           "effect": "【メイン】相手のパワー6000以下のキャラ1枚までを、KOする。",
           "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        },
+        "ko": {
+          "effect": "【메인】상대의 파워 6000 이하인 캐릭터를 1장까지 KO 시킨다.",
+          "trigger": "이 카드의 【메인】 효과를 발동한다."
+        },
+        "zh-cn": {
+          "effect": "【主要】将对方最多1张力量不高于6000的角色KO。",
+          "trigger": "【触发】发动此卡牌的【主要】效果。"
         }
       },
       "keywords": [
@@ -4713,6 +6233,102 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST01-015~ko",
+          "uuid": "4fa76c87-5c80-5790-a77e-a83d9697fce7",
+          "versionId": "acf455aa-530b-5aac-84d0-37109e041e1b",
+          "language": "ko",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211051088888",
+          "cardSet": "[STK-01] 스타트 덱 밀짚모자 일당",
+          "source": "bandai",
+          "twinOf": "ST01-015",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-015_p1~ko",
+          "uuid": "c4712388-d0c9-554c-8846-9308bc0b792c",
+          "versionId": "64ec205f-1ea7-5647-b04c-71b293204508",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503070532573146",
+          "cardSet": "【프로모션】 스탠다드 배틀 팩 Vol.4",
+          "source": "bandai",
+          "twinOf": "ST01-015_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST01-015_p2~ko",
+          "uuid": "54044b58-17fc-595e-a900-15023d05f938",
+          "versionId": "f6ecfe11-c4a4-5799-a3b4-4e0a0bfaada4",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503070535262075",
+          "cardSet": "【프로모션】 스탠다드 배틀 팩 Vol.4 우승 기념품",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-015_c1796~zh-cn",
+          "uuid": "e699dc66-3be6-5c15-95dd-a98c620c665a",
+          "versionId": "acf455aa-530b-5aac-84d0-37109e041e1b",
+          "language": "zh-cn",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722375070ST01-015.png",
+          "cardSet": "基本卡组 草帽一伙【STC-01】",
+          "source": "bandai",
+          "twinOf": "ST01-015",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-015_c2411~zh-cn",
+          "uuid": "7d0b9e0a-fed0-5a55-983a-ce27ba19db98",
+          "versionId": "7fc5ae3a-19cc-52ae-9ad3-addeb8c59bea",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1694420759971ST01-015SP.png",
+          "cardSet": "标准对战包Vol.4",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-015_c2412~zh-cn",
+          "uuid": "f0bd5607-fbae-5b2d-995e-3e7da5ee4ddd",
+          "versionId": "8266c140-4ecd-50e1-8fdb-bfeca392c36b",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1694420875235ST01-015SSP.png",
+          "cardSet": "标准对战会 优胜纪念品",
+          "source": "bandai"
+        },
+        {
+          "id": "ST01-015_c2643~zh-cn",
+          "uuid": "c7471405-3c09-5005-83b3-117497f02980",
+          "versionId": "05087320-c3d6-5b8c-9962-1c867f15c0ce",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1700014082465ST01-015OP.png",
+          "cardSet": "一周年纪念赛 64强纪念品",
+          "source": "bandai"
         }
       ]
     },
@@ -4723,7 +6339,9 @@
       "name": "Diable Jambe",
       "names": {
         "en": "Diable Jambe",
-        "ja": "悪魔風脚"
+        "ja": "悪魔風脚",
+        "ko": "디아블 잠브",
+        "zh-cn": "恶魔风脚"
       },
       "category": "Event",
       "cost": 1,
@@ -4741,6 +6359,14 @@
         "ja": {
           "effect": "【メイン】自分の特徴《麦わらの一味》を持つ、リーダーかキャラ1枚までを選ぶ。相手は、このターン中、そのリーダーかキャラがアタックする場合【ブロッカー】を発動できない。",
           "trigger": "【トリガー】相手のコスト3以下の【ブロッカー】を持つキャラ1枚までを、KOする。"
+        },
+        "ko": {
+          "effect": "【메인】자신의 《밀짚모자 일당》 특징을 가진 리더 또는 캐릭터를 1장까지 선택한다. 이번 턴 동안, 상대는 그 리더 또는 캐릭터가 어택할 경우 【블로커】를 발동할 수 없다.",
+          "trigger": "상대의 코스트 3 이하이고 【블로커】를 가진 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "【主要】选择我方最多1张拥有《草帽一伙》特征的领袖或角色。本回合中，该领袖或角色攻击的场合，对方不能发动【阻挡者】效果。",
+          "trigger": "【触发】将对方最多1张费用不高于3且拥有【阻挡者】效果的角色KO。"
         }
       },
       "keywords": [
@@ -4855,6 +6481,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST01-016~ko",
+          "uuid": "1919770c-b79f-54bd-86da-86d82d72ab2a",
+          "versionId": "7b320d1a-6356-5001-aaa9-4a91be3fafa9",
+          "language": "ko",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211051201583",
+          "cardSet": "[STK-01] 스타트 덱 밀짚모자 일당",
+          "source": "bandai",
+          "twinOf": "ST01-016",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-016_c1797~zh-cn",
+          "uuid": "d1c6cdf5-b761-5dfd-a72c-b76301a7a098",
+          "versionId": "7b320d1a-6356-5001-aaa9-4a91be3fafa9",
+          "language": "zh-cn",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722375071ST01-016.png",
+          "cardSet": "基本卡组 草帽一伙【STC-01】",
+          "source": "bandai",
+          "twinOf": "ST01-016",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -4865,7 +6523,9 @@
       "name": "Thousand Sunny",
       "names": {
         "en": "Thousand Sunny",
-        "ja": "サウザンド・サニー号"
+        "ja": "サウザンド・サニー号",
+        "ko": "사우전드 써니 호",
+        "zh-cn": "千里・阳光号"
       },
       "category": "Stage",
       "cost": 2,
@@ -4881,6 +6541,12 @@
         },
         "ja": {
           "effect": "【起動メイン】このステージをレストにできる：自分の特徴《麦わらの一味》を持つリーダーかキャラ1枚までを、このターン中、パワー+1000。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】이 스테이지를 레스트 할 수 있다: 이번 턴 동안, 자신의 《밀짚모자 일당》 특징을 가진 리더 또는 캐릭터 1장까지의 파워 +1000."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以将此舞台转为休息状态：本回合中，我方最多1张拥有《草帽一伙》特征的领袖或角色力量+1000。"
         }
       },
       "keywords": [
@@ -5015,6 +6681,38 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST01-017_r1.png",
           "cardSet": "ファミリーデッキセット",
           "source": "bandai",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-017~ko",
+          "uuid": "21b8dc49-5e97-5794-b0b8-dd2e35303b48",
+          "versionId": "13bcc7b5-050f-5dbe-8b4b-119516aab21d",
+          "language": "ko",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211051287914",
+          "cardSet": "[STK-01] 스타트 덱 밀짚모자 일당",
+          "source": "bandai",
+          "twinOf": "ST01-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST01-017_c1798~zh-cn",
+          "uuid": "a97f7d5f-ad81-5a53-9776-995ef881ebcd",
+          "versionId": "13bcc7b5-050f-5dbe-8b4b-119516aab21d",
+          "language": "zh-cn",
+          "set": "ST01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722375071ST01-017.png",
+          "cardSet": "基本卡组 草帽一伙【STC-01】",
+          "source": "bandai",
+          "twinOf": "ST01-017",
           "finishes": [
             "nonfoil"
           ]

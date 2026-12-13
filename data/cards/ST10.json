@@ -7,7 +7,9 @@
       "name": "Trafalgar Law",
       "names": {
         "en": "Trafalgar Law",
-        "ja": "トラファルガー・ロー"
+        "ja": "トラファルガー・ロー",
+        "ko": "트라팔가 로",
+        "zh-cn": "特拉法尔加·罗"
       },
       "category": "Leader",
       "power": 5000,
@@ -28,6 +30,12 @@
         },
         "ja": {
           "effect": "【起動メイン】【ターン1回】ドン!!-3(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：相手のパワー3000以下のキャラ1枚までを、持ち主のデッキの下に置き、自分の手札からコスト4以下のキャラカード1枚までを、登場させる。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】두웅!!-3(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 파워 3000 이하인 캐릭터를 1장까지 주인의 덱 맨 아래로 되돌리고, 자신의 패에서 코스트 4 이하인 캐릭터 카드를 1장까지 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】【每回合1次】咚!!-3（可以将我方场上指定数量的咚!!放回咚!!卡组）：将对方最多1张力量不高于3000的角色放回其持有者的卡组最下方，将我方手牌中最多1张费用不高于4的角色卡牌登场。"
         }
       },
       "keywords": [
@@ -76,6 +84,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST10-001~ko",
+          "uuid": "f7ba9d00-5658-5d7e-9d94-9cc1af97b4fe",
+          "versionId": "d24590dd-83f9-5d56-bb90-95e93aa53f30",
+          "language": "ko",
+          "set": "ST10",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151149348854",
+          "cardSet": "[STK-10] 얼티밋 덱 \"삼선장\" 집결",
+          "source": "bandai",
+          "twinOf": "ST10-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-001_c2613~zh-cn",
+          "uuid": "5903e200-ed05-54f5-96a9-786eec596fe3",
+          "versionId": "d24590dd-83f9-5d56-bb90-95e93aa53f30",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966833ST10-001.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-001",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -86,7 +126,9 @@
       "name": "Monkey.D.Luffy",
       "names": {
         "en": "Monkey.D.Luffy",
-        "ja": "モンキー・D・ルフィ"
+        "ja": "モンキー・D・ルフィ",
+        "ko": "몽키 D. 루피",
+        "zh-cn": "蒙奇·D·路飞"
       },
       "category": "Leader",
       "power": 6000,
@@ -107,6 +149,12 @@
         },
         "ja": {
           "effect": "【起動メイン】【ターン1回】自分の場のドン!!が0枚、または自分の場のドン!!が8枚以上ある場合、ドン!!デッキからドン!!1枚までを、アクティブで追加する。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】자신 필드의 두웅!!이 0장이거나 자신 필드의 두웅!!이 8장 이상인 경우, 두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】【每回合1次】我方场上不存在咚!!，或我方场上存在8张或更多咚!!的场合，从咚!!卡组中追加最多1张活跃状态的咚!!。"
         }
       },
       "keywords": [
@@ -154,6 +202,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST10-002~ko",
+          "uuid": "cc3780a5-b4cf-534c-bae3-9c62b111cba7",
+          "versionId": "f0303bdc-f25f-57fb-820b-f6d67e6c72b3",
+          "language": "ko",
+          "set": "ST10",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151149197044",
+          "cardSet": "[STK-10] 얼티밋 덱 \"삼선장\" 집결",
+          "source": "bandai",
+          "twinOf": "ST10-002",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-002_c2614~zh-cn",
+          "uuid": "3b89d3c0-ddd6-51b8-ba82-fc5581f1d3a9",
+          "versionId": "f0303bdc-f25f-57fb-820b-f6d67e6c72b3",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966835ST10-002.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-002",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -164,7 +244,9 @@
       "name": "Eustass\"Captain\"Kid",
       "names": {
         "en": "Eustass\"Captain\"Kid",
-        "ja": "ユースタス・キッド"
+        "ja": "ユースタス・キッド",
+        "ko": "유스타스 키드",
+        "zh-cn": "尤斯塔斯·基德"
       },
       "category": "Leader",
       "power": 5000,
@@ -185,6 +267,12 @@
         },
         "ja": {
           "effect": "【自分のターン中】自分のライフが4枚以上の場合、このリーダーはパワー-1000。\n【アタック時】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：このリーダーは、このターン中、パワー+2000。"
+        },
+        "ko": {
+          "effect": "【자신의 턴 동안】자신의 라이프가 4장 이상인 경우, 이 리더의 파워 -1000.\n【어택 시】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 이번 턴 동안, 이 리더의 파워 +2000."
+        },
+        "zh-cn": {
+          "effect": "【我方的回合中】我方生命卡牌为4张或更多的场合，此领袖的力量-1000。\n【攻击时】咚!!-1（可以将我方场上指定数量的咚!!放回咚!!卡组）：本回合中，此领袖的力量+2000。"
         }
       },
       "keywords": [
@@ -233,6 +321,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST10-003~ko",
+          "uuid": "96c83299-fae9-5773-9307-b40720d61bf9",
+          "versionId": "8a798efb-6ed7-54e9-93e3-cabe5ded0496",
+          "language": "ko",
+          "set": "ST10",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151148598534",
+          "cardSet": "[STK-10] 얼티밋 덱",
+          "source": "bandai",
+          "twinOf": "ST10-003",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-003_c2615~zh-cn",
+          "uuid": "09c3218c-6296-5bdc-aba0-83510e6d4c7d",
+          "versionId": "8a798efb-6ed7-54e9-93e3-cabe5ded0496",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966835ST10-003.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-003",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -243,7 +363,9 @@
       "name": "Sanji",
       "names": {
         "en": "Sanji",
-        "ja": "サンジ"
+        "ja": "サンジ",
+        "ko": "상디",
+        "zh-cn": "山智"
       },
       "category": "Character",
       "cost": 6,
@@ -264,6 +386,12 @@
         },
         "ja": {
           "effect": "【登場時】相手のパワー5000以上のキャラがいる場合、このキャラは、このターン中、【速攻】を得る。\n(このカードは登場したターンにアタックできる)"
+        },
+        "ko": {
+          "effect": "【등장 시】상대의 파워 5000 이상인 캐릭터가 있을 경우, 이번 턴 동안, 이 캐릭터는 【속공】을 얻는다.\n(이 카드는 등장한 턴에 어택할 수 있다)"
+        },
+        "zh-cn": {
+          "effect": "【登场时】对方场上存在力量5000或更高的角色的场合，本回合中，此角色获得【速攻】效果。\n（此卡牌在登场的回合中可以进行攻击）"
         }
       },
       "keywords": [
@@ -345,6 +473,62 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-004_p1.png",
           "cardSet": "8パックバトル 2024年優勝記念品",
           "source": "bandai"
+        },
+        {
+          "id": "ST10-004~ko",
+          "uuid": "361c7cc5-9e11-5ab3-8bf3-24f2a95f096d",
+          "versionId": "63438ae1-3ef7-5768-a5b5-b820d53b5b7f",
+          "language": "ko",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151148432159",
+          "cardSet": "[STK-10] 얼티밋 덱",
+          "source": "bandai",
+          "twinOf": "ST10-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-004_p1~ko",
+          "uuid": "fcdf1716-ce26-5a45-85dd-a0fb3bff5b4d",
+          "versionId": "0a157c0d-3cee-5bd2-b8b6-597d83187182",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20251209_122202_b6b31055aa",
+          "cardSet": "【프로모션】 8팩 배틀 우승 기념품",
+          "source": "bandai"
+        },
+        {
+          "id": "ST10-004_c2616~zh-cn",
+          "uuid": "afd2b2b1-8d86-5dba-bcc8-755bdebf69ee",
+          "versionId": "63438ae1-3ef7-5768-a5b5-b820d53b5b7f",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966835ST10-004.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-004_c4302~zh-cn",
+          "uuid": "f581d0a2-50f6-5c65-85de-49257aa96d25",
+          "versionId": "3d590a5b-eb7b-5406-b04b-7a9735150946",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "R",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1736149704406ST10-004_01.png",
+          "cardSet": "8包现开赛 优胜奖品",
+          "source": "bandai"
         }
       ]
     },
@@ -355,7 +539,10 @@
       "name": "Jinbe",
       "names": {
         "en": "Jinbe",
-        "ja": "ジンベエ"
+        "ja": "ジンベエ",
+        "fr": "Jinbe",
+        "ko": "징베",
+        "zh-cn": "甚平"
       },
       "category": "Character",
       "cost": 2,
@@ -377,6 +564,15 @@
         },
         "ja": {
           "effect": "【ドン!!×1】【アタック時】相手のキャラ1枚までを、このターン中、パワー-2000。"
+        },
+        "fr": {
+          "effect": "[DON!! x1] [En attaquant] Jusqu'à 1 Personnage adverse perd −2000 de puissance pour tout le tour."
+        },
+        "ko": {
+          "effect": "【두웅!!×1】【어택 시】이번 턴 동안, 상대의 캐릭터 1장까지의 파워 -2000."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×1】【攻击时】本回合中，对方最多1张角色力量-2000。"
         }
       },
       "keywords": [
@@ -546,6 +742,90 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST10-005_p1~fr",
+          "uuid": "da87b19d-eb56-5189-a0ec-d9ab84df0055",
+          "versionId": "55031b66-3e97-571e-92c1-db689bf6ef47",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-005_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST10-005_r1~fr",
+          "uuid": "fd1e50e1-676b-5675-bc6e-0d9415de8e34",
+          "versionId": "f2ec3a89-c40b-5d16-b255-cf09c1cad326",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-005_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST10-005_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST10-005~ko",
+          "uuid": "b56d57ca-45c4-5a1f-b966-f6c59d521b0f",
+          "versionId": "ddd0fef5-0553-5b1e-8d4f-d5646644cf50",
+          "language": "ko",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151148263329",
+          "cardSet": "[STK-10] 얼티밋 덱 \"삼선장\" 집결",
+          "source": "bandai",
+          "twinOf": "ST10-005",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-005_c2617~zh-cn",
+          "uuid": "7133e415-b662-5463-b0fe-ffab638a598e",
+          "versionId": "ddd0fef5-0553-5b1e-8d4f-d5646644cf50",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966836ST10-005.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-005",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-005_c5174~zh-cn",
+          "uuid": "cffda328-96c5-5310-8a6e-16fe65052350",
+          "versionId": "151fd478-cd54-5c60-b4f1-6a41b4f3891c",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895743ST10-005_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST10-005_c5175~zh-cn",
+          "uuid": "a09c6b28-2661-5883-81e1-fc58bd621d2e",
+          "versionId": "ec6a1905-5906-51eb-a1fb-7e896a75f7a9",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895744ST10-005_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -556,7 +836,9 @@
       "name": "Monkey.D.Luffy",
       "names": {
         "en": "Monkey.D.Luffy",
-        "ja": "モンキー・D・ルフィ"
+        "ja": "モンキー・D・ルフィ",
+        "ko": "몽키 D. 루피",
+        "zh-cn": "蒙奇·D·路飞"
       },
       "category": "Character",
       "cost": 10,
@@ -576,6 +858,12 @@
         },
         "ja": {
           "effect": "【速攻】(このカードは登場したターンにアタックできる)\n【ターン1回】相手が【ブロッカー】を発動した時、相手のパワー8000以下のキャラ1枚までを、KOする。"
+        },
+        "ko": {
+          "effect": "【속공】(이 카드는 등장한 턴에 어택할 수 있다)\n【턴 1회】상대가 【블로커】를 발동했을 때, 상대의 파워 8000 이하인 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "【速攻】（此卡牌在登场的回合中可以进行攻击）\n【每回合1次】当对方发动【阻挡者】效果时，将对方最多1张力量不高于8000的角色KO。"
         }
       },
       "keywords": [
@@ -821,6 +1109,111 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST10-006~ko",
+          "uuid": "0faa50d8-3358-5798-88e0-e38bca724975",
+          "versionId": "fa82e3b1-432a-55d2-b0f9-9f13955f8ae4",
+          "language": "ko",
+          "set": "ST10",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151148106510",
+          "cardSet": "[STK-10] 얼티밋 덱",
+          "source": "bandai",
+          "twinOf": "ST10-006",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-006_p1~ko",
+          "uuid": "e42eeaef-b507-51b8-8da6-b12a291d6137",
+          "versionId": "d27108c2-2b14-5354-9e35-042db56413a0",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20251209_120516_fe3b65f05e",
+          "cardSet": "【프로모션】 한국 챔피언십 25-26 시즌 2 기념품",
+          "source": "bandai",
+          "twinOf": "ST10-006_p1"
+        },
+        {
+          "id": "ST10-006_p2~ko",
+          "uuid": "1f03f95e-edfa-582b-9bc5-585479ce6890",
+          "versionId": "9f586ea8-d815-53cb-8e57-2eef94798357",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20261030_142554_724dc87365f3433dbea666fb00f1d149",
+          "cardSet": "【프로모션】 프로모션 팩 EX Vol.3",
+          "source": "bandai"
+        },
+        {
+          "id": "ST10-006_c2618~zh-cn",
+          "uuid": "b76e8bbb-de9f-5081-8bf5-29bed1f8754f",
+          "versionId": "fa82e3b1-432a-55d2-b0f9-9f13955f8ae4",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966836ST10-006.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-006",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-006_c2650~zh-cn",
+          "uuid": "96dbe87b-7da6-5a91-9fd7-e0e51aebe388",
+          "versionId": "80ad08af-455e-5c6e-b4fc-59de3de69549",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1700014768026ST10-006OP.png",
+          "cardSet": "一周年纪念赛 冠亚军纪念品",
+          "source": "bandai"
+        },
+        {
+          "id": "ST10-006_c3192~zh-cn",
+          "uuid": "e34044f8-fbf7-5b4e-8983-eee02c8d1124",
+          "versionId": "2008eac7-7d91-51bc-a087-00b2654b0509",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1717555160909ST10-006_03.png",
+          "cardSet": "航海王卡牌对战 一周年纪念限定套装",
+          "source": "bandai"
+        },
+        {
+          "id": "ST10-006_c4068~zh-cn",
+          "uuid": "76e4f987-499e-533d-be97-ca665dcc7c08",
+          "versionId": "feb81648-095d-5965-bb88-aec7917a3b3e",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1730360153038ST10-006_01.png",
+          "cardSet": "二周年纪念赛",
+          "source": "bandai"
+        },
+        {
+          "id": "ST10-006_c5468~zh-cn",
+          "uuid": "5cd885ae-db0e-5e20-9548-78b2caef9e4c",
+          "versionId": "9aa62df9-0bcf-5f7d-abe0-baee66c84205",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1758003560193ST10-006.png",
+          "cardSet": "三周年纪念活动特典包",
+          "source": "bandai"
         }
       ]
     },
@@ -831,7 +1224,9 @@
       "name": "Killer",
       "names": {
         "en": "Killer",
-        "ja": "キラー"
+        "ja": "キラー",
+        "ko": "킬러",
+        "zh-cn": "基拉"
       },
       "category": "Character",
       "cost": 5,
@@ -852,6 +1247,12 @@
         },
         "ja": {
           "effect": "【自分のターン中】【ターン1回】自分の場のドン!!がドン!!デッキに戻された時、相手のレストのコスト3以下のキャラ1枚までを、KOする。"
+        },
+        "ko": {
+          "effect": "【자신의 턴 동안】【턴 1회】자신 필드의 두웅!!이 두웅!! 덱으로 되돌려졌을 때, 상대의 레스트 상태이고 코스트 3 이하인 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "【我方的回合中】【每回合1次】当我方场上的咚!!放回咚!!卡组时，将对方最多1张处于休息状态且费用不高于3的角色KO。"
         }
       },
       "keywords": [
@@ -899,6 +1300,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST10-007~ko",
+          "uuid": "3da2090f-bd22-507c-acad-4dbdad18608d",
+          "versionId": "cab32327-245b-5d7d-9a9e-d66a16ae348a",
+          "language": "ko",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151147526165",
+          "cardSet": "[STK-10] 얼티밋 덱 \"삼선장\" 집결",
+          "source": "bandai",
+          "twinOf": "ST10-007",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-007_c2619~zh-cn",
+          "uuid": "122989ca-e5e0-55ff-a51f-db0518330fdc",
+          "versionId": "cab32327-245b-5d7d-9a9e-d66a16ae348a",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966836ST10-007.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-007",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -909,7 +1342,10 @@
       "name": "Shachi & Penguin",
       "names": {
         "en": "Shachi & Penguin",
-        "ja": "シャチ＆ペンギン"
+        "ja": "シャチ＆ペンギン",
+        "fr": "Shachi et Pingouin",
+        "ko": "샤치 & 펭귄",
+        "zh-cn": "夏齐＆佩金"
       },
       "category": "Character",
       "cost": 4,
@@ -930,6 +1366,15 @@
         },
         "ja": {
           "effect": "【登場時】自分の場のドン!!が3枚以下の場合、ドン!!デッキからドン!!2枚までを、レストで追加する。"
+        },
+        "fr": {
+          "effect": "[Jouée] Si vous avez 3 cartes DON!! ou moins sur votre terrain, ajoutez jusqu'à 2 cartes DON!! épuisées de votre deck DON!!."
+        },
+        "ko": {
+          "effect": "【등장 시】자신 필드의 두웅!!이 3장 이하인 경우, 두웅!! 덱에서 두웅!!을 2장까지 레스트 상태로 추가한다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】我方场上存在的咚!!不多于3张的场合，从咚!!卡组中追加最多2张休息状态的咚!!。"
         }
       },
       "keywords": [
@@ -1173,6 +1618,154 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST10-008_p1~fr",
+          "uuid": "de4fc0d8-1e59-59be-93e3-75a6dd1d617b",
+          "versionId": "f0d2b94c-d116-572d-8e17-a5883c455d34",
+          "language": "fr",
+          "set": "P",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-008_p1.webp",
+          "cardSet": "Pack de Tournoi 2025 Vol.4",
+          "source": "bandai",
+          "twinOf": "ST10-008_p1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST10-008_p2~fr",
+          "uuid": "350ffde2-46e6-527e-ae01-7ae9c122bac9",
+          "versionId": "303e2c29-e378-571a-9eff-2a178247082a",
+          "language": "fr",
+          "set": "P",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-008_p2.webp",
+          "cardSet": "Pack Winner 2025 Vol.4",
+          "source": "bandai",
+          "twinOf": "ST10-008_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-008_p3~fr",
+          "uuid": "fc61f4aa-96db-5f6f-abea-65b2b44ed5b4",
+          "versionId": "d17ad4e9-a1d6-5edc-8d2f-c18af224cc60",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-008_p3.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST10-008_p3",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-008_r1~fr",
+          "uuid": "0bb50931-eb17-56e8-af6b-2979165ac88c",
+          "versionId": "57c2b669-0f68-5b26-ad04-c5f357646626",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-008_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST10-008_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST10-008~ko",
+          "uuid": "fcf1eed4-0bec-5989-ba56-f2e3eacb2e02",
+          "versionId": "f7d8dea6-e260-5388-b334-7ee8fe0d8b50",
+          "language": "ko",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151147323956",
+          "cardSet": "[STK-10] 얼티밋 덱 \"삼선장\" 집결",
+          "source": "bandai",
+          "twinOf": "ST10-008",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-008_p1~ko",
+          "uuid": "8db17ab0-9ad4-5609-b4f6-f1f752a50a4b",
+          "versionId": "f0d2b94c-d116-572d-8e17-a5883c455d34",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260406_161250_ccb39edc60",
+          "cardSet": "【프로모션】 스탠다드 배틀 팩 Vol.11&12",
+          "source": "bandai",
+          "twinOf": "ST10-008_p1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST10-008_c2620~zh-cn",
+          "uuid": "902133fb-65ee-5106-8e66-bac98c3f0a2a",
+          "versionId": "f7d8dea6-e260-5388-b334-7ee8fe0d8b50",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966837ST10-008.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-008",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-008_c5176~zh-cn",
+          "uuid": "f2d2371a-5d7d-5f0a-9e93-1ccea629592d",
+          "versionId": "9db250c9-4720-5087-94ca-0780cc9624b4",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895744ST10-008_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST10-008_c5177~zh-cn",
+          "uuid": "3b4521db-e633-58d0-b3fb-fa1480140759",
+          "versionId": "39dcbc53-97de-57dd-b841-f6a7ea7cd217",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895745ST10-008_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST10-008_c5277~zh-cn",
+          "uuid": "12fbdd67-b797-5f10-83e8-71f86a184406",
+          "versionId": "35c97828-81f0-539e-9f9f-ca7a461b2f30",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1756711384323ST10-008_03.png",
+          "cardSet": "参加纪念",
+          "source": "bandai"
         }
       ]
     },
@@ -1183,7 +1776,9 @@
       "name": "Jean Bart",
       "names": {
         "en": "Jean Bart",
-        "ja": "ジャンバール"
+        "ja": "ジャンバール",
+        "ko": "잠발",
+        "zh-cn": "江波尔"
       },
       "category": "Character",
       "cost": 4,
@@ -1204,6 +1799,12 @@
         },
         "ja": {
           "effect": "【登場時】➀(コストエリアのドン!!を指定の数レストにできる)：ドン!!デッキからドン!!1枚までを、アクティブで追加する。"
+        },
+        "ko": {
+          "effect": "【등장 시】①(코스트 에리어의 두웅!!을 지정된 수만큼 레스트할 수 있다): 두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】①（可以将费用区中指定数量的咚!!转为休息状态）：从咚!!卡组中追加最多1张活跃状态的咚!!。"
         }
       },
       "keywords": [
@@ -1250,6 +1851,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST10-009~ko",
+          "uuid": "d9493d16-e349-59c0-baa6-df34b7f7a79b",
+          "versionId": "3fccb326-a5d1-52bf-af9f-314115443af3",
+          "language": "ko",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151143589325",
+          "cardSet": "[STK-10] 얼티밋 덱 \"삼선장\" 집결",
+          "source": "bandai",
+          "twinOf": "ST10-009",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-009_c2621~zh-cn",
+          "uuid": "405ebc24-4e06-581f-a8db-f27a6d33cfdc",
+          "versionId": "3fccb326-a5d1-52bf-af9f-314115443af3",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966837ST10-009.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-009",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -1260,7 +1893,10 @@
       "name": "Trafalgar Law",
       "names": {
         "en": "Trafalgar Law",
-        "ja": "トラファルガー・ロー"
+        "ja": "トラファルガー・ロー",
+        "fr": "Trafalgar Law",
+        "ko": "트라팔가 로",
+        "zh-cn": "特拉法尔加·罗"
       },
       "category": "Character",
       "cost": 4,
@@ -1281,6 +1917,15 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：相手の手札が7枚以上ある場合、相手の手札2枚を捨てる。"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Jouée] DON!! -1 (Vous pouvez renvoyer à votre deck DON!! le nombre indiqué de cartes DON!! de votre terrain.) : Si votre adversaire a 7 cartes ou plus dans sa main, défaussez 2 cartes de sa main."
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【등장 시】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 패가 7장 이상인 경우, 상대의 패 2장을 버린다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】咚!!-1（可以将我方场上指定数量的咚!!放回咚!!卡组）：对方持有7张或更多手牌的场合，丢弃对方的2张手牌。"
         }
       },
       "keywords": [
@@ -1476,6 +2121,114 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST10-010_p1~fr",
+          "uuid": "47209c03-9633-5c19-9c96-0d69862875ee",
+          "versionId": "7f9c6ca2-277d-5b71-92c8-59ae925da075",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-010_p1.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST10-010_p2~fr",
+          "uuid": "f366b26d-b026-59e1-a053-fad0e9663cc1",
+          "versionId": "f6ace9c9-faeb-5524-9b0d-3c7974048261",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-010_p2.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST10-010~ko",
+          "uuid": "ded8d0c9-474c-5826-8cef-ba555b3182fb",
+          "versionId": "b4960851-4c02-593c-9c31-36dfbaf157ee",
+          "language": "ko",
+          "set": "ST10",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151143092529",
+          "cardSet": "[STK-10] 얼티밋 덱",
+          "source": "bandai",
+          "twinOf": "ST10-010",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-010_p1~ko",
+          "uuid": "aaf6954e-144d-543f-b44f-9d67307f5797",
+          "versionId": "b2c75c26-dfb9-5f23-88e7-1f50f1711526",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20251209_120524_55bc5f5aa6",
+          "cardSet": "【프로모션】 한국 챔피언십 25-26 시즌 2 기념품",
+          "source": "bandai",
+          "twinOf": "ST10-010_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-010_c2622~zh-cn",
+          "uuid": "12a85add-3c11-5d50-9a0b-8d68d1fa5663",
+          "versionId": "b4960851-4c02-593c-9c31-36dfbaf157ee",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966837ST10-010.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-010",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-010_c2651~zh-cn",
+          "uuid": "942e8a01-ed9a-5ea7-82d6-bde2d318c530",
+          "versionId": "35fcbae7-b281-5e21-8389-0a3140a32071",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1700014836751ST10-010OP.png",
+          "cardSet": "一周年纪念赛 8强纪念品",
+          "source": "bandai"
+        },
+        {
+          "id": "ST10-010_c3723~zh-cn",
+          "uuid": "1cca4cf2-29de-5497-8e92-fae5b0aec5a7",
+          "versionId": "8529ffce-ebb8-5afa-9d18-3b23ecb779bb",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190586ST10-010_05.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST10-010_c3724~zh-cn",
+          "uuid": "be992885-1b6b-56dc-a2d4-7acccec62bb8",
+          "versionId": "35b7ebb2-60cc-5471-9f12-7e1ca86025d0",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190586ST10-010_06.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
         }
       ]
     },
@@ -1486,7 +2239,9 @@
       "name": "Heat",
       "names": {
         "en": "Heat",
-        "ja": "ヒート"
+        "ja": "ヒート",
+        "ko": "히트",
+        "zh-cn": "火特"
       },
       "category": "Character",
       "cost": 3,
@@ -1507,6 +2262,12 @@
         },
         "ja": {
           "effect": "【自分のターン中】【ターン1回】自分の場のドン!!がドン!!デッキに戻された時、このキャラは、次の自分のターン開始時まで、パワー+2000。"
+        },
+        "ko": {
+          "effect": "【자신의 턴 동안】【턴 1회】자신 필드의 두웅!!이 두웅!! 덱으로 되돌려졌을 때, 다음 자신의 턴 개시 시까지, 이 캐릭터의 파워 +2000."
+        },
+        "zh-cn": {
+          "effect": "【我方的回合中】【每回合1次】当我方场上的咚!!放回咚!!卡组时，直到下个我方的回合开始时为止，此角色的力量+2000。"
         }
       },
       "keywords": [
@@ -1554,6 +2315,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST10-011~ko",
+          "uuid": "4c865c5c-6c0a-5d03-a705-baf3cc5ba996",
+          "versionId": "304162db-d355-5bc1-ac14-603e4dcc9eb2",
+          "language": "ko",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151142441965",
+          "cardSet": "[STK-10] 얼티밋 덱 \"삼선장\" 집결",
+          "source": "bandai",
+          "twinOf": "ST10-011",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-011_c2623~zh-cn",
+          "uuid": "10571bde-95f4-55a7-8871-764e1dcf9225",
+          "versionId": "304162db-d355-5bc1-ac14-603e4dcc9eb2",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966838ST10-011.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-011",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -1564,7 +2357,9 @@
       "name": "Bepo",
       "names": {
         "en": "Bepo",
-        "ja": "ベポ"
+        "ja": "ベポ",
+        "ko": "베포",
+        "zh-cn": "贝宝"
       },
       "category": "Character",
       "cost": 4,
@@ -1586,6 +2381,12 @@
         },
         "ja": {
           "effect": "【登場時】/【アタック時】相手の場のドン!!の枚数が自分の場のドン!!の枚数より多い場合、ドン!!デッキからドン!!1枚までを、レストで追加する。"
+        },
+        "ko": {
+          "effect": "【등장 시】/【어택 시】상대 필드의 두웅!! 수가 자신 필드의 두웅!! 수보다 많을 경우, 두웅!! 덱에서 두웅!!을 1장까지 레스트 상태로 추가한다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】,【攻击时】对方场上咚!!的张数多于我方场上咚!!的张数的场合，从咚!!卡组中追加最多1张休息状态的咚!!。"
         }
       },
       "keywords": [
@@ -1633,6 +2434,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST10-012~ko",
+          "uuid": "5a9f81cf-e4d9-5aa5-999c-123268f991d9",
+          "versionId": "5c765b47-bdb0-5a2e-b5ae-1d1e8ab8befd",
+          "language": "ko",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151142346127",
+          "cardSet": "[STK-10] 얼티밋 덱 \"삼선장\" 집결",
+          "source": "bandai",
+          "twinOf": "ST10-012",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-012_c2624~zh-cn",
+          "uuid": "b93160c4-2228-547c-a333-0beccb167485",
+          "versionId": "5c765b47-bdb0-5a2e-b5ae-1d1e8ab8befd",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966838ST10-012.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-012",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -1643,7 +2476,9 @@
       "name": "Eustass\"Captain\"Kid",
       "names": {
         "en": "Eustass\"Captain\"Kid",
-        "ja": "ユースタス・キッド"
+        "ja": "ユースタス・キッド",
+        "ko": "유스타스 키드",
+        "zh-cn": "尤斯塔斯·基德"
       },
       "category": "Character",
       "cost": 7,
@@ -1663,6 +2498,12 @@
         },
         "ja": {
           "effect": "【登場時】/【アタック時】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：自分のリーダー1枚までを、次の自分のターン開始時まで、パワー+1000。"
+        },
+        "ko": {
+          "effect": "【등장 시】/【어택 시】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 다음 자신의 턴 개시 시까지, 자신의 리더 1장까지의 파워 +1000."
+        },
+        "zh-cn": {
+          "effect": "【登场时】,【攻击时】咚!!-1（可以将我方场上指定数量的咚!!放回咚!!卡组）：直到下个我方的回合开始时为止，我方最多1张领袖力量+1000。"
         }
       },
       "keywords": [
@@ -1875,6 +2716,114 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-013_p4.png",
           "cardSet": "プレミアムブースター ONE PIECE CARD THE BEST ストレージボックスセット",
           "source": "bandai"
+        },
+        {
+          "id": "ST10-013~ko",
+          "uuid": "e1893072-eb23-5713-bdd5-785f4b9f3a9c",
+          "versionId": "d3405f8e-c3f6-572f-a99a-33600ad77619",
+          "language": "ko",
+          "set": "ST10",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151142111927",
+          "cardSet": "[STK-10] 얼티밋 덱 \"삼선장\" 집결",
+          "source": "bandai",
+          "twinOf": "ST10-013",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-013_p1~ko",
+          "uuid": "be94b250-75cc-50a0-871e-870fa1a483fb",
+          "versionId": "055d0b13-eec1-57de-a432-b19fdd0f7176",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20251209_122303_fd79696156",
+          "cardSet": "【프로모션】 프로모션 팩 EX",
+          "source": "bandai",
+          "twinOf": "ST10-013_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-013_p2~ko",
+          "uuid": "0f3e273f-b951-57b4-b732-83b45683a222",
+          "versionId": "1cf67efe-4c32-50b8-8ed6-5e23b0da12ca",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20251209_120531_a11d320ba9",
+          "cardSet": "【프로모션】 한국 챔피언십 25-26 시즌 2 기념품",
+          "source": "bandai"
+        },
+        {
+          "id": "ST10-013_c2625~zh-cn",
+          "uuid": "63303734-2dd5-5b0a-8408-0309cbbacd7b",
+          "versionId": "d3405f8e-c3f6-572f-a99a-33600ad77619",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966838ST10-013.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-013",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-013_c2652~zh-cn",
+          "uuid": "3bc4a6f3-a369-5b24-a505-f05c79f0ce47",
+          "versionId": "d353d5b1-3a76-5abd-8663-962410774e23",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1700014899932ST10-013OP.png",
+          "cardSet": "一周年纪念赛 32强纪念品",
+          "source": "bandai"
+        },
+        {
+          "id": "ST10-013_c3380~zh-cn",
+          "uuid": "4b967dfa-cb59-51d7-9232-10596850abaa",
+          "versionId": "7971dc5d-1303-56b1-9056-bce7ff3f6013",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1722421363162ST10-013_04.png",
+          "cardSet": "中国内地公开赛",
+          "source": "bandai"
+        },
+        {
+          "id": "ST10-013_c3737~zh-cn",
+          "uuid": "111c83fc-79a3-5b66-8b86-a27c9f34b32c",
+          "versionId": "85203578-ea91-5a3f-8e73-f2b181850d68",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1727243404464ST10-013.png",
+          "cardSet": "锦标赛2024 地区预选赛入场包",
+          "source": "bandai"
+        },
+        {
+          "id": "ST10-013_c4299~zh-cn",
+          "uuid": "9b1b7385-05d9-552a-95f1-740c85d76e77",
+          "versionId": "003d3eb4-c23e-50dd-b5f3-a0ebd857b7ee",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1736149259652ST10-013_01.png",
+          "cardSet": "5包现开赛特典包",
+          "source": "bandai"
         }
       ]
     },
@@ -1885,7 +2834,9 @@
       "name": "Wire",
       "names": {
         "en": "Wire",
-        "ja": "ワイヤー"
+        "ja": "ワイヤー",
+        "ko": "와이어",
+        "zh-cn": "瓦亚"
       },
       "category": "Character",
       "cost": 3,
@@ -1906,6 +2857,12 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【ターン1回】自分の場のドン!!がドン!!デッキに戻された時、カード1枚を引き、手札1枚を捨てる。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【턴 1회】자신 필드의 두웅!!이 두웅!! 덱으로 되돌려졌을 때, 카드 1장을 뽑고 패 1장을 버린다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【每回合1次】当我方场上的咚!!放回咚!!卡组时，抽取1张卡牌，丢弃1张手牌。"
         }
       },
       "keywords": [
@@ -1953,6 +2910,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST10-014~ko",
+          "uuid": "f19fe96e-29ff-5d6a-b500-90fcdc9f475a",
+          "versionId": "283c621d-3b03-5cd9-951f-1e13ac862444",
+          "language": "ko",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151141508003",
+          "cardSet": "[STK-10] 얼티밋 덱",
+          "source": "bandai",
+          "twinOf": "ST10-014",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-014_c2626~zh-cn",
+          "uuid": "145a4561-beb7-5c9b-86ee-26186aefaf58",
+          "versionId": "283c621d-3b03-5cd9-951f-1e13ac862444",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966839ST10-014.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-014",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -1963,7 +2952,9 @@
       "name": "Gum-Gum Giant Sumo Slap",
       "names": {
         "en": "Gum-Gum Giant Sumo Slap",
-        "ja": "ゴムゴムの巨人つっぱり"
+        "ja": "ゴムゴムの巨人つっぱり",
+        "ko": "고무고무 기간트 밀쳐내기",
+        "zh-cn": "橡皮橡皮巨人推掌"
       },
       "category": "Event",
       "cost": 1,
@@ -1979,6 +2970,12 @@
         },
         "ja": {
           "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+2000し、相手のパワー2000以下のキャラ1枚までを、KOする。"
+        },
+        "ko": {
+          "effect": "【카운터】이번 배틀 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +2000 하고, 상대의 파워 2000 이하인 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "trigger": "【反击】本次战斗中，我方最多1张领袖或角色力量+2000，并将对方最多1张力量不高于2000的角色KO。"
         }
       },
       "keywords": [
@@ -2024,6 +3021,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST10-015~ko",
+          "uuid": "7331a093-62e5-532b-b273-596972fba3b6",
+          "versionId": "354d65e6-6385-5834-a88e-ffe139b50009",
+          "language": "ko",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151141372818",
+          "cardSet": "[STK-10] 얼티밋 덱 \"삼선장\" 집결",
+          "source": "bandai",
+          "twinOf": "ST10-015",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-015_c2627~zh-cn",
+          "uuid": "92d96fdc-884f-52e8-8ea7-45303d1c5ce7",
+          "versionId": "354d65e6-6385-5834-a88e-ffe139b50009",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966839ST10-015.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-015",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -2034,7 +3063,9 @@
       "name": "Gum-Gum Kong Gatling",
       "names": {
         "en": "Gum-Gum Kong Gatling",
-        "ja": "ゴムゴムの猿王銃乱打"
+        "ja": "ゴムゴムの猿王銃乱打",
+        "ko": "고무고무 콩 개틀링",
+        "zh-cn": "橡皮橡皮猿王枪乱打"
       },
       "category": "Event",
       "cost": 5,
@@ -2052,6 +3083,13 @@
         "ja": {
           "effect": "【メイン】相手のパワー7000以下のキャラ1枚までを、KOする。",
           "trigger": "【トリガー】自分のリーダー1枚までを、次の自分のターン終了時まで、パワー+1000。"
+        },
+        "ko": {
+          "effect": "【메인】상대의 파워 7000 이하인 캐릭터를 1장까지 KO 시킨다.",
+          "trigger": "다음 자신의 턴 종료 시까지, 자신의 리더 1장까지의 파워 +1000."
+        },
+        "zh-cn": {
+          "effect": "【主要】将对方最多1张力量不高于7000的角色KO。"
         }
       },
       "keywords": [
@@ -2098,6 +3136,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST10-016~ko",
+          "uuid": "8f9627ba-a9e2-5551-868d-c6d7492ca637",
+          "versionId": "815152be-f779-5730-89fa-c1433c11e692",
+          "language": "ko",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151141210250",
+          "cardSet": "[STK-10] 얼티밋 덱 \"삼선장\" 집결",
+          "source": "bandai",
+          "twinOf": "ST10-016",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-016_c2628~zh-cn",
+          "uuid": "ad35f28a-4367-5b3b-8507-3d8f0732f523",
+          "versionId": "815152be-f779-5730-89fa-c1433c11e692",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966840ST10-016.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-016",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -2108,7 +3178,9 @@
       "name": "Punk Vise",
       "names": {
         "en": "Punk Vise",
-        "ja": "磁気万力"
+        "ja": "磁気万力",
+        "ko": "펑크 바이스",
+        "zh-cn": "磁气虎钳"
       },
       "category": "Event",
       "cost": 3,
@@ -2126,6 +3198,13 @@
         "ja": {
           "effect": "【メイン】相手のコスト2以下のキャラ1枚までを、レストにし、ドン!!デッキからドン!!1枚までを、レストで追加する。",
           "trigger": "【トリガー】ドン‼デッキからドン‼1枚までを、アクティブで追加する。"
+        },
+        "ko": {
+          "effect": "【메인】상대의 코스트 2 이하인 캐릭터를 1장까지 레스트로 하고, 두웅!! 덱에서 두웅!!을 1장까지 레스트 상태로 추가한다.",
+          "trigger": "두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다."
+        },
+        "zh-cn": {
+          "effect": "【主要】将对方最多1张费用不高于2的角色转为休息状态，并从咚!!卡组中追加最多1张休息状态的咚!!。"
         }
       },
       "keywords": [
@@ -2167,6 +3246,38 @@
           "block": "2",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-017.png",
           "cardSet": "“三船長”集結【ST-10】",
+          "source": "bandai",
+          "twinOf": "ST10-017",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-017~ko",
+          "uuid": "cfe44bf5-7d4d-519e-b6f4-51d4146c39ec",
+          "versionId": "aca5167f-a54f-568b-b45b-f91ae685a23c",
+          "language": "ko",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151141133625",
+          "cardSet": "[STK-10] 얼티밋 덱 \"삼선장\" 집결",
+          "source": "bandai",
+          "twinOf": "ST10-017",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST10-017_c2629~zh-cn",
+          "uuid": "086e5599-91cc-5f49-bb0d-9e6acadf92ae",
+          "versionId": "aca5167f-a54f-568b-b45b-f91ae685a23c",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966841ST10-017.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
           "source": "bandai",
           "twinOf": "ST10-017",
           "finishes": [

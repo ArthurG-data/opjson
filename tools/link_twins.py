@@ -98,9 +98,13 @@ def suspect(p: dict, twin_id: str, en: list[dict], hash_of) -> dict | None:
 
 
 def _rule_twin(p: dict, card: dict) -> str | None:
-    """The twin import_bandai_ja's rule gives the Japanese printing p of card: the English printing with its Bandai
+    """The twin the importer rule gives a non-English printing p of card: the English printing with its Bandai
     id, set and rarity."""
-    en = next((e for e in card["printings"] if e["id"] == p["id"].removesuffix("~ja")), None)
+    lang = opjson.language(p)
+    if lang == "en":
+        return None
+    raw_id = p["id"].removesuffix(f"~{lang}")
+    en = next((e for e in card["printings"] if e["id"] == raw_id), None)
     twin = import_bandai_ja._twin(en, p["set"], p.get("rarity"))
     return twin["id"] if twin else None
 
@@ -123,7 +127,7 @@ def calibrate(files: dict[str, dict], hashes: images.HashCache, every: int = 15)
     and between each of them and the card's other English Bandai printings whose art is not the twin's."""
     twin_d, other_d = [], []
     sample = sorted((p for body in files.values() for c in body["cards"] for p in c["printings"]
-                     if opjson.language(p) == "ja" and p.get("twinOf")), key=lambda p: p["id"])[::every]
+                     if opjson.language(p) != "en" and p.get("twinOf")), key=lambda p: p["id"])[::every]
     cards = {c["number"]: c for body in files.values() for c in body["cards"]}
     number_of = {p["id"]: c["number"] for c in cards.values() for p in c["printings"]}
     for p in sample:
@@ -159,6 +163,8 @@ def _put_twin(p: dict, twin: str) -> None:
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--calibrate", action="store_true", help="fetch a sample of the rule's twins and print distances")
+    ap.add_argument("--language", choices=[lang for lang in opjson.LANGUAGES if lang != "en"],
+                    help="limit matching to one non-English language (default: all non-English languages)")
     args = ap.parse_args()
     files = opjson.load_cards()
     hashes = images.HashCache()
@@ -171,32 +177,41 @@ def main() -> None:
             return None  # not downloaded yet; never fetch from here
         return hashes.get("bandai", p["id"], p["image"])
 
+    target_langs = (args.language,) if args.language else tuple(lang for lang in opjson.LANGUAGES if lang != "en")
     corrections = twins.load_corrections()
     old = twins.load_settled()
-    settled: dict[str, dict] = {}
+    # Keep existing matches for languages not being refreshed in this invocation.
+    settled: dict[str, dict] = {
+        pid: entry for pid, entry in old.items()
+        if not any(pid.endswith(f"~{lang}") for lang in target_langs)
+    }
     review: list[dict] = []
     for body in files.values():
         for card in body["cards"]:
-            ja = [p for p in card["printings"] if opjson.language(p) == "ja"]
-            # A twin from a correction or from the rule stays; an earlier image match is decided again.
             en = [p for p in card["printings"] if opjson.language(p) == "en" and p["source"] == "bandai"]
-            open_ja = [p for p in ja if p["id"] not in corrections and _rule_twin(p, card) is None]
-            kept = keep_unseen(old, open_ja, en, lambda p: images.path_for("bandai", p["id"]).exists())
-            settled.update(kept)
-            open_ja = [p for p in open_ja if p["id"] not in kept]
-            claimed = {p["twinOf"] for p in ja if p.get("twinOf") and p not in open_ja} | {v["en"] for v in kept.values()}
-            links, r = match(open_ja, en, claimed, hash_of)
-            settled.update(links)
-            review += r
-            for p in ja:
-                if (rule := _rule_twin(p, card)) and p["id"] not in corrections:
-                    review += [e for e in [suspect(p, rule, en, hash_of)] if e]
+            for lang in target_langs:
+                foreign = [p for p in card["printings"] if opjson.language(p) == lang]
+                if not foreign:
+                    continue
+                # A twin from a correction or from the rule stays; an earlier image match is decided again.
+                open_foreign = [p for p in foreign if p["id"] not in corrections and _rule_twin(p, card) is None]
+                kept = keep_unseen(old, open_foreign, en, lambda p: images.path_for("bandai", p["id"]).exists())
+                settled.update(kept)
+                open_foreign = [p for p in open_foreign if p["id"] not in kept]
+                claimed = ({p["twinOf"] for p in foreign if p.get("twinOf") and p not in open_foreign}
+                           | {v["en"] for v in kept.values()})
+                links, r = match(open_foreign, en, claimed, hash_of)
+                settled.update(links)
+                review += r
+                for p in foreign:
+                    if (rule := _rule_twin(p, card)) and p["id"] not in corrections:
+                        review += [e for e in [suspect(p, rule, en, hash_of)] if e]
     hashes.save()
     opjson.write_atomic(twins.SETTLED, json.dumps(dict(sorted(settled.items())), indent=2) + "\n")
     for body in files.values():
         for card in body["cards"]:
             for p in card["printings"]:
-                if opjson.language(p) == "ja":
+                if opjson.language(p) in target_langs:
                     twin = twins.twin_of(p["id"], _rule_twin(p, card), settled, corrections)
                     p.pop("twinOf", None)
                     if twin:
@@ -205,7 +220,7 @@ def main() -> None:
         opjson.write_atomic(opjson.CARDS / f"{stem}.json", json.dumps(body, indent=2, ensure_ascii=False) + "\n")
     by_reason = {k: [r for r in review if r["reason"] == k] for k in ("suspect", "close", "ambiguous", "contested", "catchAll", "noImage")}
     opjson.write_atomic(REVIEW, json.dumps(by_reason, indent=2) + "\n")
-    print(f"{len(settled)} Japanese printings matched to their English twin by image; "
+    print(f"{len(settled)} non-English printings matched to their English twin by image; "
           + ", ".join(f"{len(v)} {k}" for k, v in by_reason.items()) + " in review/twins.json")
 
 

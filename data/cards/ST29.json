@@ -7,7 +7,10 @@
       "name": "Monkey.D.Luffy",
       "names": {
         "en": "Monkey.D.Luffy",
-        "ja": "モンキー・Ｄ・ルフィ"
+        "ja": "モンキー・Ｄ・ルフィ",
+        "fr": "Monkey D. Luffy",
+        "ko": "몽키 D. 루피",
+        "zh-cn": "蒙奇·D·路飞"
       },
       "category": "Leader",
       "power": 5000,
@@ -29,6 +32,15 @@
         },
         "ja": {
           "effect": "【アタック時】自分のライフが2枚以下の場合、カード1枚を引き、自分の手札1枚を捨てる。"
+        },
+        "fr": {
+          "effect": "[En attaquant] Si vous avez 2 cartes ou moins dans votre Vie, piochez 1 carte et défaussez 1 carte de votre main."
+        },
+        "ko": {
+          "effect": "【어택 시】자신의 라이프가 2장 이하인 경우, 카드를 1장 뽑고, 자신의 패 1장을 버린다."
+        },
+        "zh-cn": {
+          "effect": "【攻击时】我方生命卡牌不多于2张的场合，抽取1张卡牌，丢弃我方的1张手牌。"
         }
       },
       "keywords": [
@@ -119,6 +131,78 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST29-001~fr",
+          "uuid": "7be4f065-90fb-58f4-a3fb-05f3c76ba515",
+          "versionId": "4df1a75b-1a26-539c-a60d-0d854d1fe669",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "L",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-001.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-001_p1~fr",
+          "uuid": "ca03bdd1-3ef9-5110-9713-40a273af1fd4",
+          "versionId": "efe05574-53db-53b1-a4ba-772fda549dc7",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "L",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-001_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-001_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-001~ko",
+          "uuid": "ecd7578f-1432-5432-b888-01d68c787f3d",
+          "versionId": "4df1a75b-1a26-539c-a60d-0d854d1fe669",
+          "language": "ko",
+          "set": "ST29",
+          "rarity": "L",
+          "block": "4",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152010_c4c20b846cd044218463309941a050d5",
+          "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
+          "source": "bandai",
+          "twinOf": "ST29-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-001_c5939~zh-cn",
+          "uuid": "a6c791e1-ce3f-54a9-be5b-b87f5fad2ebd",
+          "versionId": "e233c3f6-f04f-5026-893c-2cb87c48f4a7",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "L",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943031ST29-001.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-001_c5940~zh-cn",
+          "uuid": "80872389-975a-5263-a763-502f240f7cc0",
+          "versionId": "545e7184-684f-592a-b4b0-73092d7e27bc",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "L",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943032ST29-001_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         }
       ]
     },
@@ -129,7 +213,10 @@
       "name": "Usopp",
       "names": {
         "en": "Usopp",
-        "ja": "ウソップ"
+        "ja": "ウソップ",
+        "fr": "Usopp",
+        "ko": "우솝",
+        "zh-cn": "撒谎布"
       },
       "category": "Character",
       "cost": 3,
@@ -151,6 +238,15 @@
         },
         "ja": {
           "effect": "【登場時】/【アタック時】相手のライフの枚数以下のコストを持つ相手のキャラ1枚までを、レストにする。"
+        },
+        "fr": {
+          "effect": "[Jouée]/[En attaquant] Épuisez jusqu'à 1 Personnage adverse ayant un coût inférieur ou égal au nombre de cartes dans la Vie adverse."
+        },
+        "ko": {
+          "effect": "【등장 시】/【어택 시】상대의 라이프 수 이하의 코스트를 가진 상대의 캐릭터를 1장까지 레스트로 한다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】/【攻击时】将对方最多1张费用不高于对方生命卡牌张数的角色转为休息状态。"
         }
       },
       "keywords": [
@@ -242,6 +338,78 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST29-002~fr",
+          "uuid": "e5d09075-69f3-5a37-a12e-6f2f1fbefde1",
+          "versionId": "ac075dd2-3eef-5d4c-88ce-6213593976fd",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-002.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-002_p1~fr",
+          "uuid": "23b6749e-0561-5594-8193-17a6504c8f1d",
+          "versionId": "5977fe75-4293-54e6-b49c-ba93746d0a22",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-002_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-002_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-002~ko",
+          "uuid": "306571ab-6874-5559-8354-3e1aa4258cd3",
+          "versionId": "ac075dd2-3eef-5d4c-88ce-6213593976fd",
+          "language": "ko",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152040_640bca0f0e1a419493222232516ccb59",
+          "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
+          "source": "bandai",
+          "twinOf": "ST29-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-002_c5941~zh-cn",
+          "uuid": "aed49cd0-da38-526f-b465-0cee23cd6030",
+          "versionId": "08d82f97-b33e-5cad-a340-926796375f3b",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943032ST29-002.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-002_c5942~zh-cn",
+          "uuid": "20a568b8-09ba-5c85-a7db-c575b3f6223b",
+          "versionId": "ff1a1045-a44f-5099-b2fa-8dec6d62b86d",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943033ST29-002_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         }
       ]
     },
@@ -252,7 +420,10 @@
       "name": "Kaku",
       "names": {
         "en": "Kaku",
-        "ja": "カク"
+        "ja": "カク",
+        "fr": "Kaku",
+        "ko": "카쿠",
+        "zh-cn": "卡古"
       },
       "category": "Character",
       "cost": 4,
@@ -276,6 +447,18 @@
         "ja": {
           "effect": "自分のライフの枚数が相手のライフの枚数以下の場合、このキャラのパワー+1000。",
           "trigger": "【トリガー】相手のコスト3以下のキャラ1枚までを、KOする。"
+        },
+        "fr": {
+          "effect": "Si le nombre de cartes de votre Vie est inférieur ou égal à celui de la Vie adverse, ce Personnage gagne +1000 de puissance.",
+          "trigger": "[Déclenchement] Mettez KO jusqu'à 1 Personnage adverse ayant un coût de 3 ou moins."
+        },
+        "ko": {
+          "effect": "자신의 라이프 수가 상대의 라이프 수 이하인 경우, 이 캐릭터의 파워 +1000.",
+          "trigger": "【트리거】상대의 코스트 3 이하인 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "我方生命卡牌的张数不多于对方生命卡牌的张数的场合，此角色的力量+1000。",
+          "trigger": "【触发】将对方最多1张费用不高于3的角色KO。"
         }
       },
       "keywords": [
@@ -366,6 +549,78 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST29-003~fr",
+          "uuid": "f1e266f6-94c2-5389-bb44-a0137177133c",
+          "versionId": "6ffba36d-3b38-5d66-b92a-6fa2252a5168",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-003.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-003_p1~fr",
+          "uuid": "6613ebe7-8137-5287-a7fd-56b72d554009",
+          "versionId": "4be2f4f6-3a5a-5302-a7cb-ea04858c16fa",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-003_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-003_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-003~ko",
+          "uuid": "9e499e21-9db3-5e41-837f-b4712e146eeb",
+          "versionId": "6ffba36d-3b38-5d66-b92a-6fa2252a5168",
+          "language": "ko",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152049_e5f2d56f85a241168f83860ce0a79413",
+          "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
+          "source": "bandai",
+          "twinOf": "ST29-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-003_c5943~zh-cn",
+          "uuid": "3e7c94bf-80fd-5706-b6fd-c5a2b710ca46",
+          "versionId": "e0dfbf7e-6c75-58e0-9a64-c78c29768542",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943035ST29-003.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-003_c5944~zh-cn",
+          "uuid": "72d465e9-d65d-5e51-9a30-be4596e62816",
+          "versionId": "b030465c-2e0d-5f48-b0c6-937b252cf4da",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943037ST29-003_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         }
       ]
     },
@@ -376,7 +631,10 @@
       "name": "Sanji",
       "names": {
         "en": "Sanji",
-        "ja": "サンジ"
+        "ja": "サンジ",
+        "fr": "Sanji",
+        "ko": "상디",
+        "zh-cn": "山智"
       },
       "category": "Character",
       "cost": 4,
@@ -400,6 +658,18 @@
         "ja": {
           "effect": "【登場時】自分のデッキの上から4枚を見て、特徴《麦わらの一味》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。",
           "trigger": "【トリガー】自分の手札1枚を捨てることができる：このカードを登場させる。"
+        },
+        "fr": {
+          "effect": "[Jouée] Regardez 4 cartes du dessus de votre deck, révélez jusqu'à 1 carte de type {Équipage de Chapeau de paille} et ajoutez-la à votre main. Puis, placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix.",
+          "trigger": "[Déclenchement] Vous pouvez défausser 1 carte de votre main : Jouez cette carte."
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 덱 위에서 4장을 보고, 《밀짚모자 일당》 특징을 가진 카드를 1장까지 공개하고 패에 더한다. 그 후, 남은 카드를 원하는 순서대로 덱 맨 아래로 되돌린다.",
+          "trigger": "【트리거】자신의 패 1장을 버릴 수 있다: 이 카드를 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】确认我方卡组最上方的4张卡牌，公开其中最多1张拥有《草帽一伙》特征的卡牌并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方。",
+          "trigger": "【触发】可以丢弃我方的1张手牌：此卡牌登场。"
         }
       },
       "keywords": [
@@ -491,6 +761,78 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST29-004~fr",
+          "uuid": "102d0dbe-84c5-5c2a-bc60-2f24dd00cae9",
+          "versionId": "94c1b60e-b16b-558b-89a0-67ef88c814c7",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "SR",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-004.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-004_p1~fr",
+          "uuid": "20add5ae-104d-54d6-83c7-a659b9ceb917",
+          "versionId": "16d3cd19-9fd6-5dda-8791-6e433ef71f7d",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "SR",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-004_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-004_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-004~ko",
+          "uuid": "fb08d2a4-079f-5884-b4fc-c282abf4b990",
+          "versionId": "94c1b60e-b16b-558b-89a0-67ef88c814c7",
+          "language": "ko",
+          "set": "ST29",
+          "rarity": "SR",
+          "block": "4",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152059_a8aa23d5813e4416898f94cf811091b3",
+          "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
+          "source": "bandai",
+          "twinOf": "ST29-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-004_c5945~zh-cn",
+          "uuid": "51849cfe-c8f4-5d0a-876e-328b1c884d9b",
+          "versionId": "1efd3508-5b25-5ba2-8f65-4b896f76650d",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "SR",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943038ST29-004.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-004_c5946~zh-cn",
+          "uuid": "73eb901c-9061-59f8-a7d9-259ae430decc",
+          "versionId": "3a5c8d10-1fdf-5c92-9158-adc657be50e5",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "SR",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943038ST29-004_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         }
       ]
     },
@@ -501,7 +843,10 @@
       "name": "Jinbe",
       "names": {
         "en": "Jinbe",
-        "ja": "ジンベエ"
+        "ja": "ジンベエ",
+        "fr": "Jinbe",
+        "ko": "징베",
+        "zh-cn": "甚平"
       },
       "category": "Character",
       "cost": 6,
@@ -524,6 +869,15 @@
         },
         "ja": {
           "trigger": "【トリガー】自分のリーダーが「モンキー・Ｄ・ルフィ」の場合、このカードを登場させる。"
+        },
+        "fr": {
+          "trigger": "[Déclenchement] Si votre Leader est [Monkey D. Luffy], jouez cette carte."
+        },
+        "ko": {
+          "trigger": "【트리거】자신의 리더가 「몽키 D. 루피」인 경우, 이 카드를 등장시킨다."
+        },
+        "zh-cn": {
+          "trigger": "【触发】我方领袖为“蒙奇·D·路飞”的场合，此卡牌登场。"
         }
       },
       "keywords": [
@@ -642,6 +996,78 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST29-005~fr",
+          "uuid": "108609b5-c45b-568e-8702-46a702968929",
+          "versionId": "b8c12cc7-7589-52fd-89d3-e14cf550ecae",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-005.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-005_p1~fr",
+          "uuid": "ed1a0fbe-8265-5841-8dad-5000f06d5fdc",
+          "versionId": "6678b42c-69e7-5169-87da-3bdc9626790d",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-005_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-005_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-005~ko",
+          "uuid": "2c40de2e-b8a9-5cf2-9c37-69d673ca5d1f",
+          "versionId": "b8c12cc7-7589-52fd-89d3-e14cf550ecae",
+          "language": "ko",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152108_dc4a7bd9c73c40078f2122fcbdf4af1e",
+          "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
+          "source": "bandai",
+          "twinOf": "ST29-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-005_c5947~zh-cn",
+          "uuid": "637f791f-0e60-5de8-9b61-9c2f0323a453",
+          "versionId": "3043be51-2c69-5008-a69e-5f7e3a12507e",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943040ST29-005.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-005_c5948~zh-cn",
+          "uuid": "3216e6f2-a1b2-538c-aa39-f233ca02834a",
+          "versionId": "18b4af6e-3d8d-5a08-bc20-7b67e93ae211",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943040ST29-005_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         }
       ]
     },
@@ -652,7 +1078,10 @@
       "name": "Stussy",
       "names": {
         "en": "Stussy",
-        "ja": "ステューシー"
+        "ja": "ステューシー",
+        "fr": "Stussy",
+        "ko": "스튜시",
+        "zh-cn": "斯图西"
       },
       "category": "Character",
       "cost": 6,
@@ -752,6 +1181,78 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST29-006~fr",
+          "uuid": "6dbaee6e-778d-5bff-8393-7d87c3d52b5f",
+          "versionId": "da2cefbd-c826-5873-b6a1-752a49008ca9",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-006.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-006",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-006_p1~fr",
+          "uuid": "b39fb3ee-78a7-50bc-bc27-a037b54b548c",
+          "versionId": "7fd3be99-2e22-5281-baa1-04f7d48ecf4d",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-006_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-006_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-006~ko",
+          "uuid": "56ebc0f7-4f07-5a79-be77-082f877e433f",
+          "versionId": "da2cefbd-c826-5873-b6a1-752a49008ca9",
+          "language": "ko",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152116_dfd400c5212f4e9d85263353422c10db",
+          "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
+          "source": "bandai",
+          "twinOf": "ST29-006",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-006_c5949~zh-cn",
+          "uuid": "9f8456aa-581c-5690-9850-f4d4357901f9",
+          "versionId": "e3ae9823-49a9-51b8-b663-27e95f3676cb",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943041ST29-006.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-006_c5950~zh-cn",
+          "uuid": "c77d10a0-10ea-5095-b26d-53d106cf7596",
+          "versionId": "f9fa2288-df63-5646-a7c8-bdcb4041ef54",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943042ST29-006_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         }
       ]
     },
@@ -762,7 +1263,10 @@
       "name": "Tony Tony.Chopper",
       "names": {
         "en": "Tony Tony.Chopper",
-        "ja": "トニートニー・チョッパー"
+        "ja": "トニートニー・チョッパー",
+        "fr": "Tony-Tony Chopper",
+        "ko": "토니토니 쵸파",
+        "zh-cn": "托尼托尼·乔巴"
       },
       "category": "Character",
       "cost": 4,
@@ -787,6 +1291,18 @@
         "ja": {
           "effect": "【KO時】自分のライフの上か下から1枚を手札に加えることができる：自分の手札1枚までを、ライフの上に加える。",
           "trigger": "【トリガー】自分の「モンキー・Ｄ・ルフィ」を、このターン中、パワー+2000。"
+        },
+        "fr": {
+          "effect": "[En cas de KO] Vous pouvez ajouter à votre main 1 carte du dessus ou du dessous de votre Vie : Placez jusqu'à 1 carte de votre main au-dessus de votre Vie.",
+          "trigger": "[Déclenchement] Jusqu'à 1 de vos [Monkey D. Luffy] gagne +2000 de puissance pour tout le tour."
+        },
+        "ko": {
+          "effect": "【KO 시】자신의 라이프 위나 아래에서 1장을 패에 더할 수 있다: 자신의 패를 1장까지 라이프 맨 위에 더한다.",
+          "trigger": "【트리거】이번 턴 동안, 자신의 「몽키 D. 루피」 1장까지의 파워 +2000."
+        },
+        "zh-cn": {
+          "effect": "【KO时】可以将我方生命区最上方或最下方的1张卡牌加入手牌：将我方最多1张手牌加入生命区最上方。",
+          "trigger": "【触发】本回合中，我方最多1张“蒙奇·D·路飞”力量+2000。"
         }
       },
       "keywords": [
@@ -878,6 +1394,78 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST29-007~fr",
+          "uuid": "5dc1e68d-654f-5fe6-b3f9-196379d7d6d0",
+          "versionId": "1b59495b-fd38-54d7-890f-39fc08f6ab94",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-007.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-007",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-007_p1~fr",
+          "uuid": "21e679c0-b83a-5607-b9c8-490954ad01ca",
+          "versionId": "a707c2cb-4aa9-51aa-acc3-0e4b8f835939",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-007_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-007_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-007~ko",
+          "uuid": "9c640689-4a65-5f88-8996-012ded74af8c",
+          "versionId": "1b59495b-fd38-54d7-890f-39fc08f6ab94",
+          "language": "ko",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152125_e0daffabc5594364a8d01d4afa0c6b9f",
+          "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
+          "source": "bandai",
+          "twinOf": "ST29-007",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-007_c5951~zh-cn",
+          "uuid": "8fc098db-821e-5b52-b3a6-c49462cde8bd",
+          "versionId": "879f063c-e423-57f1-8821-9ae24479f89f",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943042ST29-007.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-007_c5952~zh-cn",
+          "uuid": "6da5e374-74b6-53b5-872d-9bf916e0af02",
+          "versionId": "3072f432-f90e-54f8-938b-03e386701f4e",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943043ST29-007_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         }
       ]
     },
@@ -888,7 +1476,10 @@
       "name": "Nami",
       "names": {
         "en": "Nami",
-        "ja": "ナミ"
+        "ja": "ナミ",
+        "fr": "Nami",
+        "ko": "나미",
+        "zh-cn": "奈美"
       },
       "category": "Character",
       "cost": 3,
@@ -912,6 +1503,18 @@
         "ja": {
           "effect": "自分の特徴《エッグヘッド》を持つキャラが相手の効果でKOされる場合、代わりに自分のライフの上から1枚を表向きにできる。",
           "trigger": "【トリガー】自分のリーダーが「モンキー・Ｄ・ルフィ」の場合、このカードを登場させる。"
+        },
+        "fr": {
+          "effect": "Si un de vos Personnages de type {Egg Head} est mis KO par un effet adverse, vous pouvez retourner 1 carte du dessus de votre Vie face visible à la place.",
+          "trigger": "[Déclenchement] Si votre Leader est [Monkey D. Luffy], jouez cette carte."
+        },
+        "ko": {
+          "effect": "자신의 《에그 헤드》 특징을 가진 캐릭터가 상대의 효과로 KO 당할 경우, 대신 자신의 라이프 위에서 1장을 앞면으로 할 수 있다.",
+          "trigger": "【트리거】자신의 리더가 「몽키 D. 루피」인 경우, 이 카드를 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "我方拥有《艾格赫德》特征的角色因对方的效果将要被KO的场合，可以改为将我方生命区最上方的1张卡牌翻至正面朝上，使该角色不会被KO。",
+          "trigger": "【触发】我方领袖为“蒙奇·D·路飞”的场合，此卡牌登场。"
         }
       },
       "keywords": [
@@ -1030,6 +1633,78 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST29-008~fr",
+          "uuid": "02b33ea2-9e33-5e6c-ac5c-226426ca9fce",
+          "versionId": "3658490c-c2e8-5786-b68e-d508f9303ca4",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-008.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-008_p1~fr",
+          "uuid": "43d1b0d7-598a-5cd9-abc2-69af99f6d9ec",
+          "versionId": "c0316314-91be-515a-82b9-8c145b36087c",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-008_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-008_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-008~ko",
+          "uuid": "d93db050-9a35-5325-b882-2de2996446bf",
+          "versionId": "3658490c-c2e8-5786-b68e-d508f9303ca4",
+          "language": "ko",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152135_daa97c60398540acb37630b08785988c",
+          "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
+          "source": "bandai",
+          "twinOf": "ST29-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-008_c5953~zh-cn",
+          "uuid": "af83dce9-a93a-525f-9dbc-26f3e2ab0f99",
+          "versionId": "910c6d10-6cc2-5fb0-92b1-02bb2fc0f77f",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943044ST29-008.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-008_c5954~zh-cn",
+          "uuid": "458e098b-e26f-59a6-aae7-bc4845a9cdd0",
+          "versionId": "1b51e6f6-9744-5cbd-a6ad-713ab40b00ac",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943044ST29-008_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         }
       ]
     },
@@ -1040,7 +1715,10 @@
       "name": "Nico Robin",
       "names": {
         "en": "Nico Robin",
-        "ja": "ニコ・ロビン"
+        "ja": "ニコ・ロビン",
+        "fr": "Nico Robin",
+        "ko": "니코 로빈",
+        "zh-cn": "妮古·罗宾"
       },
       "category": "Character",
       "cost": 4,
@@ -1064,6 +1742,18 @@
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)",
           "trigger": "【トリガー】自分のリーダーが「モンキー・Ｄ・ルフィ」の場合、このカードを登場させる。"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)",
+          "trigger": "[Déclenchement] Si votre Leader est [Monkey D. Luffy], jouez cette carte."
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)",
+          "trigger": "【트리거】자신의 리더가 「몽키 D. 루피」인 경우, 이 카드를 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）",
+          "trigger": "【触发】我方领袖为“蒙奇·D·路飞”的场合，此卡牌登场。"
         }
       },
       "keywords": [
@@ -1167,6 +1857,102 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-009_p2.png",
           "cardSet": "プロモーションパックEX Vol.4",
           "source": "bandai"
+        },
+        {
+          "id": "ST29-009~fr",
+          "uuid": "da13dedd-292a-5c06-ab3d-18f9f48b61bc",
+          "versionId": "e68633f4-2b47-5c5c-a80a-9944052490cc",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-009.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-009",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-009_p1~fr",
+          "uuid": "9669fcdf-cea5-5f5f-8dab-be62600c91b6",
+          "versionId": "e777f800-7818-5f6b-90e4-cda0b0e1a202",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-009_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-009_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-009~ko",
+          "uuid": "082be5d8-f1f7-52b9-91a3-05231815633d",
+          "versionId": "e68633f4-2b47-5c5c-a80a-9944052490cc",
+          "language": "ko",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152144_ff5175fca9094d8eb2e5c0d0e78a9dad",
+          "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
+          "source": "bandai",
+          "twinOf": "ST29-009",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-009_c5955~zh-cn",
+          "uuid": "d75082cd-220e-56f6-9a9a-56fdb5c04988",
+          "versionId": "1cf099b2-e56b-5c5f-8387-a56a2d45e405",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943045ST29-009.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-009_c5956~zh-cn",
+          "uuid": "703b273f-473b-59f4-99a4-8e51946db9fa",
+          "versionId": "b797338f-5dc8-5c04-b3a0-9ae945a6b5d3",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943045ST29-009_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-009_c6622~zh-cn",
+          "uuid": "4a97af58-df9d-583f-a1e1-dd19c2d57acd",
+          "versionId": "8516d9ae-8bfd-5e53-9259-7df98e19ea23",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1780380979353ST29-009_02.png",
+          "cardSet": "发售纪念赛特典包 Vol.2",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-009_c6623~zh-cn",
+          "uuid": "570e36b0-8490-5094-910f-e84339e50cb8",
+          "versionId": "cf506ac0-ee09-5a63-8027-d75a17918349",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1780380979354ST29-009_03.png",
+          "cardSet": "发售纪念赛特典包 Vol.2",
+          "source": "bandai"
         }
       ]
     },
@@ -1177,7 +1963,10 @@
       "name": "Franky",
       "names": {
         "en": "Franky",
-        "ja": "フランキー"
+        "ja": "フランキー",
+        "fr": "Franky",
+        "ko": "프랑키",
+        "zh-cn": "弗兰奇"
       },
       "category": "Character",
       "cost": 5,
@@ -1278,6 +2067,78 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST29-010~fr",
+          "uuid": "8d677c7f-105e-5fea-b093-a1a6a8e08b0e",
+          "versionId": "4fc61afb-5644-5b02-8699-c6570b4d2c97",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-010.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-010",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-010_p1~fr",
+          "uuid": "474b6bf7-a98c-54d4-be21-df3ed0f3266f",
+          "versionId": "df437d63-efcf-5728-b660-54e607f1ca79",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-010_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-010_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-010~ko",
+          "uuid": "9f51da21-5228-5f61-b8f4-df41eaa53d51",
+          "versionId": "4fc61afb-5644-5b02-8699-c6570b4d2c97",
+          "language": "ko",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152153_f64f3e3ccc4e4c8584524f6d75d7c1fd",
+          "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
+          "source": "bandai",
+          "twinOf": "ST29-010",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-010_c5957~zh-cn",
+          "uuid": "e82ad7b5-ff04-5e0e-a528-54c21ddb0dd8",
+          "versionId": "122a2594-0270-577e-b5f4-422956ab3ea5",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943046ST29-010.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-010_c5958~zh-cn",
+          "uuid": "08c1d9e7-27f9-5ebe-9429-fdbab53432bf",
+          "versionId": "d247b43d-f545-5c9f-ba75-73cfff9005ad",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943046ST29-010_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         }
       ]
     },
@@ -1288,7 +2149,10 @@
       "name": "Brook",
       "names": {
         "en": "Brook",
-        "ja": "ブルック"
+        "ja": "ブルック",
+        "fr": "Brook",
+        "ko": "브룩",
+        "zh-cn": "布鲁克"
       },
       "category": "Character",
       "cost": 2,
@@ -1310,6 +2174,15 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)"
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）"
         }
       },
       "keywords": [
@@ -1400,6 +2273,78 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST29-011~fr",
+          "uuid": "10ce31a9-54bd-5b72-9b47-b9589f7849be",
+          "versionId": "14eb468a-d6e3-5799-ada4-e4e4c40c31cf",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-011.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-011",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-011_p1~fr",
+          "uuid": "511dc964-7eb1-5b79-bbc7-76bd5b398a45",
+          "versionId": "3aa79023-1327-52e4-be9d-f5a544534aaf",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-011_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-011_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-011~ko",
+          "uuid": "fff7b36f-2317-5343-8a96-020066879861",
+          "versionId": "14eb468a-d6e3-5799-ada4-e4e4c40c31cf",
+          "language": "ko",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152204_343a147fd44e421484773920691e11ae",
+          "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
+          "source": "bandai",
+          "twinOf": "ST29-011",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-011_c5959~zh-cn",
+          "uuid": "61aec013-7ca7-58c2-b019-3a8d1c4ca583",
+          "versionId": "16e55e95-5134-5f2b-84cd-071c3537f94a",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943047ST29-011.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-011_c5960~zh-cn",
+          "uuid": "39bb635b-9098-5949-bd30-c0288022eec0",
+          "versionId": "03e4bb21-29ad-566e-9570-a56282a9a79e",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943048ST29-011_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         }
       ]
     },
@@ -1410,7 +2355,10 @@
       "name": "Monkey.D.Luffy",
       "names": {
         "en": "Monkey.D.Luffy",
-        "ja": "モンキー・Ｄ・ルフィ"
+        "ja": "モンキー・Ｄ・ルフィ",
+        "fr": "Monkey D. Luffy",
+        "ko": "몽키 D. 루피",
+        "zh-cn": "蒙奇·D·路飞"
       },
       "category": "Character",
       "cost": 1,
@@ -1434,6 +2382,18 @@
         "ja": {
           "effect": "【起動メイン】【ターン1回】自分の「モンキー・D・ルフィ」1枚にレストのドン‼1枚までを、付与する。",
           "trigger": "【トリガー】このカードを登場させる。"
+        },
+        "fr": {
+          "effect": "[Activation : Principale] [Une fois par tour] Donnez jusqu'à 1 carte DON!! épuisée à 1 de vos [Monkey D. Luffy].",
+          "trigger": "[Déclenchement] Jouez cette carte."
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】자신의 「몽키 D. 루피」 1장에게 레스트 상태인 두웅!!을 1장까지 부여한다.",
+          "trigger": "【트리거】이 카드를 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】【每回合1次】赋予我方1张“蒙奇·D·路飞”最多1张休息状态的咚!!。",
+          "trigger": "【触发】此卡牌登场。"
         }
       },
       "keywords": [
@@ -1526,6 +2486,70 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST29-012~fr",
+          "uuid": "5b949fc7-cbe6-57ee-871f-1373d23bc5ed",
+          "versionId": "7a762391-9c1e-5cd2-899b-4fc18f8c61db",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-012.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-012",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-012_p1~fr",
+          "uuid": "ae4433dd-dfa3-5b1c-aa69-c2b10816d987",
+          "versionId": "d088d450-863d-55c8-bb52-94f0d96f180f",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-012_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-012_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-012~ko",
+          "uuid": "b41e9b58-be9c-5937-afbe-0f5439ff7bc2",
+          "versionId": "7a762391-9c1e-5cd2-899b-4fc18f8c61db",
+          "language": "ko",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152215_e9febdce46ed453da68df5536033ab1d",
+          "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
+          "source": "bandai",
+          "twinOf": "ST29-012",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-012_c5961~zh-cn",
+          "uuid": "f6c17805-a234-5ef3-bfb1-178ab0aa886f",
+          "versionId": "7a762391-9c1e-5cd2-899b-4fc18f8c61db",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943048ST29-012.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai",
+          "twinOf": "ST29-012",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1536,7 +2560,10 @@
       "name": "Rob Lucci",
       "names": {
         "en": "Rob Lucci",
-        "ja": "ロブ・ルッチ"
+        "ja": "ロブ・ルッチ",
+        "fr": "Rob Lucci",
+        "ko": "로브 루치",
+        "zh-cn": "罗布·鲁兹"
       },
       "category": "Character",
       "cost": 5,
@@ -1558,6 +2585,15 @@
         },
         "ja": {
           "trigger": "【トリガー】お互いのライフの合計枚数以下のコストを持つ相手のキャラ1枚までを、KOする。"
+        },
+        "fr": {
+          "trigger": "[Déclenchement] Mettez KO jusqu'à 1 Personnage adverse ayant un coût inférieur ou égal au nombre total de cartes dans votre Vie et celle de votre adversaire."
+        },
+        "ko": {
+          "trigger": "【트리거】서로의 라이프 합계 이하의 코스트를 가진 상대의 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "trigger": "【触发】将对方最多1张费用不高于双方生命卡牌合计张数的角色KO。"
         }
       },
       "keywords": [
@@ -1648,6 +2684,78 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST29-013~fr",
+          "uuid": "05b49320-b724-56fa-aeda-117aebb06af2",
+          "versionId": "bd0aa143-54d2-55a6-9fe0-2a5b0eac91ef",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-013.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-013",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-013_p1~fr",
+          "uuid": "f5cd29d2-847f-5077-bbb9-0ad9e1ccbc93",
+          "versionId": "518c2a61-f10c-5860-8db3-c739ee04c77f",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-013_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-013_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-013~ko",
+          "uuid": "bceb06f8-57a8-5b2b-ba16-2cf531b645e2",
+          "versionId": "bd0aa143-54d2-55a6-9fe0-2a5b0eac91ef",
+          "language": "ko",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152224_9af1b21716634d47ae563715889de9df",
+          "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
+          "source": "bandai",
+          "twinOf": "ST29-013",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-013_c5963~zh-cn",
+          "uuid": "d4d20de1-f1d9-5f3e-8aa6-9b1aaaf686d6",
+          "versionId": "5a50bd71-ce4a-5f3f-8601-b12da8178c11",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943049ST29-013.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-013_c5964~zh-cn",
+          "uuid": "24afa413-d08a-529c-bb27-1c02f4067660",
+          "versionId": "6443c0cb-4911-53d6-87ec-90b721d68de5",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943050ST29-013_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         }
       ]
     },
@@ -1658,7 +2766,10 @@
       "name": "Roronoa Zoro",
       "names": {
         "en": "Roronoa Zoro",
-        "ja": "ロロノア・ゾロ"
+        "ja": "ロロノア・ゾロ",
+        "fr": "Roronoa Zoro",
+        "ko": "롤로노아 조로",
+        "zh-cn": "罗罗诺亚·佐罗"
       },
       "category": "Character",
       "cost": 6,
@@ -1679,6 +2790,15 @@
         },
         "ja": {
           "effect": "【速攻：キャラ】(このカードは登場したターンにキャラへアタックできる)\n【起動メイン】【ターン1回】自分の手札から【トリガー】を持つカード1枚を捨てることができる：カード1枚を引き、自分のリーダーかキャラ1枚にレストのドン‼1枚までを、付与する。"
+        },
+        "fr": {
+          "effect": "[Initiative : Personnage] (Cette carte peut attaquer un Personnage durant le tour où elle est jouée.)\n[Activation : Principale] [Une fois par tour] Vous pouvez défausser 1 carte de votre main ayant [Déclenchement] : Piochez 1 carte et donnez jusqu'à 1 carte DON!! épuisée à votre Leader ou à 1 de vos Personnages."
+        },
+        "ko": {
+          "effect": "【속공: 캐릭터】(이 카드는 등장한 턴에 캐릭터를 어택할 수 있다)\n【기동: 메인】【턴 1회】자신의 패에서 【트리거】를 가진 카드 1장을 버릴 수 있다: 카드 1장을 뽑고, 자신의 리더 또는 캐릭터 1장에게 레스트 상태인 두웅!!을 1장까지 부여한다."
+        },
+        "zh-cn": {
+          "effect": "【速攻：角色】（此卡牌可以在登场的回合中攻击角色）\n【启动主要】【每回合1次】可以丢弃我方手牌中1张拥有【触发】效果的卡牌：抽取1张卡牌，赋予我方1张领袖或角色最多1张休息状态的咚!!。"
         }
       },
       "keywords": [
@@ -1772,6 +2892,78 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST29-014~fr",
+          "uuid": "f9d16b33-8027-57e4-9b3c-590d42ed3fe2",
+          "versionId": "5589b14f-a6f1-5c80-b296-547324c08d64",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "SR",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-014.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-014",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-014_p1~fr",
+          "uuid": "9e2d3bab-9595-5250-941a-6d2b9314bc21",
+          "versionId": "5e318c28-074c-52a6-95f3-410f6dffb921",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "SR",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-014_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-014_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-014~ko",
+          "uuid": "c5714884-4cb2-58f5-8c4a-78f98bbfc5e6",
+          "versionId": "5589b14f-a6f1-5c80-b296-547324c08d64",
+          "language": "ko",
+          "set": "ST29",
+          "rarity": "SR",
+          "block": "4",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152233_15528857d8c64fbca56bce51f74534d5",
+          "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
+          "source": "bandai",
+          "twinOf": "ST29-014",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-014_c5965~zh-cn",
+          "uuid": "748438fb-e1d8-5e3d-a976-f5238c346381",
+          "versionId": "c22a3c73-d4a3-5ff0-8831-b84746750746",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "SR",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943051ST29-014.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-014_c5966~zh-cn",
+          "uuid": "583e6569-a9f8-5c0e-9de2-fc732b1aa9e2",
+          "versionId": "d1d363ab-4c0d-5c43-898b-2e73990f87cf",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "SR",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943051ST29-014_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         }
       ]
     },
@@ -1782,7 +2974,10 @@
       "name": "Raw Heat Strike",
       "names": {
         "en": "Raw Heat Strike",
-        "ja": "温度レアァストライク!!!"
+        "ja": "温度レアァストライク!!!",
+        "fr": "Saignant Strike",
+        "ko": "온도 레어 스트라이크",
+        "zh-cn": "温度 半熟爆裂踢"
       },
       "category": "Event",
       "cost": 1,
@@ -1801,6 +2996,18 @@
         "ja": {
           "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+2000。その後、自分のライフが1枚以下の場合、相手のリーダーかキャラ1枚までを、このターン中、パワー-2000。",
           "trigger": "【トリガー】カード1枚を引く。"
+        },
+        "fr": {
+          "effect": "[Contre] Jusqu'à 1 de vos Leaders ou Personnages gagne +2000 de puissance pour tout le combat. Puis, si vous avez 1 carte ou moins dans votre Vie, jusqu'à 1 Leader ou Personnage adverse perd −2000 de puissance pour tout le tour.",
+          "trigger": "[Déclenchement] Piochez 1 carte."
+        },
+        "ko": {
+          "effect": "【카운터】이번 배틀 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +2000. 그 후, 자신의 라이프가 1장 이하인 경우, 이번 턴 동안, 상대의 리더 또는 캐릭터 1장까지의 파워 -2000.",
+          "trigger": "【트리거】카드를 1장 뽑는다."
+        },
+        "zh-cn": {
+          "effect": "【反击】本次战斗中，我方最多1张领袖或角色力量+2000。之后，我方生命卡牌不多于1张的场合，本回合中，对方最多1张领袖或角色力量2000。",
+          "trigger": "【触发】抽取1张卡牌。"
         }
       },
       "keywords": [
@@ -1847,6 +3054,54 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST29-015~fr",
+          "uuid": "3609ed9a-bd38-567c-83b5-13d8b559fafe",
+          "versionId": "1d0728fb-6da1-5101-8d80-5979edbf89e6",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-015.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-015",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-015~ko",
+          "uuid": "6d34496f-381f-5ed2-a9a7-f548e312dabe",
+          "versionId": "1d0728fb-6da1-5101-8d80-5979edbf89e6",
+          "language": "ko",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152241_fe98bf919d6041e29277fcc7a9b91d72",
+          "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
+          "source": "bandai",
+          "twinOf": "ST29-015",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-015_c5967~zh-cn",
+          "uuid": "c220f830-9909-5b69-81db-7aa4e1487a83",
+          "versionId": "1d0728fb-6da1-5101-8d80-5979edbf89e6",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943052ST29-015.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai",
+          "twinOf": "ST29-015",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1857,7 +3112,10 @@
       "name": "Kizaru!! Compared to Two Years Ago We're a Hundred Times Stronger Now!!",
       "names": {
         "en": "Kizaru!! Compared to Two Years Ago We're a Hundred Times Stronger Now!!",
-        "ja": "黄猿‼おれ達は2年前の100倍強ェぞ"
+        "ja": "黄猿‼おれ達は2年前の100倍強ェぞ",
+        "fr": "Kizaru ! Mon équipage et moi on est cent fois plus forts qu'il y a deux ans !",
+        "ko": "키자루!! 우리는 2년 전보다 100배는 강하다구",
+        "zh-cn": "黄猿!!我们比起2年前 可要强上100倍!"
       },
       "category": "Event",
       "cost": 1,
@@ -1875,6 +3133,15 @@
         },
         "ja": {
           "effect": "【メイン】自分の「モンキー・Ｄ・ルフィ」1枚までは、このターン中、【ブロック不可】を得る。\n(このカードはブロックされない)\n【カウンター】自分のリーダーを、このバトル中、パワー+3000。"
+        },
+        "fr": {
+          "effect": "[Principale] Jusqu'à 1 de vos [Monkey D. Luffy] gagne [Imblocable] pour tout le tour.\n(Cette carte ne peut pas être bloquée.)\n[Contre] Votre Leader gagne +3000 de puissance pour tout le combat."
+        },
+        "ko": {
+          "effect": "【메인】이번 턴 동안, 자신의 리더인 「몽키 D. 루피」는 【블록 불가】를 얻는다.\n(이 카드는 블록당하지 않는다)\n【카운터】이번 배틀 동안, 자신의 리더의 파워 +3000."
+        },
+        "zh-cn": {
+          "effect": "【主要】本回合中，我方的领袖“蒙奇·D·路飞”获得【不可阻挡】效果。\n（此卡牌不会被阻挡）\n【反击】本次战斗中，我方领袖力量+3000。"
         }
       },
       "keywords": [
@@ -1922,6 +3189,54 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST29-016~fr",
+          "uuid": "bf2f107e-f06d-59e3-8e58-a697071c7560",
+          "versionId": "4b5c7804-fa78-592f-a602-cc45bdd682f6",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-016.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-016",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-016~ko",
+          "uuid": "03dfe68c-ee35-532a-a611-b152405ec30b",
+          "versionId": "4b5c7804-fa78-592f-a602-cc45bdd682f6",
+          "language": "ko",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152249_af246fa833084b5db2f99ce6d740d742",
+          "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
+          "source": "bandai",
+          "twinOf": "ST29-016",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-016_c5968~zh-cn",
+          "uuid": "18567993-5b2c-5516-9161-0fb450ca039a",
+          "versionId": "4b5c7804-fa78-592f-a602-cc45bdd682f6",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943053ST29-016.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai",
+          "twinOf": "ST29-016",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1932,7 +3247,10 @@
       "name": "Iai Death Lion Song",
       "names": {
         "en": "Iai Death Lion Song",
-        "ja": "死・獅子歌歌"
+        "ja": "死・獅子歌歌",
+        "fr": "Iai, le chant funèbre du lion",
+        "ko": "사·사자의 노래",
+        "zh-cn": "死·狮子挽歌"
       },
       "category": "Event",
       "cost": 2,
@@ -1951,6 +3269,18 @@
         "ja": {
           "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。その後、自分のライフが2枚以下の場合、相手のコスト3以下のキャラ1枚までを、KOする。",
           "trigger": "【トリガー】カード2枚を引き、自分の手札1枚を捨てる。"
+        },
+        "fr": {
+          "effect": "[Contre] Jusqu'à 1 de vos Leaders ou Personnages gagne +4000 de puissance pour tout le combat. Puis, si vous avez 2 cartes ou moins dans votre Vie, mettez KO jusqu'à 1 Personnage adverse ayant un coût de 3 ou moins.",
+          "trigger": "[Déclenchement] Piochez 2 cartes et défaussez 1 carte de votre main."
+        },
+        "ko": {
+          "effect": "【카운터】이번 배틀 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +4000. 그 후, 자신의 라이프가 2장 이하인 경우, 상대의 코스트 3 이하인 캐릭터를 1장까지 KO 시킨다.",
+          "trigger": "【트리거】카드를 2장 뽑고, 자신의 패 1장을 버린다."
+        },
+        "zh-cn": {
+          "effect": "【反击】本次战斗中，我方最多1张领袖或角色力量+4000。之后，我方生命卡牌不多于2张的场合，将对方最多1张费用不高于3的角色KO。",
+          "trigger": "【触发】抽取2张卡牌，丢弃我方的1张手牌。"
         }
       },
       "keywords": [
@@ -1992,6 +3322,54 @@
           "block": "4",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-017.png",
           "cardSet": "スタートデッキ EGGHEAD【ST-29】",
+          "source": "bandai",
+          "twinOf": "ST29-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-017~fr",
+          "uuid": "376bc05b-7f16-5c27-a8d8-1717a3bae408",
+          "versionId": "e6e9f016-557f-59e2-a22d-45af47467757",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-017.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-017~ko",
+          "uuid": "8b6ad0e5-97de-59fb-8061-405ed95109cc",
+          "versionId": "e6e9f016-557f-59e2-a22d-45af47467757",
+          "language": "ko",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152257_8f84fe652f4b4e609d5d40fac5390b42",
+          "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
+          "source": "bandai",
+          "twinOf": "ST29-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-017_c5969~zh-cn",
+          "uuid": "d5a4755e-1a4d-57b7-a4bd-63d222642fd1",
+          "versionId": "e6e9f016-557f-59e2-a22d-45af47467757",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943053ST29-017.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
           "source": "bandai",
           "twinOf": "ST29-017",
           "finishes": [

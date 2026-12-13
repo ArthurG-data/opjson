@@ -7,7 +7,9 @@
       "name": "Sakazuki",
       "names": {
         "en": "Sakazuki",
-        "ja": "サカズキ"
+        "ja": "サカズキ",
+        "ko": "사카즈키",
+        "zh-cn": "萨卡斯基"
       },
       "category": "Leader",
       "power": 5000,
@@ -27,6 +29,12 @@
         },
         "ja": {
           "effect": "【起動メイン】【ターン1回】③(コストエリアのドン‼を指定の数レストにできる)，自分の手札1枚を捨てることができる：相手のコスト0のキャラ1枚までを、KOする。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】③(코스트 에리어의 두웅!!을 지정된 수만큼 레스트할 수 있다), 자신의 패 1장을 버릴 수 있다: 상대의 코스트 0인 캐릭터를 1장까지 KO시킨다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】【每回合1次】③（可以将费用区中指定数量的咚!!转为休息状态），可以丢弃我方的1张手牌：将对方最多1张费用为0的角色KO。"
         }
       },
       "keywords": [
@@ -73,6 +81,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST06-001~ko",
+          "uuid": "fdcdad90-9aac-5efc-bbfd-47f89d8ba451",
+          "versionId": "8428b006-0356-5375-b570-a8752006c41f",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130141000948",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST06-001_c1816~zh-cn",
+          "uuid": "749dcabd-f149-5cd0-b7ec-6bc83c6656a0",
+          "versionId": "8428b006-0356-5375-b570-a8752006c41f",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166361ST06-001.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-001",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -83,7 +123,9 @@
       "name": "Koby",
       "names": {
         "en": "Koby",
-        "ja": "コビー"
+        "ja": "コビー",
+        "ko": "코비",
+        "zh-cn": "可比"
       },
       "category": "Character",
       "cost": 1,
@@ -104,6 +146,12 @@
         },
         "ja": {
           "effect": "【登場時】自分の手札1枚を捨てることができる：相手のコスト0のキャラ1枚までを、KOする。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 패 1장을 버릴 수 있다: 상대의 코스트 0인 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】可以丢弃我方的1张手牌：将对方最多1张费用为0的角色KO。"
         }
       },
       "keywords": [
@@ -178,6 +226,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST06-002~ko",
+          "uuid": "00ebe9b2-c165-593d-bed9-2a4596d916bc",
+          "versionId": "8ac6a118-bfc2-50e7-84f7-2f36ec903010",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130141110622",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-002_c1817~zh-cn",
+          "uuid": "9d4b6874-397b-5580-896e-fa47796ea504",
+          "versionId": "8ac6a118-bfc2-50e7-84f7-2f36ec903010",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166364ST06-002.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-002_c2430~zh-cn",
+          "uuid": "3cb4f3e2-d80f-54eb-a637-620a55245ab6",
+          "versionId": "45550cd2-5966-58ff-8d2b-2eb48c709025",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1695091492136ST06-002SP.png",
+          "cardSet": "锦标赛2023 3on3宣传包Vol.1",
+          "source": "bandai"
         }
       ]
     },
@@ -188,7 +280,9 @@
       "name": "Jango",
       "names": {
         "en": "Jango",
-        "ja": "ジャンゴ"
+        "ja": "ジャンゴ",
+        "ko": "쟝고",
+        "zh-cn": "强高"
       },
       "category": "Character",
       "cost": 1,
@@ -243,6 +337,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST06-003~ko",
+          "uuid": "a5a96808-b700-5650-bed9-8e06ae7b5375",
+          "versionId": "47675526-3e8e-591b-bedb-8ffec00d8e1c",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130141208229",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-003_c1818~zh-cn",
+          "uuid": "052f4345-a5f5-5fb1-b969-1797d209bbe3",
+          "versionId": "47675526-3e8e-591b-bedb-8ffec00d8e1c",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166365ST06-003.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-003",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -253,7 +379,10 @@
       "name": "Smoker",
       "names": {
         "en": "Smoker",
-        "ja": "スモーカー"
+        "ja": "スモーカー",
+        "fr": "Smoker",
+        "ko": "스모커",
+        "zh-cn": "斯摩格"
       },
       "category": "Character",
       "cost": 5,
@@ -273,6 +402,15 @@
         },
         "ja": {
           "effect": "このキャラは効果でKOされない。\n【ドン!!×1】コスト0のキャラがいる場合、このキャラは【ダブルアタック】を得る。\n(このカードが与えるダメージは2になる)"
+        },
+        "fr": {
+          "effect": "Ce Personnage ne peut pas être mis KO par un effet.\n[DON!! x1] S'il y a un Personnage ayant un coût de 0, ce Personnage gagne [Double attaque].\n(Les dégâts infligés par cette carte passent à 2.)"
+        },
+        "ko": {
+          "effect": "이 캐릭터는 효과로는 KO 당하지 않는다.\n【두웅!!×1】코스트 0인 캐릭터가 있을 경우, 이 캐릭터는 【더블 어택】을 얻는다.\n(이 카드가 주는 대미지는 2가 된다)"
+        },
+        "zh-cn": {
+          "effect": "此角色不会因效果而被KO。\n【咚!!×1】场上存在费用为0的角色的场合，此角色获得【双重攻击】效果。\n（此卡牌给予的伤害变为2）"
         }
       },
       "keywords": [
@@ -320,6 +458,50 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST06-004_p1~fr",
+          "uuid": "a5a4f6db-6b74-54e5-8891-d25a6b35faf6",
+          "versionId": "00b1c26e-f835-52db-a981-66443523b9bd",
+          "language": "fr",
+          "set": "P",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-004_p1.webp",
+          "cardSet": "Dash Pack Vol.1",
+          "source": "bandai"
+        },
+        {
+          "id": "ST06-004~ko",
+          "uuid": "df1bef93-3754-58c6-a1e4-a0920e4053e5",
+          "versionId": "579a8f26-828f-5a9c-b4db-797904877388",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130141316951",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST06-004_c1819~zh-cn",
+          "uuid": "8a946f6a-a554-5442-944b-9eee376c6c1d",
+          "versionId": "579a8f26-828f-5a9c-b4db-797904877388",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166367ST06-004.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-004",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -330,7 +512,9 @@
       "name": "Sengoku",
       "names": {
         "en": "Sengoku",
-        "ja": "センゴク"
+        "ja": "センゴク",
+        "ko": "센고쿠",
+        "zh-cn": "战国"
       },
       "category": "Character",
       "cost": 5,
@@ -351,6 +535,12 @@
         },
         "ja": {
           "effect": "【アタック時】相手のキャラ1枚までを、このターン中、コスト-4。"
+        },
+        "ko": {
+          "effect": "【어택 시】이번 턴 동안, 상대의 캐릭터 1장까지의 코스트 -4."
+        },
+        "zh-cn": {
+          "effect": "【攻击时】本回合中，对方最多1张角色费用-4。"
         }
       },
       "keywords": [
@@ -396,6 +586,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST06-005~ko",
+          "uuid": "d2d921df-302f-5947-a3d5-b58a5734f1cf",
+          "versionId": "14c64686-6502-57d3-861e-d7e313057a67",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130141434589",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-005_c1820~zh-cn",
+          "uuid": "c8ec7c71-5ac9-5bb5-bb91-7f94bfdb04fc",
+          "versionId": "14c64686-6502-57d3-861e-d7e313057a67",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166367ST06-005.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-005",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -406,7 +628,10 @@
       "name": "Tashigi",
       "names": {
         "en": "Tashigi",
-        "ja": "たしぎ"
+        "ja": "たしぎ",
+        "fr": "Tashigi",
+        "ko": "타시기",
+        "zh-cn": "达斯琪"
       },
       "category": "Character",
       "cost": 3,
@@ -427,6 +652,15 @@
         },
         "ja": {
           "effect": "【起動メイン】このキャラをレストにできる：相手のキャラ1枚までを、このターン中、コスト-2。"
+        },
+        "fr": {
+          "effect": "[Activation : Principale] Vous pouvez épuiser ce Personnage : Réduisez de -2 le coût de jusqu'à 1 Personnage adverse pour tout le tour."
+        },
+        "ko": {
+          "effect": "【기동: 메인】이 캐릭터를 레스트할 수 있다: 이번 턴 동안, 상대의 캐릭터 1장까지의 코스트 -2."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以将此角色转为休息状态：本回合中，对方最多1张角色费用-2。"
         }
       },
       "keywords": [
@@ -735,6 +969,134 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST06-006_p1~fr",
+          "uuid": "9add3ccf-995b-519d-a893-f0fd7e200c27",
+          "versionId": "92196ea2-958c-5d8c-a7be-1f47ffcba51b",
+          "language": "fr",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-006_p1.webp",
+          "cardSet": "Pack d’Événement de Sortie ST-15～ST-20",
+          "source": "bandai",
+          "twinOf": "ST06-006_p1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-006_p2~fr",
+          "uuid": "e7fdba38-a48d-5a10-b4a4-e99ceaf09733",
+          "versionId": "391872d9-9a3c-5315-8fa7-62e21805e5ce",
+          "language": "fr",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-006_p2.webp",
+          "cardSet": "Pack Winner d’Événement de Sortie ST-15～ST-20",
+          "source": "bandai"
+        },
+        {
+          "id": "ST06-006~ko",
+          "uuid": "2774700c-1c18-5b85-9623-83cffc960b79",
+          "versionId": "9de8b261-aafc-5113-a490-25a87bf522c0",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130141560863",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-006",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-006_p1~ko",
+          "uuid": "5face332-2b37-54f8-8dc2-3e616dadabd0",
+          "versionId": "92196ea2-958c-5d8c-a7be-1f47ffcba51b",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202411040430414576",
+          "cardSet": "【프로모션】 스탠다드 배틀 2024 Vol.3",
+          "source": "bandai",
+          "twinOf": "ST06-006_p1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-006_p2~ko",
+          "uuid": "a1e28935-9bad-5431-b569-6521ce2b0834",
+          "versionId": "07450dfd-d5ee-5696-9a4c-97cf2a9b88d0",
+          "language": "ko",
+          "set": "OP08",
+          "rarity": "SP CARD",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250918_215607_aecc331b65",
+          "cardSet": "[OPK-08] 부스터 팩 두 전설",
+          "source": "bandai",
+          "twinOf": "ST06-006_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST06-006_c1821~zh-cn",
+          "uuid": "91cf70e8-67a7-5595-a02c-ebb79b43ca2f",
+          "versionId": "9de8b261-aafc-5113-a490-25a87bf522c0",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166368ST06-006.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-006",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-006_c2194~zh-cn",
+          "uuid": "2531afbb-82b7-5d2d-b9e1-3770f5a9d87e",
+          "versionId": "270a34ae-147a-5157-8263-ba696f09519f",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1686120660542ST06-006.png",
+          "cardSet": "标准对战包Vol.3",
+          "source": "bandai"
+        },
+        {
+          "id": "ST06-006_c3185~zh-cn",
+          "uuid": "28e53990-ee96-54e1-a3fe-8feef658a259",
+          "versionId": "0a485949-b1c7-5596-b3ee-d92c45d49118",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1716796060725ST06-006_03.png",
+          "cardSet": "锦标赛2024 参加纪念宣传包B",
+          "source": "bandai"
+        },
+        {
+          "id": "ST06-006_c3362~zh-cn",
+          "uuid": "909600aa-4297-59cd-a34e-0dafaabc37cd",
+          "versionId": "afa34ec9-d6bf-5c85-940a-90cb83192cb2",
+          "language": "zh-cn",
+          "set": "OP08",
+          "rarity": "SP CARD",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1720666299301ST06-006_03.png",
+          "cardSet": "补充包 传说的强者【OPC-08】",
+          "source": "bandai"
         }
       ]
     },
@@ -745,7 +1107,9 @@
       "name": "Tsuru",
       "names": {
         "en": "Tsuru",
-        "ja": "つる"
+        "ja": "つる",
+        "ko": "츠루",
+        "zh-cn": "阿鹤（海军）"
       },
       "category": "Character",
       "cost": 2,
@@ -766,6 +1130,12 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)"
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）"
         }
       },
       "keywords": [
@@ -811,6 +1181,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST06-007~ko",
+          "uuid": "e8b9ad04-2f53-57bf-8309-f531d405686d",
+          "versionId": "b1ff4ee9-c351-5a03-8392-21c7b46ede07",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130142051728",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-007",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-007_c1822~zh-cn",
+          "uuid": "2f1ab536-6056-5ccd-b4f5-4e4d577579e5",
+          "versionId": "b1ff4ee9-c351-5a03-8392-21c7b46ede07",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166368ST06-007.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-007",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -821,7 +1223,10 @@
       "name": "Hina",
       "names": {
         "en": "Hina",
-        "ja": "ヒナ"
+        "ja": "ヒナ",
+        "fr": "Hina",
+        "ko": "히나",
+        "zh-cn": "日奈"
       },
       "category": "Character",
       "cost": 3,
@@ -841,6 +1246,15 @@
         },
         "ja": {
           "effect": "【登場時】相手のキャラ1枚までを、このターン中、コスト-4。"
+        },
+        "fr": {
+          "effect": "[Jouée] Réduisez de −4 le coût de jusqu'à 1 Personnage adverse pour tout le tour."
+        },
+        "ko": {
+          "effect": "【등장 시】이번 턴 동안, 상대의 캐릭터 1장까지의 코스트 -4."
+        },
+        "zh-cn": {
+          "effect": "【登场时】本回合中，对方最多1张角色费用-4。"
         }
       },
       "keywords": [
@@ -1055,6 +1469,106 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST06-008_p1~fr",
+          "uuid": "94c3fc8b-9e5c-5eab-a38d-1f1535d70846",
+          "versionId": "60c0a07f-befa-56ac-ad2c-e3cce8b125e7",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-008_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST06-008_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST06-008_r1~fr",
+          "uuid": "3d270670-c879-50d1-8e3f-55e865127da5",
+          "versionId": "6f9599ba-3c67-53f9-b0a7-b8560b059423",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-008_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST06-008_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-008~ko",
+          "uuid": "976ba892-f8d6-5fab-b390-c69131ff80b0",
+          "versionId": "ce301870-af5d-59b3-ba36-81e54d5d457f",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130142128215",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-008_c1823~zh-cn",
+          "uuid": "66fb0dd4-32e9-5f55-98be-36c943a509f5",
+          "versionId": "ce301870-af5d-59b3-ba36-81e54d5d457f",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166368ST06-008.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-008_c3396~zh-cn",
+          "uuid": "6a989353-e1fd-5faf-8329-02d5e32903d7",
+          "versionId": "f7f76b15-f94f-515a-9886-9cf51e556186",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1722497396452ST06-008_01.png",
+          "cardSet": "豪华卡牌收藏 精选套装 Vol.2",
+          "source": "bandai"
+        },
+        {
+          "id": "ST06-008_c5172~zh-cn",
+          "uuid": "221eeffa-7df7-5b5f-898f-2a9c51209f68",
+          "versionId": "ce2ee358-48bd-5f9a-a1e6-2ca9ceaabd28",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895741ST06-008_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST06-008_c5173~zh-cn",
+          "uuid": "4257248e-99c5-5093-8990-4549e6782175",
+          "versionId": "600d1d35-2663-524e-8d04-dca0aefc2cc2",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895742ST06-008_03.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -1065,7 +1579,9 @@
       "name": "Fullbody",
       "names": {
         "en": "Fullbody",
-        "ja": "フルボディ"
+        "ja": "フルボディ",
+        "ko": "풀보디",
+        "zh-cn": "赫波迪"
       },
       "category": "Character",
       "cost": 2,
@@ -1120,6 +1636,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST06-009~ko",
+          "uuid": "06c0d02c-a8a1-578f-9314-d2515695ed4b",
+          "versionId": "13be5043-febc-54e2-ad82-b76698c92193",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130142192381",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-009",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-009_c1824~zh-cn",
+          "uuid": "2a6383fd-e74c-5ac4-8e3e-9fa1bd068e44",
+          "versionId": "13be5043-febc-54e2-ad82-b76698c92193",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166368ST06-009.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-009",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1130,7 +1678,10 @@
       "name": "Helmeppo",
       "names": {
         "en": "Helmeppo",
-        "ja": "ヘルメッポ"
+        "ja": "ヘルメッポ",
+        "fr": "Hermep",
+        "ko": "헤르메포",
+        "zh-cn": "希路麦波"
       },
       "category": "Character",
       "cost": 2,
@@ -1151,6 +1702,15 @@
         },
         "ja": {
           "effect": "【登場時】相手のキャラ1枚までを、このターン中、コスト-3。"
+        },
+        "fr": {
+          "effect": "[Jouée] Réduisez de -3 le coût de jusqu'à 1 Personnage adverse pour tout le tour."
+        },
+        "ko": {
+          "effect": "【등장 시】이번 턴 동안, 상대의 캐릭터 1장까지의 코스트 -3."
+        },
+        "zh-cn": {
+          "effect": "【登场时】本回合中，对方最多1张角色费用-3。"
         }
       },
       "keywords": [
@@ -1356,6 +1916,118 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST06-010_p1~fr",
+          "uuid": "4ab2701f-932d-535f-afdb-170d29222a32",
+          "versionId": "f7bbe605-13a6-51b3-8dd3-b0dc555f24d8",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-010_p1.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST06-010_p2~fr",
+          "uuid": "6dfba9a0-67b3-56e9-8350-e43eff51522c",
+          "versionId": "d4e3cc6c-e67d-5feb-a504-94a4cebdf533",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-010_p2.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST06-010_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST06-010_p3~fr",
+          "uuid": "d9a64ff7-ad6e-5ab4-8d4c-e7fa6d7b5989",
+          "versionId": "ef365ecc-898c-5ca7-a3b5-9a0957600be9",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-010_p3.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST06-010_p3",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST06-010~ko",
+          "uuid": "c817481c-dd8c-5c1f-ac2d-c1c3dc32a751",
+          "versionId": "0ff9b1ed-0942-5433-add7-41708b91c0a8",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130142271252",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-010",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-010_c1825~zh-cn",
+          "uuid": "cf20e407-8ec0-5811-acca-60759f4617ee",
+          "versionId": "0ff9b1ed-0942-5433-add7-41708b91c0a8",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166369ST06-010.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-010",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-010_c3711~zh-cn",
+          "uuid": "4afecd68-afb2-5ccd-b6e1-faf4d6a0b953",
+          "versionId": "efe355ac-4396-50f3-8378-9ffbcfe15a20",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190580ST06-010_05.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST06-010_c3712~zh-cn",
+          "uuid": "005927f1-6c15-5b86-9b3f-2298d54c28c5",
+          "versionId": "ebced87d-e946-50e9-8a0e-7ea6bd95cce4",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190581ST06-010_06.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST06-010_c3713~zh-cn",
+          "uuid": "3a67c13c-3dbd-51bf-b5f9-08dc4eb30b38",
+          "versionId": "f49839d6-2e2f-5570-b30f-d27999dc7220",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190582ST06-010_07.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
         }
       ]
     },
@@ -1366,7 +2038,9 @@
       "name": "Momonga",
       "names": {
         "en": "Momonga",
-        "ja": "モモンガ"
+        "ja": "モモンガ",
+        "ko": "모몬가",
+        "zh-cn": "鼯鼠"
       },
       "category": "Character",
       "cost": 4,
@@ -1422,6 +2096,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST06-011~ko",
+          "uuid": "c0c5d276-52df-5f3d-bbed-3c2b24f85c50",
+          "versionId": "6b401a08-dfc1-5719-8a58-5411d91d527d",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130142364531",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-011",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-011_c1826~zh-cn",
+          "uuid": "7dbdeab2-6d74-573f-8d80-84cf32c5275f",
+          "versionId": "6b401a08-dfc1-5719-8a58-5411d91d527d",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166369ST06-011.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-011",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1432,7 +2138,9 @@
       "name": "Monkey.D.Garp",
       "names": {
         "en": "Monkey.D.Garp",
-        "ja": "モンキー・D・ガープ"
+        "ja": "モンキー・D・ガープ",
+        "ko": "몽키 D. 가프",
+        "zh-cn": "蒙奇·D·戈普"
       },
       "category": "Character",
       "cost": 5,
@@ -1452,6 +2160,12 @@
         },
         "ja": {
           "effect": "【起動メイン】自分の手札1枚を捨て、このキャラをレストにできる：相手のコスト4以下のキャラ1枚までを、KOする。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】자신의 패 1장을 버리고, 이 캐릭터를 레스트할 수 있다: 상대의 코스트 4 이하인 캐릭터를 1장까지 KO시킨다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以丢弃我方的1张手牌，将此角色转为休息状态：将对方最多1张费用不高于4的角色KO。"
         }
       },
       "keywords": [
@@ -1525,6 +2239,50 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST06-012~ko",
+          "uuid": "5e2826bc-18e6-5f29-91ef-95814ce19c00",
+          "versionId": "b155011b-b570-5b43-8388-2fa245e4a1c9",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130142440552",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-012",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST06-012_c1827~zh-cn",
+          "uuid": "b2f4be0f-273f-540f-9c62-46cc89372095",
+          "versionId": "b155011b-b570-5b43-8388-2fa245e4a1c9",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166369ST06-012.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-012",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST06-012_c3381~zh-cn",
+          "uuid": "946fc7cf-38c8-5a62-a2d0-7bec1181b859",
+          "versionId": "dfeb4020-aae3-56f1-8aec-9bbe2b1f3411",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1722421427441ST06-012_03.png",
+          "cardSet": "锦标赛2024",
+          "source": "bandai"
         }
       ]
     },
@@ -1535,7 +2293,9 @@
       "name": "T-Bone",
       "names": {
         "en": "T-Bone",
-        "ja": "Tボーン"
+        "ja": "Tボーン",
+        "ko": "T본",
+        "zh-cn": "T彭"
       },
       "category": "Character",
       "cost": 3,
@@ -1591,6 +2351,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST06-013~ko",
+          "uuid": "194b1d37-71a9-5308-98cb-f7d1648874f1",
+          "versionId": "361a0c86-13a1-593b-8164-fbf7f9e7839d",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130142528520",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-013",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-013_c1828~zh-cn",
+          "uuid": "d172d742-95de-5a5c-8d3b-6452aaf3b2eb",
+          "versionId": "361a0c86-13a1-593b-8164-fbf7f9e7839d",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166369ST06-013.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-013",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1601,7 +2393,10 @@
       "name": "Shockwave",
       "names": {
         "en": "Shockwave",
-        "ja": "衝撃波"
+        "ja": "衝撃波",
+        "fr": "Onde de choc",
+        "ko": "충격파",
+        "zh-cn": "冲击波"
       },
       "category": "Event",
       "cost": 2,
@@ -1619,6 +2414,18 @@
         "ja": {
           "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。その後、相手のアクティブのコスト3以下のキャラ1枚までを、KOする。",
           "trigger": "【トリガー】相手のコスト4以下のキャラ1枚までを、KOする。"
+        },
+        "fr": {
+          "effect": "[Contre] Jusqu'à 1 de vos Leaders ou Personnages gagne +4000 de puissance pour tout le combat. Puis, mettez KO jusqu'à 1 Personnage adverse redressé ayant un coût de 3 ou moins.",
+          "trigger": "[Déclenchement] Mettez KO jusqu'à 1 Personnage adverse ayant un coût de 4 ou moins."
+        },
+        "ko": {
+          "effect": "【카운터】이번 배틀 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +4000. 그 후, 상대의 액티브 상태이고 코스트 3 이하인 캐릭터를 1장까지 KO 시킨다.",
+          "trigger": "상대의 코스트 4 이하인 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "【反击】本次战斗中，我方最多1张领袖或角色力量+4000。之后，将对方最多1张活跃状态且费用不高于3的角色KO。",
+          "trigger": "【触发】将对方最多1张费用不高于4的角色KO。"
         }
       },
       "keywords": [
@@ -1785,6 +2592,118 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST06-014_p1~fr",
+          "uuid": "fcada4c1-261f-59bf-8220-5ba1a687a15e",
+          "versionId": "ec7a8a35-b79a-5b41-ac9d-18904ced766a",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-014_p1.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST06-014_p2~fr",
+          "uuid": "ff4d99a7-a051-55e1-b826-e9807dd29d41",
+          "versionId": "33b9f4e2-6e4f-527c-8aa9-014edded3a4a",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-014_p2.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST06-014_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST06-014_p3~fr",
+          "uuid": "a3c31647-0654-543e-9a57-5dc312f24ac7",
+          "versionId": "8d0600f2-48a6-559d-9f4c-6edecda32053",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-014_p3.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST06-014_p3",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST06-014~ko",
+          "uuid": "01923d48-2c39-5180-a14c-ea746a2fb399",
+          "versionId": "eb9578fc-fade-59e8-a768-ddd8d78d3d6f",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130143018161",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-014",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-014_c1829~zh-cn",
+          "uuid": "a28499b9-08ec-5325-9f03-8645c1fd2ac5",
+          "versionId": "eb9578fc-fade-59e8-a768-ddd8d78d3d6f",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166370ST06-014.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-014",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-014_c3714~zh-cn",
+          "uuid": "dec38e99-c774-5f8b-becb-b7b1883cb1f1",
+          "versionId": "558601fc-86d0-5038-9dd4-cdf7c5100558",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190582ST06-014_05.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST06-014_c3715~zh-cn",
+          "uuid": "606a1152-e26a-5f76-88fc-db0f6360d39f",
+          "versionId": "a4b22a1d-4aa7-54bc-bd1b-f1493aa476f0",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190582ST06-014_06.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST06-014_c3716~zh-cn",
+          "uuid": "9e45b7a3-0b73-5e49-b1e9-bd347a72322a",
+          "versionId": "716666eb-9964-5055-bc28-108f0849249a",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190583ST06-014_07.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
         }
       ]
     },
@@ -1795,7 +2714,9 @@
       "name": "Great Eruption",
       "names": {
         "en": "Great Eruption",
-        "ja": "大噴火"
+        "ja": "大噴火",
+        "ko": "대분화",
+        "zh-cn": "大喷火"
       },
       "category": "Event",
       "cost": 1,
@@ -1813,6 +2734,14 @@
         "ja": {
           "effect": "【メイン】カード1枚を引く。その後、相手のキャラ1枚までを、このターン中、コスト-2。",
           "trigger": "【トリガー】相手は自身の手札1枚を選び、捨てる。"
+        },
+        "ko": {
+          "effect": "【메인】카드를 1장 뽑는다. 그 후, 이번 턴 동안, 상대의 캐릭터 1장까지의 코스트 -2.",
+          "trigger": "상대는 자신의 패 1장을 버린다."
+        },
+        "zh-cn": {
+          "effect": "【主要】抽取1张卡牌。之后，本回合中，对方最多1张角色费用-2。",
+          "trigger": "【触发】对方选择并丢弃其1张手牌。"
         }
       },
       "keywords": [
@@ -1859,6 +2788,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST06-015~ko",
+          "uuid": "33e4ae9a-1836-5074-a6f2-2f47a03d8584",
+          "versionId": "a7b560c6-f5ba-5f7d-af09-62ebc8337fe0",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130143123597",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-015",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-015_c1830~zh-cn",
+          "uuid": "177d2e3d-4fe1-5d04-bed9-74d14f86e775",
+          "versionId": "a7b560c6-f5ba-5f7d-af09-62ebc8337fe0",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166370ST06-015.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-015",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1869,7 +2830,9 @@
       "name": "White Out",
       "names": {
         "en": "White Out",
-        "ja": "ホワイト・アウト"
+        "ja": "ホワイト・アウト",
+        "ko": "화이트 아웃",
+        "zh-cn": "白色烟雾弹"
       },
       "category": "Event",
       "cost": 1,
@@ -1887,6 +2850,14 @@
         "ja": {
           "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+2000。",
           "trigger": "【トリガー】カード1枚を引き、自分のキャラは、このターン中、KOされない。"
+        },
+        "ko": {
+          "effect": "【카운터】이번 배틀 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +2000.",
+          "trigger": "카드를 1장 뽑고, 이번 턴 동안, 자신의 캐릭터는 KO당하지 않는다."
+        },
+        "zh-cn": {
+          "effect": "【反击】本次战斗中，我方最多1张领袖或角色力量+2000。",
+          "trigger": "【触发】抽取1张卡牌，本回合中，我方的角色不会被KO。"
         }
       },
       "keywords": [
@@ -1933,6 +2904,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST06-016~ko",
+          "uuid": "9c5ff544-2c1d-5e12-877a-78a159bd2af6",
+          "versionId": "682250ca-42f8-5ff6-8998-bceb22f01092",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130143220790",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-016",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-016_c1831~zh-cn",
+          "uuid": "82aa974a-21b1-5b7c-953c-fde534a4128f",
+          "versionId": "682250ca-42f8-5ff6-8998-bceb22f01092",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166370ST06-016.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-016",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1943,7 +2946,9 @@
       "name": "Navy HQ",
       "names": {
         "en": "Navy HQ",
-        "ja": "海軍本部"
+        "ja": "海軍本部",
+        "ko": "해군본부",
+        "zh-cn": "海军本部"
       },
       "category": "Stage",
       "cost": 1,
@@ -1959,6 +2964,12 @@
         },
         "ja": {
           "effect": "【登場時】相手のキャラ1枚までを、このターン中、コスト-1。\n【起動メイン】このステージをレストにできる：自分のリーダーが特徴《海軍》を持つ場合、相手のキャラ1枚までを、このターン中、コスト-1。"
+        },
+        "ko": {
+          "effect": "【등장 시】이번 턴 동안, 상대의 캐릭터 1장까지의 코스트 -1.\n【기동: 메인】이 스테이지를 레스트할 수 있다: 자신의 리더가 《해군》 특징을 가진 경우, 이번 턴 동안, 상대의 캐릭터 1장까지의 코스트 -1."
+        },
+        "zh-cn": {
+          "effect": "【登场时】本回合中，对方最多1张角色费用-1。\n【启动主要】可以将此舞台转为休息状态：我方领袖拥有《海军》特征的场合，本回合中，对方最多1张角色费用-1。"
         }
       },
       "keywords": [
@@ -2000,6 +3011,38 @@
           "block": "1",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-017.png",
           "cardSet": "海軍【ST-06】",
+          "source": "bandai",
+          "twinOf": "ST06-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-017~ko",
+          "uuid": "7e22a940-1433-5c77-ab9f-c8cd4968ea53",
+          "versionId": "2fb26694-bc50-5085-85c4-3f08c39b189e",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130143285322",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-017_c1832~zh-cn",
+          "uuid": "3e4ede2e-f009-592e-ab15-95907cddb39d",
+          "versionId": "2fb26694-bc50-5085-85c4-3f08c39b189e",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166370ST06-017.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
           "source": "bandai",
           "twinOf": "ST06-017",
           "finishes": [

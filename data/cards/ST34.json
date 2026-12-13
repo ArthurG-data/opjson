@@ -7,7 +7,9 @@
       "name": "Charlotte Katakuri",
       "names": {
         "en": "Charlotte Katakuri",
-        "ja": "シャーロット・カタクリ"
+        "ja": "シャーロット・カタクリ",
+        "fr": "Charlotte Katakuri",
+        "zh-cn": "夏洛特·卡塔库栗"
       },
       "category": "Character",
       "cost": 5,
@@ -27,6 +29,12 @@
         },
         "ja": {
           "effect": "【自分のターン中】【ターン1回】自分の場のドン!!がドン!!デッキに戻された時、自分のリーダーが特徴《ビッグ・マム海賊団》を持つ場合、ドン!!デッキからドン!!2枚までを、レストで追加する。\n【KO時】自分の手札からパワー8000以下のキャラカード1枚までを、登場させる。"
+        },
+        "fr": {
+          "effect": "[Votre tour] [Une fois par tour] Quand une carte DON!! de votre terrain est renvoyée à votre deck DON!!, si votre Leader est de type {Équipage de Big Mom}, ajoutez jusqu'à 2 cartes DON!! épuisées de votre deck DON!!.\n[En cas de KO] Jouez jusqu'à 1 carte Personnage de votre main ayant 8000 de puissance ou moins."
+        },
+        "zh-cn": {
+          "effect": "【我方的回合中】【每回合1次】当我方场上的咚!!放回咚!!卡组时，我方领袖拥有《大妈海盗团》特征的场合，从咚!!卡组中追加最多2张休息状态的咚!!。\n【KO时】将我方手牌中最多1张力量不高于8000的角色卡牌登场。"
         }
       },
       "keywords": [
@@ -75,6 +83,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST34-001~fr",
+          "uuid": "cd451109-d792-5788-93d1-f77e5f99dc4f",
+          "versionId": "73c3cf0e-cdff-5bc5-abed-b7c7ca8284de",
+          "language": "fr",
+          "set": "ST34",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST34-001.webp",
+          "cardSet": "DECK POUR DÉBUTANT -VIOLET Charlotte Katakuri- [ST-34]",
+          "source": "bandai",
+          "twinOf": "ST34-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST34-001_c6740~zh-cn",
+          "uuid": "6cf03d33-5bbb-5d6c-8dfa-a468bfbec1ca",
+          "versionId": "73c3cf0e-cdff-5bc5-abed-b7c7ca8284de",
+          "language": "zh-cn",
+          "set": "ST31-ST34",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250856737ST34-001.png",
+          "cardSet": "基本卡组 红色蒙奇·D·路飞&紫色夏洛特·卡塔库栗【STC31&34】",
+          "source": "bandai",
+          "twinOf": "ST34-001",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -85,7 +125,9 @@
       "name": "Charlotte Cracker",
       "names": {
         "en": "Charlotte Cracker",
-        "ja": "シャーロット・クラッカー"
+        "ja": "シャーロット・クラッカー",
+        "fr": "Charlotte Cracker",
+        "zh-cn": "夏洛特·克力架"
       },
       "category": "Character",
       "cost": 4,
@@ -106,6 +148,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のリーダーが特徴《ビッグ・マム海賊団》を持つ場合、ドン!!デッキからドン!!1枚までを、レストで追加する。その後、相手のコスト2以下のキャラ1枚までを、KOする。"
+        },
+        "fr": {
+          "effect": "[Jouée] Si votre Leader est de type {Équipage de Big Mom}, ajoutez jusqu'à 1 carte DON!! épuisée de votre deck DON!!. Puis, mettez KO jusqu'à 1 Personnage adverse ayant un coût de 2 ou moins."
+        },
+        "zh-cn": {
+          "effect": "【登场时】我方领袖拥有《大妈海盗团》特征的场合，从咚!!卡组中追加最多1张休息状态的咚!!。之后，将对方最多1张费用不高于2的角色KO。"
         }
       },
       "keywords": [
@@ -152,6 +200,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST34-002~fr",
+          "uuid": "821392b6-20fc-57d6-9a8f-cd48f7014612",
+          "versionId": "1a64ecdb-fa5d-5c6a-8467-0ad064c91693",
+          "language": "fr",
+          "set": "ST34",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST34-002.webp",
+          "cardSet": "DECK POUR DÉBUTANT -VIOLET Charlotte Katakuri- [ST-34]",
+          "source": "bandai",
+          "twinOf": "ST34-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST34-002_c6741~zh-cn",
+          "uuid": "78895367-4033-554b-afa6-32baecb43c1c",
+          "versionId": "1a64ecdb-fa5d-5c6a-8467-0ad064c91693",
+          "language": "zh-cn",
+          "set": "ST31-ST34",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250856737ST34-002.png",
+          "cardSet": "基本卡组 红色蒙奇·D·路飞&紫色夏洛特·卡塔库栗【STC31&34】",
+          "source": "bandai",
+          "twinOf": "ST34-002",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -162,7 +242,9 @@
       "name": "Charlotte Brulee",
       "names": {
         "en": "Charlotte Brulee",
-        "ja": "シャーロット・ブリュレ"
+        "ja": "シャーロット・ブリュレ",
+        "fr": "Charlotte Brûlée",
+        "zh-cn": "夏洛特·布蕾"
       },
       "category": "Character",
       "cost": 1,
@@ -183,6 +265,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のデッキの上から3枚を見て、特徴《ビッグ・マム海賊団》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        },
+        "fr": {
+          "effect": "[Jouée] Regardez 3 cartes du dessus de votre deck, révélez jusqu'à 1 carte de type {Équipage de Big Mom} et ajoutez-la à votre main. Puis, placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix."
+        },
+        "zh-cn": {
+          "effect": "【登场时】确认我方卡组最上方的3张卡牌，公开其中最多1张拥有《大妈海盗团》特征的卡牌并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方。"
         }
       },
       "keywords": [
@@ -229,6 +317,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST34-003~fr",
+          "uuid": "e9478cd2-9ddc-59ee-869a-4f2e41b90bf9",
+          "versionId": "0a45deab-69bb-5abd-a4d9-f09fcf1c04c0",
+          "language": "fr",
+          "set": "ST34",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST34-003.webp",
+          "cardSet": "DECK POUR DÉBUTANT -VIOLET Charlotte Katakuri- [ST-34]",
+          "source": "bandai",
+          "twinOf": "ST34-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST34-003_c6742~zh-cn",
+          "uuid": "6b622279-c061-5ad5-821c-c3b1f4e1ae82",
+          "versionId": "0a45deab-69bb-5abd-a4d9-f09fcf1c04c0",
+          "language": "zh-cn",
+          "set": "ST31-ST34",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250856738ST34-003.png",
+          "cardSet": "基本卡组 红色蒙奇·D·路飞&紫色夏洛特·卡塔库栗【STC31&34】",
+          "source": "bandai",
+          "twinOf": "ST34-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST34-003_c6808~zh-cn",
+          "uuid": "05de6098-f560-56a9-8cda-8b24cbbaa771",
+          "versionId": "b9138835-7ee4-57a2-b78b-dabfbb983de1",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783303652619ST34-003_01.png",
+          "cardSet": "宣传卡包",
+          "source": "bandai"
         }
       ]
     },
@@ -239,7 +371,9 @@
       "name": "Charlotte Linlin",
       "names": {
         "en": "Charlotte Linlin",
-        "ja": "シャーロット・リンリン"
+        "ja": "シャーロット・リンリン",
+        "fr": "Charlotte Linlin",
+        "zh-cn": "夏洛特･玲玲"
       },
       "category": "Character",
       "cost": 10,
@@ -260,6 +394,12 @@
         },
         "ja": {
           "effect": "【登場時】ドン!!-4,自分の手札1枚を捨てることができる：自分のデッキの上から1枚までを、ライフの上に加える。その後、相手のキャラ1枚までを、このターン中、元々のパワー0にする。"
+        },
+        "fr": {
+          "effect": "[Jouée] DON!! −4 ; vous pouvez défausser 1 carte de votre main : Ajoutez au-dessus de votre Vie jusqu'à 1 carte du dessus de votre deck. Puis, passez à 0 la puissance de base de jusqu'à 1 Personnage adverse pour tout le tour."
+        },
+        "zh-cn": {
+          "effect": "【登场时】咚!!-4，可以丢弃我方的1张手牌：将我方卡组最上方的最多1张卡牌加入生命区最上方。之后，本回合中，对方最多1张角色原本的力量变为0。"
         }
       },
       "keywords": [
@@ -351,6 +491,78 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST34-004~fr",
+          "uuid": "91e4bf61-beda-5ffa-8242-a2c4db09a3e4",
+          "versionId": "f1a4ea7d-1ed8-520f-84e3-144f0f6f8230",
+          "language": "fr",
+          "set": "ST34",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST34-004.webp",
+          "cardSet": "DECK POUR DÉBUTANT -VIOLET Charlotte Katakuri- [ST-34]",
+          "source": "bandai",
+          "twinOf": "ST34-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST34-004_p1~fr",
+          "uuid": "9c90d353-366e-5f39-a5ad-604e830dc6bf",
+          "versionId": "80567ee9-66db-5104-a70a-55ae2b50e17d",
+          "language": "fr",
+          "set": "OP18",
+          "rarity": "SP CARD",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST34-004_p1.webp",
+          "cardSet": "BOOSTER -LA DOMINATION DE DIEU- [OP-18]",
+          "source": "bandai",
+          "twinOf": "ST34-004_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST34-004_c6743~zh-cn",
+          "uuid": "e9d0496f-2259-5f2c-8cb3-3a4d49c0afc1",
+          "versionId": "f1a4ea7d-1ed8-520f-84e3-144f0f6f8230",
+          "language": "zh-cn",
+          "set": "ST31-ST34",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250856738ST34-004.png",
+          "cardSet": "基本卡组 红色蒙奇·D·路飞&紫色夏洛特·卡塔库栗【STC31&34】",
+          "source": "bandai",
+          "twinOf": "ST34-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST34-004_c7324~zh-cn",
+          "uuid": "4d04d0ad-b2e5-54e8-bad7-8a410ca6ed60",
+          "versionId": "36582186-7794-57ae-85ca-cdee2457a47a",
+          "language": "zh-cn",
+          "set": "OP18",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/0c7659d34b7d4f86a5612ce30f249247/ST34-004_01.png",
+          "cardSet": "补充包 神之支配【OP-18】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST34-004_c7366~zh-cn",
+          "uuid": "03902935-8966-5215-aa56-8ab9c2e8bb17",
+          "versionId": "0362e2bf-ca52-55dc-9984-ddf78d1ae32f",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/e8453b9088d84d02a04819f453505e85/ST34-004_02.png",
+          "cardSet": "限定商品收录卡牌",
+          "source": "bandai"
         }
       ]
     },
@@ -361,7 +573,9 @@
       "name": "Baron Tamago & Pekoms",
       "names": {
         "en": "Baron Tamago & Pekoms",
-        "ja": "タマゴ男爵＆ペコムズ"
+        "ja": "タマゴ男爵＆ペコムズ",
+        "fr": "Baron Delœuf et Pekoms",
+        "zh-cn": "蛋蛋男爵&扁姆兹"
       },
       "category": "Character",
       "cost": 3,
@@ -383,6 +597,12 @@
         },
         "ja": {
           "effect": "【アタック時】ドン!!-1：相手の元々のパワー2000以下のキャラ1枚までを、KOする。"
+        },
+        "fr": {
+          "effect": "[En attaquant] DON!! −1 : Mettez KO jusqu'à 1 Personnage adverse ayant 2000 de puissance de base ou moins."
+        },
+        "zh-cn": {
+          "effect": "【攻击时】咚!!-1：将对方最多1张原本的力量不高于2000的角色KO。"
         }
       },
       "keywords": [
@@ -425,6 +645,38 @@
           "block": "5",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST34-005.png",
           "cardSet": "スタートデッキ 紫 シャーロット・カタクリ【ST-34】",
+          "source": "bandai",
+          "twinOf": "ST34-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST34-005~fr",
+          "uuid": "8c44e6cf-9f9e-590a-aff7-ff107df5ca90",
+          "versionId": "7139a2c3-88ae-55ee-8df8-f16d4b83aa1c",
+          "language": "fr",
+          "set": "ST34",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST34-005.webp",
+          "cardSet": "DECK POUR DÉBUTANT -VIOLET Charlotte Katakuri- [ST-34]",
+          "source": "bandai",
+          "twinOf": "ST34-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST34-005_c6744~zh-cn",
+          "uuid": "6f2bb2b0-6012-5f78-a8a5-8dbe4e2a1c84",
+          "versionId": "7139a2c3-88ae-55ee-8df8-f16d4b83aa1c",
+          "language": "zh-cn",
+          "set": "ST31-ST34",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250856739ST34-005.png",
+          "cardSet": "基本卡组 红色蒙奇·D·路飞&紫色夏洛特·卡塔库栗【STC31&34】",
           "source": "bandai",
           "twinOf": "ST34-005",
           "finishes": [

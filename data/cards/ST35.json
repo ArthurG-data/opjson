@@ -7,7 +7,9 @@
       "name": "Hack",
       "names": {
         "en": "Hack",
-        "ja": "ハック"
+        "ja": "ハック",
+        "fr": "Hack",
+        "zh-cn": "哈库"
       },
       "category": "Character",
       "cost": 4,
@@ -30,6 +32,12 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】相手の元々のパワー2000以下のキャラ1枚までを、KOする。"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Jouée] Mettez KO jusqu'à 1 Personnage adverse ayant 2000 de puissance de base ou moins."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】将对方最多1张原本的力量不高于2000的角色KO。"
         }
       },
       "keywords": [
@@ -77,6 +85,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST35-001~fr",
+          "uuid": "b9b5ba37-1038-5e78-a7da-5011c5aec7e5",
+          "versionId": "7ca795b5-e663-54c2-a34c-9b5b7b483aa3",
+          "language": "fr",
+          "set": "ST35",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST35-001.webp",
+          "cardSet": "DECK POUR DÉBUTANT -ROUGE/NOIR Sabo- [ST-35]",
+          "source": "bandai",
+          "twinOf": "ST35-001",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST35-001_c6785~zh-cn",
+          "uuid": "667bf3ae-c1d2-56eb-8944-73e6126f4a66",
+          "versionId": "7ca795b5-e663-54c2-a34c-9b5b7b483aa3",
+          "language": "zh-cn",
+          "set": "ST33-ST35",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250836527ST35-001.png",
+          "cardSet": "基本卡组 红黑萨波&蓝色库赞【STC35&33】",
+          "source": "bandai",
+          "twinOf": "ST35-001",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -87,7 +127,9 @@
       "name": "Lindbergh",
       "names": {
         "en": "Lindbergh",
-        "ja": "リンドバーグ"
+        "ja": "リンドバーグ",
+        "fr": "Lindbergh",
+        "zh-cn": "林德巴古"
       },
       "category": "Character",
       "cost": 4,
@@ -109,6 +151,12 @@
         },
         "ja": {
           "effect": "【登場時】相手のキャラ1枚までを、このターン中、パワー-3000。"
+        },
+        "fr": {
+          "effect": "[Jouée] Jusqu'à 1 Personnage adverse reçoit −3000 de puissance pour tout le tour."
+        },
+        "zh-cn": {
+          "effect": "【登场时】本回合中，对方最多1张角色力量-3000。"
         }
       },
       "keywords": [
@@ -155,6 +203,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST35-002~fr",
+          "uuid": "586eb00c-076e-5ca9-8632-25ad826e14fc",
+          "versionId": "c0a76dca-c473-564b-bfbb-31712b72eeb6",
+          "language": "fr",
+          "set": "ST35",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST35-002.webp",
+          "cardSet": "DECK POUR DÉBUTANT -ROUGE/NOIR Sabo- [ST-35]",
+          "source": "bandai",
+          "twinOf": "ST35-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST35-002_c6786~zh-cn",
+          "uuid": "48e31c54-a846-5689-a67e-792b7f5c30f8",
+          "versionId": "c0a76dca-c473-564b-bfbb-31712b72eeb6",
+          "language": "zh-cn",
+          "set": "ST33-ST35",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250836527ST35-002.png",
+          "cardSet": "基本卡组 红黑萨波&蓝色库赞【STC35&33】",
+          "source": "bandai",
+          "twinOf": "ST35-002",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -165,7 +245,9 @@
       "name": "Karasu",
       "names": {
         "en": "Karasu",
-        "ja": "カラス"
+        "ja": "カラス",
+        "fr": "Corbeau",
+        "zh-cn": "乌鸦"
       },
       "category": "Character",
       "cost": 3,
@@ -186,6 +268,12 @@
         },
         "ja": {
           "effect": "【アタック時】自分のデッキの上から2枚をトラッシュに置くことができる：相手の手札が7枚以上ある場合、相手は自身の手札1枚を捨てる。"
+        },
+        "fr": {
+          "effect": "[En attaquant] Vous pouvez placer dans votre Défausse 2 cartes du dessus de votre deck : Si votre adversaire a 7 cartes ou plus dans sa main, il défausse 1 carte de sa main."
+        },
+        "zh-cn": {
+          "effect": "【攻击时】可以将我方卡组最上方的2张卡牌放置到废弃区：对方持有7张或更多手牌的场合，对方丢弃其1张手牌。"
         }
       },
       "keywords": [
@@ -232,6 +320,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST35-003~fr",
+          "uuid": "cde9de36-b26a-5b9d-ad3b-bc21bd52c76f",
+          "versionId": "f53e99a2-54c0-529b-b1b9-31e5188e3daa",
+          "language": "fr",
+          "set": "ST35",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST35-003.webp",
+          "cardSet": "DECK POUR DÉBUTANT -ROUGE/NOIR Sabo- [ST-35]",
+          "source": "bandai",
+          "twinOf": "ST35-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST35-003_c6787~zh-cn",
+          "uuid": "8bbd2028-b518-5268-884b-5f4768160690",
+          "versionId": "f53e99a2-54c0-529b-b1b9-31e5188e3daa",
+          "language": "zh-cn",
+          "set": "ST33-ST35",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250836527ST35-003.png",
+          "cardSet": "基本卡组 红黑萨波&蓝色库赞【STC35&33】",
+          "source": "bandai",
+          "twinOf": "ST35-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST35-003_c6809~zh-cn",
+          "uuid": "e5488c8a-d7bc-558b-bbe2-9de7a0655612",
+          "versionId": "41ca39e0-453e-52a3-97ed-b484c60eb6e5",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783303652619ST35-003_01.png",
+          "cardSet": "宣传卡包",
+          "source": "bandai"
         }
       ]
     },
@@ -242,7 +374,9 @@
       "name": "Koala",
       "names": {
         "en": "Koala",
-        "ja": "コアラ"
+        "ja": "コアラ",
+        "fr": "Koala",
+        "zh-cn": "克尔拉"
       },
       "category": "Character",
       "cost": 7,
@@ -264,6 +398,12 @@
         },
         "ja": {
           "effect": "このキャラは【ブロッカー】を得て、コスト+1。\n【登場時】自分のリーダーにレストのドン!!1枚までを、付与する。その後、自分の手札かトラッシュからパワー4000以下の特徴《革命軍》を持つキャラカード1枚までを、登場させる。"
+        },
+        "fr": {
+          "effect": "Ce Personnage gagne [Bloqueur] et +1 de coût.\n[Jouée] Donnez jusqu'à 1 carte DON!! épuisée à votre Leader. Puis, jouez jusqu'à 1 carte Personnage de type {Armée révolutionnaire} de votre main ou votre Défausse ayant 4000 de puissance ou moins."
+        },
+        "zh-cn": {
+          "effect": "此角色获得【阻挡者】效果，费用+1。\n【登场时】赋予我方领袖最多1张休息状态的咚!!。之后，将我方手牌或废弃区中最多1张力量不高于4000且拥有《革命军》特征的角色卡牌登场。"
         }
       },
       "keywords": [
@@ -311,6 +451,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST35-004~fr",
+          "uuid": "e1543830-877f-52dc-b097-1d448840a050",
+          "versionId": "a6c750f1-adfa-5d5a-8637-e3e90cfe47ec",
+          "language": "fr",
+          "set": "ST35",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST35-004.webp",
+          "cardSet": "DECK POUR DÉBUTANT -ROUGE/NOIR Sabo- [ST-35]",
+          "source": "bandai",
+          "twinOf": "ST35-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST35-004_c6788~zh-cn",
+          "uuid": "15b8b1f0-b82b-5e53-bd66-ed51a2c44ab9",
+          "versionId": "a6c750f1-adfa-5d5a-8637-e3e90cfe47ec",
+          "language": "zh-cn",
+          "set": "ST33-ST35",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250836527ST35-004.png",
+          "cardSet": "基本卡组 红黑萨波&蓝色库赞【STC35&33】",
+          "source": "bandai",
+          "twinOf": "ST35-004",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -321,7 +493,9 @@
       "name": "Bartholomew Kuma",
       "names": {
         "en": "Bartholomew Kuma",
-        "ja": "バーソロミュー・くま"
+        "ja": "バーソロミュー・くま",
+        "fr": "Bartholomew Kuma",
+        "zh-cn": "巴索罗缪·大熊"
       },
       "category": "Character",
       "cost": 5,
@@ -342,6 +516,12 @@
         },
         "ja": {
           "effect": "このキャラのコスト+3。\n【登場時】自分のリーダーにレストのドン!!1枚までを、付与する。その後、自分の手札かトラッシュからパワー4000以下の特徴《革命軍》を持つキャラカード1枚までを、登場させる。"
+        },
+        "fr": {
+          "effect": "Ce Personnage gagne +3 de coût.\n[Jouée] Donnez jusqu'à 1 carte DON!! épuisée à votre Leader. Puis, jouez jusqu'à 1 carte Personnage de type {Armée révolutionnaire} de votre main ou votre Défausse ayant 4000 de puissance ou moins."
+        },
+        "zh-cn": {
+          "effect": "此角色的费用+3。\n【登场时】赋予我方领袖最多1张休息状态的咚!!。之后，将我方手牌或废弃区中最多1张力量不高于4000且拥有《革命军》特征的角色卡牌登场。"
         }
       },
       "keywords": [
@@ -383,6 +563,38 @@
           "block": "5",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST35-005.png",
           "cardSet": "スタートデッキ 赤黒 サボ【ST-35】",
+          "source": "bandai",
+          "twinOf": "ST35-005",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST35-005~fr",
+          "uuid": "fe2a3165-b9cd-59c5-839f-1d9865e44888",
+          "versionId": "a8ceebe2-3a21-544a-bc97-5a37e9cc8791",
+          "language": "fr",
+          "set": "ST35",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST35-005.webp",
+          "cardSet": "DECK POUR DÉBUTANT -ROUGE/NOIR Sabo- [ST-35]",
+          "source": "bandai",
+          "twinOf": "ST35-005",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST35-005_c6789~zh-cn",
+          "uuid": "2446805f-e242-50f2-b981-6ed48df0582a",
+          "versionId": "a8ceebe2-3a21-544a-bc97-5a37e9cc8791",
+          "language": "zh-cn",
+          "set": "ST33-ST35",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250836528ST35-005.png",
+          "cardSet": "基本卡组 红黑萨波&蓝色库赞【STC35&33】",
           "source": "bandai",
           "twinOf": "ST35-005",
           "finishes": [

@@ -7,7 +7,9 @@
       "name": "Kaido",
       "names": {
         "en": "Kaido",
-        "ja": "カイドウ"
+        "ja": "カイドウ",
+        "ko": "카이도",
+        "zh-cn": "盖德"
       },
       "category": "Leader",
       "power": 5000,
@@ -28,6 +30,12 @@
         },
         "ja": {
           "effect": "【起動メイン】【ターン1回】ドン!!-7(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：相手のライフ1枚までをトラッシュに置く。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】두웅‼-7(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 라이프를 위에서 1장까지 트래시로 보낸다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】【每回合1次】咚!!-7（可以将我方场上指定数量的咚‼放回咚‼卡组）：将对方最多1张生命卡牌置于废弃区。"
         }
       },
       "keywords": [
@@ -155,6 +163,50 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST04-001~ko",
+          "uuid": "2a73fe87-5eef-556d-8dc3-12831f203455",
+          "versionId": "496c6425-5938-5e6f-8091-37c88ffe01b4",
+          "language": "ko",
+          "set": "ST04",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090721492592",
+          "cardSet": "[STK-04] 스타트 덱 백수 해적단",
+          "source": "bandai",
+          "twinOf": "ST04-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST04-001_c1731~zh-cn",
+          "uuid": "b69be54d-f81c-51b4-aa53-9b2a266609b2",
+          "versionId": "496c6425-5938-5e6f-8091-37c88ffe01b4",
+          "language": "zh-cn",
+          "set": "ST04",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722307422ST04-001.png",
+          "cardSet": "基本卡组 百兽海盗团【STC-04】",
+          "source": "bandai",
+          "twinOf": "ST04-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST04-001_c4140~zh-cn",
+          "uuid": "7d65ba5e-4371-50f2-8c3a-d40fdc4baa32",
+          "versionId": "17fad701-b423-5496-bbc5-459a895e9af2",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1734597493620ST04-001.jpg",
+          "cardSet": "航海王卡牌对战 2024万代卡牌节限定卡册",
+          "source": "bandai"
         }
       ]
     },
@@ -165,7 +217,9 @@
       "name": "Ulti",
       "names": {
         "en": "Ulti",
-        "ja": "うるティ"
+        "ja": "うるティ",
+        "ko": "울티",
+        "zh-cn": "润媞"
       },
       "category": "Character",
       "cost": 4,
@@ -186,6 +240,12 @@
         },
         "ja": {
           "effect": "【登場時】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：自分の手札のコスト4以下の「ページワン」1枚までを、登場させる。"
+        },
+        "ko": {
+          "effect": "【등장 시】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 자신의 패에서 코스트 4 이하인 「페이지 원」을 1장까지 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】咚!!-1（可以将我方场上指定数量的咚‼放回咚‼卡组）：将我方手牌中最多1张费用不高于4的“佩吉旺”登场。"
         }
       },
       "keywords": [
@@ -331,6 +391,50 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST04-002~ko",
+          "uuid": "d25c6200-2ff1-5c92-8c8c-cf072ee235d3",
+          "versionId": "a1b8421d-9f5d-553a-ab8b-cf0c4bf325e8",
+          "language": "ko",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090721238732",
+          "cardSet": "[STK-04] 스타트 덱 백수 해적단",
+          "source": "bandai",
+          "twinOf": "ST04-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-002_c1732~zh-cn",
+          "uuid": "c021deed-2d44-5920-b3da-30b8976462b0",
+          "versionId": "a1b8421d-9f5d-553a-ab8b-cf0c4bf325e8",
+          "language": "zh-cn",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722307424ST04-002.png",
+          "cardSet": "基本卡组 百兽海盗团【STC-04】",
+          "source": "bandai",
+          "twinOf": "ST04-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-002_c4078~zh-cn",
+          "uuid": "40e05b8e-b357-5149-af3e-4020e2946659",
+          "versionId": "7c9045de-8b17-5886-b9ea-155dc37e0878",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1730712486929ST04-002_01.png",
+          "cardSet": "豪华卡牌收藏 精选套装 Vol.3",
+          "source": "bandai"
         }
       ]
     },
@@ -341,7 +445,10 @@
       "name": "Kaido",
       "names": {
         "en": "Kaido",
-        "ja": "カイドウ"
+        "ja": "カイドウ",
+        "fr": "Kaido",
+        "ko": "카이도",
+        "zh-cn": "盖德"
       },
       "category": "Character",
       "cost": 9,
@@ -362,6 +469,15 @@
         },
         "ja": {
           "effect": "【登場時】ドン!!-5(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：相手のコスト6以下のキャラ1枚までを、KOし、このキャラは、このターン中、【速攻】を得る。\n(このカードは登場したターンにアタックできる)"
+        },
+        "fr": {
+          "effect": "[Jouée] DON!! -5 (Vous pouvez renvoyer à votre deck DON!! le nombre indiqué de cartes DON!! de votre terrain.) : Mettez KO jusqu'à 1 Personnage adverse ayant un coût de 6 ou moins ; ce Personnage gagne [Initiative] pour tout le tour.\n(Cette carte peut attaquer durant le tour où elle est jouée.)"
+        },
+        "ko": {
+          "effect": "【등장 시】두웅!!-5(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 코스트 6 이하인 캐릭터를 1장까지 KO시키고, 이번 턴 동안 이 캐릭터는 【속공】을 얻는다.\n(이 카드는 등장한 턴에 어택할 수 있다)"
+        },
+        "zh-cn": {
+          "effect": "【登场时】咚!!-5（可以将我方场上指定数量的咚‼放回咚‼卡组）：将对方最多1张费用不高于6的角色KO，且本回合中，此角色获得【速攻】效果。\n（此卡牌在登场的回合中可以进行攻击）"
         }
       },
       "keywords": [
@@ -777,6 +893,180 @@
           "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
           "source": "bandai",
           "twinOf": "ST04-003_r1"
+        },
+        {
+          "id": "ST04-003_p1~fr",
+          "uuid": "85d14b56-b284-5fd9-88ab-36cbde5537a0",
+          "versionId": "4ada6e83-7f79-56b8-ac65-b410f8e8e374",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST04-003_p1.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-003_p2~fr",
+          "uuid": "99c5c9c0-63d2-59d3-a38f-ad3cd9e2f17c",
+          "versionId": "1ec32ecf-d4d3-5255-a07b-279e29ca4e94",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST04-003_p2.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-003~ko",
+          "uuid": "3c4e70b0-030b-5cd0-b2f5-db8554a643d5",
+          "versionId": "0927f052-9737-5d28-bbe5-65197c4dd78a",
+          "language": "ko",
+          "set": "ST04",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090721109420",
+          "cardSet": "[STK-04] 스타트 덱 백수 해적단",
+          "source": "bandai",
+          "twinOf": "ST04-003",
+          "finishes": [
+            "foil",
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-003_p1~ko",
+          "uuid": "42d99339-5829-5ec1-a5b7-69c5f7894b8a",
+          "versionId": "b37a63a9-a7b7-574c-b2a8-4e3cb1d96ca4",
+          "language": "ko",
+          "set": "OP03",
+          "rarity": "SP CARD",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202410240504406473",
+          "cardSet": "[OPK-03] 부스터 팩 강대한 적",
+          "source": "bandai",
+          "twinOf": "ST04-003_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST04-003_p2~ko",
+          "uuid": "213e8923-ad47-5d92-95b1-8a844756c1cd",
+          "versionId": "97f51139-9468-5cdd-b243-e2569ce609c2",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202504101148152885",
+          "cardSet": "【프로모션】 스탠다드 배틀 팩 Vol.5&6",
+          "source": "bandai",
+          "twinOf": "ST04-003_p2",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-003_p3~ko",
+          "uuid": "5df7effd-9adb-56dd-87a3-1b4bf4ed928f",
+          "versionId": "fdcdcaeb-8a55-5ab0-a380-72457096c262",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260806_193213_24596084ebb244349b270c8b67de7d97",
+          "cardSet": "【프로모션】프로모션 팩 EX Vol.2",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-003_c1733~zh-cn",
+          "uuid": "1ccc64d0-d729-5c60-a234-0d4fd08a7eb1",
+          "versionId": "0927f052-9737-5d28-bbe5-65197c4dd78a",
+          "language": "zh-cn",
+          "set": "ST04",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722307425ST04-003.png",
+          "cardSet": "基本卡组 百兽海盗团【STC-04】",
+          "source": "bandai",
+          "twinOf": "ST04-003",
+          "finishes": [
+            "foil",
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-003_c2175~zh-cn",
+          "uuid": "0ddb0aa1-85f1-599e-98bc-56584d8c6c4f",
+          "versionId": "aecae31f-4b33-5cb9-8cb5-acb95de6d31b",
+          "language": "zh-cn",
+          "set": "OP03",
+          "rarity": "SP CARD",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682589336160ST04-003SP.png",
+          "cardSet": "补充包 强大的敌人【OPC-03】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-003_c2677~zh-cn",
+          "uuid": "1c8a62df-695b-5a55-8ae4-3ab82f6aab61",
+          "versionId": "7b46f53e-3691-556c-a579-65f8c3d22587",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1701311382631ST04-003OP.png",
+          "cardSet": "标准对战包Vol.5",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-003_c3383~zh-cn",
+          "uuid": "80806c59-26cf-5fd0-af46-13c6b3b82444",
+          "versionId": "517a9294-7e22-56f8-bd83-f4236c371aa8",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1722421592252ST04-003_05.png",
+          "cardSet": "锦标赛2024",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-003_c3384~zh-cn",
+          "uuid": "97277422-c0e5-502c-aceb-f17edc56a2c4",
+          "versionId": "a9e03f61-4033-55d3-9e1f-c9839d0c2505",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1722421644297ST04-003_06.png",
+          "cardSet": "锦标赛2024",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-003_c3703~zh-cn",
+          "uuid": "f5f587ab-df84-5268-9272-727721ab503a",
+          "versionId": "b6aa676f-9e7c-5912-9a65-50588fa00086",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190576ST04-003_05.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-003_c3704~zh-cn",
+          "uuid": "3f211cd0-6a0d-5569-8a4a-7dca605b6681",
+          "versionId": "90e85284-8dc6-545d-9459-4908f896eacb",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190576ST04-003_06.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
         }
       ]
     },
@@ -787,7 +1077,9 @@
       "name": "King",
       "names": {
         "en": "King",
-        "ja": "キング"
+        "ja": "キング",
+        "ko": "킹",
+        "zh-cn": "烬"
       },
       "category": "Character",
       "cost": 6,
@@ -807,6 +1099,12 @@
         },
         "ja": {
           "effect": "【登場時】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：相手のコスト4以下のキャラ1枚までを、KOする。"
+        },
+        "ko": {
+          "effect": "【등장 시】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 코스트 4 이하인 캐릭터를 1장까지 KO시킨다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】咚!!-1（可以将我方场上指定数量的咚‼放回咚‼卡组）：将对方最多1张费用不高于4的角色KO。"
         }
       },
       "keywords": [
@@ -906,6 +1204,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST04-004~ko",
+          "uuid": "0642ecbd-9823-5ff6-8433-1630aa319c54",
+          "versionId": "ee69d6ba-05d6-5bc4-b810-57968c585944",
+          "language": "ko",
+          "set": "ST04",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090720500033",
+          "cardSet": "[STK-04] 스타트 덱 백수 해적단",
+          "source": "bandai",
+          "twinOf": "ST04-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST04-004_c1734~zh-cn",
+          "uuid": "f24b7e69-52f8-5979-92ae-6f7d49dfd86b",
+          "versionId": "ee69d6ba-05d6-5bc4-b810-57968c585944",
+          "language": "zh-cn",
+          "set": "ST04",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722307425ST04-004.png",
+          "cardSet": "基本卡组 百兽海盗团【STC-04】",
+          "source": "bandai",
+          "twinOf": "ST04-004",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -916,7 +1246,10 @@
       "name": "Queen",
       "names": {
         "en": "Queen",
-        "ja": "クイーン"
+        "ja": "クイーン",
+        "fr": "Queen",
+        "ko": "퀸",
+        "zh-cn": "昆因"
       },
       "category": "Character",
       "cost": 5,
@@ -937,6 +1270,15 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：カード2枚を引き、自分の手札1枚を捨てる。"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Jouée] DON!! -1 (Vous pouvez renvoyer à votre deck DON!! le nombre indiqué de cartes DON!! de votre terrain.) : Piochez 2 cartes et défaussez 1 carte de votre main."
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트하고 어택 대상을 이 카드로 할 수 있다)\n【등장 시】 두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 카드를 2장 뽑고, 자신의 패를 1장 버린다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】 咚‼-1（可以将我方场上指定数量的咚‼放回咚‼卡组）：抽取2张卡牌，丢弃我方的1张手牌。"
         }
       },
       "keywords": [
@@ -1239,6 +1581,178 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST04-005_p1~fr",
+          "uuid": "37480544-6244-5408-bee7-3d3485fdadfa",
+          "versionId": "0eb94aae-f647-59ad-8b23-bc9fe94043e9",
+          "language": "fr",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST04-005_p1.webp",
+          "cardSet": "Dash Pack Vol.1",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-005_p2~fr",
+          "uuid": "0d713424-cf41-53f4-8c81-1b0735fa3b6b",
+          "versionId": "908a42ab-328c-52d1-b183-e9128fbeefab",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST04-005_p2.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-005_p3~fr",
+          "uuid": "a1691dfe-2053-57e5-8a07-a98c3346fd7a",
+          "versionId": "5f7b0203-c94e-584d-a048-886b18ad1f2b",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST04-005_p3.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST04-005_p3",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST04-005_p4~fr",
+          "uuid": "ce01ba65-fb1f-5e18-86ab-1a102cc859e2",
+          "versionId": "7b16a805-0dc3-5bfb-805b-bd9743aa6670",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST04-005_p4.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST04-005_p4",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST04-005~ko",
+          "uuid": "02086942-a863-5813-9008-999c70e1c839",
+          "versionId": "fda44573-226c-5e0d-af53-4b2c6c50688e",
+          "language": "ko",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090720318012",
+          "cardSet": "[STK-04] 스타트 덱 백수 해적단",
+          "source": "bandai",
+          "twinOf": "ST04-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-005_p1~ko",
+          "uuid": "6f82fcb4-1390-52ec-9cfb-3a7abee76efa",
+          "versionId": "f4aeddcd-a692-5b8f-8d6c-a09d2c4d37c3",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202409041221508572",
+          "cardSet": "【프로모션】 2024년 하반기 플래그쉽 배틀 TOP 8 기념품",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-005_p2~ko",
+          "uuid": "6e38265f-c1ef-5523-8938-6f4944437ac0",
+          "versionId": "25a91eea-1ed1-501e-9f09-5dbbf090567e",
+          "language": "ko",
+          "set": "OP08",
+          "rarity": "SP CARD",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250918_215552_3b09df18fd",
+          "cardSet": "[OPK-08] 부스터 팩 두 전설",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-005_c1735~zh-cn",
+          "uuid": "733f24cc-2b7b-5af9-ae58-0d1cf68bcc66",
+          "versionId": "fda44573-226c-5e0d-af53-4b2c6c50688e",
+          "language": "zh-cn",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722307426ST04-005.png",
+          "cardSet": "基本卡组 百兽海盗团【STC-04】",
+          "source": "bandai",
+          "twinOf": "ST04-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-005_c2453~zh-cn",
+          "uuid": "c1d0fe7c-d42b-5456-a729-89590c816b03",
+          "versionId": "6d070ebc-5d29-520e-aaf8-ed065b563e69",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "R",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1695093171302ST04-005OP.png",
+          "cardSet": "旗舰战 八强",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-005_c3361~zh-cn",
+          "uuid": "c75b4c08-6bdf-5992-847e-abbd931bca99",
+          "versionId": "a7519572-af75-5f9f-ad41-acbc6a2d61e8",
+          "language": "zh-cn",
+          "set": "OP08",
+          "rarity": "SP CARD",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1720666299300ST04-005_03.png",
+          "cardSet": "补充包 传说的强者【OPC-08】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-005_c3705~zh-cn",
+          "uuid": "ccfc9e18-3ee3-5f91-aacd-a8f4eacc480e",
+          "versionId": "064926b3-f8cb-50bc-ae43-5bba67e3dbbb",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190577ST04-005_05.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-005_c3706~zh-cn",
+          "uuid": "102c953a-bf7e-5af8-b3df-033a6f702e67",
+          "versionId": "34f9ba9d-fbb6-587f-8736-2b8993d0d40e",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190578ST04-005_06.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-005_c3707~zh-cn",
+          "uuid": "1d567648-8e21-5697-ae9b-e2fe5ac683f2",
+          "versionId": "acf4a055-2ef4-5d93-a3ca-3ff82dae2a50",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190578ST04-005_07.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
         }
       ]
     },
@@ -1249,7 +1763,9 @@
       "name": "Sasaki",
       "names": {
         "en": "Sasaki",
-        "ja": "ササキ"
+        "ja": "ササキ",
+        "ko": "사사키",
+        "zh-cn": "笹木"
       },
       "category": "Character",
       "cost": 3,
@@ -1270,6 +1786,12 @@
         },
         "ja": {
           "effect": "【登場時】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：カード1枚を引く。"
+        },
+        "ko": {
+          "effect": "【등장 시】 두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 카드를 1장 뽑는다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】咚‼-1（可以将我方场上指定数量的咚‼放回咚‼卡组）：抽取1张卡牌。"
         }
       },
       "keywords": [
@@ -1345,6 +1867,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST04-006~ko",
+          "uuid": "38efd0cd-9759-5ab7-aaca-3b0d44d462b0",
+          "versionId": "985cf25c-9b50-5e18-9330-005e4df5fe7d",
+          "language": "ko",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090720104177",
+          "cardSet": "[STK-04] 스타트 덱 백수 해적단",
+          "source": "bandai",
+          "twinOf": "ST04-006",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-006_c1736~zh-cn",
+          "uuid": "cfcb1084-8838-5788-8751-88da9f7c234b",
+          "versionId": "985cf25c-9b50-5e18-9330-005e4df5fe7d",
+          "language": "zh-cn",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722307426ST04-006.png",
+          "cardSet": "基本卡组 百兽海盗团【STC-04】",
+          "source": "bandai",
+          "twinOf": "ST04-006",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1355,7 +1909,9 @@
       "name": "Sheepshead",
       "names": {
         "en": "Sheepshead",
-        "ja": "シープスヘッド"
+        "ja": "シープスヘッド",
+        "ko": "시프스 헤드",
+        "zh-cn": "绵羊头"
       },
       "category": "Character",
       "cost": 2,
@@ -1440,6 +1996,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST04-007~ko",
+          "uuid": "fdebfdfe-fffe-52db-9868-2a8f34a3fb4a",
+          "versionId": "014225c9-ad58-57bc-a8b7-cb13b7ee7542",
+          "language": "ko",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090719499847",
+          "cardSet": "[STK-04] 스타트 덱 백수 해적단",
+          "source": "bandai",
+          "twinOf": "ST04-007",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-007_c1737~zh-cn",
+          "uuid": "f48616c1-2db1-5498-bcc1-8869a088fb34",
+          "versionId": "014225c9-ad58-57bc-a8b7-cb13b7ee7542",
+          "language": "zh-cn",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722307426ST04-007.png",
+          "cardSet": "基本卡组 百兽海盗团【STC-04】",
+          "source": "bandai",
+          "twinOf": "ST04-007",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1450,7 +2038,9 @@
       "name": "Jack",
       "names": {
         "en": "Jack",
-        "ja": "ジャック"
+        "ja": "ジャック",
+        "ko": "잭",
+        "zh-cn": "杰克"
       },
       "category": "Character",
       "cost": 3,
@@ -1471,6 +2061,12 @@
         },
         "ja": {
           "effect": "【登場時】自分の手札1枚を捨てることができる：ドン!!デッキからドン!!1枚までをアクティブで追加する。"
+        },
+        "ko": {
+          "effect": "【등장 시】 자신의 패를 1장 버릴 수 있다: 두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】可以丢弃我方的1张手牌：从咚‼卡组中追加最多1张活跃状态的咚‼。"
         }
       },
       "keywords": [
@@ -1808,6 +2404,78 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST04-008~ko",
+          "uuid": "d0bedb64-155f-5b7c-bb8f-2b1b23d8da4b",
+          "versionId": "a79a6cd5-521e-5ae5-b021-6dda4544010b",
+          "language": "ko",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090719332218",
+          "cardSet": "[STK-04] 스타트 덱 백수 해적단",
+          "source": "bandai",
+          "twinOf": "ST04-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-008_p1~ko",
+          "uuid": "c51eb786-d950-5436-a990-68b145a0f7ae",
+          "versionId": "ba33b06a-3735-5a24-81cb-3b8237dff9d9",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503070531175074",
+          "cardSet": "【프로모션】 프로모션 팩 Vol.3",
+          "source": "bandai",
+          "twinOf": "ST04-008_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST04-008_c1738~zh-cn",
+          "uuid": "dba7a76c-1759-5b8c-8544-574fb6e0df8f",
+          "versionId": "a79a6cd5-521e-5ae5-b021-6dda4544010b",
+          "language": "zh-cn",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722307427ST04-008.png",
+          "cardSet": "基本卡组 百兽海盗团【STC-04】",
+          "source": "bandai",
+          "twinOf": "ST04-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-008_c2435~zh-cn",
+          "uuid": "48816da8-8634-59ef-a273-da7e8a42518c",
+          "versionId": "a7de36a7-476a-5fe8-a8ba-c3f81864894b",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1695091879338ST04-008SP.png",
+          "cardSet": "特别宣传包 Vol.3",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-008_c3184~zh-cn",
+          "uuid": "26a00573-38a5-50d1-8a43-e509cbda0b0b",
+          "versionId": "ef06cc34-96cd-508d-acf8-0d3fda8d5fc7",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1716795925110ST04-008_03.png",
+          "cardSet": "锦标赛2024 参加纪念宣传包B",
+          "source": "bandai"
         }
       ]
     },
@@ -1818,7 +2486,9 @@
       "name": "Ginrummy",
       "names": {
         "en": "Ginrummy",
-        "ja": "ジンラミー"
+        "ja": "ジンラミー",
+        "ko": "진라미",
+        "zh-cn": "琴拉米"
       },
       "category": "Character",
       "cost": 1,
@@ -1903,6 +2573,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST04-009~ko",
+          "uuid": "b93a33e6-83b6-5dfc-a37c-4f22f7066371",
+          "versionId": "9a389dd9-5685-5d01-ba07-342aaad64b22",
+          "language": "ko",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090719178490",
+          "cardSet": "[STK-04] 스타트 덱 백수 해적단",
+          "source": "bandai",
+          "twinOf": "ST04-009",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-009_c1739~zh-cn",
+          "uuid": "29dcd018-f004-5949-81ba-3ee1f5b94833",
+          "versionId": "9a389dd9-5685-5d01-ba07-342aaad64b22",
+          "language": "zh-cn",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722307427ST04-009.png",
+          "cardSet": "基本卡组 百兽海盗团【STC-04】",
+          "source": "bandai",
+          "twinOf": "ST04-009",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1913,7 +2615,9 @@
       "name": "Who's.Who",
       "names": {
         "en": "Who's.Who",
-        "ja": "フーズ・フー"
+        "ja": "フーズ・フー",
+        "ko": "후즈 후",
+        "zh-cn": "福兹·弗"
       },
       "category": "Character",
       "cost": 3,
@@ -1935,6 +2639,14 @@
         "ja": {
           "effect": "【登場時】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：相手のコスト3以下のキャラ1枚までを、KOする。",
           "trigger": "【トリガー】このカードを登場させる。"
+        },
+        "ko": {
+          "effect": "【등장 시】 두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 코스트 3 이하인 캐릭터를 1장까지 KO시킨다.",
+          "trigger": "이 카드를 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】咚‼-1（可以将我方场上指定数量的咚‼放回咚‼卡组）将对方最多1张费用不高于3的角色KO。",
+          "trigger": "【触发】此卡牌登场。"
         }
       },
       "keywords": [
@@ -2145,6 +2857,66 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST04-010~ko",
+          "uuid": "ae378c38-7432-52b0-b1ef-31f51159cb65",
+          "versionId": "9cd29021-b335-51a2-9301-0e95a8bc2c4e",
+          "language": "ko",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090719025757",
+          "cardSet": "[STK-04] 스타트 덱 백수 해적단",
+          "source": "bandai",
+          "twinOf": "ST04-010",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-010_p1~ko",
+          "uuid": "f4587019-de7b-5c98-92b9-46f0601af980",
+          "versionId": "3e03d1b0-5260-5ad0-8e96-3e03e117fa20",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202407120452457495",
+          "cardSet": "【프로모션】 스탠다드 배틀 팩 2024 Vol.2",
+          "source": "bandai",
+          "twinOf": "ST04-010_p1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-010_c1740~zh-cn",
+          "uuid": "211c68e7-01a3-5785-8e47-a66b1eb6286a",
+          "versionId": "9cd29021-b335-51a2-9301-0e95a8bc2c4e",
+          "language": "zh-cn",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722307427ST04-010.png",
+          "cardSet": "基本卡组 百兽海盗团【STC-04】",
+          "source": "bandai",
+          "twinOf": "ST04-010",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-010_c1998~zh-cn",
+          "uuid": "7ffad8ea-ca56-59a6-9b75-1d77291c099c",
+          "versionId": "4ba233ba-c782-5c5a-a7e6-bcd43d1b36f1",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1677222161071ST04-010_D.png",
+          "cardSet": "标准对战包Vol.2",
+          "source": "bandai"
         }
       ]
     },
@@ -2155,7 +2927,9 @@
       "name": "Black Maria",
       "names": {
         "en": "Black Maria",
-        "ja": "ブラックマリア"
+        "ja": "ブラックマリア",
+        "ko": "블랙마리아",
+        "zh-cn": "黑色玛利亚"
       },
       "category": "Character",
       "cost": 2,
@@ -2176,6 +2950,12 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트하고 어택 대상을 이 카드로 할 수 있다)"
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）"
         }
       },
       "keywords": [
@@ -2408,6 +3188,78 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST04-011_p3.png",
           "cardSet": "ジャンプGIGA 2023 SPRING 応募者全員サービス",
           "source": "bandai"
+        },
+        {
+          "id": "ST04-011~ko",
+          "uuid": "2cc6abe5-3389-58d2-9d83-0a1ba76ce4d1",
+          "versionId": "e9560151-e6a7-5bc9-b9ba-9be9b5931b9e",
+          "language": "ko",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090718484673",
+          "cardSet": "[STK-04] 스타트 덱 백수 해적단",
+          "source": "bandai",
+          "twinOf": "ST04-011",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-011_p1~ko",
+          "uuid": "c5c82fb9-03a8-5f0c-bb25-671524abbd75",
+          "versionId": "9028f8d1-ea04-5552-b27e-b3f178818409",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202407050548531260",
+          "cardSet": "【프로모션】 스탠다드 배틀 팩 2024 Vol.1",
+          "source": "bandai",
+          "twinOf": "ST04-011_p1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-011_c1741~zh-cn",
+          "uuid": "357e04d1-a69b-5075-af23-31e96099d0a6",
+          "versionId": "e9560151-e6a7-5bc9-b9ba-9be9b5931b9e",
+          "language": "zh-cn",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722307427ST04-011.png",
+          "cardSet": "基本卡组 百兽海盗团【STC-04】",
+          "source": "bandai",
+          "twinOf": "ST04-011",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-011_c1566~zh-cn",
+          "uuid": "8ce443f2-acda-57d0-bd5f-24096de64431",
+          "versionId": "125de3f5-d495-540c-aa7f-34f747827b64",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669721912525ST04-011.png",
+          "cardSet": "标准对战包Vol.1",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-011_c3013~zh-cn",
+          "uuid": "636ddcca-d9f6-5513-bf8f-37cb7d908496",
+          "versionId": "00bb2007-1ae5-52ca-b52e-d9ecab107a0d",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1711006802055ST04-011_d.png",
+          "cardSet": "锦标赛2024",
+          "source": "bandai"
         }
       ]
     },
@@ -2418,7 +3270,9 @@
       "name": "Page One",
       "names": {
         "en": "Page One",
-        "ja": "ページワン"
+        "ja": "ページワン",
+        "ko": "페이지 원",
+        "zh-cn": "佩吉旺"
       },
       "category": "Character",
       "cost": 4,
@@ -2502,6 +3356,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST04-012~ko",
+          "uuid": "8b23fca5-396a-5d4c-8216-1166fb7a70d8",
+          "versionId": "34ae9d17-31fa-5b54-bbf0-e1554e907322",
+          "language": "ko",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090718340978",
+          "cardSet": "[STK-04] 스타트 덱 백수 해적단",
+          "source": "bandai",
+          "twinOf": "ST04-012",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-012_c1742~zh-cn",
+          "uuid": "a4e1168f-ec47-5792-8d85-75abc8f51c4c",
+          "versionId": "34ae9d17-31fa-5b54-bbf0-e1554e907322",
+          "language": "zh-cn",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722307428ST04-012.png",
+          "cardSet": "基本卡组 百兽海盗团【STC-04】",
+          "source": "bandai",
+          "twinOf": "ST04-012",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -2512,7 +3398,9 @@
       "name": "X.Drake",
       "names": {
         "en": "X.Drake",
-        "ja": "X・ドレーク"
+        "ja": "X・ドレーク",
+        "ko": "X 드레이크",
+        "zh-cn": "X·德雷克"
       },
       "category": "Character",
       "cost": 3,
@@ -2598,6 +3486,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST04-013~ko",
+          "uuid": "1c8070f1-e23a-55b4-b9f2-b45759ac43c5",
+          "versionId": "6e64ca82-e587-5b62-b624-4295f45f55cb",
+          "language": "ko",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090718214778",
+          "cardSet": "[STK-04] 스타트 덱 백수 해적단",
+          "source": "bandai",
+          "twinOf": "ST04-013",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-013_c1743~zh-cn",
+          "uuid": "03a50c6f-f423-5962-b3d4-7e8798573c74",
+          "versionId": "6e64ca82-e587-5b62-b624-4295f45f55cb",
+          "language": "zh-cn",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722307428ST04-013.png",
+          "cardSet": "基本卡组 百兽海盗团【STC-04】",
+          "source": "bandai",
+          "twinOf": "ST04-013",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -2608,7 +3528,9 @@
       "name": "Lead Performer \"Disaster\"",
       "names": {
         "en": "Lead Performer \"Disaster\"",
-        "ja": "大看板”災害”"
+        "ja": "大看板”災害”",
+        "ko": "대간판\"재해\"",
+        "zh-cn": "大看板“灾害”"
       },
       "category": "Event",
       "cost": 4,
@@ -2626,6 +3548,14 @@
         "ja": {
           "effect": "【メイン】カード1枚を引き、ドン!!デッキからドン!!1枚までをアクティブで追加する。",
           "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        },
+        "ko": {
+          "effect": "【메인】 카드를 1장 뽑고, 두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다.",
+          "trigger": "이 카드의 【메인】 효과를 발동한다."
+        },
+        "zh-cn": {
+          "effect": "【主要】抽取1张卡牌，从咚‼卡组中追加最多1张活跃状态的咚‼。",
+          "trigger": "【触发】发动此卡牌的【主要】效果"
         }
       },
       "keywords": [
@@ -2724,6 +3654,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST04-014~ko",
+          "uuid": "3cdf3d3b-14b7-5fc3-ae08-99c99701ae13",
+          "versionId": "c3db0908-a047-54ae-8c0a-134536b3d7e2",
+          "language": "ko",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090717579088",
+          "cardSet": "[STK-04] 스타트 덱 백수 해적단",
+          "source": "bandai",
+          "twinOf": "ST04-014",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-014_c1744~zh-cn",
+          "uuid": "0a7568ab-eda6-5a6e-98d7-095248993757",
+          "versionId": "c3db0908-a047-54ae-8c0a-134536b3d7e2",
+          "language": "zh-cn",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722307428ST04-014.png",
+          "cardSet": "基本卡组 百兽海盗团【STC-04】",
+          "source": "bandai",
+          "twinOf": "ST04-014",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -2734,7 +3696,9 @@
       "name": "Brachio Bomber",
       "names": {
         "en": "Brachio Bomber",
-        "ja": "無頼男爆弾"
+        "ja": "無頼男爆弾",
+        "ko": "브라키오 봄버",
+        "zh-cn": "无赖男炸弹"
       },
       "category": "Event",
       "cost": 6,
@@ -2752,6 +3716,14 @@
         "ja": {
           "effect": "【メイン】相手のコスト6以下のキャラ1枚までを、KOし、ドン!!デッキからドン!!1枚までをアクティブで追加する。",
           "trigger": "【トリガー】ドン!!デッキからドン!!1枚までをアクティブで追加する。"
+        },
+        "ko": {
+          "effect": "【메인】 상대의 코스트 6 이하인 캐릭터를 1장까지 KO시키고, 두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다.",
+          "trigger": "두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다."
+        },
+        "zh-cn": {
+          "effect": "【主要】将对方最多1张费用不高于6的角色KO，并从咚!!卡组中追加最多1张活跃状态的咚!!。",
+          "trigger": "【触发】从咚‼卡组中追加最多1张活跃状态的咚‼。"
         }
       },
       "keywords": [
@@ -2850,6 +3822,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST04-015~ko",
+          "uuid": "d62c71ce-03bd-5fdc-87cf-e816f3b78f8a",
+          "versionId": "831e1984-6f10-5129-be36-72617b6d31d4",
+          "language": "ko",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090717462336",
+          "cardSet": "[STK-04] 스타트 덱 백수 해적단",
+          "source": "bandai",
+          "twinOf": "ST04-015",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-015_c1745~zh-cn",
+          "uuid": "39ab9c6d-1f79-5488-aa9d-c864fc260e5e",
+          "versionId": "831e1984-6f10-5129-be36-72617b6d31d4",
+          "language": "zh-cn",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722307429ST04-015.png",
+          "cardSet": "基本卡组 百兽海盗团【STC-04】",
+          "source": "bandai",
+          "twinOf": "ST04-015",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -2860,7 +3864,10 @@
       "name": "Blast Breath",
       "names": {
         "en": "Blast Breath",
-        "ja": "熱息"
+        "ja": "熱息",
+        "fr": "Souffle ardent",
+        "ko": "보로 브레스",
+        "zh-cn": "热息"
       },
       "category": "Event",
       "cost": 1,
@@ -2877,6 +3884,15 @@
         },
         "ja": {
           "effect": "【カウンター】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。"
+        },
+        "fr": {
+          "effect": "[Contre] DON!! -1 (Vous pouvez renvoyer à votre deck DON!! le nombre indiqué de cartes DON!! de votre terrain.) : Jusqu'à 1 de vos Leaders ou Personnages gagne +4000 de puissance pour tout le combat."
+        },
+        "ko": {
+          "effect": "【카운터】 두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 이번 배틀 중, 자신의 리더 또는 캐릭터 1장까지의 파워 +4000."
+        },
+        "zh-cn": {
+          "effect": "【反击】咚‼-1（可以将我方场上指定数量的咚‼放回咚‼卡组）：本次战斗中，我方最多1张领袖或角色力量+4000。"
         }
       },
       "keywords": [
@@ -3137,6 +4153,130 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST04-016_p1~fr",
+          "uuid": "7919d5ac-a0f8-594b-a4b8-cba8b27065cf",
+          "versionId": "5290a0b7-f527-578c-8310-45d2fc3423f0",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST04-016_p1.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-016_p2~fr",
+          "uuid": "86733af0-fbca-55ad-9354-cd299ec18a4a",
+          "versionId": "e790946a-9f76-548f-bf34-13d4364be5c2",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST04-016_p2.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST04-016_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST04-016_p3~fr",
+          "uuid": "86a68eb0-6053-59eb-9d32-4df25f764a02",
+          "versionId": "8609dc13-afa7-5d47-b052-7feaa82b54e7",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST04-016_p3.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST04-016_p3",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST04-016~ko",
+          "uuid": "0952d3f4-73ef-56c0-9881-9ca309efac37",
+          "versionId": "a34838e4-145a-5779-859d-08fcb047da5a",
+          "language": "ko",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090717245156",
+          "cardSet": "[STK-04] 스타트 덱 백수 해적단",
+          "source": "bandai",
+          "twinOf": "ST04-016",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-016_c1746~zh-cn",
+          "uuid": "517a964b-4508-5d1d-bc3a-aba2d41f90f6",
+          "versionId": "a34838e4-145a-5779-859d-08fcb047da5a",
+          "language": "zh-cn",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722307429ST04-016.png",
+          "cardSet": "基本卡组 百兽海盗团【STC-04】",
+          "source": "bandai",
+          "twinOf": "ST04-016",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-016_c2886~zh-cn",
+          "uuid": "1d924985-5a6c-5fed-8401-292dd5b0431d",
+          "versionId": "4a5a58e6-bf64-51f7-855f-d03e499c2ad3",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1709193822093ST04-016.png",
+          "cardSet": "豪华卡牌收藏 精选套装 Vol.1",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-016_c3708~zh-cn",
+          "uuid": "283190b3-4efd-587b-a7c4-d900825d5034",
+          "versionId": "8af16e97-958d-5990-8317-784810ef61e9",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190579ST04-016_05.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-016_c3709~zh-cn",
+          "uuid": "dd78e122-e377-56b6-ba51-957411b43f49",
+          "versionId": "8603d92a-e369-54b7-9cdf-036592cf208e",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190579ST04-016_06.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-016_c3710~zh-cn",
+          "uuid": "d0efb1ef-f84b-55ec-a1a8-f121657495f2",
+          "versionId": "8e97fab9-cf92-562d-8eb9-76b316c79e59",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190580ST04-016_07.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
         }
       ]
     },
@@ -3147,7 +4287,9 @@
       "name": "Onigashima Island",
       "names": {
         "en": "Onigashima Island",
-        "ja": "鬼ヶ島"
+        "ja": "鬼ヶ島",
+        "ko": "오니가시마",
+        "zh-cn": "鬼之岛"
       },
       "category": "Stage",
       "cost": 3,
@@ -3163,6 +4305,12 @@
         },
         "ja": {
           "effect": "【起動メイン】このステージをレストにできる：自分のリーダーが特徴《百獣海賊団》を持つ場合、ドン!!デッキからドン!!1枚までをレストで追加する。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】 이 스테이지를 레스트할 수 있다: 자신의 리더가 《백수 해적단》 특징을 가진 경우, 두웅!! 덱에서 두웅!!을 1장까지 레스트 상태로 추가한다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以将此舞台转为休息状态：我方领袖拥有《百兽海盗团》特征的场合，从咚‼卡组中追加最多1张休息状态的咚‼。"
         }
       },
       "keywords": [
@@ -3299,6 +4447,50 @@
           "block": "1",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST04-017_p1.png",
           "cardSet": "プレミアムカードコレクション - ベストセレクションvol.2 -",
+          "source": "bandai"
+        },
+        {
+          "id": "ST04-017~ko",
+          "uuid": "050484bd-8690-5381-81a3-179964bdcc65",
+          "versionId": "536ecf14-e8c3-58e6-870e-3cc8b04b5fb5",
+          "language": "ko",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202404090717097077",
+          "cardSet": "[STK-04] 스타트 덱 백수 해적단",
+          "source": "bandai",
+          "twinOf": "ST04-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-017_c1747~zh-cn",
+          "uuid": "6572d6ce-0568-5d76-afcd-9d5ea8d157ab",
+          "versionId": "536ecf14-e8c3-58e6-870e-3cc8b04b5fb5",
+          "language": "zh-cn",
+          "set": "ST04",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722307429ST04-017.png",
+          "cardSet": "基本卡组 百兽海盗团【STC-04】",
+          "source": "bandai",
+          "twinOf": "ST04-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST04-017_c3395~zh-cn",
+          "uuid": "5b84d409-7bdf-5136-b853-e60da9c5afa3",
+          "versionId": "27a5a676-32ba-5af8-acd6-4b7dd7ca5e34",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1722497266139ST04-017_01.png",
+          "cardSet": "豪华卡牌收藏 精选套装 Vol.2",
           "source": "bandai"
         }
       ]

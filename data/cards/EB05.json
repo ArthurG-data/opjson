@@ -7,7 +7,9 @@
       "name": "Jewelry Bonney",
       "names": {
         "en": "Jewelry Bonney",
-        "ja": "ジュエリー・ボニー"
+        "ja": "ジュエリー・ボニー",
+        "fr": "Jewelry Bonney",
+        "zh-cn": "杰丽·邦妮"
       },
       "category": "Character",
       "cost": 5,
@@ -28,6 +30,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のリーダーが特徴《超新星》を持つ場合、カード2枚を引き、自分の手札からパワー2000以下のキャラカード2枚までを、登場させる。\n【起動メイン】【ターン1回】相手のパワー6000以上の、リーダーかキャラ1枚までを、次の相手のエンドフェイズ終了時まで、パワー-1000。"
+        },
+        "fr": {
+          "effect": "[Jouée] Si votre Leader est de type {Supernovae}, piochez 2 cartes et jouez jusqu'à 2 cartes Personnage de votre main ayant 2000 de puissance ou moins.\n[Activation : Principale] [Une fois par tour] Jusqu'à 1 Leader ou Personnage adverse ayant 6000 de puissance ou plus reçoit −1000 de puissance jusqu'à la fin de la prochaine phase de Fin de votre adversaire."
+        },
+        "zh-cn": {
+          "effect": "【登场时】我方领袖拥有《超新星》特征的场合，抽取2张卡牌，将我方手牌中最多2张力量不高于2000的角色卡牌登场。\n【启动主要】【每回合1次】直到下个对方的结束阶段结束时为止，对方最多1张力量为6000或更高的领袖或角色力量-1000。"
         }
       },
       "keywords": [
@@ -120,6 +128,66 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-001~fr",
+          "uuid": "3f7bff27-cda1-5daa-82f2-08c2fd1e388a",
+          "versionId": "90c1e57c-deb4-5653-93ef-1bf9a9a7017b",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-001.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-001_p1~fr",
+          "uuid": "a828f8df-8d6a-5c80-b3d6-d4b5d121fff9",
+          "versionId": "0fb04cb5-860a-56ab-8a4d-fd373a24da7e",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-001_p1.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-001_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-001_c7066~zh-cn",
+          "uuid": "2aec9509-7b8a-5dc9-831e-bd647bd34247",
+          "versionId": "90c1e57c-deb4-5653-93ef-1bf9a9a7017b",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/54e2963cbab6470dab629170b5d8e85d/EB05-001.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-001_c7067~zh-cn",
+          "uuid": "1fdb7a79-4f74-5547-b905-83d924d2d50c",
+          "versionId": "3b3d59f4-caa9-54de-85b1-cd750eecefbb",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/420c8ac9745049ab88f246c168c61f75/EB05-001_01.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
         }
       ]
     },
@@ -130,7 +198,9 @@
       "name": "Doll",
       "names": {
         "en": "Doll",
-        "ja": "ドール"
+        "ja": "ドール",
+        "fr": "Doll",
+        "zh-cn": "朵尔"
       },
       "category": "Character",
       "cost": 1,
@@ -151,6 +221,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のデッキの上から5枚を見て、コスト2以上の特徴《海軍》を持つカード2枚までを公開し、手札に加え、残りを好きな順番でデッキの下に置く。その後、自分の手札1枚を捨てる。"
+        },
+        "fr": {
+          "effect": "[Jouée] Regardez 5 cartes du dessus de votre deck, révélez jusqu'à 2 cartes de type {Marine} ayant un coût de 2 ou plus, ajoutez-les à votre main et placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix. Puis, défaussez 1 carte de votre main."
+        },
+        "zh-cn": {
+          "effect": "【登场时】确认我方卡组最上方的5张卡牌，公开其中最多2张费用为2或更高且拥有《海军》特征的卡牌并加入手牌，将剩余的卡牌自选顺序放回卡组最下方。之后，丢弃我方的1张手牌。"
         }
       },
       "keywords": [
@@ -197,6 +273,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-002~fr",
+          "uuid": "7f78537a-d206-5e31-a03f-97bf2800e618",
+          "versionId": "2e90f1f7-dec2-55d3-b36a-47fea18d1941",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-002.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-002",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-002_c7068~zh-cn",
+          "uuid": "ed2fe86a-1018-54e6-8282-45aa74c6b413",
+          "versionId": "2e90f1f7-dec2-55d3-b36a-47fea18d1941",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/c266d1e38692439fa528ba281ce102ce/EB05-002.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-002",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -207,7 +315,9 @@
       "name": "Pasia",
       "names": {
         "en": "Pasia",
-        "ja": "パシア"
+        "ja": "パシア",
+        "fr": "Pashia",
+        "zh-cn": "帕西娅"
       },
       "category": "Character",
       "cost": 1,
@@ -263,6 +373,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-003~fr",
+          "uuid": "1aecc964-ebcc-5725-823d-d26495ca3e40",
+          "versionId": "84bab7b1-78d9-52ef-b128-5bd2dbb9b42c",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-003.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-003_c7069~zh-cn",
+          "uuid": "559c68d4-50a1-5998-a196-b2c9b743ed34",
+          "versionId": "84bab7b1-78d9-52ef-b128-5bd2dbb9b42c",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/422166d93de549d1834e95e1680b4690/EB05-003.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-003",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -273,7 +415,9 @@
       "name": "Baby 5",
       "names": {
         "en": "Baby 5",
-        "ja": "ベビー５"
+        "ja": "ベビー５",
+        "fr": "Baby 5",
+        "zh-cn": "Baby 5"
       },
       "category": "Character",
       "cost": 4,
@@ -294,6 +438,12 @@
         },
         "ja": {
           "effect": "【登場時】自分の手札からイベント2枚を公開できる：カード2枚を引く。\n【KO時】自分の手札からパワー6000以下のキャラカード1枚までを、レストで登場させる。"
+        },
+        "fr": {
+          "effect": "[Jouée] Vous pouvez révéler 2 Événements de votre main : Piochez 2 cartes.\n[En cas de KO] Jouez jusqu'à 1 carte Personnage épuisée de votre main ayant 6000 de puissance ou moins."
+        },
+        "zh-cn": {
+          "effect": "【登场时】可以公开我方手牌中的2张事件：抽取2张卡牌。\n【KO时】将我方手牌中最多1张力量不高于6000的角色卡牌以休息状态登场。"
         }
       },
       "keywords": [
@@ -385,6 +535,66 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-004~fr",
+          "uuid": "76e7b419-30a5-54fd-9a45-4f634d09a3f8",
+          "versionId": "44638de8-cadf-5555-9931-058d8f01fb24",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-004.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-004_p1~fr",
+          "uuid": "1a1ab76d-2af6-5da9-ad1e-619b114045ec",
+          "versionId": "3ab5057e-aaf5-5d3e-82b1-1fdc07318fcc",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-004_p1.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-004_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-004_c7070~zh-cn",
+          "uuid": "b1fa203e-0c7a-567c-9dc5-01f2bed8ca98",
+          "versionId": "44638de8-cadf-5555-9931-058d8f01fb24",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/79eb2963a17f48138b0b628d1806575d/EB05-004.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-004_c7071~zh-cn",
+          "uuid": "0c86c0ae-d7ae-573c-9636-86ca0cd3bdcb",
+          "versionId": "39ca7e50-f7dc-5da0-ad70-e84bdb77d3e4",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/6ac65d1ff96b4bad99742fc30dde1238/EB05-004_01.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
         }
       ]
     },
@@ -395,7 +605,9 @@
       "name": "Belo Betty",
       "names": {
         "en": "Belo Betty",
-        "ja": "ベロ・ベティ"
+        "ja": "ベロ・ベティ",
+        "fr": "Belo Betty",
+        "zh-cn": "贝洛·贝蒂"
       },
       "category": "Character",
       "cost": 2,
@@ -416,6 +628,12 @@
         },
         "ja": {
           "effect": "【登場時】自分の特徴《革命軍》と【トリガー】を両方持つキャラ3枚までを、このターン中、パワー+2000。\n【起動メイン】このキャラをトラッシュに置くことができる：相手のキャラ1枚までを、このターン中、パワー-2000。"
+        },
+        "fr": {
+          "effect": "[Jouée] Jusqu'à 3 de vos Personnages de type {Armée révolutionnaire} ayant [Déclenchement] gagnent +2000 de puissance pour tout le tour.\n[Activation : Principale] Vous pouvez placer ce Personnage dans votre Défausse : Jusqu'à 1 Personnage adverse reçoit −2000 de puissance pour tout le tour."
+        },
+        "zh-cn": {
+          "effect": "【登场时】本回合中，我方最多3张拥有《革命军》特征和【触发】效果两者的角色力量+2000。\n【启动主要】可以将此角色放置到废弃区：本回合中，对方最多1张角色力量-2000。"
         }
       },
       "keywords": [
@@ -464,6 +682,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-005~fr",
+          "uuid": "6e43b9e5-bada-5584-880e-2721c52987bf",
+          "versionId": "40bcbbd0-487d-5b1f-ab10-08ec5cf1798b",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-005.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-005_c7072~zh-cn",
+          "uuid": "2b282c88-edb3-50ff-a203-0a2270d2476e",
+          "versionId": "40bcbbd0-487d-5b1f-ab10-08ec5cf1798b",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/b5bbf6b62ed94526a9a73df7b5d9370a/EB05-005.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-005",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -474,7 +724,9 @@
       "name": "Miss Buckingham Stussy",
       "names": {
         "en": "Miss Buckingham Stussy",
-        "ja": "ミス・バッキンガム・ステューシー"
+        "ja": "ミス・バッキンガム・ステューシー",
+        "fr": "Miss Buckingham Stussy",
+        "zh-cn": "Miss・芭金戈姆・斯图西"
       },
       "category": "Character",
       "cost": 2,
@@ -495,6 +747,12 @@
         },
         "ja": {
           "effect": "【起動メイン】【ターン1回】自分のライフの上から1枚を手札に加えることができる：以下から1つを選ぶ。\n・キャラ1枚までを、このターン中、パワー+3000。\n・キャラ1枚までを、このターン中、パワー-4000。"
+        },
+        "fr": {
+          "effect": "[Activation : Principale] [Une fois par tour] Vous pouvez ajouter à votre main 1 carte du dessus de votre Vie : Effectuez l'un des choix suivants :\n• Jusqu'à 1 Personnage gagne +3000 de puissance pour tout le tour.\n• Jusqu'à 1 Personnage reçoit −4000 de puissance pour tout le tour."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】【每回合1次】可以将我方生命区最上方的1张卡牌加入手牌：选择以下的1项。\n・本回合中，最多1张角色力量+3000。\n・本回合中，最多1张角色力量-4000。"
         }
       },
       "keywords": [
@@ -630,6 +888,94 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-006~fr",
+          "uuid": "d6666631-c3ff-505a-9647-8ab73e537f95",
+          "versionId": "9d87111d-48d8-585f-8cd0-db38a5c4c41b",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-006.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-006",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-006_p1~fr",
+          "uuid": "ef64f544-cfed-51cc-8ab8-71080ae1920f",
+          "versionId": "2ce33676-b459-5536-a789-e5e33434e834",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-006_p1.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-006_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-006_p2~fr",
+          "uuid": "e3120e82-e5b3-561a-aa94-6ccc18dcac78",
+          "versionId": "fc276ed9-832f-5e16-8d76-aaea49a2ef15",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SP CARD",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-006_p2.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-006_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-006_c7073~zh-cn",
+          "uuid": "914df613-7600-590c-9b05-76ebf988d42c",
+          "versionId": "9d87111d-48d8-585f-8cd0-db38a5c4c41b",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/5a00880e6af3483eae541bdb55e75455/EB05-006.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-006",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-006_c7074~zh-cn",
+          "uuid": "8e807b82-fa0e-52c5-9fde-98e6017a56cd",
+          "versionId": "c7d42675-3c11-5999-b633-54f5623491f6",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/65a558c24ab3478d8ffe6d0112d07d33/EB05-006_01.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
+        },
+        {
+          "id": "EB05-006_c7075~zh-cn",
+          "uuid": "d25320b1-2747-58d9-8a6d-f45103273164",
+          "versionId": "92025a8e-50c0-5734-9a42-424790f08d62",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SP CARD",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/dfb85c25ed8048ccbe315504a20a9509/EB05-006_02.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
         }
       ]
     },
@@ -640,7 +986,9 @@
       "name": "Monet",
       "names": {
         "en": "Monet",
-        "ja": "モネ"
+        "ja": "モネ",
+        "fr": "Monet",
+        "zh-cn": "莫奈"
       },
       "category": "Character",
       "cost": 2,
@@ -662,6 +1010,12 @@
         },
         "ja": {
           "effect": "【登場時】自分の手札からイベントか特徴《パンクハザード》を持つカード合計3枚を公開できる：カード1枚を引く。\n【自分のターン終了時】このキャラは、次の相手のエンドフェイズ終了時まで、パワー+5000。"
+        },
+        "fr": {
+          "effect": "[Jouée] Vous pouvez révéler un total de 3 cartes Événement ou de type {Punk Hazard} de votre main : Piochez 1 carte.\n[Fin de votre tour] Ce Personnage gagne +5000 de puissance jusqu'à la fin de la prochaine phase de Fin de votre adversaire."
+        },
+        "zh-cn": {
+          "effect": "【登场时】可以公开我方手牌中合计3张事件或拥有《班克禁区》特征的卡牌：抽取1张卡牌。\n【我方的回合结束时】直到下个对方的结束阶段结束时为止，此角色的力量+5000。"
         }
       },
       "keywords": [
@@ -709,6 +1063,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-007~fr",
+          "uuid": "60312448-a6bf-5a77-aa4f-8470930b47fc",
+          "versionId": "74300f3c-7738-55f8-870c-af77be92ab0a",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-007.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-007",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-007_c7076~zh-cn",
+          "uuid": "fb2bb5db-23f5-52ff-870a-2c417e3eb3c3",
+          "versionId": "74300f3c-7738-55f8-870c-af77be92ab0a",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/7fd7b05ec3cf4897b2f2828343446df3/EB05-007.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-007",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -719,7 +1105,9 @@
       "name": "Luffy, Now's Your Chance",
       "names": {
         "en": "Luffy, Now's Your Chance",
-        "ja": "ルフィ…今の内じゃ"
+        "ja": "ルフィ…今の内じゃ",
+        "fr": "Luffy, profites-en pour t'enfuir !",
+        "zh-cn": "路飞……趁现在……"
       },
       "category": "Event",
       "cost": 1,
@@ -736,6 +1124,12 @@
         },
         "ja": {
           "effect": "【メイン】自分のリーダーにアクティブのドン!!1枚を付与し、自分の手札から赤のイベント2枚を公開できる：相手のレストのキャラ1枚までを、このターン中、パワー-7000。\n【カウンター】自分のコスト5以上のキャラがいない場合、自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。"
+        },
+        "fr": {
+          "effect": "[Principale] Vous pouvez donner 1 carte DON!! redressée à votre Leader et révéler 2 Événements rouges de votre main : Jusqu'à 1 Personnage adverse épuisé reçoit −7000 de puissance pour tout le tour.\n[Contre] Si vous n'avez pas de Personnage ayant un coût de 5 ou plus, jusqu'à 1 de vos Leaders ou Personnages gagne +4000 de puissance pour tout le combat."
+        },
+        "zh-cn": {
+          "effect": "【主要】可以赋予我方领袖1张活跃状态的咚!!，并公开我方手牌中2张红色事件：本回合中，对方最多1张休息状态的角色力量-7000。\n【反击】我方场上不存在费用为5或更高的角色的场合，本次战斗中，我方最多1张领袖或角色力量+4000。"
         }
       },
       "keywords": [
@@ -782,6 +1176,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-008~fr",
+          "uuid": "48699927-f0ff-551e-8907-95ddbe3a3014",
+          "versionId": "df46ebc5-1dbb-58e2-b8f8-5cc5be4b1cdb",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-008.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-008_c7077~zh-cn",
+          "uuid": "5134eb90-1387-53de-8b17-23de69e41916",
+          "versionId": "df46ebc5-1dbb-58e2-b8f8-5cc5be4b1cdb",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/89bc5b6c2b8244cc9936c840ffd909de/EB05-008.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-008",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -792,7 +1218,9 @@
       "name": "Fight and Die with Me!!!",
       "names": {
         "en": "Fight and Die with Me!!!",
-        "ja": "私と一緒に死んで!!!"
+        "ja": "私と一緒に死んで!!!",
+        "fr": "Êtes-vous prêts à me suivre et à mourir avec moi ?!!",
+        "zh-cn": "和我一起……去死吧!!"
       },
       "category": "Event",
       "cost": 1,
@@ -809,6 +1237,12 @@
         },
         "ja": {
           "effect": "【メイン】自分の元々のパワー4000以下のキャラすべてを、次の相手のエンドフェイズ終了時まで、パワー+1000。\n【カウンター】自分のリーダーを、このバトル中、パワー+3000。"
+        },
+        "fr": {
+          "effect": "[Principale] Tous vos Personnages ayant 4000 de puissance de base ou moins gagnent +1000 de puissance jusqu'à la fin de la prochaine phase de Fin de votre adversaire.\n[Contre] Votre Leader gagne +3000 de puissance pour tout le combat."
+        },
+        "zh-cn": {
+          "effect": "【主要】直到下个对方的结束阶段结束时为止，我方所有原本的力量不高于4000的角色力量+1000。\n【反击】本次战斗中，我方领袖力量+3000。"
         }
       },
       "keywords": [
@@ -855,6 +1289,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-009~fr",
+          "uuid": "d59efb31-770e-558f-8273-46fee588b523",
+          "versionId": "bbd70599-9950-5cd9-94f0-a56361fc4002",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-009.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-009",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-009_c7078~zh-cn",
+          "uuid": "1ad5e84a-5d12-5217-8420-aa6de911ee9a",
+          "versionId": "bbd70599-9950-5cd9-94f0-a56361fc4002",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/4f09161baf05464987aa402d14baba25/EB05-009.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-009",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -865,7 +1331,9 @@
       "name": "Nico Robin",
       "names": {
         "en": "Nico Robin",
-        "ja": "ニコ・ロビン"
+        "ja": "ニコ・ロビン",
+        "fr": "Nico Robin",
+        "zh-cn": "妮古·罗宾"
       },
       "category": "Leader",
       "power": 5000,
@@ -886,6 +1354,12 @@
         },
         "ja": {
           "effect": "【ターン1回】自分の属性(知)を持ち、【ブロッカー】を持たないキャラがKOされた時、自分のデッキの上から1枚までを、ライフの上に加える。\n【起動メイン】【ターン1回】自分のパワー6000以下の属性(知)を持つキャラ1枚までを、アクティブにする。"
+        },
+        "fr": {
+          "effect": "[Une fois par tour] Quand un de vos Personnages ayant l'attribut <Sagesse> et n'ayant pas [Bloqueur] est mis KO, ajoutez au-dessus de votre Vie jusqu'à 1 carte du dessus de votre deck.\n[Activation : Principale] [Une fois par tour] Redressez jusqu'à 1 de vos Personnages ayant 6000 de puissance ou moins et l'attribut <Sagesse>."
+        },
+        "zh-cn": {
+          "effect": "【每回合1次】当我方拥有属性（知）且没有【阻挡者】效果的角色被KO时，将我方卡组最上方的最多1张卡牌加入生命区最上方。\n【启动主要】【每回合1次】将我方最多1张力量不高于6000且拥有属性（知）的角色转为活跃状态。"
         }
       },
       "keywords": [
@@ -1018,6 +1492,94 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-010~fr",
+          "uuid": "4488a883-a074-565f-b060-b35da40e3b84",
+          "versionId": "478e56d7-e7b9-58b0-a280-85f3eb83bc93",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-010.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-010",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-010_p1~fr",
+          "uuid": "3d34408a-03a4-5b85-a7d7-54061936f098",
+          "versionId": "b0643b00-c1bc-5c5a-a772-e7f35e981c75",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-010_p1.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-010_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-010_p2~fr",
+          "uuid": "d6cfcbca-049a-5dfa-8442-a767a617b66b",
+          "versionId": "ff4b78ef-22ce-553c-9c6e-0731c9f5b370",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-010_p2.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-010_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-010_c7079~zh-cn",
+          "uuid": "e657bc16-15be-54c4-ae89-7f72e15826ad",
+          "versionId": "478e56d7-e7b9-58b0-a280-85f3eb83bc93",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/8c869e0b538348aba71c61d5a0ba46f9/EB05-010.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-010",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-010_c7080~zh-cn",
+          "uuid": "04fc0f0d-dd78-5e73-ba54-5b9b8d3bdffa",
+          "versionId": "32806a46-e40f-5ba7-9f85-4e3cf60c3379",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/83cf75821d304edfaf53f3f16be06e93/EB05-010_01.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
+        },
+        {
+          "id": "EB05-010_c7081~zh-cn",
+          "uuid": "35beacd6-f6fd-5ba5-8b5c-5f89bcffc96b",
+          "versionId": "0ec5d7d9-a331-5792-b744-1085293acd8b",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/ff65384a270f4d03800849f22cc12cf5/EB05-010_02.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
         }
       ]
     },
@@ -1028,7 +1590,9 @@
       "name": "Otohime",
       "names": {
         "en": "Otohime",
-        "ja": "オトヒメ"
+        "ja": "オトヒメ",
+        "fr": "Otohime",
+        "zh-cn": "乙姬"
       },
       "category": "Character",
       "cost": 1,
@@ -1049,6 +1613,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のリーダーが「しらほし」の場合、自分のライフの上から1枚を裏向きにできる：相手のコスト5以下のキャラ1枚までを、レストにする。"
+        },
+        "fr": {
+          "effect": "[Jouée] Si votre Leader est [Shirahoshi], vous pouvez retourner 1 carte du dessus de votre Vie face cachée : Épuisez jusqu'à 1 Personnage adverse ayant un coût de 5 ou moins."
+        },
+        "zh-cn": {
+          "effect": "【登场时】我方领袖为“白星”的场合，可以将我方生命区最上方的1张卡牌翻至正面朝下：将对方最多1张费用不高于5的角色转为休息状态。"
         }
       },
       "keywords": [
@@ -1095,6 +1665,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-011~fr",
+          "uuid": "fea041b7-0492-5884-8728-0e53d75dbb0c",
+          "versionId": "95cfdd35-50c9-557a-9265-858b25b81a43",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-011.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-011",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-011_c7082~zh-cn",
+          "uuid": "2d52ef82-28ae-5875-b088-0deae841d8ba",
+          "versionId": "95cfdd35-50c9-557a-9265-858b25b81a43",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/b9c02a396f5942579b3f926aa172aa9e/EB05-011.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-011",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1105,7 +1707,9 @@
       "name": "Camie",
       "names": {
         "en": "Camie",
-        "ja": "ケイミー"
+        "ja": "ケイミー",
+        "fr": "Keimi",
+        "zh-cn": "凯米"
       },
       "category": "Character",
       "cost": 3,
@@ -1126,6 +1730,12 @@
         },
         "ja": {
           "effect": "【登場時】相手のコスト6以下のキャラ1枚までを、レストにする。"
+        },
+        "fr": {
+          "effect": "[Jouée] Épuisez jusqu'à 1 Personnage adverse ayant un coût de 6 ou moins."
+        },
+        "zh-cn": {
+          "effect": "【登场时】将对方最多1张费用不高于6的角色转为休息状态。"
         }
       },
       "keywords": [
@@ -1172,6 +1782,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-012~fr",
+          "uuid": "e919016d-6b3e-5efe-ac0a-4a123d3168e8",
+          "versionId": "6fde8f55-2e5f-56e6-b351-5f08075fd341",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-012.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-012",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-012_c7083~zh-cn",
+          "uuid": "def907b4-f6b1-55ea-bb5a-93be595a5d23",
+          "versionId": "6fde8f55-2e5f-56e6-b351-5f08075fd341",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/00ea393f18c7430381a9b48491f6efb3/EB05-012.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-012",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -1182,7 +1824,9 @@
       "name": "Shirley",
       "names": {
         "en": "Shirley",
-        "ja": "シャーリー"
+        "ja": "シャーリー",
+        "fr": "Shyarly",
+        "zh-cn": "夏莉"
       },
       "category": "Character",
       "cost": 3,
@@ -1204,6 +1848,12 @@
         },
         "ja": {
           "effect": "【相手のアタック時】【ターン1回】自分のドン!!1枚をレストにできる：自分の特徴《魚人族》か《人魚族》を持つリーダーを、このバトル中、パワー+2000。"
+        },
+        "fr": {
+          "effect": "[Attaque adverse] [Une fois par tour] Vous pouvez épuiser 1 de vos cartes DON!! : Votre Leader de type {Hommes-poissons} ou {Sirènes} gagne +2000 de puissance pour tout le combat."
+        },
+        "zh-cn": {
+          "effect": "【对方的攻击时】【每回合1次】可以将我方的1张咚!!转为休息状态：本次战斗中，我方拥有《鱼人族》或《人鱼族》特征的领袖力量+2000。"
         }
       },
       "keywords": [
@@ -1251,6 +1901,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-013~fr",
+          "uuid": "b70df791-b2b7-50e7-9e73-4ea8acbcdca0",
+          "versionId": "c1255978-2f87-52e1-8cde-ea9f7b6fed5f",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-013.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-013",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-013_c7084~zh-cn",
+          "uuid": "03f8b455-0e8b-57de-92a8-0f23830477d7",
+          "versionId": "c1255978-2f87-52e1-8cde-ea9f7b6fed5f",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/0d52c933525c4f79a21ecd45b3765758/EB05-013.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-013",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1261,7 +1943,9 @@
       "name": "Shirahoshi",
       "names": {
         "en": "Shirahoshi",
-        "ja": "しらほし"
+        "ja": "しらほし",
+        "fr": "Shirahoshi",
+        "zh-cn": "白星"
       },
       "category": "Character",
       "cost": 1,
@@ -1281,6 +1965,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のデッキの上から5枚を見て、「メガロ」か特徴《海王類》を持つカード合計2枚までを公開し、手札に加える。その後、残りをトラッシュに置く。\n【起動メイン】このキャラをレストにできる：自分のパワー6000以下の特徴《海王類》を持つキャラ1枚までは、このターン中、【速攻】を得る。"
+        },
+        "fr": {
+          "effect": "[Jouée] Regardez 5 cartes du dessus de votre deck, révélez un total de jusqu'à 2 cartes [Mégalo] ou de type {Monstres marins} et ajoutez-les à votre main. Puis, placez les cartes restantes dans votre Défausse.\n[Activation : Principale] Vous pouvez épuiser ce Personnage : Jusqu'à 1 de vos Personnages de type {Monstres marins} ayant 6000 de puissance ou moins gagne [Initiative] pour tout le tour."
+        },
+        "zh-cn": {
+          "effect": "【登场时】确认我方卡组最上方的5张卡牌，公开其中合计最多2张“梅迦罗”或拥有《海王类》特征的卡牌并加入手牌。之后，将剩余的卡牌放置到废弃区。\n【启动主要】可以将此角色转为休息状态：本回合中，我方最多1张力量不高于6000且拥有《海王类》特征的角色获得【速攻】效果。"
         }
       },
       "keywords": [
@@ -1416,6 +2106,94 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-014~fr",
+          "uuid": "0df4fbd7-39ce-50ef-9bd8-268946cfcf45",
+          "versionId": "22bb1418-f70e-52d1-94a1-410a7103a52f",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "X",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-014.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-014",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-014_p1~fr",
+          "uuid": "d9a18d35-03f5-59ce-81e9-f9869ff1bfcd",
+          "versionId": "e75e1068-e67a-5492-864e-c14b5ac89290",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "X",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-014_p1.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-014_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-014_p2~fr",
+          "uuid": "8f46e111-a562-5463-a569-932d97106619",
+          "versionId": "83d59656-908a-53aa-916d-deed479c1195",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "X",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-014_p2.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-014_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-014_c7085~zh-cn",
+          "uuid": "2e3830ff-87ba-5470-9ecd-06368904c129",
+          "versionId": "22bb1418-f70e-52d1-94a1-410a7103a52f",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "X",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/ecd4a6c7bd0a4f2aba9263783d74b3e8/EB05-014.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-014",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-014_c7086~zh-cn",
+          "uuid": "8ad0c841-ed98-5be6-8ac9-bc94e9a12964",
+          "versionId": "e09540c7-02c3-5438-8fca-10568345967d",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/d5edd01d288742cda0c8c2c5c3dfa0cc/EB05-014_01.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
+        },
+        {
+          "id": "EB05-014_c7087~zh-cn",
+          "uuid": "55b39e69-3077-5386-9e59-c16b72041315",
+          "versionId": "02aec2ac-19db-56a6-98d9-8b74031ceb04",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/e4a228a6778d4ff1adeea629d0943e7a/EB05-014_02.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
         }
       ]
     },
@@ -1426,7 +2204,9 @@
       "name": "Tashigi",
       "names": {
         "en": "Tashigi",
-        "ja": "たしぎ"
+        "ja": "たしぎ",
+        "fr": "Tashigi",
+        "zh-cn": "达斯琪"
       },
       "category": "Character",
       "cost": 5,
@@ -1483,6 +2263,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-015~fr",
+          "uuid": "30758530-2cc6-53b2-bcb3-998c09f34924",
+          "versionId": "2e6b5973-79db-56f1-90cc-d42c8293852e",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-015.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-015",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-015_c7088~zh-cn",
+          "uuid": "d1a7affb-0dcb-5b4c-9490-1d77d3d8ebe6",
+          "versionId": "2e6b5973-79db-56f1-90cc-d42c8293852e",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/61accc566a3d4503a236b63c0e3d0900/EB05-015.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-015",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1493,7 +2305,9 @@
       "name": "Nico Robin",
       "names": {
         "en": "Nico Robin",
-        "ja": "ニコ・ロビン"
+        "ja": "ニコ・ロビン",
+        "fr": "Nico Robin",
+        "zh-cn": "妮古·罗宾"
       },
       "category": "Character",
       "cost": 6,
@@ -1516,6 +2330,14 @@
         "ja": {
           "effect": "【自分のターン中】【登場時】自分の手札からコスト5以下の属性(知)を持つキャラカード1枚までを、登場させる。",
           "trigger": "【トリガー】相手のコスト6以下のキャラ1枚までを、レストにする。"
+        },
+        "fr": {
+          "effect": "[Votre tour] [Jouée] Jouez jusqu'à 1 carte Personnage de votre main ayant un coût de 5 ou moins et l'attribut <Sagesse>.",
+          "trigger": "[Déclenchement] Épuisez jusqu'à 1 Personnage adverse ayant un coût de 6 ou moins."
+        },
+        "zh-cn": {
+          "effect": "【我方的回合中】【登场时】将我方手牌中最多1张费用不高于5且拥有属性（知）的角色卡牌登场。",
+          "trigger": "【触发】将对方最多1张费用不高于6的角色转为休息状态。"
         }
       },
       "keywords": [
@@ -1652,6 +2474,94 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-016~fr",
+          "uuid": "80485db4-4129-52c7-85ef-703c12badd3d",
+          "versionId": "a0752fd8-5a96-5d9e-8a6e-19d0fa988956",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-016.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-016",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-016_p1~fr",
+          "uuid": "3c3b4437-b9ac-59b9-881c-37597f98876e",
+          "versionId": "297dda21-835c-5bc4-8de9-dcc5534ce02d",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-016_p1.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-016_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-016_p2~fr",
+          "uuid": "fc0c1414-00b5-5104-a45c-aefd97f5ef7c",
+          "versionId": "8b932e9d-5d24-5a3e-b007-e7b811a1a634",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SP CARD",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-016_p2.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-016_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-016_c7089~zh-cn",
+          "uuid": "2b137386-fc18-5fbf-b6b4-47959bea5c62",
+          "versionId": "a0752fd8-5a96-5d9e-8a6e-19d0fa988956",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/5c73bc6b6ff240b6ab478ecf1eda2933/EB05-016.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-016",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-016_c7090~zh-cn",
+          "uuid": "d68959b7-c01e-5285-91aa-57cf954734da",
+          "versionId": "9e845ae1-5be1-546a-be6f-1d943a18a38b",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "6",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/7de345f41afd498992080b1bbc2c5819/EB05-016_01.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
+        },
+        {
+          "id": "EB05-016_c7091~zh-cn",
+          "uuid": "692aed28-8696-5179-ab6d-57946e49d88e",
+          "versionId": "43f91d2e-577d-5dbb-b752-3006f91f7e45",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SP CARD",
+          "block": "6",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/d28869615db54f3dae3acdc7b65a7bf1/EB05-016_02.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
         }
       ]
     },
@@ -1662,7 +2572,9 @@
       "name": "Mermaid Cafe Dancers",
       "names": {
         "en": "Mermaid Cafe Dancers",
-        "ja": "マーメイドカフェダンサーズ"
+        "ja": "マーメイドカフェダンサーズ",
+        "fr": "Les danseuses du \"Café des sirènes\"",
+        "zh-cn": "美人鱼咖啡的舞女们"
       },
       "category": "Character",
       "cost": 1,
@@ -1683,6 +2595,12 @@
         },
         "ja": {
           "effect": "【相手のアタック時】自分のドン!!1枚をレストにし、このキャラをトラッシュに置くことができる：自分の特徴《魚人族》か《人魚族》を持つリーダーを、このバトル中、パワー+4000。"
+        },
+        "fr": {
+          "effect": "[Attaque adverse] Vous pouvez épuiser 1 de vos cartes DON!! et placer ce Personnage dans votre Défausse : Votre Leader de type {Hommes-poissons} ou {Sirènes} gagne +4000 de puissance pour tout le combat."
+        },
+        "zh-cn": {
+          "effect": "【对方的攻击时】可以将我方的1张咚!!转为休息状态，并将此角色放置到废弃区：本次战斗中，我方拥有《鱼人族》或《人鱼族》特征的领袖力量+4000。"
         }
       },
       "keywords": [
@@ -1729,6 +2647,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-017~fr",
+          "uuid": "35159be3-56d4-59a6-a518-2e92a45620af",
+          "versionId": "46227fe0-763b-52b0-b707-da2e3c31c70e",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-017.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-017_c7092~zh-cn",
+          "uuid": "e512d336-a61e-572e-91be-443b2d5a1a72",
+          "versionId": "46227fe0-763b-52b0-b707-da2e3c31c70e",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1e0dc8a6a3414864ae776bb8ed813f13/EB05-017.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-017",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1739,7 +2689,9 @@
       "name": "Rebecca",
       "names": {
         "en": "Rebecca",
-        "ja": "レベッカ"
+        "ja": "レベッカ",
+        "fr": "Rebecca",
+        "zh-cn": "莉贝卡"
       },
       "category": "Character",
       "cost": 1,
@@ -1760,6 +2712,12 @@
         },
         "ja": {
           "effect": "【登場時】相手のレストのコスト6以下のキャラ1枚までは、次の相手のリフレッシュフェイズでアクティブにならない。"
+        },
+        "fr": {
+          "effect": "[Jouée] Jusqu'à 1 Personnage adverse épuisé ayant un coût de 6 ou moins ne pourra pas être redressé lors de la prochaine phase de Recharge de votre adversaire."
+        },
+        "zh-cn": {
+          "effect": "【登场时】对方最多1张处于休息状态且费用不高于6的角色，在下个对方的重置阶段中不会转为活跃状态。"
         }
       },
       "keywords": [
@@ -1850,6 +2808,66 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-018~fr",
+          "uuid": "be0aca12-4f2f-55ee-b769-4b2a9cb410c0",
+          "versionId": "9b422ee4-eedd-54dd-8226-ff96d4c5c455",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-018.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-018",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-018_p1~fr",
+          "uuid": "09bf5f50-76f5-581b-a5a5-41f61e26c525",
+          "versionId": "6b3f5f2a-d536-560d-ada2-492186c4d7c8",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-018_p1.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-018_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-018_c7093~zh-cn",
+          "uuid": "58cc71e5-cdf7-5344-acb2-9e5980b67693",
+          "versionId": "9b422ee4-eedd-54dd-8226-ff96d4c5c455",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/d066c8e96aed41108a78d7ef58ca2fc8/EB05-018.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-018",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-018_c7094~zh-cn",
+          "uuid": "9bd527a8-d545-5164-b992-a8c01166cb9c",
+          "versionId": "39cd9c2d-3392-57be-acf3-bce84fac5b92",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/2e645f13a7374711852e029a141548f1/EB05-018_01.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
         }
       ]
     },
@@ -1860,7 +2878,9 @@
       "name": "I Choose to Open This Country to the World!! I Want to Fight on Your Side!!!",
       "names": {
         "en": "I Choose to Open This Country to the World!! I Want to Fight on Your Side!!!",
-        "ja": "開国するんだ!!一緒に戦わせて欲しい!!!"
+        "ja": "開国するんだ!!一緒に戦わせて欲しい!!!",
+        "fr": "C'est pourquoi j'ai décidé d'ouvrir ce pays ! Joins-toi à mon combat !!",
+        "zh-cn": "让这个国家开国!!让我跟你一起战斗吧!!!"
       },
       "category": "Event",
       "cost": 1,
@@ -1878,6 +2898,14 @@
         "ja": {
           "effect": "【カウンター】自分のカード1枚をレストにできる：自分の特徴《ワノ国》を持つ、リーダーかキャラ1枚までを、このバトル中、パワー+4000。",
           "trigger": "【トリガー】相手のライフが3枚以下の場合、自分の手札からパワー6000以下の特徴《ワノ国》を持つキャラカード1枚までを、登場させる。"
+        },
+        "fr": {
+          "effect": "[Contre] Vous pouvez épuiser 1 de vos cartes : Jusqu'à 1 de vos Leaders ou Personnages, de type {Pays de Wano}, gagne +4000 de puissance pour tout le combat.",
+          "trigger": "[Déclenchement] Si votre adversaire a 3 cartes ou moins dans sa Vie, jouez jusqu'à 1 carte Personnage de type {Pays de Wano} de votre main ayant 6000 de puissance ou moins."
+        },
+        "zh-cn": {
+          "effect": "【反击】可以将我方的1张卡牌转为休息状态：本次战斗中，我方最多1张拥有《和之国》特征的领袖或角色力量+4000。",
+          "trigger": "【触发】对方生命卡牌不多于3张的场合，将我方手牌中最多1张力量不高于6000且拥有《和之国》特征的角色卡牌登场。"
         }
       },
       "keywords": [
@@ -1924,6 +2952,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-019~fr",
+          "uuid": "07c8afb5-ccc6-50a5-bb57-3dd8f3aac027",
+          "versionId": "7801aa79-9418-5390-a558-b2fbfc7b6a04",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-019.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-019",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-019_c7095~zh-cn",
+          "uuid": "bc442397-7624-5bc1-a873-10d46b7f2533",
+          "versionId": "7801aa79-9418-5390-a558-b2fbfc7b6a04",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/7ccab712b06e46158fc5d0d799eb83bd/EB05-019.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-019",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1934,7 +2994,9 @@
       "name": "My name is Shirahoshi!!",
       "names": {
         "en": "My name is Shirahoshi!!",
-        "ja": "しらほしと申します!!"
+        "ja": "しらほしと申します!!",
+        "fr": "Je m'appelle Shirahoshi !!",
+        "zh-cn": "名字叫白星。"
       },
       "category": "Event",
       "cost": 1,
@@ -1951,6 +3013,12 @@
         },
         "ja": {
           "effect": "【メイン】自分のリーダー「しらほし」をレストにできる：カード2枚を引く。"
+        },
+        "fr": {
+          "effect": "[Principale] Vous pouvez épuiser votre Leader [Shirahoshi] : Piochez 2 cartes."
+        },
+        "zh-cn": {
+          "effect": "【主要】可以将我方的领袖“白星”转为休息状态：抽取2张卡牌。"
         }
       },
       "keywords": [
@@ -1996,6 +3064,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-020~fr",
+          "uuid": "163fa842-35f2-590d-86a6-7167f093d85b",
+          "versionId": "d07c33f0-0a19-5d5a-ab02-eac5aee42354",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-020.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-020",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-020_c7096~zh-cn",
+          "uuid": "28589427-23b1-5654-bcbf-ae9d6ab05501",
+          "versionId": "d07c33f0-0a19-5d5a-ab02-eac5aee42354",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/0493c34802d44c27886901c7bd2ac843/EB05-020.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-020",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -2006,7 +3106,9 @@
       "name": "Alvida",
       "names": {
         "en": "Alvida",
-        "ja": "アルビダ"
+        "ja": "アルビダ",
+        "fr": "Alvida",
+        "zh-cn": "爱比达"
       },
       "category": "Character",
       "cost": 9,
@@ -2027,6 +3129,12 @@
         },
         "ja": {
           "effect": "【登場時】カード2枚を引き、自分の手札からコスト8以下の特徴《クロスギルド》を持つキャラカード1枚までを、登場させる。その後、自分は、このターン中、キャラカードを登場できない。\n【アタック時】相手のキャラ1枚までを、このターン中、効果を無効にする。"
+        },
+        "fr": {
+          "effect": "[Jouée] Piochez 2 cartes et jouez jusqu'à 1 carte Personnage de type {Cross Guild} de votre main ayant un coût de 8 ou moins. Puis, vous ne pouvez pas jouer de carte Personnage pour tout le tour.\n[En attaquant] Annulez les effets de jusqu'à 1 Personnage adverse pour tout le tour."
+        },
+        "zh-cn": {
+          "effect": "【登场时】抽取2张卡牌，将我方手牌中最多1张费用不高于8且拥有《十字公会》特征的角色卡牌登场。之后，本回合中，我方无法登场角色卡牌。\n【攻击时】本回合中，对方最多1张角色的效果无效。"
         }
       },
       "keywords": [
@@ -2118,6 +3226,66 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-021~fr",
+          "uuid": "84d90e3f-8586-5999-9534-6c646e711ded",
+          "versionId": "852ba5d8-6f2c-5611-8bd8-5aec9e8bccb4",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-021.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-021",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-021_p1~fr",
+          "uuid": "f3a47445-524e-50f9-b7de-49175afc7542",
+          "versionId": "0a32c57f-53a9-592a-949a-fafc29230064",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-021_p1.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-021_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-021_c7097~zh-cn",
+          "uuid": "b9581611-0a9c-5554-876c-9c3cb490a7cd",
+          "versionId": "852ba5d8-6f2c-5611-8bd8-5aec9e8bccb4",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/dfaf3d686b3c494683ab981eaa4b0527/EB05-021.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-021",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-021_c7098~zh-cn",
+          "uuid": "4c87cfc0-0792-526f-9136-1c4a5bc81066",
+          "versionId": "260c230d-1a0d-5f7b-986a-1dca3badc7b2",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "9",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/49560cbaec1f4a0f9bbd4936c959f2c1/EB05-021_01.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
         }
       ]
     },
@@ -2128,7 +3296,9 @@
       "name": "Octopako",
       "names": {
         "en": "Octopako",
-        "ja": "オクトパ子"
+        "ja": "オクトパ子",
+        "fr": "Octopako",
+        "zh-cn": "八爪子"
       },
       "category": "Character",
       "cost": 1,
@@ -2150,6 +3320,12 @@
         },
         "ja": {
           "effect": "【KO時】カード2枚を引く。"
+        },
+        "fr": {
+          "effect": "[En cas de KO] Piochez 2 cartes."
+        },
+        "zh-cn": {
+          "effect": "【KO时】抽取2张卡牌。"
         }
       },
       "keywords": [
@@ -2196,6 +3372,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-022~fr",
+          "uuid": "36661e32-95be-5761-9320-a577162b5dc4",
+          "versionId": "e8724e0e-8fe5-5b9f-8709-72883a1288d9",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-022.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-022",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-022_c7099~zh-cn",
+          "uuid": "d9b22b42-9c19-58d8-a89a-2036dfcd1f51",
+          "versionId": "e8724e0e-8fe5-5b9f-8709-72883a1288d9",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/5cf8f6668f564260bd09717d0be30c89/EB05-022.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-022",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -2206,7 +3414,9 @@
       "name": "Osome",
       "names": {
         "en": "Osome",
-        "ja": "お染"
+        "ja": "お染",
+        "fr": "O-Somé",
+        "zh-cn": "阿染"
       },
       "category": "Character",
       "cost": 1,
@@ -2226,6 +3436,12 @@
         },
         "ja": {
           "effect": "【登場時】自分の手札からイベント2枚を捨てることができる：カード3枚を引く。"
+        },
+        "fr": {
+          "effect": "[Jouée] Vous pouvez défausser 2 Événements de votre main : Piochez 3 cartes."
+        },
+        "zh-cn": {
+          "effect": "【登场时】可以丢弃我方手牌中的2张事件：抽取3张卡牌。"
         }
       },
       "keywords": [
@@ -2272,6 +3488,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-023~fr",
+          "uuid": "cf842dc8-0281-577c-827f-2e3cff6ec431",
+          "versionId": "dc657b30-63b8-5bea-b17a-020966ed1c84",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-023.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-023",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-023_c7100~zh-cn",
+          "uuid": "0ec62e11-ab39-5f50-8d9f-baa2b022de14",
+          "versionId": "dc657b30-63b8-5bea-b17a-020966ed1c84",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/89696953f55f460da53c6ad638e2799a/EB05-023.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-023",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -2282,7 +3530,9 @@
       "name": "Little Sadi",
       "names": {
         "en": "Little Sadi",
-        "ja": "サディちゃん"
+        "ja": "サディちゃん",
+        "fr": "Sadi",
+        "zh-cn": "小萨迪"
       },
       "category": "Character",
       "cost": 1,
@@ -2302,6 +3552,12 @@
         },
         "ja": {
           "effect": "自分のリーダーが特徴《インペルダウン》を持つ場合、このキャラは【ブロッカー】を得て、コスト+2。\n(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        },
+        "fr": {
+          "effect": "Si votre Leader est de type {Impel Down}, ce Personnage gagne [Bloqueur] et +2 de coût.\n(Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)"
+        },
+        "zh-cn": {
+          "effect": "我方领袖拥有《因佩尔地狱》特征的场合，此角色获得【阻挡者】效果，费用+2。\n（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）"
         }
       },
       "keywords": [
@@ -2348,6 +3604,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-024~fr",
+          "uuid": "6d26d49c-e798-51f1-89f2-593b86a061ce",
+          "versionId": "77a75fd7-43f8-5094-863e-d4b807fc91c3",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-024.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-024",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-024_c7101~zh-cn",
+          "uuid": "b4ffa614-db41-5aec-bfd2-d51c882975b5",
+          "versionId": "77a75fd7-43f8-5094-863e-d4b807fc91c3",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/3e09ec3c9bec41bdb9622645bf80522a/EB05-024.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-024",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -2358,7 +3646,9 @@
       "name": "Domino",
       "names": {
         "en": "Domino",
-        "ja": "ドミノ"
+        "ja": "ドミノ",
+        "fr": "Domino",
+        "zh-cn": "多米诺"
       },
       "category": "Character",
       "cost": 2,
@@ -2381,6 +3671,14 @@
         "ja": {
           "effect": "【登場時】自分のデッキの上から3枚を見て、特徴《インペルダウン》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。",
           "trigger": "【トリガー】このカードの【登場時】効果を発動する。"
+        },
+        "fr": {
+          "effect": "[Jouée] Regardez 3 cartes du dessus de votre deck, révélez jusqu'à 1 carte de type {Impel Down} et ajoutez-la à votre main. Puis, placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix.",
+          "trigger": "[Déclenchement] Activez l'effet [Jouée] de cette carte."
+        },
+        "zh-cn": {
+          "effect": "【登场时】确认我方卡组最上方的3张卡牌，公开其中最多1张拥有《因佩尔地狱》特征的卡牌并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方。",
+          "trigger": "【触发】发动此卡牌的【登场时】效果。"
         }
       },
       "keywords": [
@@ -2428,6 +3726,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-025~fr",
+          "uuid": "ea4f2445-c0d7-58b4-bbf7-cbebaaf82a65",
+          "versionId": "61795a2f-5eb4-552f-8184-a2b56ace7a28",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-025.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-025",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-025_c7102~zh-cn",
+          "uuid": "310bff75-60b8-56eb-aff3-1a2f54152538",
+          "versionId": "61795a2f-5eb4-552f-8184-a2b56ace7a28",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/5b439f083b46473788458ce1d160f75b/EB05-025.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-025",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -2438,7 +3768,9 @@
       "name": "Hina",
       "names": {
         "en": "Hina",
-        "ja": "ヒナ"
+        "ja": "ヒナ",
+        "fr": "Hina",
+        "zh-cn": "日奈"
       },
       "category": "Character",
       "cost": 7,
@@ -2494,6 +3826,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-026~fr",
+          "uuid": "a15eb85b-afff-57c4-9459-ea23f093c6cd",
+          "versionId": "74345d30-2b9f-5e9a-8657-5ddd741eb247",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-026.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-026",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-026_c7103~zh-cn",
+          "uuid": "63ef83fa-c7d4-50ed-ba6f-a249c289b281",
+          "versionId": "74345d30-2b9f-5e9a-8657-5ddd741eb247",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/cb742676df0c4fa7a0b14a6bccec5ded/EB05-026.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-026",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -2504,7 +3868,9 @@
       "name": "Hibari",
       "names": {
         "en": "Hibari",
-        "ja": "ひばり"
+        "ja": "ひばり",
+        "fr": "Hibari",
+        "zh-cn": "云雀"
       },
       "category": "Character",
       "cost": 5,
@@ -2526,6 +3892,12 @@
         },
         "ja": {
           "effect": "【登場時】カード3枚を引き、自分の手札2枚を捨てる。その後、コスト2以下のキャラ1枚までを、持ち主のデッキの下に置く。"
+        },
+        "fr": {
+          "effect": "[Jouée] Piochez 3 cartes et défaussez 2 cartes de votre main. Puis, placez au-dessous du deck de son propriétaire jusqu'à 1 Personnage ayant un coût de 2 ou moins."
+        },
+        "zh-cn": {
+          "effect": "【登场时】抽取3张卡牌，丢弃我方的2张手牌。之后，将最多1张费用不高于2的角色放回其持有者的卡组最下方。"
         }
       },
       "keywords": [
@@ -2572,6 +3944,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-027~fr",
+          "uuid": "9a3a8410-c197-5304-9b49-fb5ec6949d70",
+          "versionId": "c6170dba-91fa-5a20-bcb2-e19c8b3ac32d",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-027.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-027",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-027_c7104~zh-cn",
+          "uuid": "15fd1e86-8eed-523a-a55b-481f03135712",
+          "versionId": "c6170dba-91fa-5a20-bcb2-e19c8b3ac32d",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/a2b4748fb88146cb87b5b9afafdd6f24/EB05-027.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-027",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -2582,7 +3986,9 @@
       "name": "Boa Hancock",
       "names": {
         "en": "Boa Hancock",
-        "ja": "ボア・ハンコック"
+        "ja": "ボア・ハンコック",
+        "fr": "Boa Hancock",
+        "zh-cn": "波尔·汉库珂"
       },
       "category": "Character",
       "cost": 4,
@@ -2605,6 +4011,12 @@
         },
         "ja": {
           "effect": "【登場時】相手の手札が9枚以上ある場合、相手は自身の手札4枚を捨てる。"
+        },
+        "fr": {
+          "effect": "[Jouée] Si votre adversaire a 9 cartes ou plus dans sa main, il défausse 4 cartes de sa main."
+        },
+        "zh-cn": {
+          "effect": "【登场时】对方持有9张或更多手牌的场合，对方丢弃其4张手牌。"
         }
       },
       "keywords": [
@@ -2695,6 +4107,66 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-028~fr",
+          "uuid": "112c5770-f03d-522e-ab67-72321d012e63",
+          "versionId": "d0303957-024d-5d13-b039-3a8a9bd00c08",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-028.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-028",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-028_p1~fr",
+          "uuid": "90784868-e1fd-5b03-886d-373cec6b3dd6",
+          "versionId": "54cb140f-628d-5a44-90c1-f1aa699f9c84",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-028_p1.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-028_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-028_c7105~zh-cn",
+          "uuid": "f2362093-7df7-557f-982c-d2c899284b05",
+          "versionId": "d0303957-024d-5d13-b039-3a8a9bd00c08",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/2d0f739d0d1a4ade953570048ea8ce16/EB05-028.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-028",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-028_c7106~zh-cn",
+          "uuid": "92bd5178-a5e0-5630-99ec-afdd702ad1a8",
+          "versionId": "65becf1d-df00-5062-82ce-5487fb912019",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/f407ddd7fed6490c842679d8aac4ebd6/EB05-028_01.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
         }
       ]
     },
@@ -2705,7 +4177,9 @@
       "name": "Kimono Sleeve Cage",
       "names": {
         "en": "Kimono Sleeve Cage",
-        "ja": "袷羽檻"
+        "ja": "袷羽檻",
+        "fr": "Cage Extensible",
+        "zh-cn": "袷羽槛"
       },
       "category": "Event",
       "cost": 5,
@@ -2723,6 +4197,14 @@
         "ja": {
           "effect": "【メイン】自分の手札1枚を捨てることができる：相手のコスト6以下のキャラ1枚までを、このターン中、効果を無効にし、持ち主の手札に戻す。",
           "trigger": "【トリガー】カード2枚を引き、自分の手札1枚を捨てる。"
+        },
+        "fr": {
+          "effect": "[Principale] Vous pouvez défausser 1 carte de votre main : Annulez les effets de jusqu'à 1 Personnage adverse ayant un coût de 6 ou moins pour tout le tour et renvoyez-le à la main de son propriétaire.",
+          "trigger": "[Déclenchement] Piochez 2 cartes et défaussez 1 carte de votre main."
+        },
+        "zh-cn": {
+          "effect": "【主要】可以丢弃我方的1张手牌：本回合中，对方最多1张费用不高于6的角色效果无效，并放回其持有者的手牌。",
+          "trigger": "【触发】抽取2张卡牌，丢弃我方的1张手牌。"
         }
       },
       "keywords": [
@@ -2769,6 +4251,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-029~fr",
+          "uuid": "8efa220d-aafd-516f-b732-383903477d9f",
+          "versionId": "98311755-1891-540f-a78a-35d7c13cf41d",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-029.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-029",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-029_c7107~zh-cn",
+          "uuid": "97297385-ea72-5a20-a1b0-4cdfce13a758",
+          "versionId": "98311755-1891-540f-a78a-35d7c13cf41d",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/37287c7f354749cd9f0fadaabf953ee4/EB05-029.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-029",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -2779,7 +4293,9 @@
       "name": "Take Care, Everybody. ♡",
       "names": {
         "en": "Take Care, Everybody. ♡",
-        "ja": "みんな元気でね♡"
+        "ja": "みんな元気でね♡",
+        "fr": "À la revoyure, les amis ! ♡",
+        "zh-cn": "各位，多保重。♡"
       },
       "category": "Event",
       "cost": 2,
@@ -2796,6 +4312,12 @@
         },
         "ja": {
           "effect": "【メイン】自分のリーダーが「ナミ」の場合、コスト5以下のキャラ1枚までを、持ち主の手札に戻す。\n【カウンター】カード1枚を引き、自分のリーダーかキャラ1枚までを、このターン中、パワー+1000。"
+        },
+        "fr": {
+          "effect": "[Principale] Si votre Leader est [Nami], renvoyez à la main de son propriétaire jusqu'à 1 Personnage ayant un coût de 5 ou moins.\n[Contre] Piochez 1 carte ; jusqu'à 1 de vos Leaders ou Personnages gagne +1000 de puissance pour tout le tour."
+        },
+        "zh-cn": {
+          "effect": "【主要】我方领袖为“奈美”的场合，将最多1张费用不高于5的角色放回其持有者的手牌。\n【反击】抽取1张卡牌，本回合中，我方最多1张领袖或角色力量+1000。"
         }
       },
       "keywords": [
@@ -2842,6 +4364,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-030~fr",
+          "uuid": "b2092b56-c121-5455-97cc-0754ef8378fc",
+          "versionId": "5ff20a2d-1474-5c15-8f22-778fa578e6ed",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-030.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-030",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-030_c7108~zh-cn",
+          "uuid": "3c579045-38c7-59fa-a34e-9d8035ae471e",
+          "versionId": "5ff20a2d-1474-5c15-8f22-778fa578e6ed",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/bb3d1ad23b2b4b35a9e5698a65ff6510/EB05-030.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-030",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -2852,7 +4406,9 @@
       "name": "Vinsmoke Reiju",
       "names": {
         "en": "Vinsmoke Reiju",
-        "ja": "ヴィンスモーク・レイジュ"
+        "ja": "ヴィンスモーク・レイジュ",
+        "fr": "Reiju Vinsmoke",
+        "zh-cn": "温思默克·丽久"
       },
       "category": "Character",
       "cost": 4,
@@ -2874,6 +4430,12 @@
         },
         "ja": {
           "effect": "【登場時】ドン!!-1：自分のリーダーが特徴《ヴィンスモーク家》を持つ場合、自分のデッキの上から10枚をトラッシュに置く。\n【起動メイン】このキャラをトラッシュに置くことができる：相手の元々のパワー8000以上のキャラがいる場合、ドン!!デッキからドン!!4枚までを、アクティブで追加する。"
+        },
+        "fr": {
+          "effect": "[Jouée] DON!! −1 : Si votre Leader est de type {Famille Vinsmoke}, placez dans votre Défausse 10 cartes du dessus de votre deck.\n[Activation : Principale] Vous pouvez placer ce Personnage dans votre Défausse : S'il y a un Personnage adverse ayant 8000 de puissance de base ou plus, ajoutez jusqu'à 4 cartes DON!! redressées de votre deck DON!!."
+        },
+        "zh-cn": {
+          "effect": "【登场时】咚!!-1：我方领袖拥有《温思默克家》特征的场合，将我方卡组最上方的10张卡牌放置到废弃区。\n【启动主要】可以将此角色放置到废弃区：对方场上存在原本的力量为8000或更高的角色的场合，从咚!!卡组中追加最多4张活跃状态的咚!!。"
         }
       },
       "keywords": [
@@ -2966,6 +4528,66 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-031~fr",
+          "uuid": "1d8a4ef8-4431-5e05-9e11-59e11b8c5f3f",
+          "versionId": "435bb957-394b-5c4c-b79c-0143cf59ce75",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-031.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-031",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-031_p1~fr",
+          "uuid": "4156a3b2-8b9d-5bc4-a4bd-e6ff4dc5eb27",
+          "versionId": "6b741db6-96d4-5324-8ac4-b0d270013483",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SP CARD",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-031_p1.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-031_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-031_c7109~zh-cn",
+          "uuid": "564796d4-e869-5f2b-b01a-73617b7df986",
+          "versionId": "435bb957-394b-5c4c-b79c-0143cf59ce75",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/6ed75782e66649ffb788677f1c4a9b36/EB05-031.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-031",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-031_c7110~zh-cn",
+          "uuid": "a4fc20c6-ba94-5cd2-af04-e2a01143c452",
+          "versionId": "6860799a-3067-5821-92a8-5e5522a17d05",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SP CARD",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/6c232a1fa84d41fb9b06c1d29bb429f1/EB05-031_01.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
         }
       ]
     },
@@ -2976,7 +4598,9 @@
       "name": "Ulti",
       "names": {
         "en": "Ulti",
-        "ja": "うるティ"
+        "ja": "うるティ",
+        "fr": "Ulti",
+        "zh-cn": "润媞"
       },
       "category": "Character",
       "cost": 4,
@@ -3032,6 +4656,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-032~fr",
+          "uuid": "e10d8fba-b46c-511e-ba33-a3662bf04419",
+          "versionId": "f567c052-f20e-55f9-90fe-824b5b102ae2",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-032.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-032",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-032_c7111~zh-cn",
+          "uuid": "3b1aa9dd-9c70-5c07-bc80-b315574465de",
+          "versionId": "f567c052-f20e-55f9-90fe-824b5b102ae2",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/3546a30957714a9491719f4d0d84d125/EB05-032.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-032",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -3042,7 +4698,9 @@
       "name": "Nico Robin",
       "names": {
         "en": "Nico Robin",
-        "ja": "ニコ・ロビン"
+        "ja": "ニコ・ロビン",
+        "fr": "Nico Robin",
+        "zh-cn": "妮古·罗宾"
       },
       "category": "Character",
       "cost": 1,
@@ -3063,6 +4721,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のリーダーが特徴《麦わらの一味》を持ち、自分の場のドン!!の枚数が相手の場のドン!!の枚数より6枚以上少ない場合、カード3枚を引き、自分の手札2枚を捨てる。その後、ドン!!デッキからドン!!4枚までを、レストで追加する。"
+        },
+        "fr": {
+          "effect": "[Jouée] Si votre Leader est de type {Équipage de Chapeau de paille} et que vous avez au moins 6 cartes DON!! de moins sur votre terrain que sur le terrain de votre adversaire, piochez 3 cartes et défaussez 2 cartes de votre main. Puis, ajoutez jusqu'à 4 cartes DON!! épuisées de votre deck DON!!."
+        },
+        "zh-cn": {
+          "effect": "【登场时】我方领袖拥有《草帽一伙》特征，且我方场上咚!!的张数比对方场上咚!!的张数少6张或更多的场合，抽取3张卡牌，丢弃我方的2张手牌。之后，从咚!!卡组中追加最多4张休息状态的咚!!。"
         }
       },
       "keywords": [
@@ -3109,6 +4773,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-033~fr",
+          "uuid": "8b60793d-35a0-5290-9494-9bc787eb2c2c",
+          "versionId": "1de146e5-267c-577f-b50d-670e7b5e00f1",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-033.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-033",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-033_c7112~zh-cn",
+          "uuid": "f4b9ce98-9eef-500c-8bec-5e785d84c085",
+          "versionId": "1de146e5-267c-577f-b50d-670e7b5e00f1",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/6978097e0af940c68362e7157c559bec/EB05-033.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-033",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -3119,7 +4815,9 @@
       "name": "Sugar",
       "names": {
         "en": "Sugar",
-        "ja": "シュガー"
+        "ja": "シュガー",
+        "fr": "Sugar",
+        "zh-cn": "糖糖"
       },
       "category": "Character",
       "cost": 2,
@@ -3139,6 +4837,12 @@
         },
         "ja": {
           "effect": "【登場時】ドン!!-2：自分の場のドン!!が7枚以上ある場合、相手のキャラ1枚までを、このターン中、パワー-4000。"
+        },
+        "fr": {
+          "effect": "[Jouée] DON!! −2 : Si vous avez 7 cartes DON!! ou plus sur votre terrain, jusqu'à 1 Personnage adverse reçoit −4000 de puissance pour tout le tour."
+        },
+        "zh-cn": {
+          "effect": "【登场时】咚!!-2：我方场上存在7张或更多咚!!的场合，本回合中，对方最多1张角色力量-4000。"
         }
       },
       "keywords": [
@@ -3230,6 +4934,66 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-034~fr",
+          "uuid": "13ac2dd2-1905-50fb-8c4a-507ddda2d724",
+          "versionId": "b5797476-1f87-5bfb-88d1-c3833f4a72ff",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-034.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-034",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-034_p1~fr",
+          "uuid": "068daf83-7c94-5989-94ba-8bffcb8074f1",
+          "versionId": "3501d444-de51-509d-971d-7334abdbbdb2",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-034_p1.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-034_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-034_c7113~zh-cn",
+          "uuid": "2fc8c73e-8b16-50e9-9af7-7e2a3747edb8",
+          "versionId": "b5797476-1f87-5bfb-88d1-c3833f4a72ff",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/99cb2d4207ad4e7da333761c20d8ed7a/EB05-034.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-034",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-034_c7114~zh-cn",
+          "uuid": "835beb0b-bd99-5ec1-a0b2-780a06c2ab8e",
+          "versionId": "a4fea298-d8f2-5403-82ed-8f9549bed49e",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/3f3ef60d718c4f3cbc0065a3ba05a8f2/EB05-034_01.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
         }
       ]
     },
@@ -3240,7 +5004,9 @@
       "name": "Speed",
       "names": {
         "en": "Speed",
-        "ja": "スピード"
+        "ja": "スピード",
+        "fr": "Speed",
+        "zh-cn": "斯皮德"
       },
       "category": "Character",
       "cost": 6,
@@ -3262,6 +5028,12 @@
         },
         "ja": {
           "effect": "【登場時】ドン!!-1：自分のデッキの上から5枚を見て、特徴《SMILE》を持つカード2枚までを公開し、手札に加え、残りを好きな順番でデッキの下に置く。その後、自分の手札からパワー5000以下の特徴《SMILE》を持つキャラカード2枚までを、登場させる。"
+        },
+        "fr": {
+          "effect": "[Jouée] DON!! −1 : Regardez 5 cartes du dessus de votre deck, révélez jusqu'à 2 cartes de type {SMILE}, ajoutez-les à votre main et placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix. Puis, jouez jusqu'à 2 cartes Personnage de type {SMILE} de votre main ayant 5000 de puissance ou moins."
+        },
+        "zh-cn": {
+          "effect": "【登场时】咚!!-1：确认我方卡组最上方的5张卡牌，公开其中最多2张拥有《SMILE》特征的卡牌并加入手牌，将剩余的卡牌自选顺序放回卡组最下方。之后，将我方手牌中最多2张力量不高于5000且拥有《SMILE》特征的角色卡牌登场。"
         }
       },
       "keywords": [
@@ -3309,6 +5081,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-035~fr",
+          "uuid": "0758e79b-bc44-5318-ab49-c45f37d986f4",
+          "versionId": "0c0fc975-838e-585c-936d-88909105cb20",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-035.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-035",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-035_c7115~zh-cn",
+          "uuid": "7cd04eda-3fb6-58c4-8e96-4842eb11569c",
+          "versionId": "0c0fc975-838e-585c-936d-88909105cb20",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/f13d0c9d45224027b70b608d21895f54/EB05-035.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-035",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -3319,7 +5123,9 @@
       "name": "Tsuru",
       "names": {
         "en": "Tsuru",
-        "ja": "つる"
+        "ja": "つる",
+        "fr": "Tsuru",
+        "zh-cn": "阿鹤(海军)"
       },
       "category": "Character",
       "cost": 4,
@@ -3339,6 +5145,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のリーダーが特徴《海軍》を持つ場合、カード1枚を引き、ドン!!デッキからドン!!1枚までを、レストで追加する。"
+        },
+        "fr": {
+          "effect": "[Jouée] Si votre Leader est de type {Marine}, piochez 1 carte et ajoutez jusqu'à 1 carte DON!! épuisée de votre deck DON!!."
+        },
+        "zh-cn": {
+          "effect": "【登场时】我方领袖拥有《海军》特征的场合，抽取1张卡牌，从咚!!卡组中追加最多1张休息状态的咚!!。"
         }
       },
       "keywords": [
@@ -3385,6 +5197,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-036~fr",
+          "uuid": "6357c2ab-afcd-5c44-86fa-4380d9119b31",
+          "versionId": "7df3bcde-cf10-5b90-8022-6cb3e9840749",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-036.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-036",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-036_c7116~zh-cn",
+          "uuid": "1e163195-270b-5662-a5cf-8aa7bdbb6966",
+          "versionId": "7df3bcde-cf10-5b90-8022-6cb3e9840749",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/ecb8ee79399843889138502e111b714a/EB05-036.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-036",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -3395,7 +5239,9 @@
       "name": "Black Maria",
       "names": {
         "en": "Black Maria",
-        "ja": "ブラックマリア"
+        "ja": "ブラックマリア",
+        "fr": "Black Maria",
+        "zh-cn": "黑色玛利亚"
       },
       "category": "Character",
       "cost": 1,
@@ -3416,6 +5262,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のデッキの上から3枚を見て、特徴《百獣海賊団》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        },
+        "fr": {
+          "effect": "[Jouée] Regardez 3 cartes du dessus de votre deck, révélez jusqu'à 1 carte de type {Équipage des cent bêtes} et ajoutez-la à votre main. Puis, placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix."
+        },
+        "zh-cn": {
+          "effect": "【登场时】确认我方卡组最上方的3张卡牌，公开其中最多1张拥有《百兽海盗团》特征的卡牌并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方。"
         }
       },
       "keywords": [
@@ -3506,6 +5358,66 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-037~fr",
+          "uuid": "688c549b-6d5a-5091-85df-e6c00fd7cfe0",
+          "versionId": "c3721297-e9d9-561d-aa8d-e2ec578f5a18",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-037.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-037",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-037_p1~fr",
+          "uuid": "7c3b414d-7690-5d76-886c-f22716efe740",
+          "versionId": "79d68fe0-7827-54dc-a37c-9405bdd79b92",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-037_p1.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-037_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-037_c7117~zh-cn",
+          "uuid": "7e8fa471-1c93-5299-84c9-974d5a36352c",
+          "versionId": "c3721297-e9d9-561d-aa8d-e2ec578f5a18",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/9f000007c19244918a5917f66702365c/EB05-037.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-037",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-037_c7118~zh-cn",
+          "uuid": "91abe33a-1ac3-5b3d-99dd-412cba19584e",
+          "versionId": "ce2aa949-864e-52c5-890f-fde74a8e990b",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/768a2a62ed344fe295290ea76348543e/EB05-037_01.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
         }
       ]
     },
@@ -3516,7 +5428,9 @@
       "name": "Russian",
       "names": {
         "en": "Russian",
-        "ja": "ルシアン"
+        "ja": "ルシアン",
+        "fr": "Lucian",
+        "zh-cn": "露西安"
       },
       "category": "Character",
       "cost": 1,
@@ -3536,6 +5450,12 @@
         },
         "ja": {
           "effect": "【登場時】自分の「セニョール・ピンク」1枚までを、このターン中、パワー+3000。"
+        },
+        "fr": {
+          "effect": "[Jouée] Jusqu'à 1 de vos [Señor Pink] gagne +3000 de puissance pour tout le tour."
+        },
+        "zh-cn": {
+          "effect": "【登场时】本回合中，我方最多1张“赛诺尔·平克”力量+3000。"
         }
       },
       "keywords": [
@@ -3582,6 +5502,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-038~fr",
+          "uuid": "ea990aca-4be8-5ce7-a5b2-5aafc4c6b211",
+          "versionId": "6a4564aa-0cfd-5ad8-b9be-bc98438091ce",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-038.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-038",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-038_c7119~zh-cn",
+          "uuid": "c6b7142a-5b98-51e0-b356-a178fd37c34f",
+          "versionId": "6a4564aa-0cfd-5ad8-b9be-bc98438091ce",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1070bb0f68a0475cb2b0f6d064be651a/EB05-038.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-038",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -3592,7 +5544,9 @@
       "name": "Pink Hornet",
       "names": {
         "en": "Pink Hornet",
-        "ja": "桃色毒矢"
+        "ja": "桃色毒矢",
+        "fr": "Pink Hornet",
+        "zh-cn": "粉色毒箭"
       },
       "category": "Event",
       "cost": 1,
@@ -3609,6 +5563,12 @@
         },
         "ja": {
           "effect": "【メイン】ドン!!-1：自分のリーダーが特徴《ヴィンスモーク家》を持つ場合、相手のキャラ1枚までを、このターン中、パワー-4000。\n【カウンター】ドン!!-1：自分のリーダーを、このバトル中、パワー+4000。"
+        },
+        "fr": {
+          "effect": "[Principale] DON!! −1 : Si votre Leader est de type {Famille Vinsmoke}, jusqu'à 1 Personnage adverse reçoit −4000 de puissance pour tout le tour.\n[Contre] DON!! −1 : Votre Leader gagne +4000 de puissance pour tout le combat."
+        },
+        "zh-cn": {
+          "effect": "【主要】咚!!-1：我方领袖拥有《温思默克家》特征的场合，本回合中，对方最多1张角色力量-4000。\n【反击】咚!!-1：本次战斗中，我方领袖力量+4000。"
         }
       },
       "keywords": [
@@ -3656,6 +5616,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-039~fr",
+          "uuid": "b748a210-05de-51e5-acf2-d18ee373cb4a",
+          "versionId": "88a004f2-f735-5ef4-8f56-69daeb274a9c",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-039.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-039",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-039_c7120~zh-cn",
+          "uuid": "fd4ec8fe-eced-5046-8eac-bace4e05096f",
+          "versionId": "88a004f2-f735-5ef4-8f56-69daeb274a9c",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/2bc3de759f4347308d4a0754fde05123/EB05-039.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-039",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -3666,7 +5658,9 @@
       "name": "You Need Me, Don't You?!!♡",
       "names": {
         "en": "You Need Me, Don't You?!!♡",
-        "ja": "私のこと必要なんでしょ!!?♡"
+        "ja": "私のこと必要なんでしょ!!?♡",
+        "fr": "Tu as besoin de moi, n'est-ce pas ?! ♡",
+        "zh-cn": "你是，需要我的对吗!!?♡"
       },
       "category": "Event",
       "colors": [
@@ -3681,6 +5675,12 @@
         },
         "ja": {
           "effect": "【メイン】自分のアクティブのドン!!1枚をドン!!デッキに戻すことができる：自分のリーダーが特徴《ドンキホーテ海賊団》を持つ場合、カード3枚を引き、自分の手札1枚を捨てる。\n【カウンター】自分のリーダーを、このバトル中、パワー+2000。"
+        },
+        "fr": {
+          "effect": "[Principale] Vous pouvez renvoyer à votre deck DON!! 1 carte DON!! redressée : Si votre Leader est de type {Équipage de Don Quijote}, piochez 3 cartes et défaussez 1 carte de votre main.\n[Contre] Votre Leader gagne +2000 de puissance pour tout le combat."
+        },
+        "zh-cn": {
+          "effect": "【主要】可以将我方1张活跃状态的咚!!放回咚!!卡组：我方领袖拥有《堂吉诃德海盗团》特征的场合，抽取3张卡牌，丢弃我方的1张手牌。\n【反击】本次战斗中，我方领袖力量+2000。"
         }
       },
       "keywords": [
@@ -3727,6 +5727,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-040~fr",
+          "uuid": "08fda346-4921-5588-bfe2-af592360e4a6",
+          "versionId": "b0093e44-00e4-586c-a76e-f425ce04d198",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-040.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-040",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-040_c7121~zh-cn",
+          "uuid": "1a2701c4-d578-599c-8896-63e30936de71",
+          "versionId": "b0093e44-00e4-586c-a76e-f425ce04d198",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/7ede4a13a5bf4ac3b4342f17862f691c/EB05-040.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-040",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -3737,7 +5769,9 @@
       "name": "Koala",
       "names": {
         "en": "Koala",
-        "ja": "コアラ"
+        "ja": "コアラ",
+        "fr": "Koala",
+        "zh-cn": "克尔拉"
       },
       "category": "Character",
       "cost": 2,
@@ -3794,6 +5828,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-041~fr",
+          "uuid": "652f2c79-b983-5597-8f49-f0624af8b83e",
+          "versionId": "e85f9b4f-f381-5ec4-a251-8a85d5a397a5",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-041.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-041",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-041_c7122~zh-cn",
+          "uuid": "624a3931-8b1a-599d-a465-31c48f1dace6",
+          "versionId": "e85f9b4f-f381-5ec4-a251-8a85d5a397a5",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/db2794f495db477f9fe290df1789db91/EB05-041.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-041",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -3804,7 +5870,9 @@
       "name": "Shinobu",
       "names": {
         "en": "Shinobu",
-        "ja": "しのぶ"
+        "ja": "しのぶ",
+        "fr": "Shinobu",
+        "zh-cn": "阿忍"
       },
       "category": "Character",
       "cost": 4,
@@ -3825,6 +5893,12 @@
         },
         "ja": {
           "effect": "【登場時】カード2枚を引き、自分の手札2枚を捨てる。"
+        },
+        "fr": {
+          "effect": "[Jouée] Piochez 2 cartes et défaussez 2 cartes de votre main."
+        },
+        "zh-cn": {
+          "effect": "【登场时】抽取2张卡牌，丢弃我方的2张手牌。"
         }
       },
       "keywords": [
@@ -3871,6 +5945,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-042~fr",
+          "uuid": "34234b69-1a64-59c1-aef4-fb0300b4f4d7",
+          "versionId": "1d5ed0d5-ba79-5a3b-b9eb-f8ed1cd0b841",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-042.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-042",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-042_c7123~zh-cn",
+          "uuid": "e4ef541f-8622-58db-bffe-0cb20f01f9e6",
+          "versionId": "1d5ed0d5-ba79-5a3b-b9eb-f8ed1cd0b841",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/f483687798644b8d91adf7b05d051240/EB05-042.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-042",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -3881,7 +5987,9 @@
       "name": "Perona",
       "names": {
         "en": "Perona",
-        "ja": "ペローナ"
+        "ja": "ペローナ",
+        "fr": "Perona",
+        "zh-cn": "佩罗娜"
       },
       "category": "Character",
       "cost": 4,
@@ -3902,6 +6010,12 @@
         },
         "ja": {
           "effect": "【KO時】相手のコスト6以下のキャラ1枚までを、KOするか、レストにする。"
+        },
+        "fr": {
+          "effect": "[En cas de KO] Mettez KO ou épuisez jusqu'à 1 Personnage adverse ayant un coût de 6 ou moins."
+        },
+        "zh-cn": {
+          "effect": "【KO时】将对方最多1张费用不高于6的角色KO或转为休息状态。"
         }
       },
       "keywords": [
@@ -3992,6 +6106,66 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-043~fr",
+          "uuid": "280d8bd8-6bdb-5003-9ad8-71e85ae1b77f",
+          "versionId": "23ec609f-5658-5239-b783-96ce3509a63b",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-043.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-043",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-043_p1~fr",
+          "uuid": "ae853eb4-cb2b-5ecc-a946-fc0d851af610",
+          "versionId": "7353cc88-fc0e-57e5-befc-c947f2954e9c",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-043_p1.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-043_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-043_c7124~zh-cn",
+          "uuid": "79d1f46f-1067-5151-b585-2a5e49893101",
+          "versionId": "23ec609f-5658-5239-b783-96ce3509a63b",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/29ff1b55cb1149c3b521bfa5e10cee21/EB05-043.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-043",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-043_c7125~zh-cn",
+          "uuid": "e8c5f7ba-e6a3-5dc2-b27f-c6e4b4a48897",
+          "versionId": "0ec5e3b6-a6c6-5db3-b4ae-52112a5b896e",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/ddd382a185874690bc609489f9ea1bb3/EB05-043_01.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
         }
       ]
     },
@@ -4002,7 +6176,9 @@
       "name": "Ms. Father's Day",
       "names": {
         "en": "Ms. Father's Day",
-        "ja": "ミス・ファーザーズデー"
+        "ja": "ミス・ファーザーズデー",
+        "fr": "Miss Fathersday",
+        "zh-cn": "Miss.父亲节"
       },
       "category": "Character",
       "cost": 2,
@@ -4023,6 +6199,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のリーダーが『B・W』を含む特徴を持ち、相手のコスト0のキャラがいる場合、相手のリーダーを、このターン中、パワー-1000。"
+        },
+        "fr": {
+          "effect": "[Jouée] Si votre Leader inclut «Baroque Works» dans son type et qu'il y a un Personnage adverse ayant un coût de 0, le Leader adverse reçoit −1000 de puissance pour tout le tour."
+        },
+        "zh-cn": {
+          "effect": "【登场时】我方领袖拥有的特征中包含〈巴洛克工作室〉，且对方场上存在费用为0的角色的场合，本回合中，对方领袖力量-1000。"
         }
       },
       "keywords": [
@@ -4069,6 +6251,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-044~fr",
+          "uuid": "47363712-3d3a-5c50-a5cd-ead873d7c420",
+          "versionId": "0d583fbe-c9bf-5164-b005-29b8f70b8f25",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-044.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-044",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-044_c7126~zh-cn",
+          "uuid": "d21bdb41-1334-550b-892d-449dd865985b",
+          "versionId": "0d583fbe-c9bf-5164-b005-29b8f70b8f25",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/ccf3d5c37f5b4e6ba2d26fd1bdad1c27/EB05-044.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-044",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -4079,7 +6293,9 @@
       "name": "Ms. Monday",
       "names": {
         "en": "Ms. Monday",
-        "ja": "ミス・マンデー"
+        "ja": "ミス・マンデー",
+        "fr": "Miss Monday",
+        "zh-cn": "Miss.星期一"
       },
       "category": "Character",
       "cost": 2,
@@ -4100,6 +6316,12 @@
         },
         "ja": {
           "effect": "【登場時】自分の『B・W』を含む特徴を持つキャラ1枚までを、KOする。\n【KO時】自分のデッキの上から3枚を見て、『B・W』を含む特徴を持つカード1枚までを公開し、手札に加える。その後、残りをトラッシュに置く。"
+        },
+        "fr": {
+          "effect": "[Jouée] Mettez KO jusqu'à 1 de vos Personnages incluant «Baroque Works» dans son type.\n[En cas de KO] Regardez 3 cartes du dessus de votre deck, révélez jusqu'à 1 carte incluant «Baroque Works» dans son type et ajoutez-la à votre main. Puis, placez les cartes restantes dans votre Défausse."
+        },
+        "zh-cn": {
+          "effect": "【登场时】将我方最多1张拥有的特征中包含〈巴洛克工作室〉的角色KO。\n【KO时】确认我方卡组最上方的3张卡牌，公开其中最多1张拥有的特征中包含〈巴洛克工作室〉的卡牌并加入手牌。之后，将剩余的卡牌放置到废弃区。"
         }
       },
       "keywords": [
@@ -4147,6 +6369,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-045~fr",
+          "uuid": "f09e1183-63a5-5084-88dc-ebf66df8d204",
+          "versionId": "bee62e82-675f-5340-a446-eed9044f44cf",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-045.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-045",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-045_c7127~zh-cn",
+          "uuid": "3f414c50-ee64-578f-a930-67838e4f1ea8",
+          "versionId": "bee62e82-675f-5340-a446-eed9044f44cf",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/3e7f05225dbc4cc8a2a448a22a89b188/EB05-045.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-045",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -4157,7 +6411,9 @@
       "name": "Yamato",
       "names": {
         "en": "Yamato",
-        "ja": "ヤマト"
+        "ja": "ヤマト",
+        "fr": "Yamato",
+        "zh-cn": "大和"
       },
       "category": "Character",
       "cost": 4,
@@ -4178,6 +6434,12 @@
         },
         "ja": {
           "effect": "相手の元々のパワー8000以上のキャラがいる場合、このキャラは【ブロッカー】を得て、パワー+3000。\n【相手のアタック時】自分の手札1枚を捨てることができる：自分のトラッシュが10枚以上ある場合、自分のリーダーを、このターン中、元々のパワー7000にする。"
+        },
+        "fr": {
+          "effect": "S'il y a un Personnage adverse ayant 8000 de puissance de base ou plus, ce Personnage gagne [Bloqueur] et +3000 de puissance.\n[Attaque adverse] Vous pouvez défausser 1 carte de votre main : Si vous avez 10 cartes ou plus dans votre Défausse, passez à 7000 la puissance de base de votre Leader pour tout le tour."
+        },
+        "zh-cn": {
+          "effect": "对方场上存在原本的力量为8000或更高的角色的场合，此角色获得【阻挡者】效果，力量+3000。\n【对方的攻击时】可以丢弃我方的1张手牌：我方废弃区中有10张或更多卡牌的场合，本回合中，我方领袖原本的力量变为7000。"
         }
       },
       "keywords": [
@@ -4269,6 +6531,66 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-046~fr",
+          "uuid": "edc5cb04-1a1d-5292-9de5-4672b0a5d688",
+          "versionId": "6152d276-9c67-52a6-a85e-4a43c01f0b35",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-046.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-046",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-046_p1~fr",
+          "uuid": "d77de6ed-fffb-5505-8478-0a985e118405",
+          "versionId": "4f9a5f7f-628a-5aec-aa64-d25c2cb86d6d",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-046_p1.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-046_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-046_c7128~zh-cn",
+          "uuid": "52b01fee-09c8-5bed-8545-9cf8d6e167c6",
+          "versionId": "6152d276-9c67-52a6-a85e-4a43c01f0b35",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/f3f5fe01455845459eda51f8d93ee296/EB05-046.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-046",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-046_c7129~zh-cn",
+          "uuid": "92fabfc1-e051-51b0-8968-cb14c5cd2230",
+          "versionId": "c184e127-6316-5c40-84e2-bc863b24e984",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/ad059c33d5284e3daa450b4700c71147/EB05-046_01.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
         }
       ]
     },
@@ -4279,7 +6601,9 @@
       "name": "Ripley",
       "names": {
         "en": "Ripley",
-        "ja": "リプリー"
+        "ja": "リプリー",
+        "fr": "Ripley",
+        "zh-cn": "莉普里"
       },
       "category": "Character",
       "cost": 4,
@@ -4301,6 +6625,12 @@
         },
         "ja": {
           "effect": "このキャラのコスト+12。\n【登場時】自分の手札1枚を捨てることができる：自分のトラッシュからコスト2以下のキャラカード1枚までを、登場させる。"
+        },
+        "fr": {
+          "effect": "Ce Personnage gagne +12 de coût.\n[Jouée] Vous pouvez défausser 1 carte de votre main : Jouez jusqu'à 1 carte Personnage de votre Défausse ayant un coût de 2 ou moins."
+        },
+        "zh-cn": {
+          "effect": "此角色的费用+12。\n【登场时】可以丢弃我方的1张手牌：将我方废弃区中最多1张费用不高于2的角色卡牌登场。"
         }
       },
       "keywords": [
@@ -4347,6 +6677,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-047~fr",
+          "uuid": "73902d9f-de24-513f-9173-fd1874e6f286",
+          "versionId": "40be442d-d270-55c2-9bcc-c0193860b46a",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-047.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-047",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-047_c7130~zh-cn",
+          "uuid": "2d6211dd-9a3a-52fc-bc69-5a289db1290b",
+          "versionId": "40be442d-d270-55c2-9bcc-c0193860b46a",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/646c2762029246d99cfbd333494d0461/EB05-047.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-047",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -4357,7 +6719,9 @@
       "name": "Hedgehog Stinger",
       "names": {
         "en": "Hedgehog Stinger",
-        "ja": "スティンガーヘッジホッグ"
+        "ja": "スティンガーヘッジホッグ",
+        "fr": "Stinger Hedgehog",
+        "zh-cn": "尖刺刺猬"
       },
       "category": "Event",
       "cost": 1,
@@ -4373,6 +6737,12 @@
         },
         "ja": {
           "effect": "【メイン】自分のドン!!1枚をレストにし、自分の『B・W』を含む特徴を持つキャラ1枚をKOできる：相手のコスト0のキャラすべては、このターン中、【ブロッカー】を発動できない。\n【カウンター】自分のリーダーを、このバトル中、パワー+3000。"
+        },
+        "fr": {
+          "effect": "[Principale] Vous pouvez épuiser 1 de vos cartes DON!! et mettre KO 1 de vos Personnages incluant «Baroque Works» dans son type : Tous les Personnages adverses ayant un coût de 0 ne peuvent pas activer [Bloqueur] pour tout le tour.\n[Contre] Votre Leader gagne +3000 de puissance pour tout le combat."
+        },
+        "zh-cn": {
+          "effect": "【主要】可以将我方的1张咚!!转为休息状态，并将我方1张拥有的特征中包含〈巴洛克工作室〉的角色KO：本回合中，对方所有费用为0的角色无法发动【阻挡者】效果。\n【反击】本次战斗中，我方领袖力量+3000。"
         }
       },
       "keywords": [
@@ -4420,6 +6790,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-048~fr",
+          "uuid": "48d0cb40-ed9e-5c29-9c81-eb76bb2e3e30",
+          "versionId": "3405ae77-9a45-57f4-a39b-6e26ee1ec58e",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-048.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-048",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-048_c7131~zh-cn",
+          "uuid": "8624d747-e6fe-55af-9154-e24af22de7b0",
+          "versionId": "3405ae77-9a45-57f4-a39b-6e26ee1ec58e",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/39c010c14978477f83e3d792add6926f/EB05-048.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-048",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -4430,7 +6832,9 @@
       "name": "Special Hollow",
       "names": {
         "en": "Special Hollow",
-        "ja": "特ホロ"
+        "ja": "特ホロ",
+        "fr": "Special Hollow",
+        "zh-cn": "特级幽灵"
       },
       "category": "Event",
       "cost": 1,
@@ -4446,6 +6850,12 @@
         },
         "ja": {
           "effect": "【メイン】自分の特徴《スリラーバーク海賊団》を持つキャラ1枚をKOできる：相手のキャラ1枚までを、このターン中、コスト-3。\n【カウンター】自分の特徴《スリラーバーク海賊団》を持つキャラ1枚をKOできる：自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。"
+        },
+        "fr": {
+          "effect": "[Principale] Vous pouvez mettre KO 1 de vos Personnages de type {Équipage de Thriller Bark} : Jusqu'à 1 Personnage adverse reçoit −3 de coût pour tout le tour.\n[Contre] Vous pouvez mettre KO 1 de vos Personnages de type {Équipage de Thriller Bark} : Jusqu'à 1 de vos Leaders ou Personnages gagne +4000 de puissance pour tout le combat."
+        },
+        "zh-cn": {
+          "effect": "【主要】可以将我方1张拥有《恐怖之船海盗团》特征的角色KO：本回合中，对方最多1张角色费用-3。\n【反击】可以将我方1张拥有《恐怖之船海盗团》特征的角色KO：本次战斗中，我方最多1张领袖或角色力量+4000。"
         }
       },
       "keywords": [
@@ -4492,6 +6902,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-049~fr",
+          "uuid": "878a32b6-0bd4-5209-8730-6c437b5a4e9f",
+          "versionId": "9017d777-7a7f-5f2b-acc6-a031d010de48",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-049.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-049",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-049_c7132~zh-cn",
+          "uuid": "64b659d6-6e00-53e3-b6c9-bc2e6d3e4e13",
+          "versionId": "9017d777-7a7f-5f2b-acc6-a031d010de48",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/41f7d5c3cfd945a99264d19edefe4016/EB05-049.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-049",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -4502,7 +6944,9 @@
       "name": "Atlas",
       "names": {
         "en": "Atlas",
-        "ja": "アトラス"
+        "ja": "アトラス",
+        "fr": "Atlas",
+        "zh-cn": "阿特拉斯"
       },
       "category": "Character",
       "cost": 1,
@@ -4526,6 +6970,14 @@
         "ja": {
           "effect": "【登場時】自分のデッキの上から4枚を見て、属性(知)を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。",
           "trigger": "【トリガー】このカードの【登場時】効果を発動する。"
+        },
+        "fr": {
+          "effect": "[Jouée] Regardez 4 cartes du dessus de votre deck, révélez jusqu'à 1 carte ayant l'attribut <Sagesse> et ajoutez-la à votre main. Puis, placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix.",
+          "trigger": "[Déclenchement] Activez l'effet [Jouée] de cette carte."
+        },
+        "zh-cn": {
+          "effect": "【登场时】确认我方卡组最上方的4张卡牌，公开其中最多1张拥有属性（知）的卡牌并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方。",
+          "trigger": "【触发】发动此卡牌的【登场时】效果。"
         }
       },
       "keywords": [
@@ -4597,6 +7049,62 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB05-050_p2.png",
           "cardSet": "スタンダードバトルパックVol.18",
           "source": "bandai"
+        },
+        {
+          "id": "EB05-050~fr",
+          "uuid": "5dd1b8bc-1d46-5d5f-9cd4-24e247f45875",
+          "versionId": "cc5e251a-ff03-5322-9f3d-65c360f1f8ec",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-050.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-050",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-050_c7133~zh-cn",
+          "uuid": "1700e25a-9c9d-53b1-a020-595910a4eb76",
+          "versionId": "cc5e251a-ff03-5322-9f3d-65c360f1f8ec",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/8a2fd2b33e00485387e62dbeff1057db/EB05-050.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-050",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-050_c7326~zh-cn",
+          "uuid": "afdabda2-fade-5777-aaff-144d7b6e4944",
+          "versionId": "9c508717-05b4-53df-8210-12a81d829347",
+          "language": "zh-cn",
+          "set": "P",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/7e498fe871a54651bf012d1e7f615280/EB05-050_02.png",
+          "cardSet": "宣传卡",
+          "source": "bandai"
+        },
+        {
+          "id": "EB05-050_c7327~zh-cn",
+          "uuid": "ed2a16af-e6d6-50fd-9ef9-793be6b7c24a",
+          "versionId": "fde83fe5-b146-5c6c-b069-175f514e79c1",
+          "language": "zh-cn",
+          "set": "P",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/bac50b68f3094506a3bee0bc4df5118d/EB05-050_03.png",
+          "cardSet": "宣传卡",
+          "source": "bandai"
         }
       ]
     },
@@ -4607,7 +7115,9 @@
       "name": "Ahiru",
       "names": {
         "en": "Ahiru",
-        "ja": "あひる"
+        "ja": "あひる",
+        "fr": "Canard",
+        "zh-cn": "丑小鸭"
       },
       "category": "Character",
       "cost": 3,
@@ -4630,6 +7140,14 @@
         "ja": {
           "effect": "【登場時】お互いのライフの合計枚数以下のコストを持つ相手のキャラ1枚までを、レストにする。",
           "trigger": "【トリガー】このカードを登場させる。"
+        },
+        "fr": {
+          "effect": "[Jouée] Épuisez jusqu'à 1 Personnage adverse ayant un coût inférieur ou égal au nombre total de cartes dans votre Vie et celle de votre adversaire.",
+          "trigger": "[Déclenchement] Jouez cette carte."
+        },
+        "zh-cn": {
+          "effect": "【登场时】将对方最多1张费用不高于双方生命卡牌合计张数的角色转为休息状态。",
+          "trigger": "【触发】此卡牌登场。"
         }
       },
       "keywords": [
@@ -4677,6 +7195,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-051~fr",
+          "uuid": "452feebe-8a96-5f63-be87-f4090afdb129",
+          "versionId": "fedc83ef-39e5-5898-98e7-995a0a38f44e",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-051.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-051",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-051_c7134~zh-cn",
+          "uuid": "a5a5eb57-22c1-5bf4-86f5-b9d3e68e64f9",
+          "versionId": "fedc83ef-39e5-5898-98e7-995a0a38f44e",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/3e71604234654e969d09f5920105c3ff/EB05-051.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-051",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -4687,7 +7237,9 @@
       "name": "Gloriosa",
       "names": {
         "en": "Gloriosa",
-        "ja": "グロリオーサ"
+        "ja": "グロリオーサ",
+        "fr": "Gloriosa",
+        "zh-cn": "格罗丽欧莎"
       },
       "category": "Character",
       "cost": 4,
@@ -4710,6 +7262,14 @@
         "ja": {
           "effect": "自分がダメージを受ける場合、代わりにこのキャラをトラッシュに置くことができる。",
           "trigger": "【トリガー】カード2枚を引き、自分の手札1枚を捨てる。"
+        },
+        "fr": {
+          "effect": "Si vous deviez subir des dégâts, vous pouvez placer ce Personnage dans votre Défausse à la place.",
+          "trigger": "[Déclenchement] Piochez 2 cartes et défaussez 1 carte de votre main."
+        },
+        "zh-cn": {
+          "effect": "我方将要受到伤害的场合，可以改为将此角色放置到废弃区，使我方不受到伤害。",
+          "trigger": "【触发】抽取2张卡牌，丢弃我方的1张手牌。"
         }
       },
       "keywords": [
@@ -4800,6 +7360,66 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-052~fr",
+          "uuid": "23e5d15e-0d45-5598-a958-b63ccbda03e3",
+          "versionId": "10537c40-a914-5397-ba94-027780541a7f",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-052.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-052",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-052_p1~fr",
+          "uuid": "069f62e5-af05-563d-88aa-6f3a89389349",
+          "versionId": "af466b03-0421-55c0-b935-52e50c335eb0",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-052_p1.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-052_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-052_c7135~zh-cn",
+          "uuid": "a260298b-04e2-5778-bb5f-182c9a975f87",
+          "versionId": "10537c40-a914-5397-ba94-027780541a7f",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/adf4682606344d1b81edae67721189e7/EB05-052.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-052",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-052_c7136~zh-cn",
+          "uuid": "b70ccf36-0c6b-5b27-896d-8a7f6b2239b7",
+          "versionId": "91573fd9-9214-5ae0-bdec-34275138def0",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/73fadf16c2f742ccb96f4f6446598b1e/EB05-052_01.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
         }
       ]
     },
@@ -4810,7 +7430,9 @@
       "name": "Charlotte Praline",
       "names": {
         "en": "Charlotte Praline",
-        "ja": "シャーロット・プラリネ"
+        "ja": "シャーロット・プラリネ",
+        "fr": "Charlotte Praliné",
+        "zh-cn": "夏洛特·杏仁糖"
       },
       "category": "Character",
       "cost": 4,
@@ -4835,6 +7457,14 @@
         "ja": {
           "effect": "【アタック時】【ターン1回】相手の手札が9枚以上ある場合、自分の手札1枚までを、ライフの上に加える。",
           "trigger": "【トリガー】自分の手札1枚を捨てることができる：自分のライフが2枚以下の場合、このカードを登場させる。"
+        },
+        "fr": {
+          "effect": "[En attaquant] [Une fois par tour] Si votre adversaire a 9 cartes ou plus dans sa main, placez jusqu'à 1 carte de votre main au-dessus de votre Vie.",
+          "trigger": "[Déclenchement] Vous pouvez défausser 1 carte de votre main : Si vous avez 2 cartes ou moins dans votre Vie, jouez cette carte."
+        },
+        "zh-cn": {
+          "effect": "【攻击时】【每回合1次】对方持有9张或更多手牌的场合，将我方最多1张手牌加入生命区最上方。",
+          "trigger": "【触发】可以丢弃我方的1张手牌：我方生命卡牌不多于2张的场合，此卡牌登场。"
         }
       },
       "keywords": [
@@ -4883,6 +7513,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-053~fr",
+          "uuid": "4d1fb8ef-aacb-5304-af4b-71350b085ed8",
+          "versionId": "72e6fcab-e40e-5955-96ae-f06d9b43c037",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-053.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-053",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-053_c7137~zh-cn",
+          "uuid": "698d4c79-a398-5866-9bdf-40f79788b119",
+          "versionId": "72e6fcab-e40e-5955-96ae-f06d9b43c037",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/101266345d1842e88d219e8357194357/EB05-053.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-053",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -4893,7 +7555,9 @@
       "name": "Charlotte Brulee",
       "names": {
         "en": "Charlotte Brulee",
-        "ja": "シャーロット・ブリュレ"
+        "ja": "シャーロット・ブリュレ",
+        "fr": "Charlotte Brûlée",
+        "zh-cn": "夏洛特·布蕾"
       },
       "category": "Character",
       "cost": 3,
@@ -4914,6 +7578,12 @@
         },
         "ja": {
           "trigger": "【トリガー】自分の手札からパワー4000の特徴《ビッグ・マム海賊団》を持つキャラカード2枚までを、登場させる。"
+        },
+        "fr": {
+          "trigger": "[Déclenchement] Jouez jusqu'à 2 cartes Personnage de type {Équipage de Big Mom} de votre main ayant 4000 de puissance."
+        },
+        "zh-cn": {
+          "trigger": "【触发】将我方手牌中最多2张力量为4000且拥有《大妈海盗团》特征的角色卡牌登场。"
         }
       },
       "keywords": [
@@ -4960,6 +7630,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-054~fr",
+          "uuid": "20956d81-380d-508b-b11d-bcd8c7756076",
+          "versionId": "dd2b77b0-76b8-50ae-871c-95b5e1749b9d",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-054.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-054",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-054_c7138~zh-cn",
+          "uuid": "54d3a804-8d1b-59c2-816e-5ace2e3384ea",
+          "versionId": "dd2b77b0-76b8-50ae-871c-95b5e1749b9d",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/98925579f04445a3b00536ae2cddbc42/EB05-054.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-054",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -4970,7 +7672,9 @@
       "name": "Nami",
       "names": {
         "en": "Nami",
-        "ja": "ナミ"
+        "ja": "ナミ",
+        "fr": "Nami",
+        "zh-cn": "奈美"
       },
       "category": "Character",
       "cost": 5,
@@ -4993,6 +7697,14 @@
         "ja": {
           "effect": "【自分のターン中】【登場時】自分のリーダーが属性(知)を持つ場合、自分のデッキの上から1枚までを、ライフの上に加える。",
           "trigger": "【トリガー】自分の手札1枚を捨てることができる：自分のライフが2枚以下の場合、このカードを登場させる。"
+        },
+        "fr": {
+          "effect": "[Votre tour] [Jouée] Si votre Leader a l'attribut <Sagesse>, ajoutez au-dessus de votre Vie jusqu'à 1 carte du dessus de votre deck.",
+          "trigger": "[Déclenchement] Vous pouvez défausser 1 carte de votre main : Si vous avez 2 cartes ou moins dans votre Vie, jouez cette carte."
+        },
+        "zh-cn": {
+          "effect": "【我方的回合中】【登场时】我方领袖拥有属性（知）的场合，将我方卡组最上方的最多1张卡牌加入生命区最上方。",
+          "trigger": "【触发】可以丢弃我方的1张手牌：我方生命卡牌不多于2张的场合，此卡牌登场。"
         }
       },
       "keywords": [
@@ -5167,6 +7879,122 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-055~fr",
+          "uuid": "5d947dfe-5f16-5fa6-a395-19eda86ec225",
+          "versionId": "04690f5f-3bc9-5ab9-a02b-c0035c34445d",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-055.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-055",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-055_p1~fr",
+          "uuid": "a0ed885d-d6cc-5355-afb9-3db70959acaa",
+          "versionId": "ab94c390-1490-5b6d-806d-ce7a210968e3",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-055_p1.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-055_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-055_p2~fr",
+          "uuid": "6fca7eb8-6342-5510-8dbe-dc5562f2e138",
+          "versionId": "4c2e6a91-34f1-5e22-8adc-db16f2997ca8",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-055_p2.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-055_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-055_p3~fr",
+          "uuid": "0a9ce049-26b1-5236-a003-6aa1c3c7f99d",
+          "versionId": "62281eb3-c958-5d26-b1e3-b22e8f745d56",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-055_p3.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-055_p3",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-055_c7139~zh-cn",
+          "uuid": "439522b1-7ab4-53b1-b907-ff9e6d7d2bbd",
+          "versionId": "04690f5f-3bc9-5ab9-a02b-c0035c34445d",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/5f978ffcf9904073b6e0d0b7f53ce77f/EB05-055.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-055",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-055_c7140~zh-cn",
+          "uuid": "4c334975-3908-5376-ae22-bfe313657d4a",
+          "versionId": "6149aaf4-7f69-51ff-a9e7-37e6d71796d3",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/446ce49b1103439bb9dd12b13009f6df/EB05-055_01.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
+        },
+        {
+          "id": "EB05-055_c7141~zh-cn",
+          "uuid": "24e604a1-e194-58d0-9d0c-7d33c37211f8",
+          "versionId": "4b9cf2a6-8867-5ca3-a730-78cb24bb4d55",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/e83c0c6679df4fa88eab317e9b097e8c/EB05-055_02.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
+        },
+        {
+          "id": "EB05-055_c7142~zh-cn",
+          "uuid": "c28f54c4-4b00-54a8-be78-f3bfc04f7ddd",
+          "versionId": "b2a50cdd-1dd9-5382-b95b-2439cab5a34e",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/e14369fc13d7474c9c0132638f10f632/EB05-055_03.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
         }
       ]
     },
@@ -5177,7 +8005,9 @@
       "name": "Nico Olvia",
       "names": {
         "en": "Nico Olvia",
-        "ja": "ニコ・オルビア"
+        "ja": "ニコ・オルビア",
+        "fr": "Nico Olvia",
+        "zh-cn": "妮古·奥尔比亚"
       },
       "category": "Character",
       "cost": 1,
@@ -5199,6 +8029,14 @@
         "ja": {
           "effect": "【登場時】自分の手札から【トリガー】を持つカード1枚を捨てることができる：自分のリーダーが「ニコ・ロビン」の場合、カード2枚を引く。",
           "trigger": "【トリガー】このカードを登場させる。"
+        },
+        "fr": {
+          "effect": "[Jouée] Vous pouvez défausser 1 carte de votre main ayant [Déclenchement] : Si votre Leader est [Nico Robin], piochez 2 cartes.",
+          "trigger": "[Déclenchement] Jouez cette carte."
+        },
+        "zh-cn": {
+          "effect": "【登场时】可以丢弃我方手牌中1张拥有【触发】效果的卡牌：我方领袖为“妮古·罗宾”的场合，抽取2张卡牌。",
+          "trigger": "【触发】此卡牌登场。"
         }
       },
       "keywords": [
@@ -5246,6 +8084,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-056~fr",
+          "uuid": "12990d60-b3f9-596c-bfa9-3fd3811d7814",
+          "versionId": "272abbe6-0bab-5460-b496-25796a10cc6e",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-056.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-056",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-056_c7143~zh-cn",
+          "uuid": "ae66685d-e8bd-58bf-a2d9-f0e82c68eec7",
+          "versionId": "272abbe6-0bab-5460-b496-25796a10cc6e",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/6b7c1621ee3a49539e3215255a0274f0/EB05-056.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-056",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -5256,7 +8126,9 @@
       "name": "Nojiko",
       "names": {
         "en": "Nojiko",
-        "ja": "ノジコ"
+        "ja": "ノジコ",
+        "fr": "Nojiko",
+        "zh-cn": "诺琪可"
       },
       "category": "Character",
       "cost": 2,
@@ -5278,6 +8150,14 @@
         "ja": {
           "effect": "【起動メイン】【ターン1回】自分の属性(特)か(知)を持つ、リーダーかキャラ1枚にレストのドン!!1枚までを、付与する。",
           "trigger": "【トリガー】自分のライフが2枚以下の場合、自分の手札からパワー6000以下の【トリガー】を持つキャラカード1枚までを、登場させる。"
+        },
+        "fr": {
+          "effect": "[Activation : Principale] [Une fois par tour] Donnez jusqu'à 1 carte DON!! épuisée à votre Leader ou à 1 de vos Personnages, ayant l'attribut <Spécial> ou <Sagesse>.",
+          "trigger": "[Déclenchement] Si vous avez 2 cartes ou moins dans votre Vie, jouez jusqu'à 1 carte Personnage de votre main ayant 6000 de puissance ou moins et [Déclenchement]."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】【每回合1次】赋予我方1张拥有属性（特）或（知）的领袖或角色最多1张休息状态的咚!!。",
+          "trigger": "【触发】我方生命卡牌不多于2张的场合，将我方手牌中最多1张力量不高于6000且拥有【触发】效果的角色卡牌登场。"
         }
       },
       "keywords": [
@@ -5370,6 +8250,66 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-057~fr",
+          "uuid": "1dc61d06-966f-5b33-85fb-cc9237ed8f55",
+          "versionId": "8c6630ee-575b-5755-9953-0264e8e1d489",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-057.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-057",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-057_p1~fr",
+          "uuid": "6178a10b-f3fe-55c7-928c-83d6356de69b",
+          "versionId": "412ee1e9-ed47-567c-9729-c12fcd2d1288",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-057_p1.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-057_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-057_c7144~zh-cn",
+          "uuid": "9d6cbdf2-7e4b-54e1-86b3-f78956d11a74",
+          "versionId": "8c6630ee-575b-5755-9953-0264e8e1d489",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1f5a7c8b4f2541c1b6b8476e5ffaa78f/EB05-057.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-057",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-057_c7145~zh-cn",
+          "uuid": "75dc05bc-5f39-5735-86a3-8be0768e7f45",
+          "versionId": "fd2f5c45-aa05-5a13-b644-91c8e7c274c5",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/aec4d8d55d184cc9a3343d548c125df6/EB05-057_01.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
         }
       ]
     },
@@ -5380,7 +8320,9 @@
       "name": "Bell-mère",
       "names": {
         "en": "Bell-mère",
-        "ja": "ベルメール"
+        "ja": "ベルメール",
+        "fr": "Belmer",
+        "zh-cn": "贝鲁梅尔"
       },
       "category": "Character",
       "cost": 4,
@@ -5437,6 +8379,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-058~fr",
+          "uuid": "2571fddf-db30-5bc1-8085-46bec05c7940",
+          "versionId": "0f81de4c-c67c-55be-94ae-ea64adda7354",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-058.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-058",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-058_c7146~zh-cn",
+          "uuid": "e1fd7af0-cff4-5a3b-8852-5787c12eaaa4",
+          "versionId": "0f81de4c-c67c-55be-94ae-ea64adda7354",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/8035d62c0a2b44a3935450fdc1830e3f/EB05-058.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-058",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -5447,7 +8421,9 @@
       "name": "Charlotte Pudding!!",
       "names": {
         "en": "Charlotte Pudding!!",
-        "ja": "“シャーロット”“プリン”様だ!!"
+        "ja": "“シャーロット”“プリン”様だ!!",
+        "fr": "La 35e fille de la famille Charlotte... Charlotte Pudding !",
+        "zh-cn": "『夏洛特·布玲』大人了!!"
       },
       "category": "Event",
       "cost": 1,
@@ -5465,6 +8441,14 @@
         "ja": {
           "effect": "【メイン】カード1枚を引き、自分の元々のパワー4000で特徴《ビッグ・マム海賊団》を持つキャラすべては、次の相手のエンドフェイズ終了時まで、バトルでKOされない。",
           "trigger": "【トリガー】カード1枚を引き、自分の手札からパワー4000の【トリガー】を持つキャラカード1枚までを、登場させる。"
+        },
+        "fr": {
+          "effect": "[Principale] Piochez 1 carte ; tous vos Personnages de type {Équipage de Big Mom} ayant 4000 de puissance de base ne peuvent pas être mis KO en combat jusqu'à la fin de la prochaine phase de Fin de votre adversaire.",
+          "trigger": "[Déclenchement] Piochez 1 carte et jouez jusqu'à 1 carte Personnage de votre main ayant 4000 de puissance et [Déclenchement]."
+        },
+        "zh-cn": {
+          "effect": "【主要】抽取1张卡牌，直到下个对方的结束阶段结束时为止，我方所有原本的力量为4000且拥有《大妈海盗团》特征的角色，在战斗中不会被KO。",
+          "trigger": "【触发】抽取1张卡牌，将我方手牌中最多1张力量为4000且拥有【触发】效果的角色卡牌登场。"
         }
       },
       "keywords": [
@@ -5511,6 +8495,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-059~fr",
+          "uuid": "15a13cfd-ec39-5874-bba3-e3821e118bff",
+          "versionId": "f1008236-5c81-5a2d-bf65-200f2067c6eb",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-059.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-059",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-059_c7147~zh-cn",
+          "uuid": "d23486b4-563b-56fe-bb40-f66d7658a34a",
+          "versionId": "f1008236-5c81-5a2d-bf65-200f2067c6eb",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "R",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/6e88d10f3a9a4107acb448dd41452a42/EB05-059.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-059",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -5521,7 +8537,9 @@
       "name": "Take Care of Lilith!!!",
       "names": {
         "en": "Take Care of Lilith!!!",
-        "ja": "「リリス」を頼む!!!"
+        "ja": "「リリス」を頼む!!!",
+        "fr": "Je vous la confie !!",
+        "zh-cn": "『莉莉丝』就拜托你们了!!!"
       },
       "category": "Event",
       "cost": 1,
@@ -5538,6 +8556,13 @@
         },
         "ja": {
           "effect": "【メイン】自分のコスト5以上の特徴《エッグヘッド》を持つキャラ1枚をトラッシュに置くことができる：自分のデッキの上から1枚までを、ライフの上に加える。\n【カウンター】自分のライフの上から1枚を表向きにできる：自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。"
+        },
+        "fr": {
+          "effect": "[Principale] Vous pouvez placer dans votre Défausse 1 de vos Personnages de type {Egg Head} ayant un coût de 5 ou plus : Ajoutez au-dessus de votre Vie jusqu'à 1 carte du dessus de votre deck.\n[Contre] Vous pouvez retourner 1 carte du dessus de votre Vie face visible : Jusqu'à 1 de vos Leaders ou Personnages gagne +4000 de puissance pour tout le combat."
+        },
+        "zh-cn": {
+          "effect": "【主要】可以将我方1张费用为5或更高且拥有《艾格赫德》特征的角色放置到废弃区：将我方卡组最上方的最多1张卡牌加入生命区最上方。",
+          "trigger": "【反击】可以将我方生命区最上方的1张卡牌翻至正面朝上：本次战斗中，我方最多1张领袖或角色力量+4000。"
         }
       },
       "keywords": [
@@ -5584,6 +8609,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "EB05-060~fr",
+          "uuid": "4467985a-69dc-53d0-b40e-b5fb36e2b9e3",
+          "versionId": "8aa64df9-3925-554d-bf1d-4f9d42d4ce9b",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-060.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-060",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "EB05-060_c7148~zh-cn",
+          "uuid": "625933d5-f567-5da1-a52c-11609fb8ad29",
+          "versionId": "8aa64df9-3925-554d-bf1d-4f9d42d4ce9b",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/8a64ff608f8c4a90b968b4a23a727d0e/EB05-060.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-060",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -5594,7 +8651,9 @@
       "name": "Nami",
       "names": {
         "en": "Nami",
-        "ja": "ナミ"
+        "ja": "ナミ",
+        "fr": "Nami",
+        "zh-cn": "奈美"
       },
       "category": "Character",
       "cost": 3,
@@ -5615,6 +8674,12 @@
         },
         "ja": {
           "effect": "【ターン1回】自分の元々のパワー6000以下のキャラが相手によって場を離れる場合、代わりに自分のライフの上から1枚を手札に加えることができる。\n【登場時】自分の手札からコスト2以下の赤のキャラカード1枚までを、登場させる。"
+        },
+        "fr": {
+          "effect": "[Une fois par tour] Si un de vos Personnages ayant 6000 de puissance de base ou moins devait quitter le terrain à cause de votre adversaire, vous pouvez ajouter à votre main 1 carte du dessus de votre Vie à la place.\n[Jouée] Jouez jusqu'à 1 carte Personnage rouge de votre main ayant un coût de 2 ou moins."
+        },
+        "zh-cn": {
+          "effect": "【每回合1次】我方原本的力量不高于6000的角色因对方而将要离开场上的场合，可以改为将我方生命区最上方的1张卡牌加入手牌，使该角色不离场。\n【登场时】将我方手牌中最多1张费用不高于2的红色角色卡牌登场。"
         }
       },
       "keywords": [
@@ -5706,6 +8771,66 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "EB05-061~fr",
+          "uuid": "3f0660a7-89e9-5579-ba32-dad7254ed563",
+          "versionId": "e2e62b83-7856-5714-ad95-b00993c5c512",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SEC",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-061.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-061",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-061_p1~fr",
+          "uuid": "7ed2e594-a546-5765-90bc-488976903c75",
+          "versionId": "2a0cfec9-c30a-5a8d-ba37-d1940c1e7bd4",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SEC",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB05-061_p1.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "twinOf": "EB05-061_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-061_c7149~zh-cn",
+          "uuid": "21637f21-c50b-5f91-892e-15ef75781d39",
+          "versionId": "e2e62b83-7856-5714-ad95-b00993c5c512",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SEC",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/4da713044cfb41b3ac581e9d32ff2f5b/EB05-061.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "twinOf": "EB05-061",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "EB05-061_c7150~zh-cn",
+          "uuid": "3f1b541c-a24d-5d07-b66d-6a632e0d4188",
+          "versionId": "1cf0cd55-5861-5ed6-9476-3c255773c956",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SEC",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/550cf9de038c4bb78dcb93415db9a27c/EB05-061_01.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai"
         }
       ]
     }

@@ -7,7 +7,10 @@
       "name": "Capone\"Gang\"Bege",
       "names": {
         "en": "Capone\"Gang\"Bege",
-        "ja": "カポネ・ベッジ"
+        "ja": "カポネ・ベッジ",
+        "fr": "Capone \"Gang\" Bege",
+        "ko": "카포네 벳지",
+        "zh-cn": "卡彭·班吉"
       },
       "category": "Character",
       "cost": 2,
@@ -29,6 +32,15 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】自分のレストのカードが6枚以上ある場合、カード1枚を引き、自分の手札1枚を捨てる。"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Jouée] Si vous avez 6 cartes ou plus épuisées, piochez 1 carte et défaussez 1 carte de votre main."
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【등장 시】자신의 레스트 상태인 카드가 6장 이상인 경우, 카드를 1장 뽑고, 자신의 패 1장을 버린다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】我方场上存在6张或更多处于休息状态的卡牌的场合，抽取1张卡牌，丢弃我方的1张手牌。"
         }
       },
       "keywords": [
@@ -76,6 +88,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST24-001~fr",
+          "uuid": "03b25cc5-fa37-59ac-ae3b-a4ee098668cd",
+          "versionId": "1fa7e148-9a7a-5547-bba3-510859348226",
+          "language": "fr",
+          "set": "ST24",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST24-001.webp",
+          "cardSet": "-VERT Jewelry Bonney- [ST-24]",
+          "source": "bandai",
+          "twinOf": "ST24-001",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST24-001~ko",
+          "uuid": "9b09bd20-b597-5a94-997b-83d02cb31569",
+          "versionId": "1fa7e148-9a7a-5547-bba3-510859348226",
+          "language": "ko",
+          "set": "ST24",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_191731_440a949ff9f24977975db43e0aa71d7b",
+          "cardSet": "[STK-24] 스타트 덱 녹 쥬얼리 보니",
+          "source": "bandai",
+          "twinOf": "ST24-001",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST24-001_c4924~zh-cn",
+          "uuid": "f096b188-4603-517b-8075-16cf3913ea5b",
+          "versionId": "f7803d4e-dafd-5aed-8908-baa9e1eb5547",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797255ST24-001.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
         }
       ]
     },
@@ -86,7 +142,10 @@
       "name": "Kid & Killer",
       "names": {
         "en": "Kid & Killer",
-        "ja": "キッド＆キラー"
+        "ja": "キッド＆キラー",
+        "fr": "Kidd et Killer",
+        "ko": "키드 & 킬러",
+        "zh-cn": "基德＆基拉"
       },
       "category": "Character",
       "cost": 2,
@@ -109,6 +168,15 @@
         },
         "ja": {
           "effect": "【登場時】自分のデッキの上から5枚を見て、特徴《超新星》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。\n【相手のアタック時】このキャラをトラッシュに置くことができる：自分のドン!!1枚までを、アクティブにする。"
+        },
+        "fr": {
+          "effect": "[Jouée] Regardez 5 cartes du dessus de votre deck, révélez jusqu'à 1 carte de type {Supernovae} et ajoutez-la à votre main. Puis, placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix.\n[Attaque adverse] Vous pouvez placer ce Personnage dans votre Défausse : Redressez jusqu'à 1 de vos cartes DON!!."
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 덱 위에서 5장을 보고, 《초신성》 특징을 가진 카드를 1장까지 공개하고 패에 더한다. 그 후, 남은 카드를 원하는 순서대로 덱 맨 아래로 되돌린다.\n【상대의 어택 시】이 캐릭터를 트래시에 놓을 수 있다: 자신의 두웅!!을 1장까지 액티브로 한다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】确认我方卡组最上方的5张卡牌，公开其中最多1张拥有《超新星》特征的卡牌并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方。\n【对方的攻击时】可以将此角色放置到废弃区：将我方最多1张咚!!转为活跃状态。"
         }
       },
       "keywords": [
@@ -156,6 +224,50 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST24-002~fr",
+          "uuid": "b9ec2563-b940-5e13-8072-d467ebe941df",
+          "versionId": "cd6154ca-840b-5397-aa3e-bad39c6d4f9d",
+          "language": "fr",
+          "set": "ST24",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST24-002.webp",
+          "cardSet": "-VERT Jewelry Bonney- [ST-24]",
+          "source": "bandai",
+          "twinOf": "ST24-002",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST24-002~ko",
+          "uuid": "d09f06ac-77be-5557-83d6-5a915850af02",
+          "versionId": "cd6154ca-840b-5397-aa3e-bad39c6d4f9d",
+          "language": "ko",
+          "set": "ST24",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_191741_d79f396cc56c41a6b30b9fdabd5c66d5",
+          "cardSet": "[STK-24] 스타트 덱 녹 쥬얼리 보니",
+          "source": "bandai",
+          "twinOf": "ST24-002",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST24-002_c4925~zh-cn",
+          "uuid": "dced7bdf-3b4d-5738-b14f-e567f8a6067e",
+          "versionId": "29645658-99d7-5544-9b95-9ca370841390",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797256ST24-002.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
         }
       ]
     },
@@ -166,7 +278,10 @@
       "name": "Basil Hawkins",
       "names": {
         "en": "Basil Hawkins",
-        "ja": "バジル・ホーキンス"
+        "ja": "バジル・ホーキンス",
+        "fr": "Basil Hawkins",
+        "ko": "바질 호킨스",
+        "zh-cn": "巴基尔·霍金斯"
       },
       "category": "Character",
       "cost": 4,
@@ -188,6 +303,15 @@
         },
         "ja": {
           "effect": "【自分のターン終了時】自分のドン!!1枚までを、アクティブにする。"
+        },
+        "fr": {
+          "effect": "[Fin de votre tour] Redressez jusqu'à 1 de vos cartes DON!!."
+        },
+        "ko": {
+          "effect": "【자신의 턴 종료 시】자신의 두웅!!을 1장까지 액티브로 한다."
+        },
+        "zh-cn": {
+          "effect": "【我方的回合结束时】将我方最多1张咚!!转为活跃状态。"
         }
       },
       "keywords": [
@@ -234,6 +358,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST24-003~fr",
+          "uuid": "bc9d9367-5c4b-5b2e-9533-88578ca7c5da",
+          "versionId": "4e2ab371-e8a3-5535-a8c9-9dded83cfab7",
+          "language": "fr",
+          "set": "ST24",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST24-003.webp",
+          "cardSet": "-VERT Jewelry Bonney- [ST-24]",
+          "source": "bandai",
+          "twinOf": "ST24-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST24-003~ko",
+          "uuid": "d84c252c-9f5a-51e4-a0cc-f5d56e225368",
+          "versionId": "4e2ab371-e8a3-5535-a8c9-9dded83cfab7",
+          "language": "ko",
+          "set": "ST24",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_191747_adcd5ab4a6f34685bad98e9384620694",
+          "cardSet": "[STK-24] 스타트 덱 녹 쥬얼리 보니",
+          "source": "bandai",
+          "twinOf": "ST24-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST24-003_c4926~zh-cn",
+          "uuid": "d4747778-7783-50a9-966b-3013afb1fd2e",
+          "versionId": "0898a760-c6a4-59a9-aa21-e5a4a5ac53a6",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797256ST24-003.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
         }
       ]
     },
@@ -244,7 +412,10 @@
       "name": "Law & Bepo",
       "names": {
         "en": "Law & Bepo",
-        "ja": "ロー＆ベポ"
+        "ja": "ロー＆ベポ",
+        "fr": "Law et Bepo",
+        "ko": "로 & 베포",
+        "zh-cn": "罗&贝宝"
       },
       "category": "Character",
       "cost": 10,
@@ -267,6 +438,15 @@
         },
         "ja": {
           "effect": "【登場時】相手のキャラ1枚までを、レストにし、そのキャラは次の相手のリフレッシュフェイズでアクティブにならない。その後、相手のレストのキャラが2枚以上いる場合、自分のリーダーを、次の相手のエンドフェイズ終了時まで、パワー+2000。"
+        },
+        "fr": {
+          "effect": "[Jouée] Épuisez jusqu'à 1 Personnage adverse ; il ne pourra pas être redressé lors de la prochaine phase de Recharge de votre adversaire. Puis, si votre adversaire a 2 Personnages ou plus épuisés, votre Leader gagne +2000 de puissance jusqu'à la fin de la prochaine phase de Fin de votre adversaire."
+        },
+        "ko": {
+          "effect": "【등장 시】상대의 캐릭터 1장까지를 레스트로 하고, 그 캐릭터는 다음 상대의 리프레시 페이즈에 액티브 되지 않는다. 그 후, 상대의 레스트 상태인 캐릭터 2장 이상인 경우, 다음 상대의 엔드 페이즈 종료 시까지, 자신의 리더의 파워 +2000."
+        },
+        "zh-cn": {
+          "effect": "【登场时】将对方最多1张角色转为休息状态，该角色在下个对方的重置阶段中不会转为活跃状态。之后，对方场上存在2张或更多处于休息状态的角色的场合，直到下个对方的结束阶段结束时为止，我方领袖力量+2000。"
         }
       },
       "keywords": [
@@ -357,6 +537,78 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST24-004~fr",
+          "uuid": "1aefdcd6-0b72-5df9-ad53-1bf4403d6132",
+          "versionId": "04e639f1-61c2-577b-b94c-0dbcb328727e",
+          "language": "fr",
+          "set": "ST24",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST24-004.webp",
+          "cardSet": "-VERT Jewelry Bonney- [ST-24]",
+          "source": "bandai",
+          "twinOf": "ST24-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST24-004_p1~fr",
+          "uuid": "c9471720-5ed8-5a31-9f07-5373171b35cf",
+          "versionId": "fd726434-83cc-5467-853e-f325b3c9465b",
+          "language": "fr",
+          "set": "OP18",
+          "rarity": "SP CARD",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST24-004_p1.webp",
+          "cardSet": "BOOSTER -LA DOMINATION DE DIEU- [OP-18]",
+          "source": "bandai",
+          "twinOf": "ST24-004_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST24-004~ko",
+          "uuid": "9bfbea8b-014e-5cf9-9f67-9af4b3bc5328",
+          "versionId": "04e639f1-61c2-577b-b94c-0dbcb328727e",
+          "language": "ko",
+          "set": "ST24",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_191756_6c822cba259c463397576b72b796ed92",
+          "cardSet": "[STK-24] 스타트 덱 녹 쥬얼리 보니",
+          "source": "bandai",
+          "twinOf": "ST24-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST24-004_c4927~zh-cn",
+          "uuid": "cfbf5a15-113d-50a7-974b-04417d79e113",
+          "versionId": "beefd081-965a-5992-8261-697612d790bb",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797257ST24-004.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
+        },
+        {
+          "id": "ST24-004_c7323~zh-cn",
+          "uuid": "3a2c24b6-ef50-5cd8-8bc3-69364b1b00a2",
+          "versionId": "d2bd6c9e-4bc0-55a0-aeca-5f4e55a09732",
+          "language": "zh-cn",
+          "set": "OP18",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/d179ae148e5240e796bb6d4e0d5e93a3/ST24-004_01.png",
+          "cardSet": "补充包 神之支配【OP-18】",
+          "source": "bandai"
         }
       ]
     },
@@ -367,7 +619,10 @@
       "name": "X.Drake",
       "names": {
         "en": "X.Drake",
-        "ja": "X・ドレーク"
+        "ja": "X・ドレーク",
+        "fr": "X-Drake",
+        "ko": "X 드레이크",
+        "zh-cn": "X·德雷克"
       },
       "category": "Character",
       "cost": 5,
@@ -390,6 +645,15 @@
         },
         "ja": {
           "effect": "【登場時】自分のリーダーが特徴《超新星》を持つ場合、相手のコスト5以下のキャラ1枚までを、レストにする。その後、このターン終了時、自分のドン!!1枚までを、アクティブにする。"
+        },
+        "fr": {
+          "effect": "[Jouée] Si votre Leader est de type {Supernovae}, épuisez jusqu'à 1 Personnage adverse ayant un coût de 5 ou moins. Puis, redressez jusqu'à 1 de vos cartes DON!! à la fin de ce tour."
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 리더가 《초신성》 특징을 가진 경우, 상대의 코스트 5 이하인 캐릭터를 1장까지 레스트로 한다. 그 후, 이번 턴 종료 시, 자신의 두웅!!을 1장까지 액티브로 한다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】我方领袖拥有《超新星》特征的场合，将对方最多1张费用不高于5的角色转为休息状态。之后，当本回合结束时，将我方最多1张咚!!转为活跃状态。"
         }
       },
       "keywords": [
@@ -468,6 +732,78 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST24-005~fr",
+          "uuid": "8508ed94-ee95-5fdf-86c9-ff59ade3029b",
+          "versionId": "4a35af14-36ee-5dd5-a44c-d030137cd7d2",
+          "language": "fr",
+          "set": "ST24",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST24-005.webp",
+          "cardSet": "-VERT Jewelry Bonney- [ST-24]",
+          "source": "bandai",
+          "twinOf": "ST24-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST24-005_r1~fr",
+          "uuid": "fe3ea8c9-8bdd-5780-b774-5c14cf447575",
+          "versionId": "377ac540-295a-5751-a132-6cf434e80ddd",
+          "language": "fr",
+          "set": "ST32",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST24-005_r1.webp",
+          "cardSet": "DECK POUR DÉBUTANT -VERT Roronoa Zoro- [ST-32]",
+          "source": "bandai",
+          "twinOf": "ST24-005_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST24-005~ko",
+          "uuid": "286378e2-fd7b-583a-82e7-42d22d8331a5",
+          "versionId": "4a35af14-36ee-5dd5-a44c-d030137cd7d2",
+          "language": "ko",
+          "set": "ST24",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_191813_e637ebfc37414ccf81e0463eb06de7df",
+          "cardSet": "[STK-24] 스타트 덱 녹 쥬얼리 보니",
+          "source": "bandai",
+          "twinOf": "ST24-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST24-005_c4928~zh-cn",
+          "uuid": "aaed58a0-9c03-5420-9687-ec28afa436e0",
+          "versionId": "bd38aa4f-215c-5213-aa3d-1e0dbf72deaf",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797257ST24-005.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
+        },
+        {
+          "id": "ST24-005_c6754~zh-cn",
+          "uuid": "5413b021-9dcb-52b0-988b-1720d36d1294",
+          "versionId": "c7fbb579-e4d4-57ce-bb6f-ecbb0215869f",
+          "language": "zh-cn",
+          "set": "ST32-ST36",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250845192ST24-005_01.png",
+          "cardSet": "基本卡组 绿色罗罗诺亚·佐罗&黄色尤斯塔斯·基德【STC32&36】",
+          "source": "bandai"
         }
       ]
     }

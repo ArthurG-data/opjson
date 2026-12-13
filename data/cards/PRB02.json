@@ -7,7 +7,10 @@
       "name": "Koby",
       "names": {
         "en": "Koby",
-        "ja": "コビー"
+        "ja": "コビー",
+        "fr": "Kobby",
+        "ko": "코비",
+        "zh-cn": "可比"
       },
       "category": "Character",
       "cost": 4,
@@ -29,6 +32,15 @@
         },
         "ja": {
           "effect": "【相手のターン中】自分のリーダーが特徴《海軍》を持つ場合、このキャラのパワー+1000。\n【アタック時】相手の元々のパワー3000以下のキャラ1枚までを、KOする。その後、自分の手札が6枚以下の場合、カード1枚を引く。"
+        },
+        "fr": {
+          "effect": "[Tour adverse] Si votre Leader est de type {Marine}, ce Personnage gagne +1000 de puissance.\n[En attaquant] Mettez KO jusqu'à 1 Personnage adverse ayant 3000 de puissance de base ou moins. Puis, si vous avez 6 cartes ou moins dans votre main, piochez 1 carte."
+        },
+        "ko": {
+          "effect": "【상대의 턴 동안】자신의 리더가 《해군》 특징을 가진 경우, 이 캐릭터의 파워 +1000.\n【어택 시】상대의 원래 파워가 3000 이하인 캐릭터를 1장까지 KO 시킨다. 그 후, 자신의 패가 6장 이하인 경우, 카드를 1장 뽑는다."
+        },
+        "zh-cn": {
+          "effect": "【对方的回合中】我方领袖拥有《海军》特征的场合，此角色的力量+1000。\n【攻击时】将对方最多1张原本的力量不高于3000的角色KO。之后，我方手牌不多于6张的场合，抽取1张卡牌。"
         }
       },
       "keywords": [
@@ -120,6 +132,86 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "PRB02-001~fr",
+          "uuid": "407846bd-ad1e-5f94-a3c2-6e79d53e5bea",
+          "versionId": "29c7a63f-a7eb-51db-86f6-ff04276a6f29",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-001.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-001_p1~fr",
+          "uuid": "8abc9e89-19dc-5077-bb5f-0c86ca72a8d3",
+          "versionId": "bd96af00-5fed-5105-b2db-db6b8a654b6e",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-001_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-001_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-001~ko",
+          "uuid": "75525f44-d8a5-5eee-a291-c2535a104cbd",
+          "versionId": "c3dd3e44-3034-5869-958a-9097db5c7404",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170331_9d53fde39e",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-001_p1~ko",
+          "uuid": "fd3571fb-b57e-505b-b882-ede887efdab1",
+          "versionId": "788ad7bc-f718-5552-9972-daf0e79be022",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170338_fa1fefc69c",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-001_c5228~zh-cn",
+          "uuid": "f23e990c-5c4f-57b6-ab92-62bee163823c",
+          "versionId": "b26fd03a-91cc-5170-bbf3-0684a71f5e1e",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895705PRB02-001.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-001_c5229~zh-cn",
+          "uuid": "17fa7a2e-e0a8-5f8a-a0b7-12bcd260b3ac",
+          "versionId": "24456e97-78c4-5583-a5f5-3d75c49555f6",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895706PRB02-001_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -130,7 +222,10 @@
       "name": "Trafalgar Law",
       "names": {
         "en": "Trafalgar Law",
-        "ja": "トラファルガー・ロー"
+        "ja": "トラファルガー・ロー",
+        "fr": "Trafalgar Law",
+        "ko": "트라팔가 로",
+        "zh-cn": "特拉法尔加·罗"
       },
       "category": "Character",
       "cost": 6,
@@ -153,6 +248,15 @@
         },
         "ja": {
           "effect": "【ターン1回】このキャラが相手の効果で場を離れる場合、代わりにこのキャラを、このターン中、パワー-2000できる。\n【アタック時】相手のキャラ1枚までを、このターン中、パワー-2000。"
+        },
+        "fr": {
+          "effect": "[Une fois par tour] Si ce Personnage quitte le terrain à cause d'un effet adverse, vous pouvez lui faire perdre −2000 de puissance pour tout le tour à la place.\n[En attaquant] Jusqu'à 1 Personnage adverse perd −2000 de puissance pour tout le tour."
+        },
+        "ko": {
+          "effect": "【턴 1회】이 캐릭터가 상대의 효과로 필드를 벗어날 경우, 대신 이번 턴 동안, 이 캐릭터의 파워를 -2000 할 수 있다.\n【어택 시】이번 턴 동안, 상대의 캐릭터 1장까지의 파워 -2000."
+        },
+        "zh-cn": {
+          "effect": "【每回合1次】此角色因对方的效果将要离开场上的场合，可以改为此角色在本回合中力量-2000，使此角色不离场。\n【攻击时】本回合中，对方最多1张角色力量-2000。"
         }
       },
       "keywords": [
@@ -244,6 +348,86 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "PRB02-002~fr",
+          "uuid": "ff5d57fc-c23c-508a-a515-79cfd4205b14",
+          "versionId": "08b4ac54-28a2-551b-ab3e-12ef96f08459",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-002.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-002",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-002_p1~fr",
+          "uuid": "56a9d7d2-fcf5-5712-9dd8-5b78ffa91ff7",
+          "versionId": "3358517a-e401-5e6c-b65b-46e6c2356bc3",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-002_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-002_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-002~ko",
+          "uuid": "c14ccdf4-c89e-5ec1-83a2-30989ae1aa18",
+          "versionId": "02c10c4d-db5c-5be0-a3cc-1283dd1d1052",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170345_28349d762b",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-002_p1~ko",
+          "uuid": "c9a83999-60e8-5ddf-b647-aec9264083dd",
+          "versionId": "7d867698-39de-563f-9d55-0acab05edef3",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170350_d6ddf1e035",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-002_c5230~zh-cn",
+          "uuid": "228ba6cd-52e3-501d-8222-ddb781fbe151",
+          "versionId": "0e33d095-12d2-5e3e-91ee-6139a3de0241",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895707PRB02-002.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-002_c5231~zh-cn",
+          "uuid": "9f5bf540-a7ee-5721-a5b4-7e75aa6eb91b",
+          "versionId": "57af0ced-39ed-5b22-97d2-b8645c84bde4",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895708PRB02-002_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -254,7 +438,10 @@
       "name": "Lucky.Roux",
       "names": {
         "en": "Lucky.Roux",
-        "ja": "ラッキー・ルウ"
+        "ja": "ラッキー・ルウ",
+        "fr": "Lucky Roo",
+        "ko": "럭키 루",
+        "zh-cn": "幸运·鲁"
       },
       "category": "Character",
       "cost": 4,
@@ -275,6 +462,15 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】自分の手札からパワー6000以上のキャラカード1枚を捨てることができる：カード2枚を引く。"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Jouée] Vous pouvez défausser 1 carte Personnage de votre main ayant 6000 de puissance ou plus : Piochez 2 cartes."
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【등장 시】자신의 패에서 파워 6000 이상인 캐릭터 카드를 1장 버릴 수 있다: 카드를 2장 뽑는다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】可以丢弃我方手牌中1张力量为6000或更高的角色卡牌：抽取2张卡牌。"
         }
       },
       "keywords": [
@@ -366,6 +562,86 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "PRB02-003~fr",
+          "uuid": "5ab6bee9-2f54-5634-b941-873e3abde305",
+          "versionId": "3ffd0405-ea20-5b83-aa79-74b994628b2c",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-003.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-003",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-003_p1~fr",
+          "uuid": "24c145f2-6575-597d-b85e-26636d0fff43",
+          "versionId": "35732bbd-353d-5779-abc9-b9d19254affe",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-003_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-003_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-003~ko",
+          "uuid": "3a971676-72c2-5ec8-9d3b-f995ac00b129",
+          "versionId": "e35091da-9a38-5bbe-be7d-b00ca2682a7e",
+          "language": "ko",
+          "set": "OP13",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_170118_241c999ef306443d878bc40abd304e37",
+          "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-003_p1~ko",
+          "uuid": "ba9f5c0a-2131-512e-a186-0c4ec4aae524",
+          "versionId": "da90686b-9a12-52b7-a6cc-04d572831b45",
+          "language": "ko",
+          "set": "OP13",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_170137_e3ab00cfaa7b463f86f1880fb7a347b8",
+          "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-003_c5232~zh-cn",
+          "uuid": "d3db902f-6c3a-5f73-9170-10d17528cfb2",
+          "versionId": "049ae134-ecbe-584e-833b-1392ca3bf990",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895709PRB02-003.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-003_c5233~zh-cn",
+          "uuid": "47e47bed-a300-51ad-9f5c-caf0afd41a7c",
+          "versionId": "25634a42-7f81-5b70-b79c-0e052946032d",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895709PRB02-003_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -376,7 +652,10 @@
       "name": "Jewelry Bonney",
       "names": {
         "en": "Jewelry Bonney",
-        "ja": "ジュエリー・ボニー"
+        "ja": "ジュエリー・ボニー",
+        "fr": "Jewelry Bonney",
+        "ko": "쥬얼리 보니",
+        "zh-cn": "杰丽·邦妮"
       },
       "category": "Character",
       "cost": 3,
@@ -398,6 +677,15 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【相手のアタック時】【ターン1回】自分のドン‼1枚までを、アクティブにする。"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Attaque adverse] [Une fois par tour] Redressez jusqu'à 1 de vos cartes DON!!."
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【상대의 어택 시】【턴 1회】자신의 두웅!!을 1장까지 액티브로 한다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【对方的攻击时】【每回合1次】将我方最多1张咚!!转为活跃状态。"
         }
       },
       "keywords": [
@@ -490,6 +778,86 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "PRB02-004~fr",
+          "uuid": "0b9970bd-d40d-5c3f-85da-a39ee6dc2ecd",
+          "versionId": "d868820b-577d-53a4-b421-1d4f8f9738da",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-004.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-004_p1~fr",
+          "uuid": "e5e195bb-abe0-5dda-9b9a-8cf0f9c9fcbf",
+          "versionId": "2b01d192-7ff8-5d7b-9e24-23e24c407162",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-004_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-004_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-004~ko",
+          "uuid": "c49ac4b9-0cf0-56f1-ba80-b8136a3b1c94",
+          "versionId": "9972e76b-f3f9-54dc-bce8-09f782f09428",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170358_921a60e51d",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-004_p1~ko",
+          "uuid": "d4f5bd78-0d71-59fc-a60c-c6c483f9308e",
+          "versionId": "a13a8f20-5d59-5406-a91e-6e5085dfe6df",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170408_5cf52064e9",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-004_c5234~zh-cn",
+          "uuid": "6ec9e0f5-028e-54d6-ac39-a701b00762d7",
+          "versionId": "6994d235-dd3c-51ba-ab58-0a7f2dbb10cb",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895710PRB02-004.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-004_c5235~zh-cn",
+          "uuid": "11420736-ebf1-5ff6-b873-dedea478dc8f",
+          "versionId": "52bdce39-d4eb-5548-a025-364d22f052b3",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895711PRB02-004_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -500,7 +868,10 @@
       "name": "Monkey.D.Luffy",
       "names": {
         "en": "Monkey.D.Luffy",
-        "ja": "モンキー・Ｄ・ルフィ"
+        "ja": "モンキー・Ｄ・ルフィ",
+        "fr": "Monkey D. Luffy",
+        "ko": "몽키 D. 루피",
+        "zh-cn": "蒙奇·D·路飞"
       },
       "category": "Character",
       "cost": 4,
@@ -522,6 +893,15 @@
         },
         "ja": {
           "effect": "【自分のターン中】【登場時】自分のリーダーが多色で、相手の場のドン‼が7枚以下の場合、次の相手のメインフェイズ開始時、相手は自身のアクティブのドン‼1枚をレストにする。"
+        },
+        "fr": {
+          "effect": "[Votre tour] [Jouée] Si votre Leader est multicolore et que votre adversaire a 7 cartes DON!! ou moins sur son terrain, au début de sa prochaine phase Principale, il épuise 1 de ses cartes DON!! redressées."
+        },
+        "ko": {
+          "effect": "【자신의 턴 동안】【등장 시】자신의 리더가 다색이고, 상대 필드의 두웅!!이 7장 이하인 경우, 다음 상대의 메인 페이즈 개시 시, 상대는 자신의 액티브 상태인 두웅!! 1장을 레스트로 한다."
+        },
+        "zh-cn": {
+          "effect": "【我方的回合中】【登场时】我方领袖为多种颜色且对方场上咚!!不多于7张的场合，下个对方的主要阶段开始时，对方将其1张活跃状态的咚!!转为休息状态。"
         }
       },
       "keywords": [
@@ -715,6 +1095,110 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/PRB02-005_p2.png",
           "cardSet": "プロモーションパックEX Vol.4",
           "source": "bandai"
+        },
+        {
+          "id": "PRB02-005~fr",
+          "uuid": "3c48fda2-1dcb-5c14-a250-d798f00e9591",
+          "versionId": "590c20c0-f076-5e1f-b12e-7d7ce7994033",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-005.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-005",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-005_p1~fr",
+          "uuid": "a4749cfd-282d-51ca-a66c-b2872c130f02",
+          "versionId": "f58dc9c7-f9f5-59b1-8dd5-1fd670fce553",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-005_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-005_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-005~ko",
+          "uuid": "fc7b4775-606c-506d-b5c0-9096ee003030",
+          "versionId": "9054940c-2760-5e1b-bc24-653f43717fdc",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170423_3eec36105b",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-005_p1~ko",
+          "uuid": "a8b0be51-c654-5b52-9f09-6f514d8bd61a",
+          "versionId": "15ddbd27-fe55-56ac-b862-c60315c719ca",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170435_834cf8bade",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-005_c5236~zh-cn",
+          "uuid": "c81d72ea-0203-59d3-b030-9037472d6511",
+          "versionId": "1e5ea125-f3c6-593f-8c98-84cd395636f1",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895712PRB02-005.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-005_c5237~zh-cn",
+          "uuid": "1476d33b-7710-5c69-84ff-42c138e43da6",
+          "versionId": "d6272953-03b1-59db-b343-6bf0807a983b",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895713PRB02-005_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-005_c7002~zh-cn",
+          "uuid": "726bc649-74f2-537a-9df4-0d3a867d6b70",
+          "versionId": "2b549bff-4487-5ff5-97ee-0e2a074a432d",
+          "language": "zh-cn",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/de85eaa3de9d47d89d5eee5c9c1722e2.png",
+          "cardSet": "宣传卡",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-005_c7003~zh-cn",
+          "uuid": "6011999e-f824-5739-a8f2-e10b4f06e4b6",
+          "versionId": "36b8fe60-e324-53e9-bd35-8490cf4fee48",
+          "language": "zh-cn",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/448276249c304139910755269d96460d.png",
+          "cardSet": "宣传卡",
+          "source": "bandai"
         }
       ]
     },
@@ -725,7 +1209,10 @@
       "name": "Roronoa Zoro",
       "names": {
         "en": "Roronoa Zoro",
-        "ja": "ロロノア・ゾロ"
+        "ja": "ロロノア・ゾロ",
+        "fr": "Roronoa Zoro",
+        "ko": "롤로노아 조로",
+        "zh-cn": "罗罗诺亚·佐罗"
       },
       "category": "Character",
       "cost": 4,
@@ -747,6 +1234,15 @@
         },
         "ja": {
           "effect": "【相手のターン中】このキャラが相手のキャラの効果でレストになる場合、代わりに自分の他のキャラ1枚をレストにできる。\n【ブロッカー】"
+        },
+        "fr": {
+          "effect": "[Tour adverse] Si ce Personnage est épuisé par un effet d'un Personnage adverse, vous pouvez épuiser 1 autre de vos Personnages à la place.\n[Bloqueur]"
+        },
+        "ko": {
+          "effect": "【상대의 턴 동안】이 캐릭터가 상대의 캐릭터의 효과로 레스트될 경우, 대신 자신의 다른 캐릭터 1장을 레스트할 수 있다.\n【블로커】"
+        },
+        "zh-cn": {
+          "effect": "【对方的回合中】此角色因对方角色的效果将要转为休息状态的场合，可以改为将我方1张其他的角色转为休息状态，使此角色不会转为休息状态。\n【阻挡者】"
         }
       },
       "keywords": [
@@ -938,6 +1434,130 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "PRB02-006~fr",
+          "uuid": "8d8b3c2d-da0b-5437-9087-2b72cce95cdd",
+          "versionId": "113fcfc4-2b80-5247-b00a-7382aeaef4af",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-006.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-006",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-006_p1~fr",
+          "uuid": "2ca71005-74a3-5818-8450-23ad18fdb0f7",
+          "versionId": "ba6ffada-7d91-5cc7-8704-1dd7c735d311",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-006_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-006_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-006_p2~fr",
+          "uuid": "bdfee8ae-49e3-5682-8b73-2b2806b5ae9e",
+          "versionId": "8b9b7100-fb4b-5e82-a136-05301848de78",
+          "language": "fr",
+          "set": "OP14-EB04",
+          "rarity": "SP CARD",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-006_p2.webp",
+          "cardSet": "-LES SEPT DE LA MER D'AZUR- [OP14-EB04]",
+          "source": "bandai",
+          "twinOf": "PRB02-006_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-006~ko",
+          "uuid": "59f6d319-87c2-5e27-813a-7dc00d9cf437",
+          "versionId": "9fef06d1-57b0-5e9c-81ce-7526d0385462",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170443_8bd3d47398",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-006_p1~ko",
+          "uuid": "40908d1f-4009-558e-be96-bff71444e6be",
+          "versionId": "3b92e89d-546d-558c-9527-1c010fe9314a",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170459_caeb613a2d",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-006_p2~ko",
+          "uuid": "d4c2713c-f2e0-5d86-8848-bede5edfd3b7",
+          "versionId": "8b9b7100-fb4b-5e82-a136-05301848de78",
+          "language": "ko",
+          "set": "EB04",
+          "rarity": "SP CARD",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20261020_120632_506cc51067fc456a89b45a0308fa1f7c",
+          "cardSet": "[EBK-04] 엑스트라 부스터 팩 EGGHEAD CRISIS",
+          "source": "bandai",
+          "twinOf": "PRB02-006_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-006_c5238~zh-cn",
+          "uuid": "46ee2eef-c74b-5cdb-a192-1b94cf09ddd6",
+          "versionId": "704b00cf-3a8c-56c5-9ec6-6c2d35a00213",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895714PRB02-006.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-006_c5239~zh-cn",
+          "uuid": "6bcd9c34-0723-5688-8d39-3fba5d4203a5",
+          "versionId": "972dcc9b-726b-5e1e-b3d2-32b733a9a99a",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895715PRB02-006_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-006_c6053~zh-cn",
+          "uuid": "3b4e9654-18e5-58f2-99b8-f03887090be9",
+          "versionId": "7b39480b-1cdc-5070-9743-9147f4cebcc1",
+          "language": "zh-cn",
+          "set": "EB04",
+          "rarity": "SP CARD",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1769764571499PRB02-006_02.png",
+          "cardSet": "特别补充包 艾格赫德危机【EBC-04】",
+          "source": "bandai"
         }
       ]
     },
@@ -948,7 +1568,10 @@
       "name": "Jinbe",
       "names": {
         "en": "Jinbe",
-        "ja": "ジンベエ"
+        "ja": "ジンベエ",
+        "fr": "Jinbe",
+        "ko": "징베",
+        "zh-cn": "甚平"
       },
       "category": "Character",
       "cost": 4,
@@ -971,6 +1594,15 @@
         },
         "ja": {
           "effect": "【登場時】自分のデッキの上から5枚を見て、「ジンベエ」以外の特徴《王下七武海》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。\n【アタック時】コスト1以下のキャラ1枚までを、持ち主のデッキの下に置く。"
+        },
+        "fr": {
+          "effect": "[Jouée] Regardez 5 cartes du dessus de votre deck, révélez jusqu'à 1 carte de type {Sept grands corsaires} autre que [Jinbe] et ajoutez-la à votre main. Puis, placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix.\n[En attaquant] Placez au-dessous du deck de son propriétaire jusqu'à 1 Personnage ayant un coût de 1 ou moins."
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 덱 위에서 5장을 보고, 「징베」 이외의 《왕의 부하 칠무해》 특징을 가진 카드를 1장까지 공개하고 패에 더한다. 그 후, 남은 카드를 원하는 순서대로 덱 맨 아래로 되돌린다.\n【어택 시】코스트 1 이하인 캐릭터를 1장까지 주인의 덱 맨 아래로 되돌린다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】确认我方卡组最上方的5张卡牌，公开其中最多1张“甚平”以外的拥有《王下七武海》特征的卡牌并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方。\n【攻击时】将最多1张费用不高于1的角色放回其持有者的卡组最下方。"
         }
       },
       "keywords": [
@@ -1062,6 +1694,86 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "PRB02-007~fr",
+          "uuid": "22098b20-02b7-543f-a6ef-cb178daa2d82",
+          "versionId": "6075f106-c90e-50bc-9555-2611b33b8ab8",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-007.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-007",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-007_p1~fr",
+          "uuid": "13eee74a-b510-589a-a51c-255fd174721e",
+          "versionId": "26ffc5a0-a217-55da-b736-cf813915b555",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-007_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-007_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-007~ko",
+          "uuid": "c5266da7-b353-5b52-923b-43b8e5203c53",
+          "versionId": "13ff7c2d-b304-589a-a3f0-a2adf12a9d1e",
+          "language": "ko",
+          "set": "OP13",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260625_181119_405bef19016d4e4da2b22f3f7f2cbb29",
+          "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-007_p1~ko",
+          "uuid": "e409b59e-3e37-5f9a-810a-2c2dfd9bf10a",
+          "versionId": "183aba38-04c3-5388-acb1-bfb2dc514358",
+          "language": "ko",
+          "set": "OP13",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260625_181323_c28edc7801294db2afa45faa87808ddd",
+          "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-007_c5240~zh-cn",
+          "uuid": "ed7dd5d3-e628-58fc-ac65-7b2c9f7262e6",
+          "versionId": "468c6abd-d190-5db1-a34b-4e01c9ba2f22",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895716PRB02-007.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-007_c5241~zh-cn",
+          "uuid": "807154c9-b8ff-5f76-aec9-45b7afc73b67",
+          "versionId": "97f676d8-dd2a-5634-be88-2afb6c138376",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895717PRB02-007_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -1072,7 +1784,10 @@
       "name": "Marco",
       "names": {
         "en": "Marco",
-        "ja": "マルコ"
+        "ja": "マルコ",
+        "fr": "Marco",
+        "ko": "마르코",
+        "zh-cn": "马尔高"
       },
       "category": "Character",
       "cost": 4,
@@ -1093,6 +1808,15 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【KO時】カード2枚を引く。"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[En cas de KO] Piochez 2 cartes."
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【KO 시】카드를 2장 뽑는다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【KO时】抽取2张卡牌。"
         }
       },
       "keywords": [
@@ -1184,6 +1908,86 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "PRB02-008~fr",
+          "uuid": "11982f56-bc66-5c78-a212-a70efffd79ff",
+          "versionId": "9c26eebd-39f5-524c-b123-ee799aa2a655",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-008.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-008",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-008_p1~fr",
+          "uuid": "98d98e7a-23e4-53a6-99eb-b0c3ac8007f2",
+          "versionId": "4f940ea9-7a56-583e-aa7a-69fc5d87250f",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-008_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-008_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-008~ko",
+          "uuid": "cf1b51e8-306c-56fa-aa15-a56fdca6f3a2",
+          "versionId": "7dbe8c46-a173-5462-8a8c-8ec359099788",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170507_c105111d72",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-008_p1~ko",
+          "uuid": "cf6d9d4a-727c-52ad-b837-be7be100cc2f",
+          "versionId": "9f0c2d44-97b7-57fb-9607-b4091e44ff3a",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170516_ea3bb8302a",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-008_c5242~zh-cn",
+          "uuid": "f1fd7022-b321-5686-95cd-26eb31d616d6",
+          "versionId": "2cb08466-d04b-51ba-b3d3-a7a164929a62",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895718PRB02-008.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-008_c5243~zh-cn",
+          "uuid": "0f994097-b925-56f4-8af5-509b4d03cd81",
+          "versionId": "66a3eea2-111a-5a7d-bb07-3bb62a144620",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895719PRB02-008_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -1194,7 +1998,10 @@
       "name": "Mr.3(Galdino)",
       "names": {
         "en": "Mr.3(Galdino)",
-        "ja": "Mr.3(ギャルディーノ)"
+        "ja": "Mr.3(ギャルディーノ)",
+        "fr": "Mr 3(Galdino)",
+        "ko": "Mr.3(갤디노)",
+        "zh-cn": "Mr.3(加尔迪诺)"
       },
       "category": "Character",
       "cost": 2,
@@ -1216,6 +2023,15 @@
         },
         "ja": {
           "effect": "このキャラが相手の効果でレストになった時、発動できる。このキャラをトラッシュに置き、カード2枚を引くことができる。\n【ブロッカー】"
+        },
+        "fr": {
+          "effect": "Peut être activé quand ce Personnage est épuisé par un effet adverse. Vous pouvez placer ce Personnage dans votre Défausse et piocher 2 cartes.\n[Bloqueur]"
+        },
+        "ko": {
+          "effect": "이 캐릭터가 상대의 효과로 레스트되었을 때, 발동할 수 있다. 이 캐릭터를 트래시에 놓고, 카드를 2장 뽑는다.\n【블로커】"
+        },
+        "zh-cn": {
+          "effect": "当此角色因对方的效果而转为休息状态时可以发动。将此角色放置到废弃区，可以抽取2张卡牌。\n【阻挡者】"
         }
       },
       "keywords": [
@@ -1306,6 +2122,86 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "PRB02-009~fr",
+          "uuid": "a1c054b2-6ec2-537a-b4da-10588818f9a4",
+          "versionId": "f7e559d1-850b-5043-b20a-31281e4ee2fe",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-009.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-009",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-009_p1~fr",
+          "uuid": "85bd1c9c-cd62-5d09-8392-428afcaa6cde",
+          "versionId": "6fa1a3ec-b44f-5812-aebf-3dd90f13e8e8",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-009_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-009_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-009~ko",
+          "uuid": "17910b3f-21fd-5580-9fed-3eb3699e5f53",
+          "versionId": "f0ec84d7-eec4-530f-9f9c-e92afa4e4a9a",
+          "language": "ko",
+          "set": "OP13",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_163902_61825d3072324350b57b6927e963decc",
+          "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-009_p1~ko",
+          "uuid": "34c671e2-9a1f-5a53-b60a-8b4c456f25ed",
+          "versionId": "fbea5d52-9c9e-564e-b0fc-201272c1fd8a",
+          "language": "ko",
+          "set": "OP13",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_163912_6d58500f7acb4a859f9898a5d5cffc3b",
+          "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-009_c5244~zh-cn",
+          "uuid": "7c9d8c0c-c3aa-5734-bd9b-36983f53d495",
+          "versionId": "97797b78-020d-5ff1-9d5e-5d66db2b1545",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895720PRB02-009.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-009_c5245~zh-cn",
+          "uuid": "e396a7d1-f59b-5ca0-9986-1c3277c09384",
+          "versionId": "d5e20cba-e688-53cc-8a21-1f0bbc81d9c3",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895721PRB02-009_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -1316,7 +2212,10 @@
       "name": "Charlotte Pudding",
       "names": {
         "en": "Charlotte Pudding",
-        "ja": "シャーロット・プリン"
+        "ja": "シャーロット・プリン",
+        "fr": "Charlotte Pudding",
+        "ko": "샬롯 푸딩",
+        "zh-cn": "夏洛特·布玲"
       },
       "category": "Character",
       "cost": 7,
@@ -1337,6 +2236,15 @@
         },
         "ja": {
           "effect": "【登場時】ドン‼-2：自分のリーダーが特徴《ビッグ・マム海賊団》を持ち、相手の場のドン‼が6枚以上ある場合、カード2枚を引く。その後、自分の手札からパワー6000から8000の特徴《ビッグ・マム海賊団》を持つキャラカード1枚までを、登場させる。"
+        },
+        "fr": {
+          "effect": "[Jouée] DON!! −2 : Si votre Leader est de type {Équipage de Big Mom} et que votre adversaire a 6 cartes DON!! ou plus sur son terrain, piochez 2 cartes. Puis, jouez jusqu'à 1 carte Personnage de type {Équipage de Big Mom} de votre main ayant entre 6000 et 8000 de puissance."
+        },
+        "ko": {
+          "effect": "【등장 시】두웅!!-2: 자신의 리더가 《빅 맘 해적단》 특징을 가지고, 상대 필드의 두웅!!이 6장 이상인 경우, 카드를 2장 뽑는다. 그 후, 자신의 패에서 파워 6000에서 8000인 《빅 맘 해적단》 특징을 가진 캐릭터 카드를 1장까지 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】咚!!-2：我方领袖拥有《大妈海盗团》特征且对方场上存在6张或更多咚!!的场合，抽取2张卡牌。之后，将我方手牌中最多1张力量为6000到8000且拥有《大妈海盗团》特征的角色卡牌登场。"
         }
       },
       "keywords": [
@@ -1428,6 +2336,86 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "PRB02-010~fr",
+          "uuid": "1ccf9ea4-cf4c-5aae-8b82-2b88eb9c4540",
+          "versionId": "9e8f6adc-8241-5db3-bad9-e32231af9c80",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-010.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-010",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-010_p1~fr",
+          "uuid": "48a07350-e4fa-545e-b7e5-c8883f5e97f4",
+          "versionId": "8400a7e7-001f-5a20-9f9e-9a8cd9ad54d7",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-010_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-010_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-010~ko",
+          "uuid": "1752b976-fb8a-5300-b5bc-5f5b5e7c61d3",
+          "versionId": "7a536c57-d1b6-505c-a690-9a2d789a35ab",
+          "language": "ko",
+          "set": "OP13",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_163922_9dd185c9b5f24565ba8afa7204e5e718",
+          "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-010_p1~ko",
+          "uuid": "892eab34-83a6-539b-b0fa-c4fa7a1c3e79",
+          "versionId": "5ab30d1b-d1c5-5097-910d-217df49aa572",
+          "language": "ko",
+          "set": "OP13",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_163932_71f2e68d53cf400a94669ae06d565a0d",
+          "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-010_c5246~zh-cn",
+          "uuid": "16678764-cd83-5331-a3f6-aeba8497141c",
+          "versionId": "25f2a2f4-51b0-51ed-aeda-272b4f2c3452",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895721PRB02-010.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-010_c5247~zh-cn",
+          "uuid": "d093c6e9-9a11-52f9-9935-583a74bd9db5",
+          "versionId": "725277df-1f6b-5cd6-88a0-341260c49304",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895722PRB02-010_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -1438,7 +2426,10 @@
       "name": "Donquixote Doflamingo",
       "names": {
         "en": "Donquixote Doflamingo",
-        "ja": "ドンキホーテ・ドフラミンゴ"
+        "ja": "ドンキホーテ・ドフラミンゴ",
+        "fr": "Don Quijote Doflamingo",
+        "ko": "돈키호테 도플라밍고",
+        "zh-cn": "堂吉诃德·多弗拉门戈"
       },
       "category": "Character",
       "cost": 5,
@@ -1460,6 +2451,15 @@
         },
         "ja": {
           "effect": "【ブロッカー】\n【登場時】自分のリーダーが多色の場合、ドン‼デッキからドン‼1枚までを、レストで追加する。"
+        },
+        "fr": {
+          "effect": "[Bloqueur]\n[Jouée] Si votre Leader est multicolore, ajoutez jusqu'à 1 carte DON!! épuisée de votre deck DON!!."
+        },
+        "ko": {
+          "effect": "【블로커】\n【등장 시】자신의 리더가 다색인 경우, 두웅!! 덱에서 두웅!!을 1장까지 레스트로 추가한다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】\n【登场时】我方领袖为多种颜色的场合，从咚!!卡组中追加最多1张休息状态的咚!!。"
         }
       },
       "keywords": [
@@ -1551,6 +2551,86 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "PRB02-011~fr",
+          "uuid": "2ebcf704-799f-5d0d-bf23-f69ca9a946d8",
+          "versionId": "d5f56d5b-4d99-5749-bd8d-9a6833ced4ac",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-011.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-011",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-011_p1~fr",
+          "uuid": "1168b611-b0f3-5295-b0a3-27f74c1e6022",
+          "versionId": "a98e07bb-11a7-57db-8137-bffbb2c7d588",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-011_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-011_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-011~ko",
+          "uuid": "5e1723b5-c77c-5c31-99c0-83128f2374ee",
+          "versionId": "4ef00c8c-55ab-5966-857e-2db898b4ae92",
+          "language": "ko",
+          "set": "OP13",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_163945_4454c824855144dfb69bf8ce9a5cae85",
+          "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-011_p1~ko",
+          "uuid": "c1662541-f5be-5c0a-a36f-405bb4a2cd25",
+          "versionId": "de354018-fc9a-5cb3-b141-4993a380609a",
+          "language": "ko",
+          "set": "OP13",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_163956_005f4e02e4ae44e7b25fcecc89ab95c1",
+          "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-011_c5248~zh-cn",
+          "uuid": "332c9fac-5161-50e5-add8-0e4c0b08a9b2",
+          "versionId": "5b799b89-caa8-5549-a3f2-86235c04a54e",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895723PRB02-011.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-011_c5249~zh-cn",
+          "uuid": "12512921-8d16-50b7-8d30-f56f1b468646",
+          "versionId": "f95ca92a-ae64-5f93-b91e-0d1c5cd340a3",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895724PRB02-011_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -1561,7 +2641,10 @@
       "name": "Nami",
       "names": {
         "en": "Nami",
-        "ja": "ナミ"
+        "ja": "ナミ",
+        "fr": "Nami",
+        "ko": "나미",
+        "zh-cn": "奈美"
       },
       "category": "Character",
       "cost": 2,
@@ -1584,6 +2667,18 @@
         "ja": {
           "effect": "【登場時】自分のデッキの上から5枚を見て、「ナミ」以外の特徴《麦わらの一味》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。",
           "trigger": "【トリガー】このカードを登場させる。"
+        },
+        "fr": {
+          "effect": "[Jouée] Regardez 5 cartes du dessus de votre deck, révélez jusqu'à 1 carte de type {Équipage de Chapeau de paille} autre que [Nami] et ajoutez-la à votre main. Puis, placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix.",
+          "trigger": "[Déclenchement] Jouez cette carte."
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 덱 위에서 5장을 보고, 「나미」 이외의 《밀짚모자 일당》 특징을 가진 카드를 1장까지 공개하고 패에 더한다. 그 후, 남은 카드를 원하는 순서대로 덱 맨 아래로 되돌린다.",
+          "trigger": "【트리거】이 카드를 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】确认我方卡组最上方的5张卡牌，公开其中最多1张“奈美”以外的拥有《草帽一伙》特征的卡牌并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方。",
+          "trigger": "【触发】此卡牌登场。"
         }
       },
       "keywords": [
@@ -1703,6 +2798,98 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "PRB02-012~fr",
+          "uuid": "f936ece2-90d5-5c7a-9bab-88aaa02453d2",
+          "versionId": "810bd1e7-b323-568a-939c-6a0b188188aa",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-012.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-012",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-012_p1~fr",
+          "uuid": "1fd95601-9f00-50e5-844b-7b90ea43d6da",
+          "versionId": "0332096b-3eca-5e26-b18a-203aa518216b",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-012_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-012_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-012~ko",
+          "uuid": "c2807ff0-5372-5bef-bbc3-25ceea8246f3",
+          "versionId": "125a7674-66dd-56a9-a867-1bbc79807ed7",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170527_2ee73b372c",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-012_p1~ko",
+          "uuid": "d6232e32-2b73-5ad2-94f4-32abdf0f393f",
+          "versionId": "b0bd68fc-9045-5d46-a482-52fea3afa397",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170534_1941d05ead",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-012_c5250~zh-cn",
+          "uuid": "08a04b91-8f33-506d-8302-5ddfe32c4969",
+          "versionId": "abd3a499-e90f-5590-845f-f43ff0ada2fc",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895725PRB02-012.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-012_c5251~zh-cn",
+          "uuid": "1e372261-6058-591c-b7e2-3a1a28b59484",
+          "versionId": "0ed8fc93-ee19-5855-901a-44931b40d8bf",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895726PRB02-012_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-012_c6611~zh-cn",
+          "uuid": "92ff8365-2c52-562b-acb7-7a44b89b2c8d",
+          "versionId": "2734328d-9dc1-5cdb-9009-47bdf6f95293",
+          "language": "zh-cn",
+          "set": "OP16",
+          "rarity": "TR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1780077899044PRB02-012_02.png",
+          "cardSet": "补充包 决战之时【OPC-16】",
+          "source": "bandai"
         }
       ]
     },
@@ -1713,7 +2900,10 @@
       "name": "Gecko Moria",
       "names": {
         "en": "Gecko Moria",
-        "ja": "ゲッコー・モリア"
+        "ja": "ゲッコー・モリア",
+        "fr": "Gecko Moria",
+        "ko": "겟코 모리아",
+        "zh-cn": "月光·莫利亚"
       },
       "category": "Character",
       "cost": 6,
@@ -1734,6 +2924,15 @@
         },
         "ja": {
           "effect": "【登場時】自分のリーダーが特徴《スリラーバーク海賊団》を持つ場合、自分のトラッシュからコスト4以下のキャラカード1枚までを、レストで登場させる。その後、自分のリーダーかキャラ1枚にレストのドン‼1枚までを、付与する。"
+        },
+        "fr": {
+          "effect": "[Jouée] Si votre Leader est de type {Équipage de Thriller Bark}, jouez jusqu'à 1 carte Personnage épuisée de votre Défausse ayant un coût de 4 ou moins. Puis, donnez jusqu'à 1 carte DON!! épuisée à votre Leader ou à 1 de vos Personnages."
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 리더가 《스릴러 바크 해적단》 특징을 가진 경우, 자신의 트래시에서 코스트 4 이하인 캐릭터 카드를 1장까지 레스트 상태로 등장시킨다. 그 후, 자신의 리더 또는 캐릭터 1장에게 레스트 상태인 두웅!!을 1장까지 부여한다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】我方领袖拥有《恐怖之船海盗团》特征的场合，将我方废弃区中最多1张费用不高于4的角色卡牌以休息状态登场。之后，赋予我方1张领袖或角色最多1张休息状态的咚!!。"
         }
       },
       "keywords": [
@@ -1824,6 +3023,86 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "PRB02-013~fr",
+          "uuid": "c79d23b6-1968-5e6f-8462-95f06a041dd7",
+          "versionId": "90a2ccbc-ead3-5de7-9eac-e087f96b4759",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-013.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-013",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-013_p1~fr",
+          "uuid": "7290e50a-235c-5bbd-849d-cf5d9bf54079",
+          "versionId": "6d5fa9e0-740b-54f1-9e03-852313f87ca1",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-013_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-013_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-013~ko",
+          "uuid": "d6eed816-4e3c-54dc-9eea-b6f29af24bae",
+          "versionId": "10defee5-a69b-5df0-bd4c-85cba7f38eac",
+          "language": "ko",
+          "set": "OP13",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_164007_5eea2485f3394ec282d55cd315ecc1a1",
+          "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-013_p1~ko",
+          "uuid": "cc7fea98-bea0-547c-87ed-a4a0db0b61c5",
+          "versionId": "2cd9c7c2-7bc1-5b65-b3bf-b6ef85907553",
+          "language": "ko",
+          "set": "OP13",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_164016_95659008587a4cf4a9a1b0a2138cb396",
+          "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-013_c5252~zh-cn",
+          "uuid": "e695d840-8534-5f97-92f6-57c677c71b40",
+          "versionId": "0f9d934b-8725-50ce-a299-b103f90ccd60",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895727PRB02-013.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-013_c5253~zh-cn",
+          "uuid": "a878521c-e7a5-5f34-b71f-e414a2112d44",
+          "versionId": "7cce0586-286d-5a31-a733-df889fb1800b",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755141444109PRB02-013p.jpg",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -1834,7 +3113,10 @@
       "name": "Sabo",
       "names": {
         "en": "Sabo",
-        "ja": "サボ"
+        "ja": "サボ",
+        "fr": "Sabo",
+        "ko": "사보",
+        "zh-cn": "萨波"
       },
       "category": "Character",
       "cost": 6,
@@ -1856,6 +3138,15 @@
         },
         "ja": {
           "effect": "手札のこのカードは、自分のトラッシュが15枚以上ある場合、コスト-3。\n【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        },
+        "fr": {
+          "effect": "Si vous avez 15 cartes ou plus dans votre Défausse, réduisez de −3 le coût de cette carte de votre main.\n[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)"
+        },
+        "ko": {
+          "effect": "패의 이 카드는 자신의 트래시가 15장 이상 있을 경우, 코스트 -3.\n【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)"
+        },
+        "zh-cn": {
+          "effect": "我方废弃区中有15张或更多卡牌的场合，手牌中的此卡牌费用-3。\n【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）"
         }
       },
       "keywords": [
@@ -1990,6 +3281,130 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "PRB02-014~fr",
+          "uuid": "3df12923-c331-59f0-a72e-bcb78eb36c52",
+          "versionId": "168544f2-3a22-5e2d-9d78-d03480a3228c",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-014.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-014",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-014_p1~fr",
+          "uuid": "e17fc098-24e3-594a-b20c-925341545561",
+          "versionId": "22851f7d-0b00-5008-9394-4c455ec15211",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-014_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-014_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-014_p2~fr",
+          "uuid": "90a083cb-1221-56c1-ab66-1fed5eacfa03",
+          "versionId": "fccb5f6c-a672-585b-a4bf-f378d2e9fdd3",
+          "language": "fr",
+          "set": "OP15-EB04",
+          "rarity": "SP CARD",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-014_p2.webp",
+          "cardSet": "-AVENTURE SUR L'ÎLE DE DIEU- [OP15-EB04]",
+          "source": "bandai",
+          "twinOf": "PRB02-014_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-014~ko",
+          "uuid": "72da5d95-d274-5c7c-9202-6401df096956",
+          "versionId": "29f5dc92-b611-55a7-a622-a127922912a7",
+          "language": "ko",
+          "set": "OP13",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_164026_e05ae8428a2348408149f324864d1647",
+          "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-014_p1~ko",
+          "uuid": "d1b78ed9-9bfe-5bee-9039-c5127b926d9c",
+          "versionId": "e4d06a35-03ae-54e4-b65f-405d4d337679",
+          "language": "ko",
+          "set": "OP13",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_164036_28fef918ab1f4ec5833f299e2780ac63",
+          "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-014_p2~ko",
+          "uuid": "d8916a00-6d90-5ffa-a858-7151dea8db6c",
+          "versionId": "fccb5f6c-a672-585b-a4bf-f378d2e9fdd3",
+          "language": "ko",
+          "set": "EB04",
+          "rarity": "SP CARD",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20261020_120645_09c0bd1be8e34ef8b83c0997c2d498da",
+          "cardSet": "[EBK-04] 엑스트라 부스터 팩 EGGHEAD CRISIS",
+          "source": "bandai",
+          "twinOf": "PRB02-014_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-014_c5254~zh-cn",
+          "uuid": "ae0e0644-b19d-56c7-a9a8-240cda8d9bce",
+          "versionId": "25b4b30c-2c94-5d3a-8ff2-f8f3d478506f",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1756869470911PRB02-014.jpg",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-014_c5255~zh-cn",
+          "uuid": "c45fae69-294b-5aa2-9ab2-a0372e6223a1",
+          "versionId": "23132b73-1d4e-581d-814a-13343447c84d",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1756869594626PRB02-014p.jpg",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-014_c6054~zh-cn",
+          "uuid": "1efebeb6-cd00-54a5-8fe3-6687cbe034d1",
+          "versionId": "e47792e0-be39-5070-bfe9-fc5628bb3dd1",
+          "language": "zh-cn",
+          "set": "EB04",
+          "rarity": "SP CARD",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1769764571499PRB02-014_02.png",
+          "cardSet": "特别补充包 艾格赫德危机【EBC-04】",
+          "source": "bandai"
         }
       ]
     },
@@ -2000,7 +3415,10 @@
       "name": "Shiryu",
       "names": {
         "en": "Shiryu",
-        "ja": "シリュウ"
+        "ja": "シリュウ",
+        "fr": "Shiliew",
+        "ko": "시류",
+        "zh-cn": "希流"
       },
       "category": "Character",
       "cost": 4,
@@ -2021,6 +3439,15 @@
         },
         "ja": {
           "effect": "自分のリーダーが特徴《黒ひげ海賊団》を持つ場合、このキャラは【ブロッカー】を得て、コスト+4。\n【KO時】自分のリーダーが特徴《黒ひげ海賊団》を持つ場合、相手の元々のコスト4以下のキャラ1枚までを、KOする。"
+        },
+        "fr": {
+          "effect": "Si votre Leader est de type {Équipage de Barbe Noire}, ce Personnage gagne [Bloqueur] ; augmentez de +4 le coût de ce Personnage.\n[En cas de KO] Si votre Leader est de type {Équipage de Barbe Noire}, mettez KO jusqu'à 1 Personnage adverse ayant un coût de base de 4 ou moins."
+        },
+        "ko": {
+          "effect": "자신의 리더가 《검은 수염 해적단》 특징을 가진 경우, 이 캐릭터는 【블로커】를 얻고, 코스트 +4.\n【KO 시】자신의 리더가 《검은 수염 해적단》 특징을 가진 경우, 상대의 원래 코스트가 4 이하인 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "我方领袖拥有《黑胡子海盗团》特征的场合，此角色获得【阻挡者】效果，费用+4。\n【KO时】我方领袖拥有《黑胡子海盗团》特征的场合，将对方最多1张原本的费用不高于4的角色KO。"
         }
       },
       "keywords": [
@@ -2112,6 +3539,86 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "PRB02-015~fr",
+          "uuid": "80c2bd41-5412-5ba2-946b-44c207c8e0b6",
+          "versionId": "b4c6ce23-9447-5051-bac7-c45e15c9c1b7",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-015.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-015",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-015_p1~fr",
+          "uuid": "c96e1faf-f9ad-5a1d-99eb-02b7d8868d06",
+          "versionId": "5553e01f-fc6a-5109-bf49-9f880dde7d83",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-015_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-015_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-015~ko",
+          "uuid": "52f9dc50-f447-5543-8dce-773ebb21e15a",
+          "versionId": "2bc1571f-9fd5-5b6b-8686-8048c27fe6fe",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170544_80c4cf7026",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-015_p1~ko",
+          "uuid": "1c47cbd8-e3c0-5e5f-a0a1-5f8e0908e154",
+          "versionId": "3a424f17-f81b-5caf-bf47-f6b035820cae",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170551_dd6ab41798",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-015_c5256~zh-cn",
+          "uuid": "f1d3d6ae-fd96-5c01-801a-0439a9a95ffa",
+          "versionId": "ae958540-6244-5cd7-bf7d-374a51cc2181",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895731PRB02-015.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-015_c5257~zh-cn",
+          "uuid": "5725589c-8419-5b0a-9551-9e7690aed887",
+          "versionId": "78283687-3463-547b-88fb-2ba960ba75f9",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895732PRB02-015_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -2122,7 +3629,10 @@
       "name": "Otama",
       "names": {
         "en": "Otama",
-        "ja": "お玉"
+        "ja": "お玉",
+        "fr": "O-Tama",
+        "ko": "오타마",
+        "zh-cn": "阿玉"
       },
       "category": "Character",
       "cost": 2,
@@ -2144,6 +3654,18 @@
         "ja": {
           "effect": "【起動メイン】このキャラをレストにし、自分のライフの上か下から1枚を手札に加えることができる：自分のリーダーかキャラ1枚までを、このターン中、パワー+3000。",
           "trigger": "【トリガー】相手のコスト4以下のキャラ1枚までを、レストにする。"
+        },
+        "fr": {
+          "effect": "[Activation : Principale] Vous pouvez épuiser ce Personnage et ajouter à votre main 1 carte du dessus ou du dessous de votre Vie : Jusqu'à 1 de vos Leaders ou Personnages gagne +3000 de puissance pour tout le tour.",
+          "trigger": "[Déclenchement] Épuisez jusqu'à 1 Personnage adverse ayant un coût de 4 ou moins."
+        },
+        "ko": {
+          "effect": "【기동: 메인】이 캐릭터를 레스트하고, 자신의 라이프 위나 아래에서 1장을 패에 추가할 수 있다: 이번 턴 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +3000.",
+          "trigger": "【트리거】상대의 코스트 4 이하인 캐릭터를 1장까지 레스트로 한다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以将此角色转为休息状态，并将我方生命区最上方或最下方的1张卡牌加入手牌：本回合中，我方最多1张领袖或角色力量+3000。",
+          "trigger": "【触发】将对方最多1张费用不高于4的角色转为休息状态。"
         }
       },
       "keywords": [
@@ -2235,6 +3757,86 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "PRB02-016~fr",
+          "uuid": "b24aa7e3-c4c2-541c-987e-6acd1ca2f4c8",
+          "versionId": "504c53a8-34ca-56b5-9a71-d33d6b0e1906",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-016.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-016",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-016_p1~fr",
+          "uuid": "d7645072-16d8-5ea6-b5de-28d129decae7",
+          "versionId": "be8eeaa9-c2e7-51fd-8026-20f1f58a39b5",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-016_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-016_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-016~ko",
+          "uuid": "2589aec2-e1b1-5443-a3ea-4a432f6efaff",
+          "versionId": "5313f64e-17f2-595f-89d1-614097c7f4df",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170632_e42fa0eb58",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-016_p1~ko",
+          "uuid": "a49d4afd-5bdd-56b6-9d4d-a47209efbd59",
+          "versionId": "37695d9b-7ab0-545c-83ed-a92c395047bd",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170642_8df5aa9bed",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-016_c5258~zh-cn",
+          "uuid": "0230a4d6-16dc-5c52-84fd-738b968e0e44",
+          "versionId": "344cdf90-bcf4-5242-a2d6-e19d600db253",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895732PRB02-016.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-016_c5259~zh-cn",
+          "uuid": "54cce424-7b4d-5077-b5b8-f43175e31c99",
+          "versionId": "4bc8ac20-8a15-5877-a535-7524395a45ac",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895733PRB02-016_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -2245,7 +3847,10 @@
       "name": "Boa Hancock",
       "names": {
         "en": "Boa Hancock",
-        "ja": "ボア・ハンコック"
+        "ja": "ボア・ハンコック",
+        "fr": "Boa Hancock",
+        "ko": "보아 행콕",
+        "zh-cn": "波尔·汉库珂"
       },
       "category": "Character",
       "cost": 5,
@@ -2269,6 +3874,18 @@
         "ja": {
           "effect": "【登場時】自分の手札から【トリガー】を持つカード1枚を捨てることができる：相手のレストのリーダーか、「モンキー・Ｄ・ルフィ」以外の相手のキャラ1枚までは、次の相手のエンドフェイズ終了時まで、アタックできない。",
           "trigger": "【トリガー】相手のコスト4以下のキャラ1枚までを、KOする。"
+        },
+        "fr": {
+          "effect": "[Jouée] Vous pouvez défausser 1 carte de votre main ayant [Déclenchement] : Jusqu'à 1 Leader adverse épuisé ou jusqu'à 1 Personnage adverse autre que [Monkey D. Luffy] ne peut pas attaquer jusqu'à la fin de la prochaine phase de Fin de votre adversaire.",
+          "trigger": "[Déclenchement] Mettez KO jusqu'à 1 Personnage adverse ayant un coût de 4 ou moins."
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 패에서 【트리거】를 가진 카드 1장을 버릴 수 있다: 상대의 레스트 상태인 리더 또는 「몽키 D. 루피」 이외의 상대의 캐릭터 1장까지는 다음 상대의 엔드 페이즈 종료 시까지 어택할 수 없다.",
+          "trigger": "【트리거】상대의 코스트 4 이하인 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】可以丢弃我方手牌中1张拥有【触发】效果的卡牌：直到下个对方的结束阶段结束时为止，对方处于休息状态的领袖或对方最多1张“蒙奇·D·路飞”以外的角色无法攻击。",
+          "trigger": "【触发】将对方最多1张费用不高于4的角色KO。"
         }
       },
       "keywords": [
@@ -2360,6 +3977,86 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "PRB02-017~fr",
+          "uuid": "ad4cdde5-c83f-5e97-bd08-025b27c0397d",
+          "versionId": "d800717f-a5fe-5f64-8393-e93ab2fd9e9c",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-017.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-017",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-017_p1~fr",
+          "uuid": "d466fd8e-b115-5153-9a4a-3e245d1765e3",
+          "versionId": "8176e81f-5222-5bc3-86a4-8275359a6697",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-017_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-017_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-017~ko",
+          "uuid": "aa785588-f06f-54ef-8275-fb79294a639d",
+          "versionId": "fc93bef9-a309-504b-b121-c5d8adfd9ca1",
+          "language": "ko",
+          "set": "OP13",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_164047_c39077f0790547a3a6a74928cf1e8e24",
+          "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-017_p1~ko",
+          "uuid": "cb18e9bf-8fbb-5874-ae52-4a590f33201e",
+          "versionId": "24394a4b-ca0e-58e7-93b4-ac530c361b30",
+          "language": "ko",
+          "set": "OP13",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_164055_4ea2f95dbc94489db58e1046af9f688d",
+          "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-017_c5260~zh-cn",
+          "uuid": "ac3242e6-3746-52c1-811d-64dd76ab8479",
+          "versionId": "0dc76305-15ee-5a6d-a834-581e99922dfb",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895734PRB02-017.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-017_c5261~zh-cn",
+          "uuid": "660f460f-97b5-5ac7-bf30-6b03f624290d",
+          "versionId": "759b0e6e-c27a-5472-b55a-83a1c886cd52",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895735PRB02-017_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -2370,7 +4067,10 @@
       "name": "Portgas.D.Ace",
       "names": {
         "en": "Portgas.D.Ace",
-        "ja": "ポートガス・Ｄ・エース"
+        "ja": "ポートガス・Ｄ・エース",
+        "fr": "Portgas D. Ace",
+        "ko": "포트거스 D. 에이스",
+        "zh-cn": "波特夹斯·D·艾斯"
       },
       "category": "Character",
       "cost": 5,
@@ -2390,6 +4090,15 @@
         },
         "ja": {
           "effect": "【登場時】自分の表向きのライフがある場合、自分の手札かトラッシュからコスト2の、「サボ」か「ポートガス・D・エース」か「モンキー・Ｄ・ルフィ」1枚までを、登場させる。"
+        },
+        "fr": {
+          "effect": "[Jouée] S'il y a des cartes de votre Vie face visible, jouez jusqu'à 1 [Sabo], [Portgas D. Ace] ou [Monkey D. Luffy] de votre main ou votre Défausse ayant un coût de 2."
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 앞면인 라이프가 있을 경우, 자신의 패 또는 트래시에서 코스트 2인 「사보」 또는 「포트거스 D. 에이스」 또는 「몽키 D. 루피」를 1장까지 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】我方存在正面朝上的生命卡牌的场合，将我方手牌或废弃区中最多1张费用为2的“萨波”或“波特夹斯·D·艾斯”或“蒙奇·D·路飞”登场。"
         }
       },
       "keywords": [
@@ -2480,6 +4189,86 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "PRB02-018~fr",
+          "uuid": "2e73563b-568f-5d8b-b51f-6f01e800eec2",
+          "versionId": "26832c75-3188-53ec-abdc-550ac380949a",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-018.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-018",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-018_p1~fr",
+          "uuid": "5be843e9-6add-5f7e-8f1e-118a7556a590",
+          "versionId": "d1c92b55-bb2d-5c55-a818-6613d1b6b31e",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB02-018_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "PRB02-018_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "PRB02-018~ko",
+          "uuid": "5946062c-526d-58e8-92ca-cb01825c3d51",
+          "versionId": "fc14f9c8-612e-5314-9c5a-029620a88016",
+          "language": "ko",
+          "set": "OP13",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_164107_2301ce12b26e433e9b00ddcb7b9778ec",
+          "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-018_p1~ko",
+          "uuid": "d5ab7dee-f22f-5c88-8563-8e7c3c90095a",
+          "versionId": "7c01f3cc-04cb-539e-9d18-1363268b73d3",
+          "language": "ko",
+          "set": "OP13",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260619_164117_70dfc599d53649df848fc34ca1c1646d",
+          "cardSet": "[OPK-13] 부스터 팩 계승되는 의지",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-018_c5262~zh-cn",
+          "uuid": "cd1f9c01-0e27-5013-bc57-f842c2d75536",
+          "versionId": "a47ba7b8-9e38-50ea-b3e9-488e88d5c66f",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895736PRB02-018.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "PRB02-018_c5263~zh-cn",
+          "uuid": "5ebedf39-b1b9-5fcf-845a-863ee06b4286",
+          "versionId": "679285fb-9ad0-572e-8187-160b0b2147c7",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895736PRB02-018_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     }

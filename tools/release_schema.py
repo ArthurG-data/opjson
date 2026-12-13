@@ -132,6 +132,30 @@ def rules_schema() -> dict:
     }
 
 
+def translations_schema() -> dict:
+    """Release schema for AllTranslations.json (closed-vocabulary & card trait translations across languages)."""
+    return {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "title": "opjson AllTranslations.json",
+        "description": "Official localized labels for opjson closed vocabularies and card traits across all 5 officially printed languages.",
+        "type": "object",
+        "additionalProperties": False,
+        "required": ["meta", "data"],
+        "properties": {
+            "meta": {
+                "type": "object",
+                "additionalProperties": False,
+                "required": ["version", "date"],
+                "properties": {
+                    "version": {"type": "string", "minLength": 1},
+                    "date": {"type": "string", "format": "date"},
+                },
+            },
+            "data": _strip_meta(_source("translations.schema.json")),
+        },
+    }
+
+
 @functools.cache
 def registry() -> Registry:
     """The two shared schemas under their file names, which the release schemas' $ref name."""
@@ -153,6 +177,15 @@ def rules_errors(doc: dict) -> list[str]:
     found = [f"AllRules.json: {e.json_path}: {e.message}" for e in validator.iter_errors(doc)]
     if len(found) > MAX_ERRORS:
         return [*found[:MAX_ERRORS], f"AllRules.json: and {len(found) - MAX_ERRORS} more"]
+    return found
+
+
+def translations_errors(doc: dict) -> list[str]:
+    """Schema validation errors for AllTranslations.json, at most MAX_ERRORS."""
+    validator = Draft202012Validator(translations_schema(), format_checker=FormatChecker())
+    found = [f"AllTranslations.json: {e.json_path}: {e.message}" for e in validator.iter_errors(doc)]
+    if len(found) > MAX_ERRORS:
+        return [*found[:MAX_ERRORS], f"AllTranslations.json: and {len(found) - MAX_ERRORS} more"]
     return found
 
 

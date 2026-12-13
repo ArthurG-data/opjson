@@ -109,7 +109,7 @@ def test_validate_accepts_twins():
 def test_validate_refuses_a_twin_claimed_twice_a_twin_in_japanese_and_a_twin_of_another_card():
     cards = _cards()
     cards["OP01"]["cards"][0]["printings"][3]["twinOf"] = "OP01-001"
-    assert any("OP01-001 is the twin of OP01-001_p1~ja and OP01-001~ja" in e for e in _twin_errors(cards))
+    assert any("OP01-001 is the ja twin of OP01-001_p1~ja and OP01-001~ja" in e for e in _twin_errors(cards))
     cards = _cards()
     cards["OP01"]["cards"][0]["printings"][3]["twinOf"] = "OP01-001~ja"
     assert any("twinOf" in e and "'OP01-001~ja' does not match" in e for e in _twin_errors(cards))  # the schema
@@ -121,7 +121,7 @@ def test_validate_refuses_a_twin_claimed_twice_a_twin_in_japanese_and_a_twin_of_
 def test_validate_refuses_twin_of_on_an_english_printing():
     cards = copy.deepcopy(_cards())
     cards["OP01"]["cards"][0]["printings"][1]["twinOf"] = "OP01-001"
-    assert any("OP01-001_p1: only a Japanese printing has a twinOf" in e for e in _twin_errors(cards))
+    assert any("OP01-001_p1: only a non-English printing has a twinOf" in e for e in _twin_errors(cards))
 
 
 ART_A_30 = (1 << 30) - 1  # 30 bits from ART_A: the same art scanned apart, or another printing of it

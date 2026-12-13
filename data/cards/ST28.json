@@ -7,7 +7,10 @@
       "name": "Ashura Doji",
       "names": {
         "en": "Ashura Doji",
-        "ja": "アシュラ童子"
+        "ja": "アシュラ童子",
+        "fr": "Ashura Doji",
+        "ko": "아슈라 동자",
+        "zh-cn": "阿修罗童子"
       },
       "category": "Character",
       "cost": 3,
@@ -29,6 +32,15 @@
         },
         "ja": {
           "effect": "【登場時】自分のリーダーが特徴《ワノ国》を持ち、相手のライフが3枚以上の場合、相手の元々のコスト5以下のキャラ1枚までを、KOする。"
+        },
+        "fr": {
+          "effect": "[Jouée] Si votre Leader est de type {Pays de Wano} et que votre adversaire a 3 cartes ou plus dans sa Vie, mettez KO jusqu'à 1 Personnage adverse ayant un coût de base de 5 ou moins."
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 리더가 《와노쿠니》 특징을 가지고, 상대의 라이프가 3장 이상인 경우, 상대의 원래 코스트가 5 이하인 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】我方领袖拥有《和之国》特征，且对方生命卡牌为3张或更多的场合，将对方最多1张原本的费用不高于5的角色KO。"
         }
       },
       "keywords": [
@@ -75,6 +87,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST28-001~fr",
+          "uuid": "04d2c41a-896b-5aa0-a2ad-1f4aed7f5c81",
+          "versionId": "ade5c982-d444-5a6e-9d17-140627d38aca",
+          "language": "fr",
+          "set": "ST28",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST28-001.webp",
+          "cardSet": "-VERT/JAUNE Yamato- [ST-28]",
+          "source": "bandai",
+          "twinOf": "ST28-001",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST28-001~ko",
+          "uuid": "309c14d3-982f-5539-b3e7-754989609978",
+          "versionId": "ade5c982-d444-5a6e-9d17-140627d38aca",
+          "language": "ko",
+          "set": "ST28",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_193010_1d8fcfb46ccc413a9ea9676ced9713cf",
+          "cardSet": "[STK-28] 스타트 덱 녹황 야마토",
+          "source": "bandai",
+          "twinOf": "ST28-001",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST28-001_c4944~zh-cn",
+          "uuid": "d0a0662d-33d4-5ca4-879d-7ef45d455f2f",
+          "versionId": "f2c5d819-5c6e-5d5b-a666-cf3d483bf267",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797264ST28-001.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
         }
       ]
     },
@@ -85,7 +141,10 @@
       "name": "Izo",
       "names": {
         "en": "Izo",
-        "ja": "イゾウ"
+        "ja": "イゾウ",
+        "fr": "Izo",
+        "ko": "이조",
+        "zh-cn": "伊佐"
       },
       "category": "Character",
       "cost": 2,
@@ -107,6 +166,15 @@
         },
         "ja": {
           "effect": "【ドン‼×2】このキャラは【ブロッカー】を得る。\n【登場時】自分の特徴《ワノ国》を持つリーダーは、このターン中、【バニッシュ】を得る。"
+        },
+        "fr": {
+          "effect": "[DON!! x2] Ce Personnage gagne [Bloqueur].\n[Jouée] Votre Leader de type {Pays de Wano} gagne [Exil] pour tout le tour."
+        },
+        "ko": {
+          "effect": "【두웅!!×2】이 캐릭터는 【블로커】를 얻는다.\n【등장 시】이번 턴 동안, 자신의 《와노쿠니》 특징을 가진 리더는 【배니시】를 얻는다."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×2】此角色获得【阻挡者】效果。\n【登场时】本回合中，我方拥有《和之国》特征的领袖获得【流放】效果。"
         }
       },
       "keywords": [
@@ -156,6 +224,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST28-002~fr",
+          "uuid": "ab10996a-a3d2-51be-87d5-aafd73d04448",
+          "versionId": "7ebd2db9-192b-534a-98d8-a8d27d12f2e2",
+          "language": "fr",
+          "set": "ST28",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST28-002.webp",
+          "cardSet": "-VERT/JAUNE Yamato- [ST-28]",
+          "source": "bandai",
+          "twinOf": "ST28-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST28-002~ko",
+          "uuid": "11f6ff8e-ec5f-5b08-98d3-ec301705df46",
+          "versionId": "7ebd2db9-192b-534a-98d8-a8d27d12f2e2",
+          "language": "ko",
+          "set": "ST28",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_193016_4953540b940446bd928a1b434a99397d",
+          "cardSet": "[STK-28] 스타트 덱 녹황 야마토",
+          "source": "bandai",
+          "twinOf": "ST28-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST28-002_c4945~zh-cn",
+          "uuid": "fcc56c52-42f3-5e77-b612-4451b9a9cf4f",
+          "versionId": "d845752c-32fc-56cb-86aa-e7d118571a2f",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797265ST28-002.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
         }
       ]
     },
@@ -166,7 +278,10 @@
       "name": "Kin'emon",
       "names": {
         "en": "Kin'emon",
-        "ja": "錦えもん"
+        "ja": "錦えもん",
+        "fr": "Kinémon",
+        "ko": "킨에몬",
+        "zh-cn": "锦卫门"
       },
       "category": "Character",
       "cost": 4,
@@ -188,6 +303,15 @@
         },
         "ja": {
           "trigger": "【トリガー】自分のリーダーが特徴《ワノ国》を持ち、相手のライフが3枚以下の場合、このカードを登場させる。"
+        },
+        "fr": {
+          "trigger": "[Déclenchement] Si votre Leader est de type {Pays de Wano} et que votre adversaire a 3 cartes ou moins dans sa Vie, jouez cette carte."
+        },
+        "ko": {
+          "trigger": "【트리거】자신의 리더가 《와노쿠니》 특징을 가지고, 상대의 라이프가 3장 이하인 경우, 이 카드를 등장시킨다."
+        },
+        "zh-cn": {
+          "trigger": "【触发】我方领袖拥有《和之国》特征，且对方生命卡牌不多于3张的场合，此卡牌登场。"
         }
       },
       "keywords": [
@@ -234,6 +358,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST28-003~fr",
+          "uuid": "ea03b2a2-5703-5a40-ac59-ce08549af82f",
+          "versionId": "6e5fa77e-9a28-5a00-9ebe-3c33ae85e840",
+          "language": "fr",
+          "set": "ST28",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST28-003.webp",
+          "cardSet": "-VERT/JAUNE Yamato- [ST-28]",
+          "source": "bandai",
+          "twinOf": "ST28-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST28-003~ko",
+          "uuid": "7c5a6197-d677-55a5-88e0-59d9fe3de887",
+          "versionId": "6e5fa77e-9a28-5a00-9ebe-3c33ae85e840",
+          "language": "ko",
+          "set": "ST28",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_193022_e455f72805304bc7aeb0a3026e5159ef",
+          "cardSet": "[STK-28] 스타트 덱 녹황 야마토",
+          "source": "bandai",
+          "twinOf": "ST28-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST28-003_c4946~zh-cn",
+          "uuid": "75620152-dadf-5f04-a4e8-3a1d71c3a859",
+          "versionId": "05c993a6-132b-55eb-8adf-f1d8d95df484",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797265ST28-003.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
         }
       ]
     },
@@ -244,7 +412,10 @@
       "name": "Kouzuki Momonosuke",
       "names": {
         "en": "Kouzuki Momonosuke",
-        "ja": "光月モモの助"
+        "ja": "光月モモの助",
+        "fr": "Momonosuké Kozuki",
+        "ko": "코즈키 모모노스케",
+        "zh-cn": "光月桃之助"
       },
       "category": "Character",
       "cost": 6,
@@ -265,6 +436,15 @@
         },
         "ja": {
           "effect": "【自分のターン中】自分のライフが2枚以下の場合、自分のリーダーのパワー+1000。\n【起動メイン】【ターン1回】自分の付与されているドン‼合計2枚をコストエリアにレストで戻すことができる：このキャラは、このターン中、【速攻】を得て、パワー+1000。\n(このカードは登場したターンにアタックできる)"
+        },
+        "fr": {
+          "effect": "[Votre tour] Si vous avez 2 cartes ou moins dans votre Vie, votre Leader gagne +1000 de puissance.\n[Activation : Principale] [Une fois par tour] Vous pouvez renvoyer épuisées à votre zone de Coût un total de 2 de vos cartes DON!! déjà données : Ce Personnage gagne [Initiative] et +1000 de puissance pour tout le tour.\n(Cette carte peut attaquer durant le tour où elle est jouée.)"
+        },
+        "ko": {
+          "effect": "【자신의 턴 동안】자신의 라이프가 2장 이하인 경우, 자신의 리더의 파워 +1000.\n【기동: 메인】【턴 1회】자신에게 부여된 두웅!!을 합계 2장까지 코스트 에리어에 레스트 상태로 되돌릴 수 있다: 이번 턴 동안, 이 캐릭터는 【속공】을 얻고, 파워 +1000.\n(이 카드는 등장한 턴에 어택할 수 있다)"
+        },
+        "zh-cn": {
+          "effect": "【我方的回合中】我方生命卡牌不多于2张的场合，我方领袖的力量+1000。\n【启动主要】【每回合1次】可以将我方合计2张被赋予中的咚!!以休息状态放回费用区：本回合中，此角色获得【速攻】效果，力量+1000。\n（此卡牌在登场的回合中可以进行攻击）"
         }
       },
       "keywords": [
@@ -314,6 +494,50 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST28-004~fr",
+          "uuid": "06d88faf-1e24-57e0-ba33-26607526a3b6",
+          "versionId": "a43dec1f-0049-55a7-99e4-551dd5459690",
+          "language": "fr",
+          "set": "ST28",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST28-004.webp",
+          "cardSet": "-VERT/JAUNE Yamato- [ST-28]",
+          "source": "bandai",
+          "twinOf": "ST28-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST28-004~ko",
+          "uuid": "1812621d-f6e9-5e1d-81d8-f367d00c5a54",
+          "versionId": "a43dec1f-0049-55a7-99e4-551dd5459690",
+          "language": "ko",
+          "set": "ST28",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_193029_79e5687f25204fa886c23ba1d5455f71",
+          "cardSet": "[STK-28] 스타트 덱 녹황 야마토",
+          "source": "bandai",
+          "twinOf": "ST28-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST28-004_c4947~zh-cn",
+          "uuid": "be58c15e-ca47-54ce-abdc-f93d06ea4a4e",
+          "versionId": "8f892fe8-7271-53d7-aa1b-b6958f5cda47",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797265ST28-004.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
         }
       ]
     },
@@ -324,7 +548,10 @@
       "name": "Yamato",
       "names": {
         "en": "Yamato",
-        "ja": "ヤマト"
+        "ja": "ヤマト",
+        "fr": "Yamato",
+        "ko": "야마토",
+        "zh-cn": "大和"
       },
       "category": "Character",
       "cost": 1,
@@ -344,6 +571,15 @@
         },
         "ja": {
           "effect": "【ドン‼×2】【自分のターン中】このキャラのパワー+3000。\n【登場時】自分のデッキの上から5枚を見て、コスト2以上の特徴《ワノ国》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        },
+        "fr": {
+          "effect": "[DON!! x2] [Votre tour] Ce Personnage gagne +3000 de puissance.\n[Jouée] Regardez 5 cartes du dessus de votre deck, révélez jusqu'à 1 carte de type {Pays de Wano} ayant un coût de 2 ou plus et ajoutez-la à votre main. Puis, placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix."
+        },
+        "ko": {
+          "effect": "【두웅×2】【자신의 턴 동안】이 캐릭터의 파워 +3000.\n【등장 시】자신의 덱 위에서 5장을 보고, 코스트 2 이상인 《와노쿠니》 특징을 가진 카드를 1장까지 공개하고 패에 더한다. 그 후, 남은 카드를 원하는 순서대로 덱 맨 아래로 되돌린다."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×2】【我方的回合中】此角色的力量+3000。\n【登场时】确认我方卡组最上方的5张卡牌，公开其中最多1张费用为2或更高且拥有《和之国》特征的卡牌并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方。"
         }
       },
       "keywords": [
@@ -392,6 +628,50 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST28-005~fr",
+          "uuid": "7ba261f7-6c83-52eb-a0e0-34ef286784d6",
+          "versionId": "d7a66c82-5539-5147-818f-7c3fc0ea3adf",
+          "language": "fr",
+          "set": "ST28",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST28-005.webp",
+          "cardSet": "-VERT/JAUNE Yamato- [ST-28]",
+          "source": "bandai",
+          "twinOf": "ST28-005",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST28-005~ko",
+          "uuid": "fdb55d98-1e21-5c63-8ebe-e14119a11b36",
+          "versionId": "d7a66c82-5539-5147-818f-7c3fc0ea3adf",
+          "language": "ko",
+          "set": "ST28",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_193037_44c7666b02d1430bb0362ccc75c2110d",
+          "cardSet": "[STK-28] 스타트 덱 녹황 야마토",
+          "source": "bandai",
+          "twinOf": "ST28-005",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST28-005_c4948~zh-cn",
+          "uuid": "630904b5-437d-552d-abcf-6989c76c94c3",
+          "versionId": "694afa9e-c447-54d2-99c7-1015f6aa686c",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797266ST28-005.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
         }
       ]
     }

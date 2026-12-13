@@ -7,7 +7,10 @@
       "name": "Uso-Hachi",
       "names": {
         "en": "Uso-Hachi",
-        "ja": "ウソ八"
+        "ja": "ウソ八",
+        "fr": "Usohachi",
+        "ko": "우소하치",
+        "zh-cn": "撒谎八"
       },
       "category": "Character",
       "cost": 3,
@@ -28,6 +31,15 @@
         },
         "ja": {
           "effect": "【登場時】自分の場のドン!!が8枚以上ある場合、相手のコスト5以下のキャラ1枚までを、レストにする。"
+        },
+        "fr": {
+          "effect": "[Jouée] Si vous avez 8 cartes DON!! ou plus sur votre terrain, épuisez jusqu'à 1 Personnage adverse ayant un coût de 5 ou moins."
+        },
+        "ko": {
+          "effect": "【등장 시】자신 필드의 두웅!!이 8장 이상인 경우, 상대의 코스트 5 이하인 캐릭터를 1장까지 레스트로 한다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】我方场上存在8张或更多咚!!的场合，将对方最多1张费用不高于5的角色转为休息状态。"
         }
       },
       "keywords": [
@@ -254,6 +266,174 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST18-001~fr",
+          "uuid": "03df1633-c358-5458-9c3b-af9759ffccac",
+          "versionId": "279c9754-e27e-5d22-918a-0b70150a4389",
+          "language": "fr",
+          "set": "ST18",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-001.webp",
+          "cardSet": "-VIOLET Monkey D. Luffy- [ST-18]",
+          "source": "bandai",
+          "twinOf": "ST18-001",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST18-001_p1~fr",
+          "uuid": "b2fb054c-6996-518b-ac58-6264bf0ac0ca",
+          "versionId": "09e1e715-9aab-55b4-a5a1-7352be2317b0",
+          "language": "fr",
+          "set": "OP10",
+          "rarity": "SP CARD",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-001_p1.webp",
+          "cardSet": "-SANG ROYAL- [OP-10]",
+          "source": "bandai",
+          "twinOf": "ST18-001_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST18-001_p2~fr",
+          "uuid": "01941ae7-16e9-55e5-bae5-c012a2237778",
+          "versionId": "c81d9cfa-9142-535c-8a43-7aa7be6b6037",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-001_p2.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST18-001_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST18-001_p3~fr",
+          "uuid": "e7528ebf-16e9-5219-a67a-4dc9b5e9d963",
+          "versionId": "ffee7468-00b1-5a4d-b296-8a3391c03f6f",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-001_p3.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST18-001_p3",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST18-001_r1~fr",
+          "uuid": "0c27fa03-2475-51bf-a3ab-e6162cad4ccf",
+          "versionId": "fed5c5b6-2abe-5b00-9c2d-9d020d892056",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-001_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST18-001_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST18-001~ko",
+          "uuid": "f962fc71-ee06-57a7-9f55-0e410cdd79e7",
+          "versionId": "7a61c279-8afa-549f-bbed-5f623e4f6b45",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102430_1b3372e8ca",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-001_p1~ko",
+          "uuid": "239026b0-0456-5d75-a12c-945a4a87821c",
+          "versionId": "09e1e715-9aab-55b4-a5a1-7352be2317b0",
+          "language": "ko",
+          "set": "OP10",
+          "rarity": "SP CARD",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260122_183856_5a8c8a3e36",
+          "cardSet": "[OPK-10] 부스터 팩 왕족의 혈통",
+          "source": "bandai",
+          "twinOf": "ST18-001_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST18-001_c4109~zh-cn",
+          "uuid": "b4531346-47b9-5574-9959-8968baa3668d",
+          "versionId": "b2e3109e-4d1b-5340-9e0d-dbe59b63b15d",
+          "language": "zh-cn",
+          "set": "CN-TRAINING",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887418ST18-001.png",
+          "cardSet": "豪华训练套装",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-001_c4291~zh-cn",
+          "uuid": "c9623ccb-f911-5429-b6e4-c9b2c86b21e4",
+          "versionId": "f60fb3c2-3688-5783-9d55-c225305b0901",
+          "language": "zh-cn",
+          "set": "OP10",
+          "rarity": "SP CARD",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1735798276561ST18-005_01.png",
+          "cardSet": "补充包 王之血脉【OPC-10】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-001_c5215~zh-cn",
+          "uuid": "666703c4-f781-5fa1-962c-5a0256bebf4e",
+          "versionId": "59a88849-7ace-57bd-9261-d577174e1d9f",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895784ST18-001_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-001_c5216~zh-cn",
+          "uuid": "38dd1760-61cf-5fee-9107-cb84b5f981a9",
+          "versionId": "24cda1a0-bc7f-538e-bb75-245c35352d15",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895785ST18-001_03.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-001_c5217~zh-cn",
+          "uuid": "66592119-48ab-5d00-908f-8c3c5383e748",
+          "versionId": "f681e277-096a-56d8-817c-257d156d7e86",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895786ST18-001_04.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -264,7 +444,10 @@
       "name": "O-Nami",
       "names": {
         "en": "O-Nami",
-        "ja": "おナミ"
+        "ja": "おナミ",
+        "fr": "O-Nami",
+        "ko": "오나미",
+        "zh-cn": "阿奈美"
       },
       "category": "Character",
       "cost": 4,
@@ -285,6 +468,15 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】自分の場のドン!!が8枚以上ある場合、自分の手札1枚を捨て、カード2枚を引く。"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Jouée] Si vous avez 8 cartes DON!! ou plus sur votre terrain, défaussez 1 carte de votre main et piochez 2 cartes."
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【등장 시】자신 필드의 두웅!!이 8장 이상인 경우, 자신의 패 1장을 버리고 카드를 2장 뽑는다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】我方场上存在8张或更多咚!!的场合，丢弃我方的1张手牌，抽取2张卡牌。"
         }
       },
       "keywords": [
@@ -463,6 +655,142 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST18-002~fr",
+          "uuid": "feaca5ff-89f8-53c8-a856-48eaaf6d3018",
+          "versionId": "196fc232-58b0-5a94-b9ca-4b6fe3c29cda",
+          "language": "fr",
+          "set": "ST18",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-002.webp",
+          "cardSet": "-VIOLET Monkey D. Luffy- [ST-18]",
+          "source": "bandai",
+          "twinOf": "ST18-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST18-002_p1~fr",
+          "uuid": "f7e9c635-c78d-5596-803a-22aa34f1c183",
+          "versionId": "3d9a575e-6a91-5444-9db8-4f89a143a6b6",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-002_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST18-002_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST18-002_p2~fr",
+          "uuid": "7360f91f-60a7-58ff-980a-12387fd102d3",
+          "versionId": "a2812a14-5687-5551-81a6-ddc6b2e28062",
+          "language": "fr",
+          "set": "P",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-002_p2.webp",
+          "cardSet": "DASH PACK ONE PIECE HEROINES CAMPAIGN",
+          "source": "bandai",
+          "twinOf": "ST18-002_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST18-002_r1~fr",
+          "uuid": "eed0f460-7eef-5dd0-910a-e2f58055c082",
+          "versionId": "99adc68f-676b-54a8-959f-2cb337ab48c8",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-002_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST18-002_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST18-002~ko",
+          "uuid": "a0f9c679-95f2-5609-911e-f2865a0ff49b",
+          "versionId": "6734380c-f4e2-562b-86f6-25d7b72091f6",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102448_98cb5ff779",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-002_p1~ko",
+          "uuid": "350b1f6e-e5ee-5c83-8169-cd01a7104230",
+          "versionId": "a1c7efc5-8a43-5459-aa6c-03192b87491c",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260429_160809_a941352bd5d84d97a07acff0cb5c9ccb",
+          "cardSet": "【프로모션】 발매기념대회 우승 기념품",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-002_c4110~zh-cn",
+          "uuid": "0c492de3-cd25-5414-b17a-6c508c10eb5a",
+          "versionId": "40f1a68b-6763-52ee-88bb-401439124ae1",
+          "language": "zh-cn",
+          "set": "CN-TRAINING",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887419ST18-002.png",
+          "cardSet": "豪华训练套装",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-002_c4724~zh-cn",
+          "uuid": "708db5a1-d295-5b77-99df-10218a3913cb",
+          "versionId": "103c3107-0700-5fe4-866b-c32a7fb004a7",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "R",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1750386594697ST18-002_01.png",
+          "cardSet": "8包现开赛 优胜奖品",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-002_c5218~zh-cn",
+          "uuid": "4df81376-6e26-56ec-b196-7710cd1437fa",
+          "versionId": "f1970d64-20dc-5c06-b001-8a64ef9e967f",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895787ST18-002_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-002_c5219~zh-cn",
+          "uuid": "7dca4e51-da61-5cb3-9508-251818791a45",
+          "versionId": "336bebeb-36f2-5f31-8f34-517f958d2919",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895788ST18-002_03.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -473,7 +801,10 @@
       "name": "San-Gorou",
       "names": {
         "en": "San-Gorou",
-        "ja": "サン五郎"
+        "ja": "サン五郎",
+        "fr": "Sangoro",
+        "ko": "상고로",
+        "zh-cn": "山五郎"
       },
       "category": "Character",
       "cost": 5,
@@ -494,6 +825,15 @@
         },
         "ja": {
           "effect": "【アタック時】【ターン1回】自分の場のドン!!が8枚以上ある場合、カード1枚を引く。"
+        },
+        "fr": {
+          "effect": "[En attaquant] [Une fois par tour] Si vous avez 8 cartes DON!! ou plus sur votre terrain, piochez 1 carte."
+        },
+        "ko": {
+          "effect": "【어택 시】【턴 1회】자신의 필드의 두웅!!이 8장 이상인 경우, 카드를 1장 뽑는다."
+        },
+        "zh-cn": {
+          "effect": "【攻击时】【每回合1次】我方场上存在8张或更多咚!!的场合，抽取1张卡牌。"
         }
       },
       "keywords": [
@@ -662,6 +1002,98 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST18-003~fr",
+          "uuid": "c9634c57-d688-5c0d-9a85-4c56f713e9b7",
+          "versionId": "18fb8bc3-3f47-54cc-aa20-27b956abdf4a",
+          "language": "fr",
+          "set": "ST18",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-003.webp",
+          "cardSet": "-VIOLET Monkey D. Luffy- [ST-18]",
+          "source": "bandai",
+          "twinOf": "ST18-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST18-003_p1~fr",
+          "uuid": "b0e227a0-a3bd-5d1a-8a0a-8a5085d298f8",
+          "versionId": "5085fffe-5ce9-5c18-a9ff-9d4cf866dbc4",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-003_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-003_r1~fr",
+          "uuid": "bb9e38fe-1345-5ef9-8d83-8c57ebfc4ffc",
+          "versionId": "e7d9c494-18cf-5338-be68-957ebb463ed6",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-003_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST18-003_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST18-003~ko",
+          "uuid": "9f01b8ff-a5e2-55cd-bcf9-74a728a0b03f",
+          "versionId": "64ac902a-732c-5627-b422-a89070da0fe8",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102456_1598f5a396",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-003_c4111~zh-cn",
+          "uuid": "1c5e0021-41d6-5b3f-845f-1c9b157f7d63",
+          "versionId": "95ac472c-b0c1-5271-9af8-c5b24a493d82",
+          "language": "zh-cn",
+          "set": "CN-TRAINING",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887421ST18-003.png",
+          "cardSet": "豪华训练套装",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-003_c5220~zh-cn",
+          "uuid": "abbc6e52-267a-570a-b298-bd157ba0aa1b",
+          "versionId": "1e2cbc4d-d58e-54e7-870e-00156c5b583a",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895789ST18-003_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-003_c5221~zh-cn",
+          "uuid": "964dd8a9-b125-5bbc-9bda-8d9f89643444",
+          "versionId": "ba54f148-3cf4-5ceb-b9e6-089005ec86d9",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895790ST18-003_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -672,7 +1104,10 @@
       "name": "Zoro-Juurou",
       "names": {
         "en": "Zoro-Juurou",
-        "ja": "ゾロ十郎"
+        "ja": "ゾロ十郎",
+        "fr": "Zorojuro",
+        "ko": "조로주로",
+        "zh-cn": "佐罗十郎"
       },
       "category": "Character",
       "cost": 4,
@@ -692,6 +1127,15 @@
         },
         "ja": {
           "effect": "【登場時】自分のデッキの上から5枚を見て、紫の特徴《麦わらの一味》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        },
+        "fr": {
+          "effect": "[Jouée] Regardez 5 cartes du dessus de votre deck, révélez jusqu'à 1 carte de type {Équipage de Chapeau de paille} violette et ajoutez-la à votre main. Puis, placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix."
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 덱 위에서 5장을 보고, 자색인 《밀짚모자 일당》 특징을 가진 카드를 1장까지 공개하고 패에 더한다. 그 후, 남은 카드를 원하는 순서대로 덱 맨 아래로 되돌린다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】确认我方卡组最上方的5张卡牌，公开其中最多1张拥有《草帽一伙》特征的紫色卡牌并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方。"
         }
       },
       "keywords": [
@@ -804,6 +1248,82 @@
           "cardSet": "師弟の絆【OP-12】",
           "source": "bandai",
           "twinOf": "ST18-004_p2"
+        },
+        {
+          "id": "ST18-004~fr",
+          "uuid": "6b9c7ff3-5acc-592b-9d2c-95cf05bb4be5",
+          "versionId": "9c060434-fd36-5a89-849c-fa330078e539",
+          "language": "fr",
+          "set": "ST18",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-004.webp",
+          "cardSet": "-VIOLET Monkey D. Luffy- [ST-18]",
+          "source": "bandai",
+          "twinOf": "ST18-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST18-004_p1~fr",
+          "uuid": "5258e2ac-03c7-5101-b137-8ad51a767d20",
+          "versionId": "7bc85abd-186e-51ab-b7f4-ef2afc7f2089",
+          "language": "fr",
+          "set": "OP12",
+          "rarity": "SP CARD",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-004_p1.webp",
+          "cardSet": "-L'HÉRITAGE DU MAÎTRE- [OP-12]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-004~ko",
+          "uuid": "c5e4d6d1-9291-5f82-b806-f9ecc68256f4",
+          "versionId": "b9cbc4ba-ea04-5a2a-99ad-bae02bf9e40b",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102514_e59b761f56",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-004_p1~ko",
+          "uuid": "484131af-1062-594f-9e3f-67fd28695ca2",
+          "versionId": "d2f68746-cab9-576b-aee1-3ffea4f2b106",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "SP CARD",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170135_fa3bb8faab",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-004_c4112~zh-cn",
+          "uuid": "0db7b56a-0f02-5486-8633-7a6b7ca07161",
+          "versionId": "1ac72d0d-70ee-5455-8844-c1ea5204504a",
+          "language": "zh-cn",
+          "set": "CN-TRAINING",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887423ST18-004.png",
+          "cardSet": "豪华训练套装",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-004_c4882~zh-cn",
+          "uuid": "5d02ef26-4da0-52bc-bf46-9709f59ae4d9",
+          "versionId": "cecd647b-df23-5a24-ad98-994db35b6f92",
+          "language": "zh-cn",
+          "set": "OP12",
+          "rarity": "SP CARD",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1752456502782ST18-004_01.png",
+          "cardSet": "补充包 师徒之绊【OPC-12】",
+          "source": "bandai"
         }
       ]
     },
@@ -814,7 +1334,10 @@
       "name": "Luffy-Tarou",
       "names": {
         "en": "Luffy-Tarou",
-        "ja": "ルフィ太郎"
+        "ja": "ルフィ太郎",
+        "fr": "Luffytaro",
+        "ko": "루피타로",
+        "zh-cn": "路飞太郎"
       },
       "category": "Character",
       "cost": 7,
@@ -834,6 +1357,15 @@
         },
         "ja": {
           "effect": "【登場時】ドン!!-1(自分の場のドン !!を指定の数ドン !!デッキに戻すことができる)：自分の手札からコスト5以下の紫の特徴《麦わらの一味》を持つキャラカード1枚までを、登場させる。"
+        },
+        "fr": {
+          "effect": "[Jouée] DON!! -1 (Vous pouvez renvoyer à votre deck DON!! le nombre indiqué de cartes DON!! de votre terrain.) : Jouez jusqu'à 1 carte Personnage de type {Équipage de Chapeau de paille} violette de votre main ayant un coût de 5 ou moins."
+        },
+        "ko": {
+          "effect": "【등장 시】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 자신의 패에서 코스트 5 이하이고 자색인 《밀짚모자 일당》 특징을 가진 캐릭터 카드를 1장까지 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】咚!!-1（可以将我方场上指定数量的咚‼放回咚‼卡组）：将我方手牌中最多1张费用不高于5且拥有《草帽一伙》特征的紫色角色卡牌登场。"
         }
       },
       "keywords": [
@@ -925,6 +1457,110 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST18-005~fr",
+          "uuid": "284e40b4-a40d-5fdf-8d12-95c74076ed2d",
+          "versionId": "b6cb2311-e352-5107-8b4d-652698a0d745",
+          "language": "fr",
+          "set": "ST18",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-005.webp",
+          "cardSet": "-VIOLET Monkey D. Luffy- [ST-18]",
+          "source": "bandai",
+          "twinOf": "ST18-005",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST18-005_p1~fr",
+          "uuid": "21c2f3c8-dcaf-5531-bca2-cf0c99256a74",
+          "versionId": "b2b7a36e-5a56-5e05-81a8-31af7c9fa1a4",
+          "language": "fr",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-005_p1.webp",
+          "cardSet": "Promo Pack Vol.0",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-005_p2~fr",
+          "uuid": "5dc3a690-8075-598a-bd1f-3d99fe496742",
+          "versionId": "71849764-375b-58b0-8038-a0e0fe703f78",
+          "language": "fr",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-005_p2.webp",
+          "cardSet": "Promo Pack Vol.0",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-005_p3~fr",
+          "uuid": "ff08991f-d719-5d5c-bc75-5140632c546d",
+          "versionId": "4353425f-2c1f-587f-a69e-25b399392995",
+          "language": "fr",
+          "set": "OP11",
+          "rarity": "SP CARD",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-005_p3.webp",
+          "cardSet": "-DES POINGS VIFS COMME L'ÉCLAIR- [OP-11]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-005~ko",
+          "uuid": "e8d55f33-c35e-57ad-bdbb-2d6ececb331b",
+          "versionId": "31b7836a-db89-5a6d-987e-c5a86055e958",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102523_c994c26d05",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-005_p1~ko",
+          "uuid": "639e2383-4330-5926-aec9-14ceddaf5204",
+          "versionId": "493647fe-72db-5991-9827-faf027d99d0d",
+          "language": "ko",
+          "set": "OP11",
+          "rarity": "SP CARD",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260320_171630_40fb7eb430",
+          "cardSet": "[OPK-11] 부스터 팩 신속의 권",
+          "source": "bandai",
+          "twinOf": "ST18-005_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST18-005_c4113~zh-cn",
+          "uuid": "183c3e06-5790-59c5-a4d6-92aa1e9beb51",
+          "versionId": "5971718c-f7cd-53a8-a87f-5c29f4a37d1a",
+          "language": "zh-cn",
+          "set": "CN-TRAINING",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887424ST18-005.png",
+          "cardSet": "豪华训练套装",
+          "source": "bandai"
+        },
+        {
+          "id": "ST18-005_c4640~zh-cn",
+          "uuid": "c02e8fac-0caa-5362-b8b4-e236618d99b0",
+          "versionId": "aea7927d-0f6e-5a75-b56c-b1fce0eadd5e",
+          "language": "zh-cn",
+          "set": "OP11",
+          "rarity": "SP CARD",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1743991893675ST18-005_01.png",
+          "cardSet": "补充包 神速之拳【OPC-11】",
+          "source": "bandai"
         }
       ]
     }

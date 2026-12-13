@@ -7,7 +7,9 @@
       "name": "Shanks",
       "names": {
         "en": "Shanks",
-        "ja": "シャンクス"
+        "ja": "シャンクス",
+        "ko": "샹크스",
+        "zh-cn": "杰克斯"
       },
       "category": "Leader",
       "power": 5000,
@@ -29,6 +31,12 @@
         },
         "ja": {
           "effect": "【起動メイン】【ターン1回】ドン‼-3(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：自分の特徴《FILM》を持つキャラすべてを、このターン中、パワー+2000。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】두웅!!-3(자신 필드의 두웅!!을 지정된 수 만큼 두웅!! 덱으로 되돌릴 수 있다): 이번 턴 동안, 자신의 《FILM》 특징을 가진 모든 캐릭터의 파워 +2000."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】【每回合1次】咚!!-3（可以将我方场上指定数量的咚‼放回咚‼卡组）：本回合中，我方所有拥有《FILM》特征的角色力量+2000。"
         }
       },
       "keywords": [
@@ -88,6 +96,38 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-001_r1.png",
           "cardSet": "ファミリーデッキセット",
           "source": "bandai"
+        },
+        {
+          "id": "ST05-001~ko",
+          "uuid": "a73bf5dc-8800-5c8b-838f-2c0b7b19430f",
+          "versionId": "ceca5884-a670-5185-9eac-0bb31e1890cb",
+          "language": "ko",
+          "set": "ST05",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202405171237009594",
+          "cardSet": "[STK-05] 스타트 덱 ONE PIECE FILM edition",
+          "source": "bandai",
+          "twinOf": "ST05-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST05-001_c1799~zh-cn",
+          "uuid": "468bcca5-ed2b-5b87-90de-e1600f271827",
+          "versionId": "ceca5884-a670-5185-9eac-0bb31e1890cb",
+          "language": "zh-cn",
+          "set": "ST05",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722108ST05-001.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "source": "bandai",
+          "twinOf": "ST05-001",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -98,7 +138,9 @@
       "name": "Ain",
       "names": {
         "en": "Ain",
-        "ja": "アイン"
+        "ja": "アイン",
+        "ko": "아인",
+        "zh-cn": "艾恩"
       },
       "category": "Character",
       "cost": 4,
@@ -119,6 +161,12 @@
         },
         "ja": {
           "effect": "【登場時】ドン‼デッキからドン‼1枚までをレストで追加する。"
+        },
+        "ko": {
+          "effect": "【등장 시】두웅!! 덱에서 두웅!!을 1장까지 레스트 상태로 추가한다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】从咚!!卡组中追加1张休息状态的咚!!。"
         }
       },
       "keywords": [
@@ -250,6 +298,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST05-002~ko",
+          "uuid": "dd137fd0-3ce0-5f76-ad68-694747715216",
+          "versionId": "d7a51130-fc9c-55b9-9c3c-c965847c29a3",
+          "language": "ko",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202405171237113092",
+          "cardSet": "[STK-05] 스타트 덱 ONE PIECE FILM edition",
+          "source": "bandai",
+          "twinOf": "ST05-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST05-002_c1800~zh-cn",
+          "uuid": "74471793-29a3-53fe-9f77-39fd4fa484c5",
+          "versionId": "d7a51130-fc9c-55b9-9c3c-c965847c29a3",
+          "language": "zh-cn",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722111ST05-002.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "source": "bandai",
+          "twinOf": "ST05-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST05-002_c4079~zh-cn",
+          "uuid": "cdbad175-b54b-571c-81fb-0adcf783fe9e",
+          "versionId": "e538bcea-2ab5-579b-ae58-f69a9fca95ee",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1730712486931ST05-002_01.png",
+          "cardSet": "豪华卡牌收藏 精选套装 Vol.3",
+          "source": "bandai"
         }
       ]
     },
@@ -260,7 +352,9 @@
       "name": "Ann",
       "names": {
         "en": "Ann",
-        "ja": "アン"
+        "ja": "アン",
+        "ko": "앤",
+        "zh-cn": "安"
       },
       "category": "Character",
       "cost": 2,
@@ -281,6 +375,12 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)"
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）"
         }
       },
       "keywords": [
@@ -341,6 +441,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST05-003~ko",
+          "uuid": "2fa02cb6-eb74-5858-86dc-5d973e0befb5",
+          "versionId": "cf912156-c5e8-52de-88ca-91ae3eba7328",
+          "language": "ko",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202405171237226175",
+          "cardSet": "[STK-05] 스타트 덱 ONE PIECE FILM edition",
+          "source": "bandai",
+          "twinOf": "ST05-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST05-003_c1801~zh-cn",
+          "uuid": "64ca67b1-d203-5507-890f-aa8ed77669b5",
+          "versionId": "cf912156-c5e8-52de-88ca-91ae3eba7328",
+          "language": "zh-cn",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722112ST05-003.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "source": "bandai",
+          "twinOf": "ST05-003",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -351,7 +483,9 @@
       "name": "Uta",
       "names": {
         "en": "Uta",
-        "ja": "ウタ"
+        "ja": "ウタ",
+        "ko": "우타",
+        "zh-cn": "乌塔"
       },
       "category": "Character",
       "cost": 4,
@@ -372,6 +506,12 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【ブロック時】ドン‼-1(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手のコスト5以下のキャラ1枚までを、レストにする。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【블록 시】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 코스트 5 이하인 캐릭터를 1장까지 레스트로 한다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【阻挡时】咚!!-1（可以将我方场上指定数量的咚‼放回咚‼卡组）：将对方最多1张费用不高于5的角色转为休息状态。"
         }
       },
       "keywords": [
@@ -471,6 +611,50 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-004_r1.png",
           "cardSet": "ファミリーデッキセット",
           "source": "bandai"
+        },
+        {
+          "id": "ST05-004~ko",
+          "uuid": "a48ec41f-8754-5cce-acf8-4d60c1375970",
+          "versionId": "4ae74466-cffe-5d8f-8507-59d9b7666ece",
+          "language": "ko",
+          "set": "ST05",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202405171237353553",
+          "cardSet": "[STK-05] 스타트 덱 ONE PIECE FILM edition",
+          "source": "bandai",
+          "twinOf": "ST05-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST05-004_c1802~zh-cn",
+          "uuid": "6bf07fd2-cf8d-5a30-bca7-a222453f21b8",
+          "versionId": "4ae74466-cffe-5d8f-8507-59d9b7666ece",
+          "language": "zh-cn",
+          "set": "ST05",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722113ST05-004.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "source": "bandai",
+          "twinOf": "ST05-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST05-004_c2874~zh-cn",
+          "uuid": "27606a12-a4dd-5515-9290-53fde9775258",
+          "versionId": "82f896ba-b4b7-5c72-9078-abfd8bb3b6a9",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1709192400571ST05-004UT.png",
+          "cardSet": "豪华卡牌收藏 -新纪元的歌姬-",
+          "source": "bandai"
         }
       ]
     },
@@ -481,7 +665,9 @@
       "name": "Carina",
       "names": {
         "en": "Carina",
-        "ja": "カリーナ"
+        "ja": "カリーナ",
+        "ko": "카리나",
+        "zh-cn": "卡丽娜"
       },
       "category": "Character",
       "cost": 2,
@@ -503,6 +689,12 @@
         },
         "ja": {
           "effect": "【起動メイン】【ターン1回】このキャラをレストにする，自分の手札の特徴《FILM》を持つカード1枚をトラッシュに置くことができる：相手の場のドン‼の枚数が自分の場のドン‼の枚数より多い場合、ドン‼デッキからドン‼2枚をレストで追加する。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】이 캐릭터를 레스트 하고, 자신의 패에서 《FILM》 특징을 가진 카드 1장을 트래시로 보낼 수 있다: 상대 필드의 두웅!! 수가 자신 필드의 두웅!! 수보다 많을 경우, 두웅!! 덱에서 두웅!!을 2장까지 레스트 상태로 추가한다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】【每回合1次】将此角色转为休息状态，可以将我方手牌中1张拥有《FILM》特征的卡牌放到废弃区：对方场上咚!!的张数多于我方场上咚!!的张数的场合，从咚!!卡组中追加2张休息状态的咚!!。"
         }
       },
       "keywords": [
@@ -564,6 +756,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST05-005~ko",
+          "uuid": "abefb874-e815-5533-b41c-e5c596f0be51",
+          "versionId": "5fdfbe07-8ae6-5c5e-81de-1a09ad37280a",
+          "language": "ko",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202405171237448193",
+          "cardSet": "[STK-05] 스타트 덱 ONE PIECE FILM edition",
+          "source": "bandai",
+          "twinOf": "ST05-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST05-005_c1803~zh-cn",
+          "uuid": "958ded25-067f-5a69-9b14-71bd87f10d88",
+          "versionId": "5fdfbe07-8ae6-5c5e-81de-1a09ad37280a",
+          "language": "zh-cn",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722113ST05-005.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "source": "bandai",
+          "twinOf": "ST05-005",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -574,7 +798,9 @@
       "name": "Gild Tesoro",
       "names": {
         "en": "Gild Tesoro",
-        "ja": "ギルド・テゾーロ"
+        "ja": "ギルド・テゾーロ",
+        "ko": "길드 테소로",
+        "zh-cn": "吉尔德·德索罗"
       },
       "category": "Character",
       "cost": 5,
@@ -595,6 +821,12 @@
         },
         "ja": {
           "effect": "【アタック時】ドン‼-2(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：カード2枚を引く。"
+        },
+        "ko": {
+          "effect": "【어택 시】두웅!!-2(자신 필드의 두웅!!을 지정된 수 만큼 두웅!! 덱으로 되돌릴 수 있다): 카드를 2장 뽑는다."
+        },
+        "zh-cn": {
+          "effect": "【攻击时】咚!!-2（可以将我方场上指定数量的咚‼放回咚‼卡组）：抽取2张卡牌。"
         }
       },
       "keywords": [
@@ -656,6 +888,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST05-006~ko",
+          "uuid": "fa8708f1-f87a-5210-b4b4-7d6560e54479",
+          "versionId": "2fca9634-20b0-5efe-8320-67857fd71853",
+          "language": "ko",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202405171237553009",
+          "cardSet": "[STK-05] 스타트 덱 ONE PIECE FILM edition",
+          "source": "bandai",
+          "twinOf": "ST05-006",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST05-006_c1804~zh-cn",
+          "uuid": "ea4c62fd-a8fd-5f85-8bdc-b0b92b5f14fa",
+          "versionId": "2fca9634-20b0-5efe-8320-67857fd71853",
+          "language": "zh-cn",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722113ST05-006.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "source": "bandai",
+          "twinOf": "ST05-006",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -666,7 +930,9 @@
       "name": "Gordon",
       "names": {
         "en": "Gordon",
-        "ja": "ゴードン"
+        "ja": "ゴードン",
+        "ko": "고든",
+        "zh-cn": "哥顿"
       },
       "category": "Character",
       "cost": 1,
@@ -736,6 +1002,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST05-007~ko",
+          "uuid": "6d667300-770b-5c2c-ac2a-3e55b3fef505",
+          "versionId": "26000d04-36e9-5df5-825a-c68d321fa0e2",
+          "language": "ko",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202405171238109884",
+          "cardSet": "[STK-05] 스타트 덱 ONE PIECE FILM edition",
+          "source": "bandai",
+          "twinOf": "ST05-007",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST05-007_c1805~zh-cn",
+          "uuid": "08ff5b80-ffe0-5a92-b634-6a1f310c7dfd",
+          "versionId": "26000d04-36e9-5df5-825a-c68d321fa0e2",
+          "language": "zh-cn",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722114ST05-007.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "source": "bandai",
+          "twinOf": "ST05-007",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -746,7 +1044,9 @@
       "name": "Shiki",
       "names": {
         "en": "Shiki",
-        "ja": "シキ"
+        "ja": "シキ",
+        "ko": "시키",
+        "zh-cn": "西奇"
       },
       "category": "Character",
       "cost": 6,
@@ -768,6 +1068,12 @@
         },
         "ja": {
           "effect": "自分の場にドン‼が8枚以上ある場合、このキャラはバトルでKOされない。"
+        },
+        "ko": {
+          "effect": "자신의 필드에 두웅!!이 8장 이상인 경우, 이 캐릭터는 배틀에서는 KO 당하지 않는다."
+        },
+        "zh-cn": {
+          "effect": "我方场上存在8张或更多咚!!的场合，此角色在战斗中不会被KO。"
         }
       },
       "printings": [
@@ -857,6 +1163,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST05-008~ko",
+          "uuid": "f40f50dc-50f0-5bbb-ae36-8d24c455c89f",
+          "versionId": "d8fc26e5-ae42-583b-a85e-c511957f2496",
+          "language": "ko",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202405171238208119",
+          "cardSet": "[STK-05] 스타트 덱 ONE PIECE FILM edition",
+          "source": "bandai",
+          "twinOf": "ST05-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST05-008_c1806~zh-cn",
+          "uuid": "aae3b228-4fa5-5f7d-8091-3662e51ad7c9",
+          "versionId": "d8fc26e5-ae42-583b-a85e-c511957f2496",
+          "language": "zh-cn",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722114ST05-008.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "source": "bandai",
+          "twinOf": "ST05-008",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -867,7 +1205,9 @@
       "name": "Scarlet",
       "names": {
         "en": "Scarlet",
-        "ja": "スカーレット"
+        "ja": "スカーレット",
+        "ko": "스칼렛",
+        "zh-cn": "斯嘉丽"
       },
       "category": "Character",
       "cost": 2,
@@ -890,6 +1230,12 @@
         },
         "ja": {
           "trigger": "【トリガー】このカードを登場させる。"
+        },
+        "ko": {
+          "trigger": "이 카드를 등장 시킨다."
+        },
+        "zh-cn": {
+          "trigger": "【触发】此卡牌登场。"
         }
       },
       "keywords": [
@@ -950,6 +1296,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST05-009~ko",
+          "uuid": "2f1d81e8-c3e9-52f0-9172-57f3141a9659",
+          "versionId": "bdea964b-b260-5f0b-87d0-55e40af9df9a",
+          "language": "ko",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202405171238315614",
+          "cardSet": "[STK-05] 스타트 덱 ONE PIECE FILM edition",
+          "source": "bandai",
+          "twinOf": "ST05-009",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST05-009_c1807~zh-cn",
+          "uuid": "5d2f18d6-a7ab-517e-bd77-ad7dbded2cdd",
+          "versionId": "bdea964b-b260-5f0b-87d0-55e40af9df9a",
+          "language": "zh-cn",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722114ST05-009.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "source": "bandai",
+          "twinOf": "ST05-009",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -960,7 +1338,9 @@
       "name": "Zephyr",
       "names": {
         "en": "Zephyr",
-        "ja": "ゼット"
+        "ja": "ゼット",
+        "ko": "제트",
+        "zh-cn": "泽法"
       },
       "category": "Character",
       "cost": 7,
@@ -981,6 +1361,12 @@
         },
         "ja": {
           "effect": "このキャラが属性(打)を持つキャラとバトルする時、このキャラは、このターン中、パワー+3000。\n【起動メイン】【ターン1回】ドン‼-1(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：このキャラは、このターン中、パワー+2000。"
+        },
+        "ko": {
+          "effect": "이 캐릭터가 <타격> 속성을 가진 캐릭터와 배틀 할 때, 이번 턴 동안, 이 캐릭터의 파워 +3000.\n【기동: 메인】【턴 1회】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 이번 턴 동안, 이 캐릭터의 파워 +2000."
+        },
+        "zh-cn": {
+          "effect": "当此角色与拥有属性(打)的角色战斗时，本回合中，此角色力量+3000。\n【启动主要】【每回合1次】咚!!-1（可以将我方场上指定数量的咚‼放回咚‼卡组）：本回合中，此角色力量+2000。"
         }
       },
       "keywords": [
@@ -1043,6 +1429,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST05-010~ko",
+          "uuid": "87baac7f-f76c-52d9-a131-40a7ccc73d74",
+          "versionId": "829a2647-c434-59c4-bf03-7590d5878972",
+          "language": "ko",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202405171238402644",
+          "cardSet": "[STK-05] 스타트 덱 ONE PIECE FILM edition",
+          "source": "bandai",
+          "twinOf": "ST05-010",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST05-010_c1808~zh-cn",
+          "uuid": "33183468-ced0-5aba-90ca-f3fe5393b8ca",
+          "versionId": "829a2647-c434-59c4-bf03-7590d5878972",
+          "language": "zh-cn",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722115ST05-010.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "source": "bandai",
+          "twinOf": "ST05-010",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1053,7 +1471,9 @@
       "name": "Douglas Bullet",
       "names": {
         "en": "Douglas Bullet",
-        "ja": "ダグラス・バレット"
+        "ja": "ダグラス・バレット",
+        "ko": "더글라스 불릿",
+        "zh-cn": "道格拉斯·巴雷特"
       },
       "category": "Character",
       "cost": 8,
@@ -1074,6 +1494,12 @@
         },
         "ja": {
           "effect": "【起動メイン】【ターン1回】ドン‼-4(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手のコスト6以下のキャラ2枚までを、レストにする。その後、このキャラは、このターン中、【ダブルアタック】を得る。\n(このカードが与えるダメージは2になる)"
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】두웅!!-4(자신 필드의 두웅!!을 지정된 수 만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 코스트 6 이하인 캐릭터를 2장까지 레스트로 한다. 그 후, 이번 턴 동안, 이 캐릭터는 【더블 어택】을 얻는다.\n(이 카드가 주는 대미지는 2가 된다)"
+        },
+        "zh-cn": {
+          "effect": "【启动主要】【每回合1次】咚!!-4（可以将我方场上指定数量的咚‼放回咚‼卡组）：将对方最多2张费用不高于6的角色转为休息状态，且本回合中，此角色获得【双重攻击】效果。\n（此卡牌给予的伤害变为2）"
         }
       },
       "keywords": [
@@ -1134,6 +1560,38 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-011_r1.png",
           "cardSet": "ファミリーデッキセット",
           "source": "bandai"
+        },
+        {
+          "id": "ST05-011~ko",
+          "uuid": "f77e65d8-9077-5f83-a0b2-e4204a8b5636",
+          "versionId": "20ed2915-36e4-5ab1-a59b-8aefe33401d2",
+          "language": "ko",
+          "set": "ST05",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202405171238490712",
+          "cardSet": "[STK-05] 스타트 덱 ONE PIECE FILM edition",
+          "source": "bandai",
+          "twinOf": "ST05-011",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST05-011_c1809~zh-cn",
+          "uuid": "d9f9bbbd-00d4-5981-ac64-ee35fa228dfb",
+          "versionId": "20ed2915-36e4-5ab1-a59b-8aefe33401d2",
+          "language": "zh-cn",
+          "set": "ST05",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722115ST05-011.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "source": "bandai",
+          "twinOf": "ST05-011",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -1144,7 +1602,9 @@
       "name": "Baccarat",
       "names": {
         "en": "Baccarat",
-        "ja": "バカラ"
+        "ja": "バカラ",
+        "ko": "바카라",
+        "zh-cn": "芭卡拉"
       },
       "category": "Character",
       "cost": 3,
@@ -1215,6 +1675,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST05-012~ko",
+          "uuid": "e8c0e9e0-f069-5342-a31d-407520a9c044",
+          "versionId": "b0bf3da0-5d2e-5446-9b81-803bda4b7bd1",
+          "language": "ko",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202405171239042817",
+          "cardSet": "[STK-05] 스타트 덱 ONE PIECE FILM edition",
+          "source": "bandai",
+          "twinOf": "ST05-012",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST05-012_c1810~zh-cn",
+          "uuid": "bb4a5635-1d8d-52fc-bd84-391000f7afbc",
+          "versionId": "b0bf3da0-5d2e-5446-9b81-803bda4b7bd1",
+          "language": "zh-cn",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722115ST05-012.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "source": "bandai",
+          "twinOf": "ST05-012",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1225,7 +1717,9 @@
       "name": "Bins",
       "names": {
         "en": "Bins",
-        "ja": "ビンズ"
+        "ja": "ビンズ",
+        "ko": "빈즈",
+        "zh-cn": "宾斯"
       },
       "category": "Character",
       "cost": 4,
@@ -1296,6 +1790,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST05-013~ko",
+          "uuid": "9d9f76d8-1172-59e9-a1ec-410b3e27a85e",
+          "versionId": "d40ce672-24a5-59f9-87e6-c42be851204e",
+          "language": "ko",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202405171239140775",
+          "cardSet": "[STK-05] 스타트 덱 ONE PIECE FILM edition",
+          "source": "bandai",
+          "twinOf": "ST05-013",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST05-013_c1811~zh-cn",
+          "uuid": "41891e0c-35df-5974-99f2-34f0a899a17b",
+          "versionId": "d40ce672-24a5-59f9-87e6-c42be851204e",
+          "language": "zh-cn",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722116ST05-013.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "source": "bandai",
+          "twinOf": "ST05-013",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1306,7 +1832,9 @@
       "name": "Buena Festa",
       "names": {
         "en": "Buena Festa",
-        "ja": "ブエナ・フェスタ"
+        "ja": "ブエナ・フェスタ",
+        "ko": "부에나 페스타",
+        "zh-cn": "布埃纳·费斯塔"
       },
       "category": "Character",
       "cost": 1,
@@ -1327,6 +1855,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のデッキの上から5枚を見て、「ブエナ・フェスタ」以外の特徴《FILM》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 덱 위에서 5장을 보고, 「부에나 페스타」이외의 《FILM》 특징을 가진 카드를 1장까지 공개하고 패에 더한다. 그 후, 남은 카드를 원하는 순서대로 덱 맨 아래로 되돌린다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】确认我方卡组最上方的5张卡牌，公开其中最多1张“布埃纳・费斯塔”以外拥有《FILM》特征的卡牌并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方。"
         }
       },
       "keywords": [
@@ -1430,6 +1964,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST05-014~ko",
+          "uuid": "99484d93-367e-59f1-8fb7-e49a6616a36b",
+          "versionId": "a186230c-0ee7-518b-8b31-786859444d40",
+          "language": "ko",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202405171239249292",
+          "cardSet": "[STK-05] 스타트 덱 ONE PIECE FILM edition",
+          "source": "bandai",
+          "twinOf": "ST05-014",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST05-014_c1812~zh-cn",
+          "uuid": "ee6c13da-ce68-5de0-957c-91a0669c372d",
+          "versionId": "a186230c-0ee7-518b-8b31-786859444d40",
+          "language": "zh-cn",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722116ST05-014.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "source": "bandai",
+          "twinOf": "ST05-014",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST05-014_c2887~zh-cn",
+          "uuid": "735475ca-e343-5885-a363-1ed0a2950ce2",
+          "versionId": "0d2fb4e0-0995-5115-9789-480d35166427",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1709193877076ST05-014.png",
+          "cardSet": "豪华卡牌收藏 精选套装 Vol.1",
+          "source": "bandai"
         }
       ]
     },
@@ -1440,7 +2018,9 @@
       "name": "Dr. Indigo",
       "names": {
         "en": "Dr. Indigo",
-        "ja": "Dr.インディゴ"
+        "ja": "Dr.インディゴ",
+        "ko": "Dr. 인디고",
+        "zh-cn": "Dr.安迪戈"
       },
       "category": "Character",
       "cost": 2,
@@ -1512,6 +2092,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST05-015~ko",
+          "uuid": "a2df06e1-003e-559d-a922-28ad661c49ed",
+          "versionId": "dca1bf12-8842-56c5-9352-0440e4b47073",
+          "language": "ko",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202405171239419654",
+          "cardSet": "[STK-05] 스타트 덱 ONE PIECE FILM edition",
+          "source": "bandai",
+          "twinOf": "ST05-015",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST05-015_c1813~zh-cn",
+          "uuid": "cdeeacf1-9f50-5889-8dea-6d30a3dbe358",
+          "versionId": "dca1bf12-8842-56c5-9352-0440e4b47073",
+          "language": "zh-cn",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722116ST05-015.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "source": "bandai",
+          "twinOf": "ST05-015",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1522,7 +2134,9 @@
       "name": "Lion's Threat Imperial Earth Bind",
       "names": {
         "en": "Lion's Threat Imperial Earth Bind",
-        "ja": "獅子威し御所地巻き"
+        "ja": "獅子威し御所地巻き",
+        "ko": "사자의 위협 회오리 흙",
+        "zh-cn": "狮子威\"御所地卷\""
       },
       "category": "Event",
       "cost": 3,
@@ -1541,6 +2155,14 @@
         "ja": {
           "effect": "【メイン】ドン‼-2(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手のコスト5以下のキャラ1枚までを、KOする。",
           "trigger": "【トリガー】ドン‼デッキからドン‼1枚までをアクティブで追加する。"
+        },
+        "ko": {
+          "effect": "【메인】두웅!!-2(자신 필드의 두웅!!을 지정된 수 만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 코스트 5 이하인 캐릭터를 1장까지 KO 시킨다.",
+          "trigger": "두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다."
+        },
+        "zh-cn": {
+          "effect": "【主要】咚!!-2（可以将我方场上指定数量的咚‼放回咚‼卡组）：将对方最多1张费用不高于5的角色KO。",
+          "trigger": "【触发】从咚!!卡组中追加最多1张活跃状态的咚!!。"
         }
       },
       "keywords": [
@@ -1603,6 +2225,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST05-016~ko",
+          "uuid": "c7af78a5-c453-50e8-8e82-380121ccbf65",
+          "versionId": "7c4ce56f-d91c-53f5-b6b1-0e4a08d4057f",
+          "language": "ko",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202405171239529467",
+          "cardSet": "[STK-05] 스타트 덱 ONE PIECE FILM edition",
+          "source": "bandai",
+          "twinOf": "ST05-016",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST05-016_c1814~zh-cn",
+          "uuid": "2c055e77-2565-54ac-b470-421b5513820b",
+          "versionId": "7c4ce56f-d91c-53f5-b6b1-0e4a08d4057f",
+          "language": "zh-cn",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722117ST05-016.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "source": "bandai",
+          "twinOf": "ST05-016",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1613,7 +2267,9 @@
       "name": "Union Armada",
       "names": {
         "en": "Union Armada",
-        "ja": "鎧合体"
+        "ja": "鎧合体",
+        "ko": "유니온 아르마다",
+        "zh-cn": "铠甲合体"
       },
       "category": "Event",
       "cost": 2,
@@ -1632,6 +2288,14 @@
         "ja": {
           "effect": "【カウンター】自分の特徴《FILM》を持つ、リーダーかキャラ1枚までを、このバトル中、パワー+4000。そのカードがキャラの場合、そのキャラは、このターン中、KOされない。",
           "trigger": "【トリガー】ドン‼デッキからドン‼1枚までをアクティブで追加する。"
+        },
+        "ko": {
+          "effect": "【카운터】이번 배틀 중, 자신의 《FILM》 특징을 가진 리더 또는 캐릭터 1장까지의 파워 +4000. 그 카드가 캐릭터인 경우, 이번 턴 동안 그 캐릭터는 KO 당하지 않는다.",
+          "trigger": "두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다."
+        },
+        "zh-cn": {
+          "effect": "【反击】本次战斗中，我方最多1张拥有《FILM》特征的领袖或角色力量+4000，且该卡牌为角色的场合，本回合中，该角色不会被KO",
+          "trigger": "【触发】从咚!!卡组中追加最多1张活跃状态的咚!!。"
         }
       },
       "keywords": [
@@ -1690,6 +2354,38 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-017_r1.png",
           "cardSet": "ファミリーデッキセット",
           "source": "bandai",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST05-017~ko",
+          "uuid": "ca4b10ad-ba2c-5465-8681-dec6fc68cc92",
+          "versionId": "e7ed2e00-8065-5fda-ba63-baa17d8c12b9",
+          "language": "ko",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202405171236479730",
+          "cardSet": "[STK-05] 스타트 덱 ONE PIECE FILM edition",
+          "source": "bandai",
+          "twinOf": "ST05-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST05-017_c1815~zh-cn",
+          "uuid": "c1c7ef8b-ef42-51b7-937f-39e36f25026d",
+          "versionId": "e7ed2e00-8065-5fda-ba63-baa17d8c12b9",
+          "language": "zh-cn",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722117ST05-017.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "source": "bandai",
+          "twinOf": "ST05-017",
           "finishes": [
             "nonfoil"
           ]

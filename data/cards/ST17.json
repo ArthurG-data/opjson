@@ -92,7 +92,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802131
-          }
+          },
+          "artist": "Morechand"
         },
         {
           "id": "ST17-001~fr",
@@ -109,7 +110,8 @@
           "twinOf": "ST17-001",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Morechand"
         },
         {
           "id": "ST17-001~ko",
@@ -122,7 +124,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102201_2897708fca",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-001_c4104~zh-cn",
@@ -135,7 +138,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887410ST17-001.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -240,7 +244,10 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Morechand"
+          "artist": "Morechand",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST17-002_r1",
@@ -270,7 +277,8 @@
             "reprint"
           ],
           "artist": "Yuu Shimotsuki",
-          "artOf": "ST17-002"
+          "artOf": "ST17-002",
+          "isReprint": true
         },
         {
           "id": "ST17-002~ja",
@@ -290,7 +298,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802132
-          }
+          },
+          "artist": "Yuu Shimotsuki"
         },
         {
           "id": "ST17-002_p1~ja",
@@ -307,7 +316,14 @@
           "twinOf": "ST17-002_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST17-002_r1~ja",
@@ -324,7 +340,9 @@
           "twinOf": "ST17-002_r1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yuu Shimotsuki",
+          "isReprint": true
         },
         {
           "id": "ST17-002~fr",
@@ -341,7 +359,8 @@
           "twinOf": "ST17-002",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yuu Shimotsuki"
         },
         {
           "id": "ST17-002_p1~fr",
@@ -358,7 +377,14 @@
           "twinOf": "ST17-002_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST17-002_r1~fr",
@@ -375,7 +401,9 @@
           "twinOf": "ST17-002_r1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yuu Shimotsuki",
+          "isReprint": true
         },
         {
           "id": "ST17-002~ko",
@@ -388,7 +416,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102216_03ec53073c",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-002_c4105~zh-cn",
@@ -401,7 +430,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887411ST17-002.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-002_c5209~zh-cn",
@@ -414,7 +444,11 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895779ST17-002_01.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST17-002_c5210~zh-cn",
@@ -427,7 +461,11 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895780ST17-002_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -539,7 +577,9 @@
               "category": "placement"
             }
           ],
-          "artist": "touge369"
+          "artist": "touge369",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "ST17-003_p2",
@@ -573,7 +613,9 @@
             }
           ],
           "artist": "shosuke",
-          "artOf": "ST17-003_p1"
+          "artOf": "ST17-003_p1",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "ST17-003_p3",
@@ -606,7 +648,8 @@
             }
           ],
           "artist": "SHINRA AGENCY Co. Ltd.",
-          "artOf": "ST17-003"
+          "artOf": "ST17-003",
+          "isReprint": true
         },
         {
           "id": "ST17-003_p4",
@@ -637,7 +680,8 @@
               "type": "retail_product",
               "category": "retail"
             }
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "ST17-003_r1",
@@ -667,7 +711,8 @@
             "reprint"
           ],
           "artist": "SHINRA AGENCY Co. Ltd.",
-          "artOf": "ST17-003"
+          "artOf": "ST17-003",
+          "isReprint": true
         },
         {
           "id": "ST17-003~tcg619210",
@@ -697,7 +742,9 @@
               "category": "program"
             }
           ],
-          "block": "3"
+          "block": "3",
+          "stamp": "Judge",
+          "isReprint": true
         },
         {
           "id": "ST17-003~ja",
@@ -717,7 +764,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802133
-          }
+          },
+          "artist": "shosuke"
         },
         {
           "id": "ST17-003_p1~ja",
@@ -734,7 +782,9 @@
           "twinOf": "ST17-003_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "touge369",
+          "isReprint": true
         },
         {
           "id": "ST17-003_p2~ja",
@@ -748,7 +798,18 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-003_p2.png",
           "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
           "source": "bandai",
-          "twinOf": "ST17-003_p3"
+          "twinOf": "ST17-003_p3",
+          "artist": "SHINRA AGENCY Co. Ltd.",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "finishes": [
+            "foil"
+          ],
+          "isReprint": true
         },
         {
           "id": "ST17-003_p3~ja",
@@ -761,7 +822,8 @@
           "block": "3",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-003_p3.png",
           "cardSet": "ONE PIECE カードゲーム China 2nd ANNIVERSARY SET",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-003_r1~ja",
@@ -778,7 +840,9 @@
           "twinOf": "ST17-003_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "SHINRA AGENCY Co. Ltd.",
+          "isReprint": true
         },
         {
           "id": "ST17-003~fr",
@@ -795,7 +859,8 @@
           "twinOf": "ST17-003",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "shosuke"
         },
         {
           "id": "ST17-003_p1~fr",
@@ -808,7 +873,11 @@
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-003_p1.webp",
           "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST17-003_r1~fr",
@@ -825,7 +894,9 @@
           "twinOf": "ST17-003_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "SHINRA AGENCY Co. Ltd.",
+          "isReprint": true
         },
         {
           "id": "ST17-003~ko",
@@ -838,7 +909,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102255_8ceda4eec2",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-003_c4106~zh-cn",
@@ -851,7 +923,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887413ST17-003.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-003_c4136~zh-cn",
@@ -864,7 +937,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1734596770673ST17-003_d.jpg",
           "cardSet": "航海王卡牌对战 两周年纪念限定套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-003_c5211~zh-cn",
@@ -877,7 +951,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895781ST17-003_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-003_c5212~zh-cn",
@@ -890,7 +965,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895782ST17-003_03.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-003_c5933~zh-cn",
@@ -903,7 +979,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943030ST17-003_04.png",
           "cardSet": "航海王卡牌对战 Special Card Set vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -987,7 +1064,7 @@
           "versionId": "7aa2f5fc-baad-55f5-9c87-19c0e5dfe9a6",
           "illustrationId": "a56a7e08-4882-5a93-bbc7-1331acdd5a5c",
           "set": "EB05",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-004_p1.png",
           "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
@@ -1009,7 +1086,10 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Peach Momoko"
+          "artist": "Peach Momoko",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST17-004~tcg623069",
@@ -1043,7 +1123,8 @@
               "category": "foil-pattern"
             }
           ],
-          "block": "3"
+          "block": "3",
+          "isReprint": true
         },
         {
           "id": "ST17-004~tcg712035",
@@ -1073,7 +1154,8 @@
               "category": "retail"
             }
           ],
-          "block": "3"
+          "block": "3",
+          "isReprint": true
         },
         {
           "id": "ST17-004~ja",
@@ -1093,7 +1175,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802134
-          }
+          },
+          "artist": "Misa Matoki"
         },
         {
           "id": "ST17-004_p1~ja",
@@ -1106,7 +1189,8 @@
           "block": "3",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-004_p1.png",
           "cardSet": "プレミアムブースター ONE PIECE CARD THE BEST ストレージボックスセット",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-004_p2~ja",
@@ -1119,7 +1203,8 @@
           "block": "3",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-004_p2.png",
           "cardSet": "プレミアムブースター ONE PIECE CARD THE BEST ストレージボックスセット",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-004_p3~ja",
@@ -1128,7 +1213,7 @@
           "illustrationId": "a56a7e08-4882-5a93-bbc7-1331acdd5a5c",
           "language": "ja",
           "set": "EB05",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-004_p3.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
@@ -1136,7 +1221,17 @@
           "twinOf": "ST17-004_p1",
           "identifiers": {
             "cardmarketProductId": 924757
-          }
+          },
+          "artist": "Peach Momoko",
+          "treatments": [
+            "sp"
+          ],
+          "finishes": [
+            "foil"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST17-004~fr",
@@ -1153,7 +1248,8 @@
           "twinOf": "ST17-004",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         },
         {
           "id": "ST17-004_p1~fr",
@@ -1166,7 +1262,8 @@
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-004_p1.webp",
           "cardSet": "Promo Pack Vol.0",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-004_p2~fr",
@@ -1179,7 +1276,8 @@
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-004_p2.webp",
           "cardSet": "Promo Pack Vol.0",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-004_p3~fr",
@@ -1188,11 +1286,20 @@
           "illustrationId": "0dfe48b2-414a-5f1d-b6ba-18999d8622e6",
           "language": "fr",
           "set": "EB05",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-004_p3.webp",
           "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST17-004~ko",
@@ -1205,7 +1312,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102322_5de349fc05",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-004_c4107~zh-cn",
@@ -1218,7 +1326,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887415ST17-004.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-004_c4301~zh-cn",
@@ -1231,7 +1340,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1736149379573ST17-004_01.png",
           "cardSet": "5包现开赛特典包",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-004_c7160~zh-cn",
@@ -1240,11 +1350,20 @@
           "illustrationId": "e0f002ef-80f8-5574-b509-c7dd04930fb8",
           "language": "zh-cn",
           "set": "EB05",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/79ee56ea11674fab9ae98005f126e06b/ST17-004_02.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -1354,7 +1473,8 @@
             }
           ],
           "artist": "Hayaken-sarena",
-          "artOf": "ST17-005"
+          "artOf": "ST17-005",
+          "isReprint": true
         },
         {
           "id": "ST17-005_p2",
@@ -1386,7 +1506,8 @@
               "category": "retail"
             }
           ],
-          "artist": "Anderson"
+          "artist": "Anderson",
+          "isReprint": true
         },
         {
           "id": "ST17-005_r1",
@@ -1413,7 +1534,8 @@
             "distance": 3
           },
           "artist": "Hayaken-sarena",
-          "artOf": "ST17-005"
+          "artOf": "ST17-005",
+          "isReprint": true
         },
         {
           "id": "ST17-005~tcg668204",
@@ -1443,7 +1565,9 @@
               "category": "program"
             }
           ],
-          "block": "3"
+          "block": "3",
+          "stamp": "Judge",
+          "isReprint": true
         },
         {
           "id": "ST17-005~ja",
@@ -1463,7 +1587,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802135
-          }
+          },
+          "artist": "Hayaken-sarena"
         },
         {
           "id": "ST17-005_p1~ja",
@@ -1480,7 +1605,15 @@
           "twinOf": "ST17-005_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hayaken-sarena",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST17-005_p2~ja",
@@ -1497,7 +1630,9 @@
           "twinOf": "ST17-005_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Anderson",
+          "isReprint": true
         },
         {
           "id": "ST17-005_r1~ja",
@@ -1514,7 +1649,9 @@
           "twinOf": "ST17-005_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Hayaken-sarena",
+          "isReprint": true
         },
         {
           "id": "ST17-005~fr",
@@ -1531,7 +1668,8 @@
           "twinOf": "ST17-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Hayaken-sarena"
         },
         {
           "id": "ST17-005_p1~fr",
@@ -1548,7 +1686,15 @@
           "twinOf": "ST17-005_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hayaken-sarena",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST17-005_r1~fr",
@@ -1565,7 +1711,9 @@
           "twinOf": "ST17-005_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Hayaken-sarena",
+          "isReprint": true
         },
         {
           "id": "ST17-005~ko",
@@ -1578,7 +1726,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102331_b80a44faaf",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-005_c4108~zh-cn",
@@ -1591,7 +1740,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887416ST17-005.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-005_c4137~zh-cn",
@@ -1604,7 +1754,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1734596887340ST17-005_d.jpg",
           "cardSet": "航海王卡牌对战 两周年纪念限定套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-005_c5213~zh-cn",
@@ -1617,7 +1768,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895783ST17-005_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST17-005_c5214~zh-cn",
@@ -1630,7 +1782,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895783ST17-005_03.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     }

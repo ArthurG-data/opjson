@@ -102,7 +102,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "otton"
+          "artist": "otton",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-001_p2",
@@ -129,7 +131,13 @@
             "match": "image-only-candidate",
             "distance": 0
           },
-          "artist": "NIJIMAARC"
+          "artist": "NIJIMAARC",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB03-001~ja",
@@ -146,7 +154,8 @@
           "twinOf": "EB03-001",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Sunohara"
         },
         {
           "id": "EB03-001_p1~ja",
@@ -163,7 +172,13 @@
           "twinOf": "EB03-001_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "otton",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-001_p2~ja",
@@ -183,7 +198,14 @@
           ],
           "identifiers": {
             "cardmarketProductId": 924758
-          }
+          },
+          "artist": "NIJIMAARC",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB03-001~fr",
@@ -200,7 +222,8 @@
           "twinOf": "EB03-001",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Sunohara"
         },
         {
           "id": "EB03-001_p1~fr",
@@ -217,7 +240,13 @@
           "twinOf": "EB03-001_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "otton",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-001_p2~fr",
@@ -234,7 +263,14 @@
           "twinOf": "EB03-001_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "NIJIMAARC",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "EB03-001~ko",
@@ -251,7 +287,8 @@
           "twinOf": "EB03-001",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Sunohara"
         },
         {
           "id": "EB03-001_p1~ko",
@@ -268,7 +305,13 @@
           "twinOf": "EB03-001_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "otton",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-001_c5613~zh-cn",
@@ -307,7 +350,8 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/a6ce2c391b774199be77a01f21800328/EB03-001_02.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -383,7 +427,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858273
-          }
+          },
+          "artist": "kicori"
         },
         {
           "id": "EB03-002~fr",
@@ -400,7 +445,8 @@
           "twinOf": "EB03-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kicori"
         },
         {
           "id": "EB03-002~ko",
@@ -417,7 +463,8 @@
           "twinOf": "EB03-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kicori"
         },
         {
           "id": "EB03-002_c5615~zh-cn",
@@ -434,7 +481,8 @@
           "twinOf": "EB03-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kicori"
         }
       ]
     },
@@ -536,7 +584,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Sunohara"
+          "artist": "Sunohara",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-003_p2",
@@ -544,7 +594,7 @@
           "versionId": "6a1e4bdd-f6d0-5a75-9186-31e83ca3d33d",
           "illustrationId": "8b486210-03ba-54df-846b-6a985e3fdf22",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB03-003_p2.png",
           "cardSet": "-ONE PIECE HEROINES EDITION- [EB-03]",
@@ -565,7 +615,9 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Hashimoto Q"
+          "artist": "Hashimoto Q",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-003~ja",
@@ -582,7 +634,8 @@
           "twinOf": "EB03-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "NAKAuMA"
         },
         {
           "id": "EB03-003_p1~ja",
@@ -599,7 +652,13 @@
           "twinOf": "EB03-003_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Sunohara",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-003_p2~ja",
@@ -608,7 +667,7 @@
           "illustrationId": "8b486210-03ba-54df-846b-6a985e3fdf22",
           "language": "ja",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB03-003_p2.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition【EB-03】",
@@ -616,7 +675,13 @@
           "twinOf": "EB03-003_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-003~fr",
@@ -633,7 +698,8 @@
           "twinOf": "EB03-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "NAKAuMA"
         },
         {
           "id": "EB03-003_p1~fr",
@@ -650,7 +716,13 @@
           "twinOf": "EB03-003_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Sunohara",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-003_p2~fr",
@@ -659,7 +731,7 @@
           "illustrationId": "8b486210-03ba-54df-846b-6a985e3fdf22",
           "language": "fr",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB03-003_p2.webp",
           "cardSet": "-ONE PIECE HEROINES EDITION- [EB-03]",
@@ -667,7 +739,13 @@
           "twinOf": "EB03-003_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-003~ko",
@@ -684,7 +762,8 @@
           "twinOf": "EB03-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "NAKAuMA"
         },
         {
           "id": "EB03-003_p1~ko",
@@ -701,7 +780,13 @@
           "twinOf": "EB03-003_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Sunohara",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-003_p2~ko",
@@ -710,7 +795,7 @@
           "illustrationId": "8b486210-03ba-54df-846b-6a985e3fdf22",
           "language": "ko",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260720_134114_8aa844c7a7fc41628f38a5b99b19dc3d",
           "cardSet": "[EBK-03] 엑스트라 부스터 팩 ONE PIECE Heroines Edition",
@@ -718,7 +803,13 @@
           "twinOf": "EB03-003_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-003_c5616~zh-cn",
@@ -731,7 +822,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503753EB03-003.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-003_c5617~zh-cn",
@@ -744,7 +838,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503753EB03-003_01.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-003_c5618~zh-cn",
@@ -753,11 +850,19 @@
           "illustrationId": "fab991e1-a104-5c90-bc14-e410da299292",
           "language": "zh-cn",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503754EB03-003_02.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -854,7 +959,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858276
-          }
+          },
+          "artist": "Ryuda"
         },
         {
           "id": "EB03-004~fr",
@@ -871,7 +977,8 @@
           "twinOf": "EB03-004",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Ryuda"
         },
         {
           "id": "EB03-004~ko",
@@ -888,7 +995,8 @@
           "twinOf": "EB03-004",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Ryuda"
         },
         {
           "id": "EB03-004_c5619~zh-cn",
@@ -905,7 +1013,8 @@
           "twinOf": "EB03-004",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Ryuda"
         }
       ]
     },
@@ -999,7 +1108,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858277
-          }
+          },
+          "artist": "sacanahen"
         },
         {
           "id": "EB03-005~fr",
@@ -1016,7 +1126,8 @@
           "twinOf": "EB03-005",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "sacanahen"
         },
         {
           "id": "EB03-005~ko",
@@ -1033,7 +1144,8 @@
           "twinOf": "EB03-005",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "sacanahen"
         },
         {
           "id": "EB03-005_c5620~zh-cn",
@@ -1050,7 +1162,8 @@
           "twinOf": "EB03-005",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "sacanahen"
         }
       ]
     },
@@ -1158,7 +1271,8 @@
               "type": "retail_product",
               "category": "retail"
             }
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "EB03-006~tcg727951",
@@ -1182,7 +1296,8 @@
           "finishes": [
             "nonfoil"
           ],
-          "block": "4"
+          "block": "4",
+          "isReprint": true
         },
         {
           "id": "EB03-006~tcg727952",
@@ -1212,7 +1327,9 @@
               "category": "placement"
             }
           ],
-          "block": "4"
+          "block": "4",
+          "stamp": "Winner",
+          "isReprint": true
         },
         {
           "id": "EB03-006~ja",
@@ -1232,7 +1349,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858278
-          }
+          },
+          "artist": "Haru Miyajima"
         },
         {
           "id": "EB03-006_p1~ja",
@@ -1245,7 +1363,8 @@
           "block": "4",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB03-006_p1.png",
           "cardSet": "プロモーションパックEX Vol.4",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB03-006~fr",
@@ -1262,7 +1381,8 @@
           "twinOf": "EB03-006",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Haru Miyajima"
         },
         {
           "id": "EB03-006~ko",
@@ -1279,7 +1399,8 @@
           "twinOf": "EB03-006",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Haru Miyajima"
         },
         {
           "id": "EB03-006_c5621~zh-cn",
@@ -1296,7 +1417,8 @@
           "twinOf": "EB03-006",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Haru Miyajima"
         },
         {
           "id": "EB03-006_c6998~zh-cn",
@@ -1309,7 +1431,8 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/5125693048304c77bd19b725e78ac247.png",
           "cardSet": "宣传卡",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -1406,7 +1529,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858279
-          }
+          },
+          "artist": "Sunohara"
         },
         {
           "id": "EB03-007~fr",
@@ -1423,7 +1547,8 @@
           "twinOf": "EB03-007",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Sunohara"
         },
         {
           "id": "EB03-007~ko",
@@ -1440,7 +1565,8 @@
           "twinOf": "EB03-007",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Sunohara"
         },
         {
           "id": "EB03-007_c5622~zh-cn",
@@ -1457,7 +1583,8 @@
           "twinOf": "EB03-007",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Sunohara"
         }
       ]
     },
@@ -1563,7 +1690,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "NAKAuMA"
+          "artist": "NAKAuMA",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-008~ja",
@@ -1580,7 +1709,8 @@
           "twinOf": "EB03-008",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Pisuke"
         },
         {
           "id": "EB03-008_p1~ja",
@@ -1597,7 +1727,13 @@
           "twinOf": "EB03-008_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "NAKAuMA",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-008~fr",
@@ -1614,7 +1750,8 @@
           "twinOf": "EB03-008",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Pisuke"
         },
         {
           "id": "EB03-008_p1~fr",
@@ -1631,7 +1768,13 @@
           "twinOf": "EB03-008_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "NAKAuMA",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-008~ko",
@@ -1648,7 +1791,8 @@
           "twinOf": "EB03-008",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Pisuke"
         },
         {
           "id": "EB03-008_p1~ko",
@@ -1665,7 +1809,13 @@
           "twinOf": "EB03-008_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "NAKAuMA",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-008_c5623~zh-cn",
@@ -1785,7 +1935,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858282
-          }
+          },
+          "artist": "Sunohara"
         },
         {
           "id": "EB03-009~fr",
@@ -1802,7 +1953,8 @@
           "twinOf": "EB03-009",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Sunohara"
         },
         {
           "id": "EB03-009~ko",
@@ -1819,7 +1971,8 @@
           "twinOf": "EB03-009",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Sunohara"
         },
         {
           "id": "EB03-009_c5625~zh-cn",
@@ -1836,7 +1989,8 @@
           "twinOf": "EB03-009",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Sunohara"
         }
       ]
     },
@@ -1933,7 +2087,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858283
-          }
+          },
+          "artist": "SHINRA AGENCY Co. Ltd."
         },
         {
           "id": "EB03-010~fr",
@@ -1950,7 +2105,8 @@
           "twinOf": "EB03-010",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SHINRA AGENCY Co. Ltd."
         },
         {
           "id": "EB03-010~ko",
@@ -1967,7 +2123,8 @@
           "twinOf": "EB03-010",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SHINRA AGENCY Co. Ltd."
         },
         {
           "id": "EB03-010_c5626~zh-cn",
@@ -1984,7 +2141,8 @@
           "twinOf": "EB03-010",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SHINRA AGENCY Co. Ltd."
         }
       ]
     },
@@ -2224,7 +2382,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858288
-          }
+          },
+          "artist": "SHINRA AGENCY Co. Ltd."
         },
         {
           "id": "EB03-012~fr",
@@ -2241,7 +2400,8 @@
           "twinOf": "EB03-012",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SHINRA AGENCY Co. Ltd."
         },
         {
           "id": "EB03-012~ko",
@@ -2258,7 +2418,8 @@
           "twinOf": "EB03-012",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SHINRA AGENCY Co. Ltd."
         },
         {
           "id": "EB03-012_c5628~zh-cn",
@@ -2275,7 +2436,8 @@
           "twinOf": "EB03-012",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SHINRA AGENCY Co. Ltd."
         }
       ]
     },
@@ -2379,7 +2541,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Ryuda"
+          "artist": "Ryuda",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-013~ja",
@@ -2396,7 +2560,8 @@
           "twinOf": "EB03-013",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou"
         },
         {
           "id": "EB03-013_p1~ja",
@@ -2413,7 +2578,13 @@
           "twinOf": "EB03-013_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Ryuda",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-013~fr",
@@ -2430,7 +2601,8 @@
           "twinOf": "EB03-013",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou"
         },
         {
           "id": "EB03-013_p1~fr",
@@ -2447,7 +2619,13 @@
           "twinOf": "EB03-013_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Ryuda",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-013~ko",
@@ -2464,7 +2642,8 @@
           "twinOf": "EB03-013",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou"
         },
         {
           "id": "EB03-013_p1~ko",
@@ -2481,7 +2660,13 @@
           "twinOf": "EB03-013_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Ryuda",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-013_c5629~zh-cn",
@@ -2520,7 +2705,8 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/aea818097a544afebae824f1d13f8b42/EB03-013_02.png",
           "cardSet": "限定商品收录卡牌",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -2615,7 +2801,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858291
-          }
+          },
+          "artist": "SHINRA AGENCY Co. Ltd."
         },
         {
           "id": "EB03-014~fr",
@@ -2632,7 +2819,8 @@
           "twinOf": "EB03-014",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "SHINRA AGENCY Co. Ltd."
         },
         {
           "id": "EB03-014~ko",
@@ -2649,7 +2837,8 @@
           "twinOf": "EB03-014",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "SHINRA AGENCY Co. Ltd."
         },
         {
           "id": "EB03-014_c5631~zh-cn",
@@ -2666,7 +2855,8 @@
           "twinOf": "EB03-014",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "SHINRA AGENCY Co. Ltd."
         }
       ]
     },
@@ -2761,7 +2951,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858292
-          }
+          },
+          "artist": "Haru Miyajima"
         },
         {
           "id": "EB03-015~fr",
@@ -2778,7 +2969,8 @@
           "twinOf": "EB03-015",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Haru Miyajima"
         },
         {
           "id": "EB03-015~ko",
@@ -2795,7 +2987,8 @@
           "twinOf": "EB03-015",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Haru Miyajima"
         },
         {
           "id": "EB03-015_c5632~zh-cn",
@@ -2812,7 +3005,8 @@
           "twinOf": "EB03-015",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Haru Miyajima"
         }
       ]
     },
@@ -2907,7 +3101,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858293
-          }
+          },
+          "artist": "Denim2"
         },
         {
           "id": "EB03-016~fr",
@@ -2924,7 +3119,8 @@
           "twinOf": "EB03-016",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Denim2"
         },
         {
           "id": "EB03-016~ko",
@@ -2941,7 +3137,8 @@
           "twinOf": "EB03-016",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Denim2"
         },
         {
           "id": "EB03-016_c5633~zh-cn",
@@ -2958,7 +3155,8 @@
           "twinOf": "EB03-016",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Denim2"
         }
       ]
     },
@@ -3054,7 +3252,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858294
-          }
+          },
+          "artist": "Samei Ikusa"
         },
         {
           "id": "EB03-017~fr",
@@ -3071,7 +3270,8 @@
           "twinOf": "EB03-017",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Samei Ikusa"
         },
         {
           "id": "EB03-017~ko",
@@ -3088,7 +3288,8 @@
           "twinOf": "EB03-017",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Samei Ikusa"
         },
         {
           "id": "EB03-017_c5634~zh-cn",
@@ -3105,7 +3306,8 @@
           "twinOf": "EB03-017",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Samei Ikusa"
         }
       ]
     },
@@ -3209,7 +3411,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Haru Miyajima"
+          "artist": "Haru Miyajima",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-018_p2",
@@ -3217,7 +3421,7 @@
           "versionId": "9fdfa276-3d90-5ea7-b770-b34e7ad1b9a3",
           "illustrationId": "568347f6-9270-5e1c-b4fa-6f489acca9ba",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB03-018_p2.png",
           "cardSet": "-ONE PIECE HEROINES EDITION- [EB-03]",
@@ -3238,7 +3442,9 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Denim2"
+          "artist": "Denim2",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-018~ja",
@@ -3255,7 +3461,8 @@
           "twinOf": "EB03-018",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hatori Kyoka"
         },
         {
           "id": "EB03-018_p1~ja",
@@ -3272,7 +3479,13 @@
           "twinOf": "EB03-018_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Haru Miyajima",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-018_p2~ja",
@@ -3281,7 +3494,7 @@
           "illustrationId": "568347f6-9270-5e1c-b4fa-6f489acca9ba",
           "language": "ja",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB03-018_p2.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition【EB-03】",
@@ -3289,7 +3502,13 @@
           "twinOf": "EB03-018_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Denim2",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-018~fr",
@@ -3306,7 +3525,8 @@
           "twinOf": "EB03-018",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hatori Kyoka"
         },
         {
           "id": "EB03-018_p1~fr",
@@ -3323,7 +3543,13 @@
           "twinOf": "EB03-018_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Haru Miyajima",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-018_p2~fr",
@@ -3332,7 +3558,7 @@
           "illustrationId": "568347f6-9270-5e1c-b4fa-6f489acca9ba",
           "language": "fr",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB03-018_p2.webp",
           "cardSet": "-ONE PIECE HEROINES EDITION- [EB-03]",
@@ -3340,7 +3566,13 @@
           "twinOf": "EB03-018_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Denim2",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-018~ko",
@@ -3357,7 +3589,8 @@
           "twinOf": "EB03-018",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hatori Kyoka"
         },
         {
           "id": "EB03-018_p1~ko",
@@ -3374,7 +3607,13 @@
           "twinOf": "EB03-018_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Haru Miyajima",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-018_p2~ko",
@@ -3383,7 +3622,7 @@
           "illustrationId": "568347f6-9270-5e1c-b4fa-6f489acca9ba",
           "language": "ko",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260720_134101_94bffd6d20de4033ad4832e1e0170230",
           "cardSet": "[EBK-03] 엑스트라 부스터 팩 ONE PIECE Heroines Edition",
@@ -3391,7 +3630,13 @@
           "twinOf": "EB03-018_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Denim2",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-018_c5635~zh-cn",
@@ -3404,7 +3649,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503769EB03-018.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-018_c5636~zh-cn",
@@ -3417,7 +3665,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503769EB03-018_01.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-018_c5637~zh-cn",
@@ -3426,11 +3677,19 @@
           "illustrationId": "662fb741-709b-5ddb-9b0a-97410eb6e12e",
           "language": "zh-cn",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503769EB03-018_02.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -3525,7 +3784,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858297
-          }
+          },
+          "artist": "COGA"
         },
         {
           "id": "EB03-019~fr",
@@ -3542,7 +3802,8 @@
           "twinOf": "EB03-019",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "COGA"
         },
         {
           "id": "EB03-019~ko",
@@ -3559,7 +3820,8 @@
           "twinOf": "EB03-019",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "COGA"
         },
         {
           "id": "EB03-019_c5638~zh-cn",
@@ -3576,7 +3838,8 @@
           "twinOf": "EB03-019",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "COGA"
         }
       ]
     },
@@ -3817,7 +4080,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858299
-          }
+          },
+          "artist": "Hatori Kyoka"
         },
         {
           "id": "EB03-021~fr",
@@ -3834,7 +4098,8 @@
           "twinOf": "EB03-021",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Hatori Kyoka"
         },
         {
           "id": "EB03-021~ko",
@@ -3851,7 +4116,8 @@
           "twinOf": "EB03-021",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Hatori Kyoka"
         },
         {
           "id": "EB03-021_c5640~zh-cn",
@@ -3868,7 +4134,8 @@
           "twinOf": "EB03-021",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Hatori Kyoka"
         }
       ]
     },
@@ -3964,7 +4231,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858300
-          }
+          },
+          "artist": "kicori"
         },
         {
           "id": "EB03-022~fr",
@@ -3981,7 +4249,8 @@
           "twinOf": "EB03-022",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kicori"
         },
         {
           "id": "EB03-022~ko",
@@ -3998,7 +4267,8 @@
           "twinOf": "EB03-022",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kicori"
         },
         {
           "id": "EB03-022_c5641~zh-cn",
@@ -4015,7 +4285,8 @@
           "twinOf": "EB03-022",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kicori"
         }
       ]
     },
@@ -4109,7 +4380,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858301
-          }
+          },
+          "artist": "Bashikou"
         },
         {
           "id": "EB03-023~fr",
@@ -4126,7 +4398,8 @@
           "twinOf": "EB03-023",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Bashikou"
         },
         {
           "id": "EB03-023~ko",
@@ -4143,7 +4416,8 @@
           "twinOf": "EB03-023",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Bashikou"
         },
         {
           "id": "EB03-023_c5642~zh-cn",
@@ -4160,7 +4434,8 @@
           "twinOf": "EB03-023",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Bashikou"
         }
       ]
     },
@@ -4264,7 +4539,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "NIJIMAARC"
+          "artist": "NIJIMAARC",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-024_p2",
@@ -4272,7 +4549,7 @@
           "versionId": "1ce6ac97-cd11-56da-b6a0-47ae2d302a14",
           "illustrationId": "742c1e03-b398-542f-abcd-d17fdfc530c4",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB03-024_p2.png",
           "cardSet": "-ONE PIECE HEROINES EDITION- [EB-03]",
@@ -4293,7 +4570,9 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Haru Miyajima"
+          "artist": "Haru Miyajima",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-024~ja",
@@ -4310,7 +4589,8 @@
           "twinOf": "EB03-024",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SHIE NANAHARA"
         },
         {
           "id": "EB03-024_p1~ja",
@@ -4327,7 +4607,13 @@
           "twinOf": "EB03-024_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "NIJIMAARC",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-024_p2~ja",
@@ -4336,7 +4622,7 @@
           "illustrationId": "742c1e03-b398-542f-abcd-d17fdfc530c4",
           "language": "ja",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB03-024_p2.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition【EB-03】",
@@ -4344,7 +4630,13 @@
           "twinOf": "EB03-024_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Haru Miyajima",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-024~fr",
@@ -4361,7 +4653,8 @@
           "twinOf": "EB03-024",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SHIE NANAHARA"
         },
         {
           "id": "EB03-024_p1~fr",
@@ -4378,7 +4671,13 @@
           "twinOf": "EB03-024_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "NIJIMAARC",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-024_p2~fr",
@@ -4387,7 +4686,7 @@
           "illustrationId": "742c1e03-b398-542f-abcd-d17fdfc530c4",
           "language": "fr",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB03-024_p2.webp",
           "cardSet": "-ONE PIECE HEROINES EDITION- [EB-03]",
@@ -4395,7 +4694,13 @@
           "twinOf": "EB03-024_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Haru Miyajima",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-024~ko",
@@ -4412,7 +4717,8 @@
           "twinOf": "EB03-024",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SHIE NANAHARA"
         },
         {
           "id": "EB03-024_p1~ko",
@@ -4429,7 +4735,13 @@
           "twinOf": "EB03-024_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "NIJIMAARC",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-024_p2~ko",
@@ -4438,7 +4750,7 @@
           "illustrationId": "742c1e03-b398-542f-abcd-d17fdfc530c4",
           "language": "ko",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260720_134319_ff4019d50bd44ab0a515da965099e812",
           "cardSet": "[EBK-03] 엑스트라 부스터 팩 ONE PIECE Heroines Edition",
@@ -4446,7 +4758,13 @@
           "twinOf": "EB03-024_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Haru Miyajima",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-024_c5643~zh-cn",
@@ -4459,7 +4777,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503771EB03-024.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-024_c5644~zh-cn",
@@ -4472,7 +4793,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503771EB03-024_01.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-024_c5645~zh-cn",
@@ -4481,11 +4805,19 @@
           "illustrationId": "b765a7db-12c3-57b6-a32f-67ccd1543831",
           "language": "zh-cn",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503771EB03-024_02.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -4588,7 +4920,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Hatori Kyoka"
+          "artist": "Hatori Kyoka",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-025_p2",
@@ -4619,7 +4953,8 @@
               "type": "retail_product",
               "category": "retail"
             }
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "EB03-025~ja",
@@ -4636,7 +4971,8 @@
           "twinOf": "EB03-025",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "phima"
         },
         {
           "id": "EB03-025_p1~ja",
@@ -4653,7 +4989,13 @@
           "twinOf": "EB03-025_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hatori Kyoka",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-025~fr",
@@ -4670,7 +5012,8 @@
           "twinOf": "EB03-025",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "phima"
         },
         {
           "id": "EB03-025_p1~fr",
@@ -4687,7 +5030,13 @@
           "twinOf": "EB03-025_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hatori Kyoka",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-025~ko",
@@ -4704,7 +5053,8 @@
           "twinOf": "EB03-025",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "phima"
         },
         {
           "id": "EB03-025_p1~ko",
@@ -4721,7 +5071,13 @@
           "twinOf": "EB03-025_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hatori Kyoka",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-025_c5646~zh-cn",
@@ -4852,7 +5208,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Hashimoto Q"
+          "artist": "Hashimoto Q",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-026_p2",
@@ -4860,7 +5218,7 @@
           "versionId": "ccadde3e-e3ae-5b92-84ef-746d567ed00c",
           "illustrationId": "5a010c03-8fff-5d0c-83e0-e3d039893409",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB03-026_p2.png",
           "cardSet": "-ONE PIECE HEROINES EDITION- [EB-03]",
@@ -4881,7 +5239,9 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Sunohara"
+          "artist": "Sunohara",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-026~ja",
@@ -4898,7 +5258,8 @@
           "twinOf": "EB03-026",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Akanegumo"
         },
         {
           "id": "EB03-026_p1~ja",
@@ -4915,7 +5276,13 @@
           "twinOf": "EB03-026_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-026_p2~ja",
@@ -4924,7 +5291,7 @@
           "illustrationId": "5a010c03-8fff-5d0c-83e0-e3d039893409",
           "language": "ja",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB03-026_p2.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition【EB-03】",
@@ -4932,7 +5299,13 @@
           "twinOf": "EB03-026_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Sunohara",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-026~fr",
@@ -4949,7 +5322,8 @@
           "twinOf": "EB03-026",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Akanegumo"
         },
         {
           "id": "EB03-026_p1~fr",
@@ -4966,7 +5340,13 @@
           "twinOf": "EB03-026_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-026_p2~fr",
@@ -4975,7 +5355,7 @@
           "illustrationId": "5a010c03-8fff-5d0c-83e0-e3d039893409",
           "language": "fr",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB03-026_p2.webp",
           "cardSet": "-ONE PIECE HEROINES EDITION- [EB-03]",
@@ -4983,7 +5363,13 @@
           "twinOf": "EB03-026_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Sunohara",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-026~ko",
@@ -5000,7 +5386,8 @@
           "twinOf": "EB03-026",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Akanegumo"
         },
         {
           "id": "EB03-026_p1~ko",
@@ -5017,7 +5404,13 @@
           "twinOf": "EB03-026_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-026_p2~ko",
@@ -5026,7 +5419,7 @@
           "illustrationId": "5a010c03-8fff-5d0c-83e0-e3d039893409",
           "language": "ko",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260720_134425_6d20d3a1422e4b2588bf98bb3b5d25cb",
           "cardSet": "[EBK-03] 엑스트라 부스터 팩 ONE PIECE Heroines Edition",
@@ -5034,7 +5427,13 @@
           "twinOf": "EB03-026_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Sunohara",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-026_c5648~zh-cn",
@@ -5047,7 +5446,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503772EB03-026.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-026_c5649~zh-cn",
@@ -5060,7 +5462,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503772EB03-026_01.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-026_c5650~zh-cn",
@@ -5069,11 +5474,19 @@
           "illustrationId": "adb6ea09-2fb9-5b71-a72c-8ae8fcaafcbe",
           "language": "zh-cn",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503773EB03-026_02.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -5168,7 +5581,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858308
-          }
+          },
+          "artist": "SHINRA AGENCY Co. Ltd."
         },
         {
           "id": "EB03-027_p1~ja",
@@ -5181,7 +5595,8 @@
           "block": "4",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB03-027_p1.png",
           "cardSet": "プロモーションパックEX Vol.4",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "EB03-027~fr",
@@ -5198,7 +5613,8 @@
           "twinOf": "EB03-027",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SHINRA AGENCY Co. Ltd."
         },
         {
           "id": "EB03-027~ko",
@@ -5215,7 +5631,8 @@
           "twinOf": "EB03-027",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SHINRA AGENCY Co. Ltd."
         },
         {
           "id": "EB03-027_c5651~zh-cn",
@@ -5232,7 +5649,8 @@
           "twinOf": "EB03-027",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "SHINRA AGENCY Co. Ltd."
         },
         {
           "id": "EB03-027_c6999~zh-cn",
@@ -5245,7 +5663,8 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/bd1f5c233d3a48f882c87e21700a1c65.png",
           "cardSet": "宣传卡",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -5340,7 +5759,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858309
-          }
+          },
+          "artist": "COGA"
         },
         {
           "id": "EB03-028~fr",
@@ -5357,7 +5777,8 @@
           "twinOf": "EB03-028",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "COGA"
         },
         {
           "id": "EB03-028~ko",
@@ -5374,7 +5795,8 @@
           "twinOf": "EB03-028",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "COGA"
         },
         {
           "id": "EB03-028_c5652~zh-cn",
@@ -5391,7 +5813,8 @@
           "twinOf": "EB03-028",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "COGA"
         }
       ]
     },
@@ -5608,7 +6031,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858311
-          }
+          },
+          "artist": "Yasushi Yamaguchi"
         },
         {
           "id": "EB03-030~fr",
@@ -5625,7 +6049,8 @@
           "twinOf": "EB03-030",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Yasushi Yamaguchi"
         },
         {
           "id": "EB03-030~ko",
@@ -5642,7 +6067,8 @@
           "twinOf": "EB03-030",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Yasushi Yamaguchi"
         },
         {
           "id": "EB03-030_c5654~zh-cn",
@@ -5659,7 +6085,8 @@
           "twinOf": "EB03-030",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Yasushi Yamaguchi"
         }
       ]
     },
@@ -5766,7 +6193,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "BISAI"
+          "artist": "BISAI",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-031_p2",
@@ -5774,7 +6203,7 @@
           "versionId": "94b15ecc-4e57-5815-9723-56bd1c14a701",
           "illustrationId": "544fd90d-ac25-5e6b-a312-3e55be485aad",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB03-031_p2.png",
           "cardSet": "-ONE PIECE HEROINES EDITION- [EB-03]",
@@ -5795,7 +6224,9 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Sunohara"
+          "artist": "Sunohara",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-031~ja",
@@ -5812,7 +6243,8 @@
           "twinOf": "EB03-031",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand"
         },
         {
           "id": "EB03-031_p1~ja",
@@ -5829,7 +6261,13 @@
           "twinOf": "EB03-031_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-031_p2~ja",
@@ -5838,7 +6276,7 @@
           "illustrationId": "544fd90d-ac25-5e6b-a312-3e55be485aad",
           "language": "ja",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB03-031_p2.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition【EB-03】",
@@ -5846,7 +6284,13 @@
           "twinOf": "EB03-031_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Sunohara",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-031~fr",
@@ -5863,7 +6307,8 @@
           "twinOf": "EB03-031",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand"
         },
         {
           "id": "EB03-031_p1~fr",
@@ -5880,7 +6325,13 @@
           "twinOf": "EB03-031_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-031_p2~fr",
@@ -5889,7 +6340,7 @@
           "illustrationId": "544fd90d-ac25-5e6b-a312-3e55be485aad",
           "language": "fr",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB03-031_p2.webp",
           "cardSet": "-ONE PIECE HEROINES EDITION- [EB-03]",
@@ -5897,7 +6348,13 @@
           "twinOf": "EB03-031_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Sunohara",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-031~ko",
@@ -5914,7 +6371,8 @@
           "twinOf": "EB03-031",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand"
         },
         {
           "id": "EB03-031_p1~ko",
@@ -5931,7 +6389,13 @@
           "twinOf": "EB03-031_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-031_p2~ko",
@@ -5940,7 +6404,7 @@
           "illustrationId": "544fd90d-ac25-5e6b-a312-3e55be485aad",
           "language": "ko",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260720_134613_ba8f649d71bd414e9dff89d431a3b950",
           "cardSet": "[EBK-03] 엑스트라 부스터 팩 ONE PIECE Heroines Edition",
@@ -5948,7 +6412,13 @@
           "twinOf": "EB03-031_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Sunohara",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-031_c5655~zh-cn",
@@ -5961,7 +6431,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503774EB03-031.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-031_c5656~zh-cn",
@@ -5974,7 +6447,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503775EB03-031_01.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-031_c5657~zh-cn",
@@ -5983,11 +6459,19 @@
           "illustrationId": "e7ec6d74-4304-55d4-981c-0e17f5e4da7b",
           "language": "zh-cn",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503775EB03-031_02.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -6083,7 +6567,8 @@
           "artOf": "EB03-032",
           "identifiers": {
             "cardmarketProductId": 900479
-          }
+          },
+          "isReprint": true
         },
         {
           "id": "EB03-032~ja",
@@ -6103,7 +6588,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858316
-          }
+          },
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "EB03-032_r1~ja",
@@ -6123,7 +6609,9 @@
           ],
           "identifiers": {
             "cardmarketProductId": 910944
-          }
+          },
+          "artist": "Koushi Rokushiro",
+          "isReprint": true
         },
         {
           "id": "EB03-032~fr",
@@ -6140,7 +6628,8 @@
           "twinOf": "EB03-032",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "EB03-032_r1~fr",
@@ -6157,7 +6646,9 @@
           "twinOf": "EB03-032_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro",
+          "isReprint": true
         },
         {
           "id": "EB03-032~ko",
@@ -6174,7 +6665,8 @@
           "twinOf": "EB03-032",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "EB03-032_c5658~zh-cn",
@@ -6191,7 +6683,8 @@
           "twinOf": "EB03-032",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "EB03-032_c6730~zh-cn",
@@ -6204,7 +6697,8 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1783250856724EB03-032_01.png",
           "cardSet": "基本卡组 红色蒙奇·D·路飞&紫色夏洛特·卡塔库栗【STC31&34】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -6300,7 +6794,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858317
-          }
+          },
+          "artist": "kankurou"
         },
         {
           "id": "EB03-033~fr",
@@ -6317,7 +6812,8 @@
           "twinOf": "EB03-033",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "EB03-033~ko",
@@ -6334,7 +6830,8 @@
           "twinOf": "EB03-033",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "EB03-033_c5659~zh-cn",
@@ -6351,7 +6848,8 @@
           "twinOf": "EB03-033",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         }
       ]
     },
@@ -6456,7 +6954,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Hokuyuu"
+          "artist": "Hokuyuu",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-034~ja",
@@ -6473,7 +6973,8 @@
           "twinOf": "EB03-034",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT."
         },
         {
           "id": "EB03-034_p1~ja",
@@ -6490,7 +6991,13 @@
           "twinOf": "EB03-034_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-034~fr",
@@ -6507,7 +7014,8 @@
           "twinOf": "EB03-034",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT."
         },
         {
           "id": "EB03-034_p1~fr",
@@ -6524,7 +7032,13 @@
           "twinOf": "EB03-034_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-034~ko",
@@ -6541,7 +7055,8 @@
           "twinOf": "EB03-034",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT."
         },
         {
           "id": "EB03-034_p1~ko",
@@ -6558,7 +7073,13 @@
           "twinOf": "EB03-034_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-034_c5660~zh-cn",
@@ -6687,7 +7208,9 @@
             "match": "image-only-candidate",
             "distance": 2
           },
-          "artOf": "EB03-035"
+          "artOf": "EB03-035",
+          "artist": "Koushi Rokushiro",
+          "isReprint": true
         },
         {
           "id": "EB03-035~ja",
@@ -6707,7 +7230,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858321
-          }
+          },
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "EB03-035_r1~ja",
@@ -6727,7 +7251,9 @@
           ],
           "identifiers": {
             "cardmarketProductId": 910945
-          }
+          },
+          "artist": "Koushi Rokushiro",
+          "isReprint": true
         },
         {
           "id": "EB03-035~fr",
@@ -6744,7 +7270,8 @@
           "twinOf": "EB03-035",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "EB03-035_r1~fr",
@@ -6761,7 +7288,9 @@
           "twinOf": "EB03-035_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro",
+          "isReprint": true
         },
         {
           "id": "EB03-035~ko",
@@ -6778,7 +7307,8 @@
           "twinOf": "EB03-035",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "EB03-035_c5662~zh-cn",
@@ -6795,7 +7325,8 @@
           "twinOf": "EB03-035",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "EB03-035_c6731~zh-cn",
@@ -6808,7 +7339,8 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1783250856725EB03-035_01.png",
           "cardSet": "基本卡组 红色蒙奇·D·路飞&紫色夏洛特·卡塔库栗【STC31&34】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -6904,7 +7436,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858323
-          }
+          },
+          "artist": "touge369"
         },
         {
           "id": "EB03-036~fr",
@@ -6921,7 +7454,8 @@
           "twinOf": "EB03-036",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "touge369"
         },
         {
           "id": "EB03-036~ko",
@@ -6938,7 +7472,8 @@
           "twinOf": "EB03-036",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "touge369"
         },
         {
           "id": "EB03-036_c5663~zh-cn",
@@ -6955,7 +7490,8 @@
           "twinOf": "EB03-036",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "touge369"
         }
       ]
     },
@@ -7050,7 +7586,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858324
-          }
+          },
+          "artist": "Misa Matoki"
         },
         {
           "id": "EB03-037~fr",
@@ -7067,7 +7604,8 @@
           "twinOf": "EB03-037",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         },
         {
           "id": "EB03-037~ko",
@@ -7084,7 +7622,8 @@
           "twinOf": "EB03-037",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         },
         {
           "id": "EB03-037_c5664~zh-cn",
@@ -7101,7 +7640,8 @@
           "twinOf": "EB03-037",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         }
       ]
     },
@@ -7338,7 +7878,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858326
-          }
+          },
+          "artist": "Yuu Shimotsuki"
         },
         {
           "id": "EB03-039~fr",
@@ -7355,7 +7896,8 @@
           "twinOf": "EB03-039",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yuu Shimotsuki"
         },
         {
           "id": "EB03-039~ko",
@@ -7372,7 +7914,8 @@
           "twinOf": "EB03-039",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yuu Shimotsuki"
         },
         {
           "id": "EB03-039_c5666~zh-cn",
@@ -7389,7 +7932,8 @@
           "twinOf": "EB03-039",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yuu Shimotsuki"
         }
       ]
     },
@@ -7464,7 +8008,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858327
-          }
+          },
+          "artist": "Morechand"
         },
         {
           "id": "EB03-040~fr",
@@ -7481,7 +8026,8 @@
           "twinOf": "EB03-040",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Morechand"
         },
         {
           "id": "EB03-040~ko",
@@ -7498,7 +8044,8 @@
           "twinOf": "EB03-040",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Morechand"
         },
         {
           "id": "EB03-040_c5667~zh-cn",
@@ -7515,7 +8062,8 @@
           "twinOf": "EB03-040",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Morechand"
         },
         {
           "id": "EB03-040_c7355~zh-cn",
@@ -7528,7 +8076,8 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/9766587aabad4120a46f6b50fdf15481/EB03-040_01.png",
           "cardSet": "限定商品收录卡牌",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -7632,7 +8181,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Morechand"
+          "artist": "Morechand",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-041~ja",
@@ -7649,7 +8200,8 @@
           "twinOf": "EB03-041",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "sho"
         },
         {
           "id": "EB03-041_p1~ja",
@@ -7666,7 +8218,13 @@
           "twinOf": "EB03-041_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-041~fr",
@@ -7683,7 +8241,8 @@
           "twinOf": "EB03-041",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "sho"
         },
         {
           "id": "EB03-041_p1~fr",
@@ -7700,7 +8259,13 @@
           "twinOf": "EB03-041_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-041~ko",
@@ -7717,7 +8282,8 @@
           "twinOf": "EB03-041",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "sho"
         },
         {
           "id": "EB03-041_p1~ko",
@@ -7734,7 +8300,13 @@
           "twinOf": "EB03-041_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-041_c5668~zh-cn",
@@ -7865,7 +8437,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Yuu Shimotsuki"
+          "artist": "Yuu Shimotsuki",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-042_p2",
@@ -7873,7 +8447,7 @@
           "versionId": "8c6c9b73-0d88-5290-9d79-f79b91939742",
           "illustrationId": "c40e99ef-d3f3-5242-9bf9-5c8ff236b3cb",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB03-042_p2.png",
           "cardSet": "-ONE PIECE HEROINES EDITION- [EB-03]",
@@ -7894,7 +8468,9 @@
           "treatments": [
             "sp"
           ],
-          "artist": "sacanahen"
+          "artist": "sacanahen",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-042_p3",
@@ -7925,7 +8501,8 @@
               "type": "retail_product",
               "category": "retail"
             }
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "EB03-042~ja",
@@ -7942,7 +8519,8 @@
           "twinOf": "EB03-042",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kou takase"
         },
         {
           "id": "EB03-042_p1~ja",
@@ -7959,7 +8537,13 @@
           "twinOf": "EB03-042_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yuu Shimotsuki",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-042_p2~ja",
@@ -7968,7 +8552,7 @@
           "illustrationId": "c40e99ef-d3f3-5242-9bf9-5c8ff236b3cb",
           "language": "ja",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB03-042_p2.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition【EB-03】",
@@ -7976,7 +8560,13 @@
           "twinOf": "EB03-042_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "sacanahen",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-042~fr",
@@ -7993,7 +8583,8 @@
           "twinOf": "EB03-042",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kou takase"
         },
         {
           "id": "EB03-042_p1~fr",
@@ -8010,7 +8601,13 @@
           "twinOf": "EB03-042_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yuu Shimotsuki",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-042_p2~fr",
@@ -8019,7 +8616,7 @@
           "illustrationId": "c40e99ef-d3f3-5242-9bf9-5c8ff236b3cb",
           "language": "fr",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB03-042_p2.webp",
           "cardSet": "-ONE PIECE HEROINES EDITION- [EB-03]",
@@ -8027,7 +8624,13 @@
           "twinOf": "EB03-042_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "sacanahen",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-042~ko",
@@ -8044,7 +8647,8 @@
           "twinOf": "EB03-042",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kou takase"
         },
         {
           "id": "EB03-042_p1~ko",
@@ -8061,7 +8665,13 @@
           "twinOf": "EB03-042_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yuu Shimotsuki",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-042_p2~ko",
@@ -8070,7 +8680,7 @@
           "illustrationId": "c40e99ef-d3f3-5242-9bf9-5c8ff236b3cb",
           "language": "ko",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260720_134949_427e6c5505d345fead83d1d4c186a9c0",
           "cardSet": "[EBK-03] 엑스트라 부스터 팩 ONE PIECE Heroines Edition",
@@ -8078,7 +8688,13 @@
           "twinOf": "EB03-042_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "sacanahen",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-042_c5670~zh-cn",
@@ -8091,7 +8707,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503778EB03-042.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-042_c5671~zh-cn",
@@ -8104,7 +8723,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503778EB03-042_01.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-042_c5672~zh-cn",
@@ -8113,11 +8735,19 @@
           "illustrationId": "9a1175c5-d666-50ab-ad8e-ca2a7f3a4b93",
           "language": "zh-cn",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503779EB03-042_02.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -8212,7 +8842,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858332
-          }
+          },
+          "artist": "Nijihayashi"
         },
         {
           "id": "EB03-043~fr",
@@ -8229,7 +8860,8 @@
           "twinOf": "EB03-043",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nijihayashi"
         },
         {
           "id": "EB03-043~ko",
@@ -8246,7 +8878,8 @@
           "twinOf": "EB03-043",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nijihayashi"
         },
         {
           "id": "EB03-043_c5673~zh-cn",
@@ -8263,7 +8896,8 @@
           "twinOf": "EB03-043",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nijihayashi"
         }
       ]
     },
@@ -8359,7 +8993,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858333
-          }
+          },
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "EB03-044~fr",
@@ -8376,7 +9011,8 @@
           "twinOf": "EB03-044",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "EB03-044~ko",
@@ -8393,7 +9029,8 @@
           "twinOf": "EB03-044",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "EB03-044_c5674~zh-cn",
@@ -8410,7 +9047,8 @@
           "twinOf": "EB03-044",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         }
       ]
     },
@@ -8514,7 +9152,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "DAI-XT."
+          "artist": "DAI-XT.",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-045_p2",
@@ -8522,7 +9162,7 @@
           "versionId": "b97ecb77-9c96-5afc-9f87-02e1f00f3067",
           "illustrationId": "4a4a2514-ca28-5822-919b-22395edb4d87",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB03-045_p2.png",
           "cardSet": "-ONE PIECE HEROINES EDITION- [EB-03]",
@@ -8543,7 +9183,9 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Bashikou"
+          "artist": "Bashikou",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-045~ja",
@@ -8560,7 +9202,8 @@
           "twinOf": "EB03-045",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu"
         },
         {
           "id": "EB03-045_p1~ja",
@@ -8577,7 +9220,13 @@
           "twinOf": "EB03-045_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT.",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-045_p2~ja",
@@ -8586,7 +9235,7 @@
           "illustrationId": "4a4a2514-ca28-5822-919b-22395edb4d87",
           "language": "ja",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB03-045_p2.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition【EB-03】",
@@ -8594,7 +9243,13 @@
           "twinOf": "EB03-045_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-045~fr",
@@ -8611,7 +9266,8 @@
           "twinOf": "EB03-045",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu"
         },
         {
           "id": "EB03-045_p1~fr",
@@ -8628,7 +9284,13 @@
           "twinOf": "EB03-045_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT.",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-045_p2~fr",
@@ -8637,7 +9299,7 @@
           "illustrationId": "4a4a2514-ca28-5822-919b-22395edb4d87",
           "language": "fr",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB03-045_p2.webp",
           "cardSet": "-ONE PIECE HEROINES EDITION- [EB-03]",
@@ -8645,7 +9307,13 @@
           "twinOf": "EB03-045_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-045~ko",
@@ -8662,7 +9330,8 @@
           "twinOf": "EB03-045",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu"
         },
         {
           "id": "EB03-045_p1~ko",
@@ -8679,7 +9348,13 @@
           "twinOf": "EB03-045_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT.",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-045_p2~ko",
@@ -8688,7 +9363,7 @@
           "illustrationId": "4a4a2514-ca28-5822-919b-22395edb4d87",
           "language": "ko",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260720_135052_52f9c720b3ed4d838f9d19f57faba31f",
           "cardSet": "[EBK-03] 엑스트라 부스터 팩 ONE PIECE Heroines Edition",
@@ -8696,7 +9371,13 @@
           "twinOf": "EB03-045_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-045_c5675~zh-cn",
@@ -8709,7 +9390,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503780EB03-045.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-045_c5676~zh-cn",
@@ -8722,7 +9406,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503780EB03-045_01.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-045_c5677~zh-cn",
@@ -8731,11 +9418,19 @@
           "illustrationId": "0fdbfc1c-2023-5f5b-9c60-51835ef1b52d",
           "language": "zh-cn",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503780EB03-045_02.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -8831,7 +9526,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858336
-          }
+          },
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "EB03-046~fr",
@@ -8848,7 +9544,8 @@
           "twinOf": "EB03-046",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "EB03-046~ko",
@@ -8865,7 +9562,8 @@
           "twinOf": "EB03-046",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "EB03-046_c5678~zh-cn",
@@ -8882,7 +9580,8 @@
           "twinOf": "EB03-046",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         }
       ]
     },
@@ -8978,7 +9677,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858337
-          }
+          },
+          "artist": "Misa Matoki"
         },
         {
           "id": "EB03-047~fr",
@@ -8995,7 +9695,8 @@
           "twinOf": "EB03-047",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         },
         {
           "id": "EB03-047~ko",
@@ -9012,7 +9713,8 @@
           "twinOf": "EB03-047",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         },
         {
           "id": "EB03-047_c5679~zh-cn",
@@ -9029,7 +9731,8 @@
           "twinOf": "EB03-047",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         }
       ]
     },
@@ -9135,7 +9838,8 @@
               "type": "retail_product",
               "category": "retail"
             }
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "EB03-048~ja",
@@ -9155,7 +9859,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858338
-          }
+          },
+          "artist": "DAI-XT."
         },
         {
           "id": "EB03-048~fr",
@@ -9172,7 +9877,8 @@
           "twinOf": "EB03-048",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT."
         },
         {
           "id": "EB03-048~ko",
@@ -9189,7 +9895,8 @@
           "twinOf": "EB03-048",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT."
         },
         {
           "id": "EB03-048_c5680~zh-cn",
@@ -9206,7 +9913,8 @@
           "twinOf": "EB03-048",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT."
         }
       ]
     },
@@ -9442,7 +10150,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858340
-          }
+          },
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "EB03-050~fr",
@@ -9459,7 +10168,8 @@
           "twinOf": "EB03-050",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "EB03-050~ko",
@@ -9476,7 +10186,8 @@
           "twinOf": "EB03-050",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "EB03-050_c5682~zh-cn",
@@ -9493,7 +10204,8 @@
           "twinOf": "EB03-050",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         }
       ]
     },
@@ -9588,7 +10300,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858341
-          }
+          },
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "EB03-051~fr",
@@ -9605,7 +10318,8 @@
           "twinOf": "EB03-051",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "EB03-051~ko",
@@ -9622,7 +10336,8 @@
           "twinOf": "EB03-051",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "EB03-051_c5683~zh-cn",
@@ -9639,7 +10354,8 @@
           "twinOf": "EB03-051",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         }
       ]
     },
@@ -9746,7 +10462,8 @@
               "category": "retail"
             }
           ],
-          "artist": "Sunohara"
+          "artist": "Sunohara",
+          "isReprint": true
         },
         {
           "id": "EB03-052~ja",
@@ -9766,7 +10483,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858342
-          }
+          },
+          "artist": "Kaito Shibano"
         },
         {
           "id": "EB03-052~fr",
@@ -9783,7 +10501,8 @@
           "twinOf": "EB03-052",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Kaito Shibano"
         },
         {
           "id": "EB03-052~ko",
@@ -9800,7 +10519,8 @@
           "twinOf": "EB03-052",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Kaito Shibano"
         },
         {
           "id": "EB03-052_c5684~zh-cn",
@@ -9817,7 +10537,8 @@
           "twinOf": "EB03-052",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Kaito Shibano"
         },
         {
           "id": "EB03-052_c7330~zh-cn",
@@ -9830,7 +10551,8 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/dad9cd6e6a404036ac262a4da48522bb/EB03-052_01.png",
           "cardSet": "宣传卡",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -9934,7 +10656,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "kou takase"
+          "artist": "kou takase",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-053_p2",
@@ -9942,7 +10666,7 @@
           "versionId": "0190abe3-0c73-5b26-be96-a189815ca04f",
           "illustrationId": "574b368d-78e5-5d79-aa5f-2d3014ffd827",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB03-053_p2.png",
           "cardSet": "-ONE PIECE HEROINES EDITION- [EB-03]",
@@ -9963,7 +10687,9 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Naruse Uroko"
+          "artist": "Naruse Uroko",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-053~ja",
@@ -9980,7 +10706,8 @@
           "twinOf": "EB03-053",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "sho"
         },
         {
           "id": "EB03-053_p1~ja",
@@ -9997,7 +10724,13 @@
           "twinOf": "EB03-053_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kou takase",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-053_p2~ja",
@@ -10006,7 +10739,7 @@
           "illustrationId": "574b368d-78e5-5d79-aa5f-2d3014ffd827",
           "language": "ja",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB03-053_p2.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition【EB-03】",
@@ -10014,7 +10747,13 @@
           "twinOf": "EB03-053_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Naruse Uroko",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-053~fr",
@@ -10031,7 +10770,8 @@
           "twinOf": "EB03-053",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "sho"
         },
         {
           "id": "EB03-053_p1~fr",
@@ -10048,7 +10788,13 @@
           "twinOf": "EB03-053_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kou takase",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-053_p2~fr",
@@ -10057,7 +10803,7 @@
           "illustrationId": "574b368d-78e5-5d79-aa5f-2d3014ffd827",
           "language": "fr",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB03-053_p2.webp",
           "cardSet": "-ONE PIECE HEROINES EDITION- [EB-03]",
@@ -10065,7 +10811,13 @@
           "twinOf": "EB03-053_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Naruse Uroko",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-053~ko",
@@ -10082,7 +10834,8 @@
           "twinOf": "EB03-053",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "sho"
         },
         {
           "id": "EB03-053_p1~ko",
@@ -10099,7 +10852,13 @@
           "twinOf": "EB03-053_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kou takase",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-053_p2~ko",
@@ -10108,7 +10867,7 @@
           "illustrationId": "574b368d-78e5-5d79-aa5f-2d3014ffd827",
           "language": "ko",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260720_135257_ebe86206a94e432a9831953087efacf9",
           "cardSet": "[EBK-03] 엑스트라 부스터 팩 ONE PIECE Heroines Edition",
@@ -10116,7 +10875,13 @@
           "twinOf": "EB03-053_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Naruse Uroko",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-053_c5685~zh-cn",
@@ -10129,7 +10894,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503782EB03-053.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-053_c5686~zh-cn",
@@ -10142,7 +10910,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503782EB03-053_01.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-053_c5687~zh-cn",
@@ -10151,11 +10922,19 @@
           "illustrationId": "95925757-816e-58d7-a16a-0479bd598e61",
           "language": "zh-cn",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503782EB03-053_02.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -10265,7 +11044,8 @@
               "category": "event"
             }
           ],
-          "block": "4"
+          "block": "4",
+          "isReprint": true
         },
         {
           "id": "EB03-054~ja",
@@ -10285,7 +11065,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858345
-          }
+          },
+          "artist": "kankurou"
         },
         {
           "id": "EB03-054~fr",
@@ -10302,7 +11083,8 @@
           "twinOf": "EB03-054",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "EB03-054~ko",
@@ -10319,7 +11101,8 @@
           "twinOf": "EB03-054",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "EB03-054_c5688~zh-cn",
@@ -10336,7 +11119,8 @@
           "twinOf": "EB03-054",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         }
       ]
     },
@@ -10440,7 +11224,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Nijihayashi"
+          "artist": "Nijihayashi",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-055_p2",
@@ -10448,7 +11234,7 @@
           "versionId": "31ed7c6a-6729-5072-8abf-8ab7499037f7",
           "illustrationId": "b3af61f2-4973-5a06-aac0-33ddbfc53d54",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/EB03-055_p2.png",
           "cardSet": "-ONE PIECE HEROINES EDITION- [EB-03]",
@@ -10469,7 +11255,9 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Hashimoto Q"
+          "artist": "Hashimoto Q",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-055~ja",
@@ -10486,7 +11274,8 @@
           "twinOf": "EB03-055",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "EB03-055_p1~ja",
@@ -10503,7 +11292,13 @@
           "twinOf": "EB03-055_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nijihayashi",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-055_p2~ja",
@@ -10512,7 +11307,7 @@
           "illustrationId": "b3af61f2-4973-5a06-aac0-33ddbfc53d54",
           "language": "ja",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/EB03-055_p2.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition【EB-03】",
@@ -10520,7 +11315,13 @@
           "twinOf": "EB03-055_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-055~fr",
@@ -10537,7 +11338,8 @@
           "twinOf": "EB03-055",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "EB03-055_p1~fr",
@@ -10554,7 +11356,13 @@
           "twinOf": "EB03-055_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nijihayashi",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-055_p2~fr",
@@ -10563,7 +11371,7 @@
           "illustrationId": "b3af61f2-4973-5a06-aac0-33ddbfc53d54",
           "language": "fr",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/EB03-055_p2.webp",
           "cardSet": "-ONE PIECE HEROINES EDITION- [EB-03]",
@@ -10571,7 +11379,13 @@
           "twinOf": "EB03-055_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-055~ko",
@@ -10588,7 +11402,8 @@
           "twinOf": "EB03-055",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "EB03-055_p1~ko",
@@ -10605,7 +11420,13 @@
           "twinOf": "EB03-055_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nijihayashi",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-055_p2~ko",
@@ -10614,7 +11435,7 @@
           "illustrationId": "b3af61f2-4973-5a06-aac0-33ddbfc53d54",
           "language": "ko",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260720_135343_d8bd36c70c584b3c92bf4365911fdf46",
           "cardSet": "[EBK-03] 엑스트라 부스터 팩 ONE PIECE Heroines Edition",
@@ -10622,7 +11443,13 @@
           "twinOf": "EB03-055_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-055_c5689~zh-cn",
@@ -10635,7 +11462,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503783EB03-055.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-055_c5690~zh-cn",
@@ -10648,7 +11478,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503783EB03-055_01.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-055_c5691~zh-cn",
@@ -10657,11 +11490,19 @@
           "illustrationId": "bf701ded-570e-5994-aa22-101564d42adf",
           "language": "zh-cn",
           "set": "EB03",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503783EB03-055_02.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -10756,7 +11597,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858348
-          }
+          },
+          "artist": "touge369"
         },
         {
           "id": "EB03-056~fr",
@@ -10773,7 +11615,8 @@
           "twinOf": "EB03-056",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "touge369"
         },
         {
           "id": "EB03-056~ko",
@@ -10790,7 +11633,8 @@
           "twinOf": "EB03-056",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "touge369"
         },
         {
           "id": "EB03-056_c5692~zh-cn",
@@ -10807,7 +11651,8 @@
           "twinOf": "EB03-056",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "touge369"
         }
       ]
     },
@@ -10911,7 +11756,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Shishizaru"
+          "artist": "Shishizaru",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-057~ja",
@@ -10928,7 +11775,8 @@
           "twinOf": "EB03-057",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yosuke Adachi"
         },
         {
           "id": "EB03-057_p1~ja",
@@ -10945,7 +11793,13 @@
           "twinOf": "EB03-057_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Shishizaru",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-057~fr",
@@ -10962,7 +11816,8 @@
           "twinOf": "EB03-057",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yosuke Adachi"
         },
         {
           "id": "EB03-057_p1~fr",
@@ -10979,7 +11834,13 @@
           "twinOf": "EB03-057_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Shishizaru",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-057~ko",
@@ -10996,7 +11857,8 @@
           "twinOf": "EB03-057",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yosuke Adachi"
         },
         {
           "id": "EB03-057_p1~ko",
@@ -11013,7 +11875,13 @@
           "twinOf": "EB03-057_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Shishizaru",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-057_c5693~zh-cn",
@@ -11142,7 +12010,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858351
-          }
+          },
+          "artist": "Hagane Tsurugi"
         },
         {
           "id": "EB03-058~fr",
@@ -11159,7 +12028,8 @@
           "twinOf": "EB03-058",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hagane Tsurugi"
         },
         {
           "id": "EB03-058~ko",
@@ -11176,7 +12046,8 @@
           "twinOf": "EB03-058",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hagane Tsurugi"
         },
         {
           "id": "EB03-058_c5695~zh-cn",
@@ -11193,7 +12064,8 @@
           "twinOf": "EB03-058",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hagane Tsurugi"
         }
       ]
     },
@@ -11295,7 +12167,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 858352
-          }
+          },
+          "artist": "Misa Matoki"
         },
         {
           "id": "EB03-059~fr",
@@ -11312,7 +12185,8 @@
           "twinOf": "EB03-059",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         },
         {
           "id": "EB03-059~ko",
@@ -11329,7 +12203,8 @@
           "twinOf": "EB03-059",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         },
         {
           "id": "EB03-059_c5696~zh-cn",
@@ -11346,7 +12221,8 @@
           "twinOf": "EB03-059",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         }
       ]
     },
@@ -11596,7 +12472,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "otton"
+          "artist": "otton",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-061_p2",
@@ -11624,7 +12502,9 @@
           },
           "treatments": [
             "manga"
-          ]
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-061~ja",
@@ -11641,7 +12521,8 @@
           "twinOf": "EB03-061",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "nuisuke"
         },
         {
           "id": "EB03-061_p1~ja",
@@ -11658,7 +12539,13 @@
           "twinOf": "EB03-061_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "otton",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-061_p2~ja",
@@ -11675,7 +12562,12 @@
           "twinOf": "EB03-061_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "treatments": [
+            "manga"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-061~fr",
@@ -11692,7 +12584,8 @@
           "twinOf": "EB03-061",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "nuisuke"
         },
         {
           "id": "EB03-061_p1~fr",
@@ -11709,7 +12602,13 @@
           "twinOf": "EB03-061_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "otton",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-061_p2~fr",
@@ -11726,7 +12625,12 @@
           "twinOf": "EB03-061_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "treatments": [
+            "manga"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-061~ko",
@@ -11743,7 +12647,8 @@
           "twinOf": "EB03-061",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "nuisuke"
         },
         {
           "id": "EB03-061_p1~ko",
@@ -11760,7 +12665,13 @@
           "twinOf": "EB03-061_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "otton",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-061_p2~ko",
@@ -11777,7 +12688,12 @@
           "twinOf": "EB03-061_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "treatments": [
+            "manga"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-061_c5698~zh-cn",
@@ -11790,7 +12706,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503785EB03-061.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-061_c5699~zh-cn",
@@ -11803,7 +12722,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503785EB03-061_01.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-061_c5700~zh-cn",
@@ -11816,7 +12738,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503785EB03-061_02.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -11920,7 +12845,9 @@
           "treatments": [
             "alternate_art"
           ],
-          "artist": "Akanegumo"
+          "artist": "Akanegumo",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-062~ja",
@@ -11937,7 +12864,8 @@
           "twinOf": "EB03-062",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Naruse Uroko"
         },
         {
           "id": "EB03-062_p1~ja",
@@ -11954,7 +12882,13 @@
           "twinOf": "EB03-062_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Akanegumo",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-062~fr",
@@ -11971,7 +12905,8 @@
           "twinOf": "EB03-062",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Naruse Uroko"
         },
         {
           "id": "EB03-062_p1~fr",
@@ -11988,7 +12923,13 @@
           "twinOf": "EB03-062_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Akanegumo",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-062~ko",
@@ -12005,7 +12946,8 @@
           "twinOf": "EB03-062",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Naruse Uroko"
         },
         {
           "id": "EB03-062_p1~ko",
@@ -12022,7 +12964,13 @@
           "twinOf": "EB03-062_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Akanegumo",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "EB03-062_c5701~zh-cn",
@@ -12035,7 +12983,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503786EB03-062.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "EB03-062_c5702~zh-cn",
@@ -12048,7 +12999,10 @@
           "block": "4",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1761622503786EB03-062_01.png",
           "cardSet": "特别补充包 ONE PIECE Heroines Edition【EBC-03】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     }

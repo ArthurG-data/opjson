@@ -10,8 +10,11 @@ from pathlib import Path
 
 from jsonschema import Draft202012Validator, FormatChecker
 
+import rarities
+
 ROOT = Path(__file__).resolve().parents[1]
 SETS = ROOT / "sets" / "sets.json"
+BLOCKS = ROOT / "sets" / "blocks.json"
 CARDS = ROOT / "data" / "cards"
 SEALED = ROOT / "data" / "sealed"
 RULES_DIR = ROOT / "rules"
@@ -45,6 +48,16 @@ def _schema(name: str) -> Draft202012Validator:
 def language(p: dict) -> str:
     """A printing's or product's language: one of LANGUAGES, defaulting to "en"."""
     return p.get("language", "en")
+
+
+def strip_lang_suffix(pid: str, lang: str | None = None) -> str:
+    """Strip a trailing ~<language> suffix from a non-English printing id."""
+    if lang is not None:
+        return pid.removesuffix(f"~{lang}") if lang != "en" else pid
+    for code in LANGUAGES:
+        if code != "en" and pid.endswith(f"~{code}"):
+            return pid.removesuffix(f"~{code}")
+    return pid
 
 
 def canonical_name(names: dict[str, str]) -> str | None:
@@ -153,6 +166,23 @@ def validate_translations(translations: dict) -> list[str]:
             for e in _schema("translations.schema.json").iter_errors(translations)]
 
 
+def load_blocks(path: Path = BLOCKS) -> dict | None:
+    """Load sets/blocks.json, or None when absent."""
+    if not path.exists():
+        return None
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def validate_blocks(blocks: dict) -> list[str]:
+    """Validate sets/blocks.json against schema/blocks.schema.json and check unique block ids."""
+    errors = [f"sets/blocks.json: {e.json_path}: {e.message}"
+              for e in _schema("blocks.schema.json").iter_errors(blocks)]
+    if not errors:
+        ids = collections.Counter(b["id"] for b in blocks["blocks"])
+        errors += [f"sets/blocks.json: block {bid} is listed {n} times" for bid, n in ids.items() if n > 1]
+    return errors
+
+
 def validate_rules(rules: dict[str, dict], card_numbers: set[str] | None = None) -> list[str]:
     """Validate rules, errata, and rulings against their JSON Schemas and verify every card reference exists."""
     errors: list[str] = []
@@ -210,6 +240,11 @@ def validate(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] |
                 break
             seen.add(cur)
             cur = parent_of.get(cur)
+        for cp in s.get("counterparts", []):
+            if cp not in set_ids:
+                errors.append(f"sets.json: set {s['id']} has counterpart {cp}, which is not a set")
+            elif cp == s["id"]:
+                errors.append(f"sets.json: set {s['id']} lists itself as a counterpart")
     group_owner: dict[int, str] = {}
     for s in sets:
         for gid in s.get("tcgplayerGroupIds", []):
@@ -390,21 +425,46 @@ def image_metadata(printing: dict) -> tuple[str, dict[str, str]]:
     return status, uris
 
 
+def _primary_language(s: dict) -> str:
+    """Canonical release language for a set: en if released in en, else first language in LANGUAGES."""
+    langs = {r["language"] for r in s.get("releases", [])}
+    return next((lang for lang in LANGUAGES if lang in langs), "en")
+
+
 def flatten(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] | None = None) -> dict[str, dict]:
     """{"sets": {id: set}, "cards": {number: card without printings}, "printings": {id: printing + card},
     "products": {id: sealed product}}. A card's id is its number, its key. Once stamped (tools/uuids.py), a printing
     also carries its card's UUID and oracleId, as Scryfall gives every card object its oracle_id, and a product's
-    card items their printing's UUID. The inputs are not changed."""
-    out = {"sets": {s["id"]: s for s in sets}, "cards": {}, "printings": {}, "products": {}}
+    card items their printing's UUID. Sets gain cardCount {base, total} and printings gain rarityTier, imageStatus,
+    and imageUris. The inputs are not changed."""
+    primary_lang = {s["id"]: _primary_language(s) for s in sets}
+    set_base_cards: dict[str, set[str]] = collections.defaultdict(set)
+    set_total_printings: collections.Counter[str] = collections.Counter()
+
+    out = {"sets": {}, "cards": {}, "printings": {}, "products": {}}
     for body in files.values():
         for card in body["cards"]:
-            out["cards"][card["number"]] = {"id": card["number"],
-                                            **{k: v for k, v in card.items() if k != "printings"}}
+            number = card["number"]
+            out["cards"][number] = {"id": number,
+                                    **{k: v for k, v in card.items() if k != "printings"}}
             ids = {k: card[f] for k, f in (("cardUuid", "uuid"), ("oracleId", "oracleId")) if f in card}
             for p in card["printings"]:
                 status, uris = image_metadata(p)
-                out["printings"][p["id"]] = {"card": card["number"], **ids, **p,
-                                             "imageStatus": status, "imageUris": uris}
+                extra: dict = {"imageStatus": status, "imageUris": uris}
+                if (rt := rarities.tier(p.get("rarity"))) is not None:
+                    extra["rarityTier"] = rt
+                out["printings"][p["id"]] = {"card": number, **ids, **p, **extra}
+                sid = p["set"]
+                if sid in primary_lang and language(p) == primary_lang[sid]:
+                    if number != "DON":
+                        set_base_cards[sid].add(number)
+                    set_total_printings[sid] += 1
+    for s in sets:
+        sid = s["id"]
+        out["sets"][sid] = {
+            **s,
+            "cardCount": {"base": len(set_base_cards[sid]), "total": set_total_printings[sid]},
+        }
     uuid_of = {pid: p["uuid"] for pid, p in out["printings"].items() if "uuid" in p}
     for body in (sealed or {}).values():
         for p in body["products"]:

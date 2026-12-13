@@ -90,8 +90,8 @@ _SETS = [{"id": "OP01", "type": "booster", "releases": [
 
 def _files():
     return {"OP01": {"cards": [{"number": "OP01-001", "name": "Zoro", "names": {"en": "Zoro"}, "category": "Leader",
-                                "printings": [{"id": "OP01-001", "set": "OP01", "image": "https://example.com/a.png",
-                                               "source": "bandai"}]}]}}
+                                "printings": [{"id": "OP01-001", "set": "OP01", "rarity": "L",
+                                               "image": "https://example.com/a.png", "source": "bandai"}]}]}}
 
 
 def _repo(tmp_path, monkeypatch):

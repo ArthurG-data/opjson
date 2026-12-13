@@ -101,7 +101,9 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "Hokuyuu"
+          "artist": "Hokuyuu",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-001_p2",
@@ -127,7 +129,8 @@
             "match": "image",
             "distance": 5
           },
-          "artist": "Bashikou"
+          "artist": "Bashikou",
+          "isReprint": true
         },
         {
           "id": "ST21-001_r1",
@@ -153,7 +156,8 @@
             "name": "Monkey.D.Luffy (ST21-001)",
             "match": "image-only-candidate",
             "distance": 3
-          }
+          },
+          "isReprint": true
         },
         {
           "id": "ST21-001~ja",
@@ -170,7 +174,8 @@
           "twinOf": "ST21-001",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu"
         },
         {
           "id": "ST21-001_p1~ja",
@@ -187,7 +192,13 @@
           "twinOf": "ST21-001_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-001_p2~ja",
@@ -204,7 +215,9 @@
           "twinOf": "ST21-001_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou",
+          "isReprint": true
         },
         {
           "id": "ST21-001_r1~ja",
@@ -224,7 +237,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 910908
-          }
+          },
+          "isReprint": true
         },
         {
           "id": "ST21-001~fr",
@@ -241,7 +255,8 @@
           "twinOf": "ST21-001",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu"
         },
         {
           "id": "ST21-001_p1~fr",
@@ -258,7 +273,13 @@
           "twinOf": "ST21-001_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-001_p2~fr",
@@ -275,7 +296,9 @@
           "twinOf": "ST21-001_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou",
+          "isReprint": true
         },
         {
           "id": "ST21-001_r1~fr",
@@ -292,7 +315,8 @@
           "twinOf": "ST21-001_r1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "ST21-001~ko",
@@ -309,7 +333,8 @@
           "twinOf": "ST21-001",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu"
         },
         {
           "id": "ST21-001_c4313~zh-cn",
@@ -322,7 +347,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737362653841ST21-001.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-001_c4345~zh-cn",
@@ -335,7 +363,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737362662836ST21-001_01.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-001_c6723~zh-cn",
@@ -348,7 +379,11 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1783250856736ST21-001_02.png",
           "cardSet": "基本卡组 红色蒙奇·D·路飞&紫色夏洛特·卡塔库栗【STC31&34】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -452,7 +487,9 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "Nekobayashi"
+          "artist": "Nekobayashi",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-002~ja",
@@ -469,7 +506,8 @@
           "twinOf": "ST21-002",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nekobayashi"
         },
         {
           "id": "ST21-002_p1~ja",
@@ -486,7 +524,13 @@
           "twinOf": "ST21-002_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nekobayashi",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-002~fr",
@@ -503,7 +547,8 @@
           "twinOf": "ST21-002",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nekobayashi"
         },
         {
           "id": "ST21-002_p1~fr",
@@ -520,7 +565,13 @@
           "twinOf": "ST21-002_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nekobayashi",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-002_p2~fr",
@@ -533,7 +584,8 @@
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST21-002_p2.webp",
           "cardSet": "Pack Promo –Équipage de Chapeau de Paille",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST21-002~ko",
@@ -550,7 +602,8 @@
           "twinOf": "ST21-002",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nekobayashi"
         },
         {
           "id": "ST21-002_c4315~zh-cn",
@@ -563,7 +616,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569699ST21-002.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-002_c4346~zh-cn",
@@ -576,7 +632,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569702ST21-002_01.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -680,7 +739,9 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "Morechand"
+          "artist": "Morechand",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-003_p2",
@@ -713,7 +774,8 @@
             }
           ],
           "artist": "Morechand",
-          "artOf": "ST21-003"
+          "artOf": "ST21-003",
+          "isReprint": true
         },
         {
           "id": "ST21-003_p3",
@@ -745,7 +807,8 @@
               "category": "retail"
             }
           ],
-          "artist": "Morechand"
+          "artist": "Morechand",
+          "isReprint": true
         },
         {
           "id": "ST21-003_r1",
@@ -774,7 +837,9 @@
           "treatments": [
             "reprint"
           ],
-          "artOf": "ST21-003"
+          "artOf": "ST21-003",
+          "artist": "Morechand",
+          "isReprint": true
         },
         {
           "id": "ST21-003~tcg656657",
@@ -799,7 +864,8 @@
           "finishes": [
             "nonfoil"
           ],
-          "block": "3"
+          "block": "3",
+          "isReprint": true
         },
         {
           "id": "ST21-003~tcg693117",
@@ -829,7 +895,8 @@
               "category": "retail"
             }
           ],
-          "block": "3"
+          "block": "3",
+          "isReprint": true
         },
         {
           "id": "ST21-003~ja",
@@ -846,7 +913,8 @@
           "twinOf": "ST21-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand"
         },
         {
           "id": "ST21-003_p1~ja",
@@ -863,7 +931,13 @@
           "twinOf": "ST21-003_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-003_p2~ja",
@@ -880,7 +954,15 @@
           "twinOf": "ST21-003_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST21-003_p3~ja",
@@ -897,7 +979,9 @@
           "twinOf": "ST21-003_p3",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand",
+          "isReprint": true
         },
         {
           "id": "ST21-003_r1~ja",
@@ -914,7 +998,9 @@
           "twinOf": "ST21-003_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Morechand",
+          "isReprint": true
         },
         {
           "id": "ST21-003~fr",
@@ -931,7 +1017,8 @@
           "twinOf": "ST21-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand"
         },
         {
           "id": "ST21-003_p1~fr",
@@ -948,7 +1035,13 @@
           "twinOf": "ST21-003_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-003_p2~fr",
@@ -965,7 +1058,15 @@
           "twinOf": "ST21-003_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST21-003_r1~fr",
@@ -982,7 +1083,9 @@
           "twinOf": "ST21-003_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Morechand",
+          "isReprint": true
         },
         {
           "id": "ST21-003~ko",
@@ -999,7 +1102,8 @@
           "twinOf": "ST21-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand"
         },
         {
           "id": "ST21-003_c4317~zh-cn",
@@ -1012,7 +1116,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569704ST21-003.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-003_c4347~zh-cn",
@@ -1025,7 +1132,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737362696208ST21-003_01.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-003_c5226~zh-cn",
@@ -1038,7 +1148,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895795ST21-003_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST21-003_c5227~zh-cn",
@@ -1051,7 +1162,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895796ST21-003_03.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST21-003_c6089~zh-cn",
@@ -1064,7 +1176,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1773215190154ST21-003_04.png",
           "cardSet": "航海王卡牌对战 豪华卡牌收藏 精选套装 Vol.6",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -1168,7 +1281,9 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "Koushi Rokushiro"
+          "artist": "Koushi Rokushiro",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-004~ja",
@@ -1185,7 +1300,8 @@
           "twinOf": "ST21-004",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST21-004_p1~ja",
@@ -1202,7 +1318,13 @@
           "twinOf": "ST21-004_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-004~fr",
@@ -1219,7 +1341,8 @@
           "twinOf": "ST21-004",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST21-004_p1~fr",
@@ -1236,7 +1359,13 @@
           "twinOf": "ST21-004_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-004~ko",
@@ -1253,7 +1382,8 @@
           "twinOf": "ST21-004",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST21-004_c4319~zh-cn",
@@ -1266,7 +1396,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569709ST21-004.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-004_c4348~zh-cn",
@@ -1279,7 +1412,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569710ST21-004_01.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-004_c5476~zh-cn",
@@ -1292,7 +1428,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1758521550740ST21-004_02.png",
           "cardSet": "三周年活动入场",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST21-004_c5732~zh-cn",
@@ -1305,7 +1442,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1764216566380ST21-004_02.png",
           "cardSet": "航海王卡牌对战 三周年纪念活动 入场纪念品",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -1389,7 +1527,9 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "Koushi Rokushiro"
+          "artist": "Koushi Rokushiro",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-005~ja",
@@ -1406,7 +1546,8 @@
           "twinOf": "ST21-005",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST21-005_p1~ja",
@@ -1423,7 +1564,13 @@
           "twinOf": "ST21-005_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-005~fr",
@@ -1440,7 +1587,8 @@
           "twinOf": "ST21-005",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST21-005_p1~fr",
@@ -1457,7 +1605,13 @@
           "twinOf": "ST21-005_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-005~ko",
@@ -1474,7 +1628,8 @@
           "twinOf": "ST21-005",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST21-005_c4321~zh-cn",
@@ -1487,7 +1642,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569711ST21-005.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-005_c4349~zh-cn",
@@ -1500,7 +1658,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569711ST21-005_01.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -1583,7 +1744,9 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "Morechand"
+          "artist": "Morechand",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-006~ja",
@@ -1600,7 +1763,8 @@
           "twinOf": "ST21-006",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand"
         },
         {
           "id": "ST21-006_p1~ja",
@@ -1617,7 +1781,13 @@
           "twinOf": "ST21-006_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-006~fr",
@@ -1634,7 +1804,8 @@
           "twinOf": "ST21-006",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand"
         },
         {
           "id": "ST21-006_p1~fr",
@@ -1651,7 +1822,13 @@
           "twinOf": "ST21-006_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-006~ko",
@@ -1668,7 +1845,8 @@
           "twinOf": "ST21-006",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Morechand"
         },
         {
           "id": "ST21-006_c4323~zh-cn",
@@ -1681,7 +1859,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569712ST21-006.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-006_c4350~zh-cn",
@@ -1694,7 +1875,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569713ST21-006_01.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -1798,7 +1982,9 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "DAI-XT."
+          "artist": "DAI-XT.",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-007~ja",
@@ -1815,7 +2001,8 @@
           "twinOf": "ST21-007",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT."
         },
         {
           "id": "ST21-007_p1~ja",
@@ -1832,7 +2019,13 @@
           "twinOf": "ST21-007_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT.",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-007~fr",
@@ -1849,7 +2042,8 @@
           "twinOf": "ST21-007",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT."
         },
         {
           "id": "ST21-007_p1~fr",
@@ -1866,7 +2060,13 @@
           "twinOf": "ST21-007_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT.",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-007~ko",
@@ -1883,7 +2083,8 @@
           "twinOf": "ST21-007",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT."
         },
         {
           "id": "ST21-007_c4325~zh-cn",
@@ -1896,7 +2097,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569714ST21-007.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-007_c4351~zh-cn",
@@ -1909,7 +2113,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569714ST21-007_01.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -1993,7 +2200,9 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "kito"
+          "artist": "kito",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-008~tcg656662",
@@ -2018,7 +2227,8 @@
           "finishes": [
             "nonfoil"
           ],
-          "block": "3"
+          "block": "3",
+          "isReprint": true
         },
         {
           "id": "ST21-008~ja",
@@ -2035,7 +2245,8 @@
           "twinOf": "ST21-008",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kito"
         },
         {
           "id": "ST21-008_p1~ja",
@@ -2052,7 +2263,13 @@
           "twinOf": "ST21-008_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kito",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-008~fr",
@@ -2069,7 +2286,8 @@
           "twinOf": "ST21-008",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kito"
         },
         {
           "id": "ST21-008_p1~fr",
@@ -2086,7 +2304,13 @@
           "twinOf": "ST21-008_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kito",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-008~ko",
@@ -2103,7 +2327,8 @@
           "twinOf": "ST21-008",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kito"
         },
         {
           "id": "ST21-008_c4327~zh-cn",
@@ -2116,7 +2341,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569715ST21-008.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-008_c4352~zh-cn",
@@ -2129,7 +2357,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569715ST21-008_01.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -2233,7 +2464,9 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "BISAI"
+          "artist": "BISAI",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-009~ja",
@@ -2250,7 +2483,8 @@
           "twinOf": "ST21-009",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "ST21-009_p1~ja",
@@ -2267,7 +2501,13 @@
           "twinOf": "ST21-009_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-009~fr",
@@ -2284,7 +2524,8 @@
           "twinOf": "ST21-009",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "ST21-009_p1~fr",
@@ -2301,7 +2542,13 @@
           "twinOf": "ST21-009_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-009~ko",
@@ -2318,7 +2565,8 @@
           "twinOf": "ST21-009",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "ST21-009_c4329~zh-cn",
@@ -2331,7 +2579,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737362712604ST21-009_01.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-009_c4353~zh-cn",
@@ -2344,7 +2595,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737362730387ST21-009.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -2448,7 +2702,9 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "eiji kaneda"
+          "artist": "eiji kaneda",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-010~tcg656659",
@@ -2473,7 +2729,8 @@
           "finishes": [
             "nonfoil"
           ],
-          "block": "3"
+          "block": "3",
+          "isReprint": true
         },
         {
           "id": "ST21-010~ja",
@@ -2490,7 +2747,8 @@
           "twinOf": "ST21-010",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "eiji kaneda"
         },
         {
           "id": "ST21-010_p1~ja",
@@ -2507,7 +2765,13 @@
           "twinOf": "ST21-010_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "eiji kaneda",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-010~fr",
@@ -2524,7 +2788,8 @@
           "twinOf": "ST21-010",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "eiji kaneda"
         },
         {
           "id": "ST21-010_p1~fr",
@@ -2541,7 +2806,13 @@
           "twinOf": "ST21-010_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "eiji kaneda",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-010~ko",
@@ -2558,7 +2829,8 @@
           "twinOf": "ST21-010",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "eiji kaneda"
         },
         {
           "id": "ST21-010_c4331~zh-cn",
@@ -2571,7 +2843,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569717ST21-010.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-010_c4354~zh-cn",
@@ -2584,7 +2859,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737362748553ST21-010_01.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -2688,7 +2966,9 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "DAI-XT."
+          "artist": "DAI-XT.",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-011~tcg707258",
@@ -2718,7 +2998,8 @@
               "category": "event"
             }
           ],
-          "block": "3"
+          "block": "3",
+          "isReprint": true
         },
         {
           "id": "ST21-011~ja",
@@ -2735,7 +3016,8 @@
           "twinOf": "ST21-011",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT."
         },
         {
           "id": "ST21-011_p1~ja",
@@ -2752,7 +3034,13 @@
           "twinOf": "ST21-011_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT.",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-011~fr",
@@ -2769,7 +3057,8 @@
           "twinOf": "ST21-011",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT."
         },
         {
           "id": "ST21-011_p1~fr",
@@ -2786,7 +3075,13 @@
           "twinOf": "ST21-011_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT.",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-011~ko",
@@ -2803,7 +3098,8 @@
           "twinOf": "ST21-011",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "DAI-XT."
         },
         {
           "id": "ST21-011_c4333~zh-cn",
@@ -2816,7 +3112,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569718ST21-011.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-011_c4355~zh-cn",
@@ -2829,7 +3128,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569718ST21-011_01.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -2932,7 +3234,9 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "eiji kaneda"
+          "artist": "eiji kaneda",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-012~ja",
@@ -2949,7 +3253,8 @@
           "twinOf": "ST21-012",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "eiji kaneda"
         },
         {
           "id": "ST21-012_p1~ja",
@@ -2966,7 +3271,13 @@
           "twinOf": "ST21-012_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "eiji kaneda",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-012~fr",
@@ -2983,7 +3294,8 @@
           "twinOf": "ST21-012",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "eiji kaneda"
         },
         {
           "id": "ST21-012_p1~fr",
@@ -3000,7 +3312,13 @@
           "twinOf": "ST21-012_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "eiji kaneda",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-012~ko",
@@ -3017,7 +3335,8 @@
           "twinOf": "ST21-012",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "eiji kaneda"
         },
         {
           "id": "ST21-012_c4335~zh-cn",
@@ -3030,7 +3349,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569719ST21-012.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-012_c4356~zh-cn",
@@ -3043,7 +3365,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569719ST21-012_01.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -3127,7 +3452,9 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "kankurou"
+          "artist": "kankurou",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-013~ja",
@@ -3144,7 +3471,8 @@
           "twinOf": "ST21-013",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "ST21-013_p1~ja",
@@ -3161,7 +3489,13 @@
           "twinOf": "ST21-013_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kankurou",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-013~fr",
@@ -3178,7 +3512,8 @@
           "twinOf": "ST21-013",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "ST21-013_p1~fr",
@@ -3195,7 +3530,13 @@
           "twinOf": "ST21-013_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kankurou",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-013~ko",
@@ -3212,7 +3553,8 @@
           "twinOf": "ST21-013",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "ST21-013_c4337~zh-cn",
@@ -3225,7 +3567,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569720ST21-013.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-013_c4357~zh-cn",
@@ -3238,7 +3583,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569721ST21-013_01.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -3342,7 +3690,9 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "Hokuyuu"
+          "artist": "Hokuyuu",
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-014~tcg656673",
@@ -3367,7 +3717,8 @@
           "finishes": [
             "nonfoil"
           ],
-          "block": "3"
+          "block": "3",
+          "isReprint": true
         },
         {
           "id": "ST21-014~tcg661704",
@@ -3401,7 +3752,9 @@
               "category": "retail"
             }
           ],
-          "block": "3"
+          "block": "3",
+          "stamp": "3rd Anniversary",
+          "isReprint": true
         },
         {
           "id": "ST21-014~ja",
@@ -3418,7 +3771,8 @@
           "twinOf": "ST21-014",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu"
         },
         {
           "id": "ST21-014_p1~ja",
@@ -3435,7 +3789,13 @@
           "twinOf": "ST21-014_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-014_p2~ja",
@@ -3448,7 +3808,8 @@
           "block": "3",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST21-014_p2.png",
           "cardSet": "ONE PIECE magazine 特集 週刊少年ジャンプとONE PIECE 020​ 付録",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST21-014~fr",
@@ -3465,7 +3826,8 @@
           "twinOf": "ST21-014",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu"
         },
         {
           "id": "ST21-014_p1~fr",
@@ -3482,7 +3844,13 @@
           "twinOf": "ST21-014_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-014~ko",
@@ -3499,7 +3867,8 @@
           "twinOf": "ST21-014",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hokuyuu"
         },
         {
           "id": "ST21-014_p1~ko",
@@ -3512,7 +3881,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260706_173045_5258e2bea9254ecca645b15c53aef4a4",
           "cardSet": "【프로모션】 플래그쉽 배틀 우승 기념품 2026년 6~7월",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST21-014_c4339~zh-cn",
@@ -3525,7 +3895,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569721ST21-014.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-014_c4358~zh-cn",
@@ -3538,7 +3911,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569721ST21-014_01.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-014_c5271~zh-cn",
@@ -3551,7 +3927,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1756087641687ST21-014_02.png",
           "cardSet": "旗舰战 优胜奖品",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST21-014_c5475~zh-cn",
@@ -3564,7 +3941,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1758521442720ST21-014_03.png",
           "cardSet": "2025秋季地区预选上位",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST21-014_c5490~zh-cn",
@@ -3577,7 +3955,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1764216566380ST21-014_03.png",
           "cardSet": "锦标赛2025 地区预选赛 优胜纪念品",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST21-014_c5491~zh-cn",
@@ -3590,7 +3969,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1758691514640ST21-014_04.png",
           "cardSet": "三周年纪念赛 亚军",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST21-014_c5923~zh-cn",
@@ -3603,7 +3983,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1765186035379ST21-014_06.png",
           "cardSet": "锦标赛2025中国内地总决赛 冠军",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST21-014_c5924~zh-cn",
@@ -3616,7 +3997,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1765186035380ST21-014_07.png",
           "cardSet": "锦标赛2025中国内地总决赛 亚军",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -3722,7 +4104,10 @@
             "parallel"
           ],
           "artist": "Yosuke Adachi",
-          "artOf": "ST21-015"
+          "artOf": "ST21-015",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST21-015_p2",
@@ -3735,7 +4120,8 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST21-015_p2.png",
           "cardSet": "Championship 25-26 Finals Season 1",
           "source": "bandai",
-          "artist": "AKIRA EGAWA"
+          "artist": "AKIRA EGAWA",
+          "isReprint": true
         },
         {
           "id": "ST21-015_p3",
@@ -3749,7 +4135,8 @@
           "cardSet": "Championship 25-26 Finals Season 1",
           "source": "bandai",
           "artist": "AKIRA EGAWA",
-          "artOf": "ST21-015_p2"
+          "artOf": "ST21-015_p2",
+          "isReprint": true
         },
         {
           "id": "ST21-015_p4",
@@ -3763,7 +4150,8 @@
           "cardSet": "Championship 25-26 Finals Season 1",
           "source": "bandai",
           "artist": "AKIRA EGAWA",
-          "artOf": "ST21-015_p2"
+          "artOf": "ST21-015_p2",
+          "isReprint": true
         },
         {
           "id": "ST21-015~tcg656665",
@@ -3788,7 +4176,8 @@
           "finishes": [
             "nonfoil"
           ],
-          "block": "3"
+          "block": "3",
+          "isReprint": true
         },
         {
           "id": "ST21-015~ja",
@@ -3805,7 +4194,8 @@
           "twinOf": "ST21-015",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yosuke Adachi"
         },
         {
           "id": "ST21-015_p1~ja",
@@ -3822,7 +4212,13 @@
           "twinOf": "ST21-015_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yosuke Adachi",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-015~fr",
@@ -3839,7 +4235,8 @@
           "twinOf": "ST21-015",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yosuke Adachi"
         },
         {
           "id": "ST21-015_p1~fr",
@@ -3856,7 +4253,13 @@
           "twinOf": "ST21-015_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yosuke Adachi",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST21-015~ko",
@@ -3873,7 +4276,8 @@
           "twinOf": "ST21-015",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yosuke Adachi"
         },
         {
           "id": "ST21-015_p1~ko",
@@ -3886,7 +4290,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260706_173103_54fa11c28e2742449bd5abcdf347f3ee",
           "cardSet": "【프로모션】 플래그쉽 배틀 상위 입상 기념품 2026년 6~7월",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST21-015_c4341~zh-cn",
@@ -3899,7 +4304,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569722ST21-015.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-015_c4359~zh-cn",
@@ -3912,7 +4320,10 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1737361569722ST21-015_01.png",
           "cardSet": "基本卡组 变档5档【STC-21】",
-          "source": "bandai"
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST21-015_c5272~zh-cn",
@@ -3925,7 +4336,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1756087711917ST21-015_02.png",
           "cardSet": "旗舰战 八强",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -4162,7 +4574,8 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST21-017_p1.png",
           "cardSet": "Premium Card Collection -Best Selection Vol.5-",
           "source": "bandai",
-          "artist": "Bashikou"
+          "artist": "Bashikou",
+          "isReprint": true
         },
         {
           "id": "ST21-017~tcg656677",
@@ -4187,7 +4600,8 @@
           "finishes": [
             "nonfoil"
           ],
-          "block": "3"
+          "block": "3",
+          "isReprint": true
         },
         {
           "id": "ST21-017~tcg657484",
@@ -4217,7 +4631,8 @@
               "category": "retail"
             }
           ],
-          "block": "3"
+          "block": "3",
+          "isReprint": true
         },
         {
           "id": "ST21-017~tcg712851",
@@ -4247,7 +4662,8 @@
               "category": "event"
             }
           ],
-          "block": "3"
+          "block": "3",
+          "isReprint": true
         },
         {
           "id": "ST21-017~tcg712852",
@@ -4281,7 +4697,9 @@
               "category": "placement"
             }
           ],
-          "block": "3"
+          "block": "3",
+          "stamp": "Winner",
+          "isReprint": true
         },
         {
           "id": "ST21-017~ja",
@@ -4315,7 +4733,9 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST21-017_p1.png",
           "cardSet": "プレミアムカードコレクション - ベストセレクション vol.5 -",
           "source": "bandai",
-          "twinOf": "ST21-017_p1"
+          "twinOf": "ST21-017_p1",
+          "artist": "Bashikou",
+          "isReprint": true
         },
         {
           "id": "ST21-017~fr",
@@ -4379,7 +4799,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1758691514640ST21-017_01.png",
           "cardSet": "豪华卡牌收藏 精选套装 Vol.5",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     }

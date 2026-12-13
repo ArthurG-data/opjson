@@ -90,7 +90,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802123
-          }
+          },
+          "artist": "Morechand"
         },
         {
           "id": "ST19-001~fr",
@@ -107,7 +108,8 @@
           "twinOf": "ST19-001",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Morechand"
         },
         {
           "id": "ST19-001~ko",
@@ -120,7 +122,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102603_6ad12efa00",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST19-001_c4114~zh-cn",
@@ -133,7 +136,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887428ST19-001.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -240,7 +244,8 @@
               "category": "event"
             }
           ],
-          "artist": "Katsuo Tadano"
+          "artist": "Katsuo Tadano",
+          "isReprint": true
         },
         {
           "id": "ST19-002_p2",
@@ -272,7 +277,9 @@
               "category": "placement"
             }
           ],
-          "artist": "Katsuo Tadano"
+          "artist": "Katsuo Tadano",
+          "stamp": "Winner",
+          "isReprint": true
         },
         {
           "id": "ST19-002_p3",
@@ -305,7 +312,8 @@
             }
           ],
           "artist": "kankurou",
-          "artOf": "ST19-002"
+          "artOf": "ST19-002",
+          "isReprint": true
         },
         {
           "id": "ST19-002_r1",
@@ -335,7 +343,8 @@
             "reprint"
           ],
           "artist": "kankurou",
-          "artOf": "ST19-002"
+          "artOf": "ST19-002",
+          "isReprint": true
         },
         {
           "id": "ST19-002~ja",
@@ -355,7 +364,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802124
-          }
+          },
+          "artist": "kankurou"
         },
         {
           "id": "ST19-002_p1~ja",
@@ -372,7 +382,9 @@
           "twinOf": "ST19-002_p1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Katsuo Tadano",
+          "isReprint": true
         },
         {
           "id": "ST19-002_p2~ja",
@@ -385,7 +397,11 @@
           "block": "3",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST19-002_p2.png",
           "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST19-002_r1~ja",
@@ -402,7 +418,9 @@
           "twinOf": "ST19-002_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou",
+          "isReprint": true
         },
         {
           "id": "ST19-002~fr",
@@ -419,7 +437,8 @@
           "twinOf": "ST19-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "ST19-002_p1~fr",
@@ -432,7 +451,11 @@
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST19-002_p1.webp",
           "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST19-002_r1~fr",
@@ -449,7 +472,9 @@
           "twinOf": "ST19-002_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou",
+          "isReprint": true
         },
         {
           "id": "ST19-002~ko",
@@ -462,7 +487,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102623_df8db02896",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST19-002_p1~ko",
@@ -479,7 +505,9 @@
           "twinOf": "ST19-002_p1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Katsuo Tadano",
+          "isReprint": true
         },
         {
           "id": "ST19-002_c4115~zh-cn",
@@ -492,7 +520,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887429ST19-002.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST19-002_c5222~zh-cn",
@@ -505,7 +534,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895791ST19-002_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST19-002_c5223~zh-cn",
@@ -518,7 +548,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895792ST19-002_03.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST19-002_c4699~zh-cn",
@@ -531,7 +562,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1747886944054ST19-002_01.png",
           "cardSet": "标准对战包 Vol.11",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -628,7 +660,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802125
-          }
+          },
+          "artist": "Romayasu"
         },
         {
           "id": "ST19-003~fr",
@@ -645,7 +678,8 @@
           "twinOf": "ST19-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Romayasu"
         },
         {
           "id": "ST19-003_p1~fr",
@@ -658,7 +692,8 @@
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST19-003_p1.webp",
           "cardSet": "Promo Pack Vol.0",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST19-003_p2~fr",
@@ -671,7 +706,8 @@
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST19-003_p2.webp",
           "cardSet": "Promo Pack Vol.0",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST19-003~ko",
@@ -684,7 +720,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102915_6a27617ab0",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST19-003_c4116~zh-cn",
@@ -697,7 +734,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887431ST19-003.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -794,7 +832,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802126
-          }
+          },
+          "artist": "Yamada Rokkaku."
         },
         {
           "id": "ST19-004~fr",
@@ -811,7 +850,8 @@
           "twinOf": "ST19-004",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yamada Rokkaku."
         },
         {
           "id": "ST19-004~ko",
@@ -824,7 +864,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_103135_ea7b0f770e",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST19-004_c4117~zh-cn",
@@ -837,7 +878,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887433ST19-004.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -934,7 +976,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 802127
-          }
+          },
+          "artist": "kankurou"
         },
         {
           "id": "ST19-005~fr",
@@ -951,7 +994,8 @@
           "twinOf": "ST19-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "ST19-005~ko",
@@ -964,7 +1008,8 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_103145_3f0115da78",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST19-005_c4118~zh-cn",
@@ -977,7 +1022,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887434ST19-005.png",
           "cardSet": "豪华训练套装",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     }

@@ -21,6 +21,7 @@ from dataclasses import dataclass, field
 from pathlib import Path
 
 import opjson
+import rarities
 
 SITES = {
     "en": "https://en.onepiece-cardgame.com",
@@ -53,7 +54,7 @@ JA_COLORS = {"赤": "Red", "緑": "Green", "青": "Blue", "紫": "Purple", "黒"
 FR_COLORS = {"Rouge": "Red", "Vert": "Green", "Bleu": "Blue", "Violet": "Purple", "Noir": "Black", "Jaune": "Yellow"}
 JA_ATTRIBUTES = {"打": "Strike", "斬": "Slash", "特": "Special", "射": "Ranged", "知": "Wisdom", "？": "?"}
 FR_ATTRIBUTES = {"Frappe": "Strike", "Tranche": "Slash", "Spécial": "Special", "Distance": "Ranged", "Sagesse": "Wisdom", "?": "?"}
-JA_RARITIES = {"SPカード": "SP CARD"}
+JA_RARITIES = {"SPカード": "SP"}
 CATEGORY_MAP = {
     "LEADER": "Leader",
     "CHARACTER": "Character",
@@ -191,15 +192,10 @@ def _colors(block: str, language: str) -> list[str]:
 
 
 def _rarity(raw: str, language: str) -> str:
-    val = raw.strip()
+    val = re.sub(r"\s+", " ", raw.strip())
     if language == "ja":
-        return JA_RARITIES.get(val, val)
-    if language == "fr":
-        upper = re.sub(r"\s+", " ", val.upper())
-        if upper == "SP" or upper == "SP CARD" or upper.startswith("SP ") or upper.endswith(" SP"):
-            return "SP CARD"
-        return upper
-    return val
+        val = JA_RARITIES.get(val, val)
+    return rarities.normalise(val) or val
 
 
 def _category(raw: str) -> str:

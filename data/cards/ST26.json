@@ -90,7 +90,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 850861
-          }
+          },
+          "artist": "touge369"
         },
         {
           "id": "ST26-001~fr",
@@ -107,7 +108,8 @@
           "twinOf": "ST26-001",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "touge369"
         },
         {
           "id": "ST26-001~ko",
@@ -124,7 +126,8 @@
           "twinOf": "ST26-001",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "touge369"
         },
         {
           "id": "ST26-001_c4934~zh-cn",
@@ -137,7 +140,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797261ST26-001.png",
           "cardSet": "对战进阶套组2025",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -235,7 +239,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 850862
-          }
+          },
+          "artist": "kito"
         },
         {
           "id": "ST26-002~fr",
@@ -252,7 +257,8 @@
           "twinOf": "ST26-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kito"
         },
         {
           "id": "ST26-002~ko",
@@ -269,7 +275,8 @@
           "twinOf": "ST26-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kito"
         },
         {
           "id": "ST26-002_c4935~zh-cn",
@@ -282,7 +289,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797261ST26-002.png",
           "cardSet": "对战进阶套组2025",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -378,7 +386,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 850863
-          }
+          },
+          "artist": "Nijihayashi"
         },
         {
           "id": "ST26-003~fr",
@@ -395,7 +404,8 @@
           "twinOf": "ST26-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nijihayashi"
         },
         {
           "id": "ST26-003~ko",
@@ -412,7 +422,8 @@
           "twinOf": "ST26-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nijihayashi"
         },
         {
           "id": "ST26-003_c4936~zh-cn",
@@ -425,7 +436,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797261ST26-003.png",
           "cardSet": "对战进阶套组2025",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -520,7 +532,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 850864
-          }
+          },
+          "artist": "shosuke"
         },
         {
           "id": "ST26-004~fr",
@@ -537,7 +550,8 @@
           "twinOf": "ST26-004",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "shosuke"
         },
         {
           "id": "ST26-004~ko",
@@ -554,7 +568,8 @@
           "twinOf": "ST26-004",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "shosuke"
         },
         {
           "id": "ST26-004_c4937~zh-cn",
@@ -567,7 +582,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797262ST26-004.png",
           "cardSet": "对战进阶套组2025",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -651,7 +667,7 @@
           "versionId": "e779053e-b6db-5528-ba94-27b175c6c489",
           "illustrationId": "bcc99ea1-eaac-56b8-a75a-cd903ce3fb26",
           "set": "OP15-EB04",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST26-005_p1.png",
           "cardSet": "-ADVENTURE ON KAMI'S ISLAND- [OP15-EB04]",
@@ -673,7 +689,10 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Bashikou"
+          "artist": "Bashikou",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST26-005~ja",
@@ -693,7 +712,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 850865
-          }
+          },
+          "artist": "Yosuke Adachi"
         },
         {
           "id": "ST26-005_p1~ja",
@@ -702,7 +722,7 @@
           "illustrationId": "bcc99ea1-eaac-56b8-a75a-cd903ce3fb26",
           "language": "ja",
           "set": "OP15",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST26-005_p1.png",
           "cardSet": "ブースターパック 神の島の冒険【OP-15】",
@@ -713,7 +733,14 @@
           ],
           "identifiers": {
             "cardmarketProductId": 875144
-          }
+          },
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST26-005~fr",
@@ -730,7 +757,8 @@
           "twinOf": "ST26-005",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yosuke Adachi"
         },
         {
           "id": "ST26-005_p1~fr",
@@ -739,7 +767,7 @@
           "illustrationId": "bcc99ea1-eaac-56b8-a75a-cd903ce3fb26",
           "language": "fr",
           "set": "OP15-EB04",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST26-005_p1.webp",
           "cardSet": "-AVENTURE SUR L'ÎLE DE DIEU- [OP15-EB04]",
@@ -747,7 +775,14 @@
           "twinOf": "ST26-005_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST26-005~ko",
@@ -764,7 +799,8 @@
           "twinOf": "ST26-005",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Yosuke Adachi"
         },
         {
           "id": "ST26-005_p1~ko",
@@ -773,7 +809,7 @@
           "illustrationId": "bcc99ea1-eaac-56b8-a75a-cd903ce3fb26",
           "language": "ko",
           "set": "OP15",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20261123_164759_ac0774aadfab426ba8046fba14fb63b0",
           "cardSet": "[OPK-15] 부스터 팩 신의 섬 모험",
@@ -781,7 +817,14 @@
           "twinOf": "ST26-005_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST26-005_c4938~zh-cn",
@@ -790,11 +833,20 @@
           "illustrationId": "b4adfe5e-2325-5cea-bd51-e1f6cb1a01e5",
           "language": "zh-cn",
           "set": "OP15",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1774257171648ST26-005.png",
           "cardSet": "补充包 神之岛的冒险【OPC-15】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST26-005_c6389~zh-cn",
@@ -807,7 +859,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1773978118556ST26-005.png",
           "cardSet": "对战进阶套组2025",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     }

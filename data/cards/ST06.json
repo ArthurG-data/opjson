@@ -218,7 +218,8 @@
               "category": "retail"
             }
           ],
-          "block": "1"
+          "block": "1",
+          "isReprint": true
         },
         {
           "id": "ST06-002~ja",
@@ -235,7 +236,8 @@
           "twinOf": "ST06-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "ST06-002~ko",
@@ -252,7 +254,8 @@
           "twinOf": "ST06-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "ST06-002_c1817~zh-cn",
@@ -269,7 +272,8 @@
           "twinOf": "ST06-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "ST06-002_c2430~zh-cn",
@@ -282,7 +286,8 @@
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1695091492136ST06-002SP.png",
           "cardSet": "锦标赛2023 3on3宣传包Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -478,7 +483,8 @@
           "twinOf": "ST06-004",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nijihayashi"
         },
         {
           "id": "ST06-004_p1~fr",
@@ -491,7 +497,8 @@
           "block": "1",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-004_p1.webp",
           "cardSet": "Dash Pack Vol.1",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST06-004~ko",
@@ -508,7 +515,8 @@
           "twinOf": "ST06-004",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nijihayashi"
         },
         {
           "id": "ST06-004_c1819~zh-cn",
@@ -525,7 +533,8 @@
           "twinOf": "ST06-004",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nijihayashi"
         }
       ]
     },
@@ -752,7 +761,8 @@
               "category": "event"
             }
           ],
-          "artist": "Nekobayashi"
+          "artist": "Nekobayashi",
+          "isReprint": true
         },
         {
           "id": "ST06-006_p2",
@@ -760,7 +770,7 @@
           "versionId": "07450dfd-d5ee-5696-9a4c-97cf2a9b88d0",
           "illustrationId": "ff832627-d054-5bf2-b9a8-2fe2146c607a",
           "set": "OP08",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "1",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST06-006_p2.png",
           "cardSet": "-TWO LEGENDS- [OP-08]",
@@ -782,7 +792,10 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Nekobayashi"
+          "artist": "Nekobayashi",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST06-006_p3",
@@ -819,7 +832,9 @@
             }
           ],
           "artist": "Nekobayashi",
-          "artOf": "ST06-006_p1"
+          "artOf": "ST06-006_p1",
+          "stamp": "Release Event",
+          "isReprint": true
         },
         {
           "id": "ST06-006_p4",
@@ -832,7 +847,8 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST06-006_p4.png",
           "cardSet": "Premium Card Collection -BANDAI CARD GAMES Fest. 23-24 Edition-",
           "source": "bandai",
-          "artist": "Hashimoto Q"
+          "artist": "Hashimoto Q",
+          "isReprint": true
         },
         {
           "id": "ST06-006~tcg503250",
@@ -862,7 +878,9 @@
               "category": "placement"
             }
           ],
-          "block": "1"
+          "block": "1",
+          "stamp": "Winner",
+          "isReprint": true
         },
         {
           "id": "ST06-006~tcg525339",
@@ -896,7 +914,9 @@
               "category": "event"
             }
           ],
-          "block": "1"
+          "block": "1",
+          "stamp": "Championship",
+          "isReprint": true
         },
         {
           "id": "ST06-006~tcg564256",
@@ -930,7 +950,8 @@
               "category": "retail"
             }
           ],
-          "block": "1"
+          "block": "1",
+          "isReprint": true
         },
         {
           "id": "ST06-006~tcg588181",
@@ -964,7 +985,9 @@
               "category": "event"
             }
           ],
-          "block": "1"
+          "block": "1",
+          "stamp": "Release Event",
+          "isReprint": true
         },
         {
           "id": "ST06-006~ja",
@@ -998,7 +1021,9 @@
           "twinOf": "ST06-006_p1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Nekobayashi",
+          "isReprint": true
         },
         {
           "id": "ST06-006_p2~ja",
@@ -1007,7 +1032,7 @@
           "illustrationId": "ff832627-d054-5bf2-b9a8-2fe2146c607a",
           "language": "ja",
           "set": "OP08",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "1",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-006_p2.png",
           "cardSet": "ブースターパック 二つの伝説【OP-08】",
@@ -1018,7 +1043,14 @@
           ],
           "identifiers": {
             "cardmarketProductId": 771772
-          }
+          },
+          "artist": "Nekobayashi",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST06-006_p1~fr",
@@ -1035,7 +1067,9 @@
           "twinOf": "ST06-006_p1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Nekobayashi",
+          "isReprint": true
         },
         {
           "id": "ST06-006_p2~fr",
@@ -1048,7 +1082,8 @@
           "block": "1",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-006_p2.webp",
           "cardSet": "Pack Winner d’Événement de Sortie ST-15～ST-20",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST06-006~ko",
@@ -1082,7 +1117,9 @@
           "twinOf": "ST06-006_p1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Nekobayashi",
+          "isReprint": true
         },
         {
           "id": "ST06-006_p2~ko",
@@ -1091,7 +1128,7 @@
           "illustrationId": "ff832627-d054-5bf2-b9a8-2fe2146c607a",
           "language": "ko",
           "set": "OP08",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "1",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250918_215607_aecc331b65",
           "cardSet": "[OPK-08] 부스터 팩 두 전설",
@@ -1099,7 +1136,14 @@
           "twinOf": "ST06-006_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nekobayashi",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST06-006_c1821~zh-cn",
@@ -1129,7 +1173,8 @@
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1686120660542ST06-006.png",
           "cardSet": "标准对战包Vol.3",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST06-006_c3185~zh-cn",
@@ -1142,7 +1187,8 @@
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1716796060725ST06-006_03.png",
           "cardSet": "锦标赛2024 参加纪念宣传包B",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST06-006_c3362~zh-cn",
@@ -1151,11 +1197,20 @@
           "illustrationId": "174a8133-80bb-557a-b1ac-31d04e003939",
           "language": "zh-cn",
           "set": "OP08",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1720666299301ST06-006_03.png",
           "cardSet": "补充包 传说的强者【OPC-08】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -1382,7 +1437,8 @@
             }
           ],
           "artist": "Nico-Tine",
-          "artOf": "ST06-008"
+          "artOf": "ST06-008",
+          "isReprint": true
         },
         {
           "id": "ST06-008_r1",
@@ -1411,7 +1467,8 @@
           "treatments": [
             "reprint"
           ],
-          "artOf": "ST06-008"
+          "artOf": "ST06-008",
+          "isReprint": true
         },
         {
           "id": "ST06-008~tcg544625",
@@ -1441,7 +1498,9 @@
               "category": "program"
             }
           ],
-          "block": "1"
+          "block": "1",
+          "stamp": "Judge",
+          "isReprint": true
         },
         {
           "id": "ST06-008~tcg587225",
@@ -1471,7 +1530,8 @@
               "category": "retail"
             }
           ],
-          "block": "1"
+          "block": "1",
+          "isReprint": true
         },
         {
           "id": "ST06-008~ja",
@@ -1501,7 +1561,8 @@
           "block": "1",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-008_p1.png",
           "cardSet": "プレミアムカードコレクション - ベストセレクションvol.2 -",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST06-008_p2~ja",
@@ -1515,7 +1576,18 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-008_p2.png",
           "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
           "source": "bandai",
-          "twinOf": "ST06-008_p1"
+          "twinOf": "ST06-008_p1",
+          "artist": "Nico-Tine",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "finishes": [
+            "foil"
+          ],
+          "isReprint": true
         },
         {
           "id": "ST06-008_p3~ja",
@@ -1528,7 +1600,8 @@
           "block": "4",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-008_p3.png",
           "cardSet": "プロモーションカードセット2026",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST06-008_r1~ja",
@@ -1545,7 +1618,8 @@
           "twinOf": "ST06-008_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "ST06-008_p1~fr",
@@ -1562,7 +1636,15 @@
           "twinOf": "ST06-008_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Nico-Tine",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST06-008_r1~fr",
@@ -1579,7 +1661,8 @@
           "twinOf": "ST06-008_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "ST06-008~ko",
@@ -1626,7 +1709,8 @@
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1722497396452ST06-008_01.png",
           "cardSet": "豪华卡牌收藏 精选套装 Vol.2",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST06-008_c5172~zh-cn",
@@ -1639,7 +1723,8 @@
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895741ST06-008_02.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST06-008_c5173~zh-cn",
@@ -1652,7 +1737,8 @@
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895742ST06-008_03.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -1863,7 +1949,8 @@
               "category": "foil-pattern"
             }
           ],
-          "artist": "BISAI"
+          "artist": "BISAI",
+          "isReprint": true
         },
         {
           "id": "ST06-010_p3",
@@ -1891,7 +1978,9 @@
           },
           "treatments": [
             "full_art"
-          ]
+          ],
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST06-010_r1",
@@ -1921,7 +2010,8 @@
             "reprint"
           ],
           "artist": "BISAI",
-          "artOf": "ST06-010"
+          "artOf": "ST06-010",
+          "isReprint": true
         },
         {
           "id": "ST06-010~tcg499431",
@@ -1951,7 +2041,9 @@
               "category": "program"
             }
           ],
-          "block": "1"
+          "block": "1",
+          "stamp": "Judge",
+          "isReprint": true
         },
         {
           "id": "ST06-010~ja",
@@ -1968,7 +2060,8 @@
           "twinOf": "ST06-010",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "ST06-010_p1~ja",
@@ -1981,7 +2074,11 @@
           "block": "1",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-010_p1.png",
           "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST06-010_p2~ja",
@@ -1998,7 +2095,15 @@
           "twinOf": "ST06-010_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI",
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST06-010_r1~ja",
@@ -2015,7 +2120,9 @@
           "twinOf": "ST06-010_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "BISAI",
+          "isReprint": true
         },
         {
           "id": "ST06-010_p1~fr",
@@ -2028,7 +2135,11 @@
           "block": "1",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-010_p1.webp",
           "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST06-010_p2~fr",
@@ -2045,7 +2156,15 @@
           "twinOf": "ST06-010_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "BISAI",
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST06-010_p3~fr",
@@ -2062,7 +2181,12 @@
           "twinOf": "ST06-010_p3",
           "finishes": [
             "foil"
-          ]
+          ],
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST06-010~ko",
@@ -2079,7 +2203,8 @@
           "twinOf": "ST06-010",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "ST06-010_c1825~zh-cn",
@@ -2096,7 +2221,8 @@
           "twinOf": "ST06-010",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "BISAI"
         },
         {
           "id": "ST06-010_c3711~zh-cn",
@@ -2109,7 +2235,8 @@
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190580ST06-010_05.png",
           "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST06-010_c3712~zh-cn",
@@ -2122,7 +2249,8 @@
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190581ST06-010_06.png",
           "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST06-010_c3713~zh-cn",
@@ -2135,7 +2263,8 @@
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190582ST06-010_07.png",
           "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -2206,7 +2335,8 @@
           "twinOf": "ST06-011",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "ST06-011~ko",
@@ -2223,7 +2353,8 @@
           "twinOf": "ST06-011",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "ST06-011_c1826~zh-cn",
@@ -2240,7 +2371,8 @@
           "twinOf": "ST06-011",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         }
       ]
     },
@@ -2339,7 +2471,9 @@
               "category": "championship"
             }
           ],
-          "block": "1"
+          "block": "1",
+          "stamp": "Treasure Cup",
+          "isReprint": true
         },
         {
           "id": "ST06-012~ja",
@@ -2403,7 +2537,8 @@
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1722421427441ST06-012_03.png",
           "cardSet": "锦标赛2024",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -2474,7 +2609,8 @@
           "twinOf": "ST06-013",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "ST06-013~ko",
@@ -2491,7 +2627,8 @@
           "twinOf": "ST06-013",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "ST06-013_c1828~zh-cn",
@@ -2508,7 +2645,8 @@
           "twinOf": "ST06-013",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         }
       ]
     },
@@ -2615,7 +2753,8 @@
               "category": "foil-pattern"
             }
           ],
-          "artOf": "ST06-014"
+          "artOf": "ST06-014",
+          "isReprint": true
         },
         {
           "id": "ST06-014_p3",
@@ -2647,7 +2786,8 @@
               "category": "foil-pattern"
             }
           ],
-          "artOf": "ST06-014"
+          "artOf": "ST06-014",
+          "isReprint": true
         },
         {
           "id": "ST06-014_r1",
@@ -2663,7 +2803,8 @@
           "finishes": [
             "nonfoil"
           ],
-          "artOf": "ST06-014"
+          "artOf": "ST06-014",
+          "isReprint": true
         },
         {
           "id": "ST06-014~ja",
@@ -2694,7 +2835,17 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-014_p1.png",
           "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
           "source": "bandai",
-          "twinOf": "ST06-014_p3"
+          "twinOf": "ST06-014_p3",
+          "promoTypes": [
+            {
+              "type": "textured",
+              "category": "foil-pattern"
+            }
+          ],
+          "finishes": [
+            "foil"
+          ],
+          "isReprint": true
         },
         {
           "id": "ST06-014_p2~ja",
@@ -2711,7 +2862,14 @@
           "twinOf": "ST06-014_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST06-014_r1~ja",
@@ -2728,7 +2886,8 @@
           "twinOf": "ST06-014_r1",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "ST06-014_p1~fr",
@@ -2741,7 +2900,11 @@
           "block": "1",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-014_p1.webp",
           "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST06-014_p2~fr",
@@ -2758,7 +2921,14 @@
           "twinOf": "ST06-014_p2",
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST06-014_p3~fr",
@@ -2775,7 +2945,14 @@
           "twinOf": "ST06-014_p3",
           "finishes": [
             "foil"
-          ]
+          ],
+          "promoTypes": [
+            {
+              "type": "textured",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST06-014~ko",
@@ -2822,7 +2999,8 @@
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190582ST06-014_05.png",
           "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST06-014_c3715~zh-cn",
@@ -2835,7 +3013,8 @@
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190582ST06-014_06.png",
           "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST06-014_c3716~zh-cn",
@@ -2848,7 +3027,8 @@
           "block": "1",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190583ST06-014_07.png",
           "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },

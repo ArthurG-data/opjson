@@ -3,8 +3,8 @@ import pytest
 import infer_finishes as inf
 
 
-def printing(pid, rarity="C", finishes=None, treatments=None, source="bandai"):
-    p = {"id": pid, "rarity": rarity, "source": source}
+def printing(pid, rarity="C", finishes=None, treatments=None, source="bandai", set_="OP01", **extra):
+    p = {"id": pid, "rarity": rarity, "source": source, "set": set_, **extra}
     if finishes:
         p["finishes"] = finishes
     if treatments:
@@ -26,10 +26,29 @@ def test_a_japanese_common_reprint_becomes_nonfoil_too():
 
 
 def test_other_printings_are_left_without_a_finish():
-    ps = [printing("OP01-086_r1", "R"), printing("OP02-028_p1"), printing("ST01-001", "L"),
-          printing("OP05-001_r1", treatments=["manga"]), printing("OP03-009~tcg1", source="tcgplayer")]
+    ps = [printing("OP01-086_r1", "R"), printing("OP02-028_p1"), printing("P-001", "P", set_="P"),
+          printing("OP03-009~tcg1", source="tcgplayer")]
     assert inf.infer(ps) == []
     assert not any("finishes" in p for p in ps)
+
+
+def test_expanded_rules_and_twin_inheritance():
+    ps = [
+        printing("OP05-001_r1", treatments=["manga"]),
+        printing("ST01-001", "L", set_="ST01"),
+        printing("ST10-004", "C", set_="ST10"),
+        printing("OP01-001", "L", set_="OP01"),
+        printing("OP01-006", "C", set_="OP01"),
+        printing("P-010", "P", set_="P", finishes=["foil"]),
+        printing("P-010~ja", "P", set_="P", language="ja", twinOf="P-010"),
+    ]
+    filled = {f["printing"]: (f["finishes"], f["rule"]) for f in inf.infer(ps)}
+    assert filled["OP05-001_r1"] == (["foil"], "foil_treatment")
+    assert filled["ST01-001"] == (["foil"], "starter_leader")
+    assert filled["ST10-004"] == (["foil"], "ultra_deck_foil")
+    assert filled["OP01-001"] == (["nonfoil"], "booster_base_leader")
+    assert filled["OP01-006"] == (["nonfoil"], "booster_base_common_uncommon")
+    assert filled["P-010~ja"] == (["foil"], "twin_inherited")
 
 
 def test_a_priced_printing_keeps_its_finish():

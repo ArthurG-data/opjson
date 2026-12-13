@@ -170,7 +170,7 @@ def parse_page(page: str) -> list[KrPrinting]:
         printing_id = f"{number}_{kind}{n}" if kind else number
 
         raw_rarity = _field(block, "rarity").upper()
-        rarity = "SP CARD" if raw_rarity == "SP" else raw_rarity
+        rarity = "SP" if raw_rarity in ("SP", "SP CARD") else raw_rarity
 
         raw_cat = _field(block, "cardType")
         category = KO_CATEGORIES.get(raw_cat)

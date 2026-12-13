@@ -137,15 +137,15 @@ def cn_kind(offer_type: str, set_code: str) -> str:
     return "box_set"
 
 
-VALID_RARITIES = {"L", "C", "UC", "R", "SR", "SEC", "SP CARD", "TR", "P", "SP", "DON!!"}
+VALID_RARITIES = {"L", "C", "UC", "R", "SR", "SEC", "TR", "P", "SP", "DON!!"}
 
 
 def parse_rarity(raw: str) -> str:
     val = (raw or "").strip()
     m = _PARENS_RARITY_RE.search(val)
     code = (m.group(1) if m else val).strip().upper()
-    if code == "SP":
-        return "SP CARD"
+    if code in ("SP", "SP CARD"):
+        return "SP"
     if code == "U":
         return "UC"
     return code

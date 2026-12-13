@@ -1,0 +1,10 @@
+{
+  "_comment": "Verified hand overrides for individual printings where upstream sources omit or misreport a fact. Each entry cites 'why' and optional 'evidence'. Applied by tools/enrich.py.",
+  "DON~tcg719668": {
+    "fields": {
+      "rarity": "DON!!"
+    },
+    "why": "TCGplayer lists Rarity as None/empty on the Flame-Flame Fruit Coliseum Trophy DON!! card; all DON!! cards carry rarity DON!!.",
+    "evidence": "https://tcgplayer-cdn.tcgplayer.com/product/719668_in_400x400.jpg"
+  }
+}

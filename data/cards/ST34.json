@@ -88,7 +88,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 910953
-          }
+          },
+          "artist": "Oden"
         },
         {
           "id": "ST34-001~fr",
@@ -105,7 +106,8 @@
           "twinOf": "ST34-001",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Oden"
         },
         {
           "id": "ST34-001_c6740~zh-cn",
@@ -122,7 +124,8 @@
           "twinOf": "ST34-001",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Oden"
         }
       ]
     },
@@ -213,7 +216,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 910954
-          }
+          },
+          "artist": "Misa Matoki"
         },
         {
           "id": "ST34-002~fr",
@@ -230,7 +234,8 @@
           "twinOf": "ST34-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         },
         {
           "id": "ST34-002_c6741~zh-cn",
@@ -247,7 +252,8 @@
           "twinOf": "ST34-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Misa Matoki"
         }
       ]
     },
@@ -338,7 +344,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 910955
-          }
+          },
+          "artist": "Yuu Shimotsuki"
         },
         {
           "id": "ST34-003~fr",
@@ -355,7 +362,8 @@
           "twinOf": "ST34-003",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Yuu Shimotsuki"
         },
         {
           "id": "ST34-003_c6742~zh-cn",
@@ -372,7 +380,8 @@
           "twinOf": "ST34-003",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Yuu Shimotsuki"
         },
         {
           "id": "ST34-003_c6808~zh-cn",
@@ -385,7 +394,8 @@
           "block": "5",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1783303652619ST34-003_01.png",
           "cardSet": "宣传卡包",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -465,7 +475,7 @@
           "versionId": "80567ee9-66db-5104-a70a-55ae2b50e17d",
           "illustrationId": "684d4e89-2cfe-5083-96b0-a2d904f78827",
           "set": "OP18",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "5",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST34-004_p1.png",
           "cardSet": "BOOSTER PACK -THE DOMINANCE OF GOD- [OP-18]",
@@ -487,7 +497,10 @@
           "treatments": [
             "sp"
           ],
-          "artist": "kudo sakiko"
+          "artist": "kudo sakiko",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST34-004~ja",
@@ -507,7 +520,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 910956
-          }
+          },
+          "artist": "Hatori Kyoka"
         },
         {
           "id": "ST34-004_p1~ja",
@@ -516,7 +530,7 @@
           "illustrationId": "684d4e89-2cfe-5083-96b0-a2d904f78827",
           "language": "ja",
           "set": "OP18",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "5",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST34-004_p1.png",
           "cardSet": "ブースターパック 神の支配【OP-18】",
@@ -527,7 +541,14 @@
           ],
           "identifiers": {
             "cardmarketProductId": 927046
-          }
+          },
+          "artist": "kudo sakiko",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST34-004~fr",
@@ -544,7 +565,8 @@
           "twinOf": "ST34-004",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hatori Kyoka"
         },
         {
           "id": "ST34-004_p1~fr",
@@ -553,7 +575,7 @@
           "illustrationId": "684d4e89-2cfe-5083-96b0-a2d904f78827",
           "language": "fr",
           "set": "OP18",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "5",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST34-004_p1.webp",
           "cardSet": "BOOSTER -LA DOMINATION DE DIEU- [OP-18]",
@@ -561,7 +583,14 @@
           "twinOf": "ST34-004_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "kudo sakiko",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST34-004_c6743~zh-cn",
@@ -578,7 +607,8 @@
           "twinOf": "ST34-004",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Hatori Kyoka"
         },
         {
           "id": "ST34-004_c7324~zh-cn",
@@ -591,7 +621,11 @@
           "block": "5",
           "image": "https://source.windoent.com/OnePiecePc/Picture/0c7659d34b7d4f86a5612ce30f249247/ST34-004_01.png",
           "cardSet": "补充包 神之支配【OP-18】",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST34-004_c7366~zh-cn",
@@ -604,7 +638,8 @@
           "block": "5",
           "image": "https://source.windoent.com/OnePiecePc/Picture/e8453b9088d84d02a04819f453505e85/ST34-004_02.png",
           "cardSet": "限定商品收录卡牌",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -697,7 +732,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 910957
-          }
+          },
+          "artist": "kankurou"
         },
         {
           "id": "ST34-005~fr",
@@ -714,7 +750,8 @@
           "twinOf": "ST34-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "ST34-005_c6744~zh-cn",
@@ -731,7 +768,8 @@
           "twinOf": "ST34-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         }
       ]
     }

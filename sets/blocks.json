@@ -1,0 +1,58 @@
+{
+  "_comment": "Bandai's Block Number System eras (https://en.onepiece-cardgame.com/topics/013.php). Each card prints a block icon in its lower-right corner; Standard Regulation allows a 4-block rolling window starting April 1, 2026.",
+  "blocks": [
+    {
+      "id": "1",
+      "name": "Block 1 (Year 1)",
+      "releaseYear": "2022-2023",
+      "rotates": true,
+      "standardRotationDate": "2026-04-01",
+      "note": "OP-01 through OP-04, ST-01 through ST-09. Rotated out of Standard on April 1, 2026 unless exempted via block_designations.json.",
+      "source": "https://en.onepiece-cardgame.com/topics/013.php"
+    },
+    {
+      "id": "2",
+      "name": "Block 2 (Year 2)",
+      "releaseYear": "2023-2024",
+      "rotates": true,
+      "standardRotationDate": "2027-04-01",
+      "note": "OP-05 through OP-08, EB-01, PRB-01, ST-10 through ST-14.",
+      "source": "https://en.onepiece-cardgame.com/topics/013.php"
+    },
+    {
+      "id": "3",
+      "name": "Block 3 (Year 3)",
+      "releaseYear": "2024-2025",
+      "rotates": true,
+      "standardRotationDate": "2028-04-01",
+      "note": "OP-09 through OP-12, EB-02, ST-15 through ST-28.",
+      "source": "https://en.onepiece-cardgame.com/topics/013.php"
+    },
+    {
+      "id": "4",
+      "name": "Block 4 (Year 4)",
+      "releaseYear": "2025-2026",
+      "rotates": true,
+      "standardRotationDate": "2029-04-01",
+      "note": "OP-13 through OP-16, EB-03, EB-04, PRB-02, ST-29 through ST-36.",
+      "source": "https://en.onepiece-cardgame.com/topics/013.php"
+    },
+    {
+      "id": "5",
+      "name": "Block 5 (Year 5)",
+      "releaseYear": "2026-2027",
+      "rotates": true,
+      "standardRotationDate": "2030-04-01",
+      "note": "OP-17 onward, EB-05 onward, ST-37 onward.",
+      "source": "https://en.onepiece-cardgame.com/topics/013.php"
+    },
+    {
+      "id": "X",
+      "name": "Block X (Evergreen)",
+      "rotates": false,
+      "standardRotationDate": null,
+      "note": "Cards printed with an X block icon are permanently exempt from Standard block rotation.",
+      "source": "https://en.onepiece-cardgame.com/topics/013.php"
+    }
+  ]
+}

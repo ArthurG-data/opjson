@@ -154,7 +154,7 @@ def _base_dataset() -> tuple[list[dict], dict[str, dict]]:
                             "block": "1",
                             "image": "https://en.onepiece-cardgame.com/images/cardlist/card/OP01-001.png",
                             "source": "bandai",
-                            "finishes": ["foil"],
+                            "finishes": ["nonfoil"],
                         }
                     ],
                 },
@@ -173,7 +173,7 @@ def _base_dataset() -> tuple[list[dict], dict[str, dict]]:
                         {
                             "id": "OP01-006_p1",
                             "set": "OP01",
-                            "rarity": "SP CARD",
+                            "rarity": "SP",
                             "block": "1",
                             "image": "https://en.onepiece-cardgame.com/images/cardlist/card/OP01-006_p1.png",
                             "source": "bandai",
@@ -198,7 +198,7 @@ def test_bandai_fr_parsing_and_dates() -> None:
     assert cards[0].facts["colors"] == ["Red"]
     assert cards[0].facts["attributes"] == ["Slash"]
     assert "&apos;" not in (cards[0].effect or "")
-    assert cards[1].rarity == "SP CARD"
+    assert cards[1].rarity == "SP"
     assert cards[1].category == "Character"
 
     assert bandai.parse_fr_date("20 novembre 2026") == "2026-11-20"
@@ -292,7 +292,7 @@ def test_import_bandai_cn_parse_and_merge() -> None:
     assert import_bandai_cn.cn_set_code("基本卡组 红黑萨波&蓝色库赞【STC35&33】") == "ST33-ST35"
     assert import_bandai_cn.cn_set_code("宣传卡") == "P"
     assert import_bandai_cn.parse_rarity("隐藏稀有（sec）") == "SEC"
-    assert import_bandai_cn.parse_rarity("SP") == "SP CARD"
+    assert import_bandai_cn.parse_rarity("SP") == "SP"
 
     detail = {
         "id": 7287,

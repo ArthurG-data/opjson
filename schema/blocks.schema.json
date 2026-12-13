@@ -1,0 +1,30 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ArthurG-data/opjson/schema/blocks.schema.json",
+  "title": "opjson block icons",
+  "description": "sets/blocks.json: Bandai's Block Number System eras printed in the lower-right corner of cards, used for Standard rotation.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["blocks"],
+  "properties": {
+    "_comment": {"type": "string"},
+    "blocks": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["id", "name", "rotates", "source"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^([1-9][0-9]*|X)$"},
+          "name": {"type": "string", "minLength": 1},
+          "releaseYear": {"type": "string", "minLength": 4},
+          "rotates": {"type": "boolean"},
+          "standardRotationDate": {"type": ["string", "null"], "format": "date"},
+          "note": {"type": "string"},
+          "source": {"type": "string", "format": "uri"}
+        }
+      }
+    }
+  }
+}

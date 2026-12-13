@@ -87,6 +87,24 @@ IMAGE_URIS_PROP = {
 }
 
 
+CARD_COUNT_PROP = {
+    "type": "object",
+    "additionalProperties": False,
+    "required": ["base", "total"],
+    "properties": {
+        "base": {"type": "integer", "minimum": 0, "description": "Distinct non-DON card numbers printed in this set's primary language."},
+        "total": {"type": "integer", "minimum": 0, "description": "Total printings (including parallels, SPs, reprints, and DON!!) in this set's primary language."},
+    },
+    "description": "Computed card and printing counts for this set.",
+}
+RARITY_TIER_PROP = {
+    "type": "integer",
+    "minimum": 1,
+    "maximum": 5,
+    "description": "Numeric rarity value ladder tier (1=C/DON!!, 2=UC/P, 3=R/L, 4=SR, 5=SEC/SP/TR).",
+}
+
+
 def schemas() -> dict[str, dict]:
     """{schema file name: schema} for the four record files: AllSets.schema.json for AllSets.json, and so on."""
     sets = _source("sets.schema.json")["items"]
@@ -102,11 +120,13 @@ def schemas() -> dict[str, dict]:
                           legalities=LEGALITIES_PROP,
                           bannedPairs=BANNED_PAIRS_PROP)
     printing = _record("printingRecord", defs["printing"],
-                       ["card", "cardUuid", "uuid", "oracleId", "illustrationId", "imageStatus", "imageUris"],
+                       ["card", "cardUuid", "uuid", "oracleId", "illustrationId",
+                        "rarityTier", "imageStatus", "imageUris"],
                        card={**number, "description": "The number of the printing's card, its key in AllCards.json."},
                        cardUuid={**UUID, "description": "The UUID of the printing's card."},
                        oracleId=card["properties"]["oracleId"],
                        legalities=LEGALITIES_PROP,
+                       rarityTier=RARITY_TIER_PROP,
                        imageStatus=IMAGE_STATUS_PROP,
                        imageUris=IMAGE_URIS_PROP)
 
@@ -117,7 +137,8 @@ def schemas() -> dict[str, dict]:
 
     return {
         "AllSets.schema.json": _file(
-            "opjson AllSets.json", "Every set, keyed by set id.", _record("setRecord", sets, ["uuid"])),
+            "opjson AllSets.json", "Every set, keyed by set id.",
+            _record("setRecord", sets, ["uuid", "cardCount"], cardCount=CARD_COUNT_PROP)),
         "AllCards.schema.json": _file(
             "opjson AllCards.json", "Every card, keyed by card number: the facts its printings share.", card_record,
             {"names": defs["names"], "cardText": defs["cardText"]}),

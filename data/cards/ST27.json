@@ -93,7 +93,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 850876
-          }
+          },
+          "artist": "kankurou"
         },
         {
           "id": "ST27-001~fr",
@@ -110,7 +111,8 @@
           "twinOf": "ST27-001",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "ST27-001~ko",
@@ -127,7 +129,8 @@
           "twinOf": "ST27-001",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "ST27-001_c4939~zh-cn",
@@ -140,7 +143,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797262ST27-001.png",
           "cardSet": "对战进阶套组2025",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -236,7 +240,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 850877
-          }
+          },
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "ST27-002~fr",
@@ -253,7 +258,8 @@
           "twinOf": "ST27-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "ST27-002~ko",
@@ -270,7 +276,8 @@
           "twinOf": "ST27-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "ST27-002_c4940~zh-cn",
@@ -283,7 +290,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797263ST27-002.png",
           "cardSet": "对战进阶套组2025",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -380,7 +388,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 850878
-          }
+          },
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST27-003~fr",
@@ -397,7 +406,8 @@
           "twinOf": "ST27-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST27-003~ko",
@@ -414,7 +424,8 @@
           "twinOf": "ST27-003",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST27-003_c4941~zh-cn",
@@ -427,7 +438,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797263ST27-003.png",
           "cardSet": "对战进阶套组2025",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -524,7 +536,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 850879
-          }
+          },
+          "artist": "kankurou"
         },
         {
           "id": "ST27-004~fr",
@@ -541,7 +554,8 @@
           "twinOf": "ST27-004",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "ST27-004~ko",
@@ -558,7 +572,8 @@
           "twinOf": "ST27-004",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
         },
         {
           "id": "ST27-004_c4942~zh-cn",
@@ -571,7 +586,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797263ST27-004.png",
           "cardSet": "对战进阶套组2025",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -655,7 +671,7 @@
           "versionId": "e9bbc120-1b25-5524-8fac-f86a5b95c54d",
           "illustrationId": "e4ec3dc2-49aa-50a7-8b49-478370896fed",
           "set": "OP17",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST27-005_p1.png",
           "cardSet": "BOOSTER PACK -THE WORLD’S STRONGEST WARRIORS- [OP-17]",
@@ -677,7 +693,10 @@
           "treatments": [
             "sp"
           ],
-          "artist": "Bashikou"
+          "artist": "Bashikou",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST27-005~ja",
@@ -697,7 +716,8 @@
           ],
           "identifiers": {
             "cardmarketProductId": 850880
-          }
+          },
+          "artist": "eiji kaneda"
         },
         {
           "id": "ST27-005_p1~ja",
@@ -706,7 +726,7 @@
           "illustrationId": "e4ec3dc2-49aa-50a7-8b49-478370896fed",
           "language": "ja",
           "set": "OP17",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST27-005_p1.png",
           "cardSet": "ブースターパック 世界最強の戦士【OP-17】",
@@ -717,7 +737,14 @@
           ],
           "identifiers": {
             "cardmarketProductId": 904997
-          }
+          },
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST27-005~fr",
@@ -734,7 +761,8 @@
           "twinOf": "ST27-005",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "eiji kaneda"
         },
         {
           "id": "ST27-005_p1~fr",
@@ -743,7 +771,7 @@
           "illustrationId": "e4ec3dc2-49aa-50a7-8b49-478370896fed",
           "language": "fr",
           "set": "OP17",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST27-005_p1.webp",
           "cardSet": "BOOSTER -LES GUERRIERS LES PLUS PUISSANTS AU MONDE- [OP-17]",
@@ -751,7 +779,14 @@
           "twinOf": "ST27-005_p1",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST27-005~ko",
@@ -768,7 +803,8 @@
           "twinOf": "ST27-005",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "eiji kaneda"
         },
         {
           "id": "ST27-005_c4943~zh-cn",
@@ -781,7 +817,8 @@
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797264ST27-005.png",
           "cardSet": "对战进阶套组2025",
-          "source": "bandai"
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST27-005_c6989~zh-cn",
@@ -790,11 +827,20 @@
           "illustrationId": "356d6796-77b7-5848-bdd3-c679842c72a3",
           "language": "zh-cn",
           "set": "OP17",
-          "rarity": "SP CARD",
+          "rarity": "SP",
           "block": "3",
           "image": "https://source.windoent.com/OnePiecePc/Picture/773181e55b7649d48f73f70edcb25703.png",
           "cardSet": "补充包 最强斗士【OP-17】",
-          "source": "bandai"
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     }

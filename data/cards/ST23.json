@@ -58,11 +58,12 @@
           "cardSet": "-RED Shanks- [ST-23]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 829107,
             "tcgplayerProductIds": [
               633761
-            ],
-            "cardmarketProductId": 829107
+            ]
           },
+          "artist": "Koushi Rokushiro",
           "finishes": [
             "foil"
           ],
@@ -70,29 +71,35 @@
             "name": "Uta",
             "match": "image-only-candidate",
             "distance": 4
-          },
-          "artist": "Koushi Rokushiro"
+          }
         },
         {
-          "id": "ST23-001~ja",
-          "uuid": "eed6bfba-5ade-5141-ae54-9a791f6101cd",
-          "versionId": "7a518c8d-a595-59b1-bf60-e111148b631e",
-          "illustrationId": "5419c578-24e1-5b89-b8e2-fd91a32e3d8c",
-          "language": "ja",
-          "set": "ST23",
+          "id": "ST23-001_c4919~zh-cn",
+          "uuid": "ede2a8e4-5ee3-50a3-bd75-1a50f439f38f",
+          "versionId": "507438ac-2a46-53aa-969c-4d6a9b23fa3b",
+          "illustrationId": "eafce0e4-c83c-5a67-94df-a665e48555a6",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
           "rarity": "SR",
           "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST23-001.png",
-          "cardSet": "スタートデッキ 赤 シャンクス【ST-23】",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797252ST23-001.png",
+          "cardSet": "对战进阶套组2025",
           "source": "bandai",
-          "twinOf": "ST23-001",
-          "finishes": [
-            "foil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 838338
-          },
-          "artist": "Koushi Rokushiro"
+          "isReprint": true
+        },
+        {
+          "id": "ST23-001_c6621~zh-cn",
+          "uuid": "e31ad13c-21ee-5d07-9d1c-9baebcd7858c",
+          "versionId": "3e1cdda7-9c06-531c-9322-7744f53a421e",
+          "illustrationId": "0a391c63-55fa-503c-8595-1338590e7a7a",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1780380979350ST23-001_01.png",
+          "cardSet": "发售纪念赛特典包 Vol.2",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST23-001_p1~ja",
@@ -127,6 +134,27 @@
           "artist": "Koushi Rokushiro"
         },
         {
+          "id": "ST23-001~ja",
+          "uuid": "eed6bfba-5ade-5141-ae54-9a791f6101cd",
+          "versionId": "7a518c8d-a595-59b1-bf60-e111148b631e",
+          "illustrationId": "5419c578-24e1-5b89-b8e2-fd91a32e3d8c",
+          "language": "ja",
+          "set": "ST23",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST23-001.png",
+          "cardSet": "スタートデッキ 赤 シャンクス【ST-23】",
+          "source": "bandai",
+          "twinOf": "ST23-001",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 838338
+          },
+          "artist": "Koushi Rokushiro"
+        },
+        {
           "id": "ST23-001~ko",
           "uuid": "abb46331-101a-5769-bd07-35870a827683",
           "versionId": "7a518c8d-a595-59b1-bf60-e111148b631e",
@@ -143,34 +171,6 @@
             "foil"
           ],
           "artist": "Koushi Rokushiro"
-        },
-        {
-          "id": "ST23-001_c4919~zh-cn",
-          "uuid": "ede2a8e4-5ee3-50a3-bd75-1a50f439f38f",
-          "versionId": "507438ac-2a46-53aa-969c-4d6a9b23fa3b",
-          "illustrationId": "eafce0e4-c83c-5a67-94df-a665e48555a6",
-          "language": "zh-cn",
-          "set": "CN-BATTLE-2025",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797252ST23-001.png",
-          "cardSet": "对战进阶套组2025",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST23-001_c6621~zh-cn",
-          "uuid": "e31ad13c-21ee-5d07-9d1c-9baebcd7858c",
-          "versionId": "3e1cdda7-9c06-531c-9322-7744f53a421e",
-          "illustrationId": "0a391c63-55fa-503c-8595-1338590e7a7a",
-          "language": "zh-cn",
-          "set": "OTHER",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1780380979350ST23-001_01.png",
-          "cardSet": "发售纪念赛特典包 Vol.2",
-          "source": "bandai",
-          "isReprint": true
         }
       ]
     },
@@ -232,11 +232,12 @@
           "cardSet": "-RED Shanks- [ST-23]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 829108,
             "tcgplayerProductIds": [
               633762
-            ],
-            "cardmarketProductId": 829108
+            ]
           },
+          "artist": "Morechand",
           "finishes": [
             "foil"
           ],
@@ -244,7 +245,38 @@
             "name": "Shanks (002)",
             "match": "image-only-candidate",
             "distance": 4
-          },
+          }
+        },
+        {
+          "id": "ST23-002_c4920~zh-cn",
+          "uuid": "9052c7db-1425-55bd-8692-e7f1444540b7",
+          "versionId": "ff071faf-9bd2-5acd-98b7-4350274b8af0",
+          "illustrationId": "6b0fb2fa-af7d-5981-a306-2a43a23d0e0b",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797253ST23-002.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST23-002~fr",
+          "uuid": "07fc1b12-8349-5d55-9616-5082913173aa",
+          "versionId": "4f086201-8712-506e-a169-a95ada580460",
+          "illustrationId": "d9ac1927-ac18-5633-bbd4-4ad50bb97dbd",
+          "language": "fr",
+          "set": "ST23",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST23-002.webp",
+          "cardSet": "-ROUGE Shanks- [ST-23]",
+          "source": "bandai",
+          "twinOf": "ST23-002",
+          "finishes": [
+            "foil"
+          ],
           "artist": "Morechand"
         },
         {
@@ -269,24 +301,6 @@
           "artist": "Morechand"
         },
         {
-          "id": "ST23-002~fr",
-          "uuid": "07fc1b12-8349-5d55-9616-5082913173aa",
-          "versionId": "4f086201-8712-506e-a169-a95ada580460",
-          "illustrationId": "d9ac1927-ac18-5633-bbd4-4ad50bb97dbd",
-          "language": "fr",
-          "set": "ST23",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST23-002.webp",
-          "cardSet": "-ROUGE Shanks- [ST-23]",
-          "source": "bandai",
-          "twinOf": "ST23-002",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Morechand"
-        },
-        {
           "id": "ST23-002~ko",
           "uuid": "cc0575c5-88f6-50ea-9449-3f5e09bfb7c6",
           "versionId": "4f086201-8712-506e-a169-a95ada580460",
@@ -303,20 +317,6 @@
             "foil"
           ],
           "artist": "Morechand"
-        },
-        {
-          "id": "ST23-002_c4920~zh-cn",
-          "uuid": "9052c7db-1425-55bd-8692-e7f1444540b7",
-          "versionId": "ff071faf-9bd2-5acd-98b7-4350274b8af0",
-          "illustrationId": "6b0fb2fa-af7d-5981-a306-2a43a23d0e0b",
-          "language": "zh-cn",
-          "set": "CN-BATTLE-2025",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797253ST23-002.png",
-          "cardSet": "对战进阶套组2025",
-          "source": "bandai",
-          "isReprint": true
         }
       ]
     },
@@ -378,11 +378,12 @@
           "cardSet": "-RED Shanks- [ST-23]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 829109,
             "tcgplayerProductIds": [
               633763
-            ],
-            "cardmarketProductId": 829109
+            ]
           },
+          "artist": "eiji kaneda",
           "finishes": [
             "nonfoil"
           ],
@@ -390,7 +391,38 @@
             "name": "Benn.Beckman",
             "match": "image-only-candidate",
             "distance": 2
-          },
+          }
+        },
+        {
+          "id": "ST23-003_c4921~zh-cn",
+          "uuid": "fe2fa5b4-c6fe-5760-8394-9d4ab64cb753",
+          "versionId": "d3c3b90c-cafe-5c83-8ce7-0bbb03bbba9f",
+          "illustrationId": "fea577d0-40dd-5fea-a19e-2deed1379f70",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797254ST23-003.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST23-003~fr",
+          "uuid": "6c05bf02-9946-5175-9bf4-33786dec4f0f",
+          "versionId": "ef7ab36a-2bf7-5751-963c-dff660045450",
+          "illustrationId": "436a83d4-e52a-5f3f-97ff-f517484793bc",
+          "language": "fr",
+          "set": "ST23",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST23-003.webp",
+          "cardSet": "-ROUGE Shanks- [ST-23]",
+          "source": "bandai",
+          "twinOf": "ST23-003",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "eiji kaneda"
         },
         {
@@ -415,24 +447,6 @@
           "artist": "eiji kaneda"
         },
         {
-          "id": "ST23-003~fr",
-          "uuid": "6c05bf02-9946-5175-9bf4-33786dec4f0f",
-          "versionId": "ef7ab36a-2bf7-5751-963c-dff660045450",
-          "illustrationId": "436a83d4-e52a-5f3f-97ff-f517484793bc",
-          "language": "fr",
-          "set": "ST23",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST23-003.webp",
-          "cardSet": "-ROUGE Shanks- [ST-23]",
-          "source": "bandai",
-          "twinOf": "ST23-003",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "eiji kaneda"
-        },
-        {
           "id": "ST23-003~ko",
           "uuid": "b0fc5879-1ab8-5d4f-afd8-0884ef059440",
           "versionId": "ef7ab36a-2bf7-5751-963c-dff660045450",
@@ -449,20 +463,6 @@
             "nonfoil"
           ],
           "artist": "eiji kaneda"
-        },
-        {
-          "id": "ST23-003_c4921~zh-cn",
-          "uuid": "fe2fa5b4-c6fe-5760-8394-9d4ab64cb753",
-          "versionId": "d3c3b90c-cafe-5c83-8ce7-0bbb03bbba9f",
-          "illustrationId": "fea577d0-40dd-5fea-a19e-2deed1379f70",
-          "language": "zh-cn",
-          "set": "CN-BATTLE-2025",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797254ST23-003.png",
-          "cardSet": "对战进阶套组2025",
-          "source": "bandai",
-          "isReprint": true
         }
       ]
     },
@@ -526,11 +526,12 @@
           "cardSet": "-RED Shanks- [ST-23]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 829110,
             "tcgplayerProductIds": [
               633764
-            ],
-            "cardmarketProductId": 829110
+            ]
           },
+          "artist": "HISASHI HUJIWARA",
           "finishes": [
             "nonfoil"
           ],
@@ -538,8 +539,35 @@
             "name": "Monkey.D.Luffy",
             "match": "image-only-candidate",
             "distance": 1
-          },
-          "artist": "HISASHI HUJIWARA"
+          }
+        },
+        {
+          "id": "ST23-004_c4922~zh-cn",
+          "uuid": "cb6bae72-83b2-5572-9980-42e30c7bf813",
+          "versionId": "eb9fa664-9fd2-59e0-86e1-576924900b20",
+          "illustrationId": "25e3de8c-8949-51ed-b9e2-48269615c407",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797255ST23-004.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST23-004_c6724~zh-cn",
+          "uuid": "defe4c1e-7cb6-5a00-8a59-973b38426365",
+          "versionId": "a4b5efd6-f9e3-571a-b2b9-157ccce6effe",
+          "illustrationId": "49bb3092-0ea7-564a-be2a-fc018de3c1c9",
+          "language": "zh-cn",
+          "set": "ST31-ST34",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250856736ST23-004_01.png",
+          "cardSet": "基本卡组 红色蒙奇·D·路飞&紫色夏洛特·卡塔库栗【STC31&34】",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST23-004_r1",
@@ -552,36 +580,34 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST23-004_r1.png",
           "cardSet": "STARTER DECK -RED Monkey.D.Luffy- [ST-31]",
           "source": "bandai",
+          "artist": "HISASHI HUJIWARA",
+          "identifiers": {
+            "cardmarketProductId": 900282
+          },
+          "isReprint": true,
+          "finishes": [
+            "nonfoil"
+          ],
+          "artOf": "ST23-004"
+        },
+        {
+          "id": "ST23-004_r1~fr",
+          "uuid": "47fac7ff-86c4-5bd9-823c-d6a068eedf49",
+          "versionId": "61635f82-e2e4-5ded-b7e3-eb222d7abd94",
+          "illustrationId": "8bcfb677-c884-5295-bd5e-6dd3b0f974ca",
+          "language": "fr",
+          "set": "ST31",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST23-004_r1.webp",
+          "cardSet": "DECK POUR DÉBUTANT -ROUGE Monkey D. Luffy- [ST-31]",
+          "source": "bandai",
+          "twinOf": "ST23-004_r1",
           "finishes": [
             "nonfoil"
           ],
           "artist": "HISASHI HUJIWARA",
-          "artOf": "ST23-004",
-          "identifiers": {
-            "cardmarketProductId": 900282
-          },
           "isReprint": true
-        },
-        {
-          "id": "ST23-004~ja",
-          "uuid": "f0d48812-7ed9-5ec9-921b-8cc6d732c45e",
-          "versionId": "b667ae43-d156-5507-9478-9559daba43b0",
-          "illustrationId": "8bcfb677-c884-5295-bd5e-6dd3b0f974ca",
-          "language": "ja",
-          "set": "ST23",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST23-004.png",
-          "cardSet": "スタートデッキ 赤 シャンクス【ST-23】",
-          "source": "bandai",
-          "twinOf": "ST23-004",
-          "finishes": [
-            "nonfoil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 838341
-          },
-          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "ST23-004_r1~ja",
@@ -624,23 +650,25 @@
           "artist": "HISASHI HUJIWARA"
         },
         {
-          "id": "ST23-004_r1~fr",
-          "uuid": "47fac7ff-86c4-5bd9-823c-d6a068eedf49",
-          "versionId": "61635f82-e2e4-5ded-b7e3-eb222d7abd94",
+          "id": "ST23-004~ja",
+          "uuid": "f0d48812-7ed9-5ec9-921b-8cc6d732c45e",
+          "versionId": "b667ae43-d156-5507-9478-9559daba43b0",
           "illustrationId": "8bcfb677-c884-5295-bd5e-6dd3b0f974ca",
-          "language": "fr",
-          "set": "ST31",
+          "language": "ja",
+          "set": "ST23",
           "rarity": "C",
           "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST23-004_r1.webp",
-          "cardSet": "DECK POUR DÉBUTANT -ROUGE Monkey D. Luffy- [ST-31]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST23-004.png",
+          "cardSet": "スタートデッキ 赤 シャンクス【ST-23】",
           "source": "bandai",
-          "twinOf": "ST23-004_r1",
+          "twinOf": "ST23-004",
           "finishes": [
             "nonfoil"
           ],
-          "artist": "HISASHI HUJIWARA",
-          "isReprint": true
+          "identifiers": {
+            "cardmarketProductId": 838341
+          },
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "ST23-004~ko",
@@ -659,34 +687,6 @@
             "nonfoil"
           ],
           "artist": "HISASHI HUJIWARA"
-        },
-        {
-          "id": "ST23-004_c4922~zh-cn",
-          "uuid": "cb6bae72-83b2-5572-9980-42e30c7bf813",
-          "versionId": "eb9fa664-9fd2-59e0-86e1-576924900b20",
-          "illustrationId": "25e3de8c-8949-51ed-b9e2-48269615c407",
-          "language": "zh-cn",
-          "set": "CN-BATTLE-2025",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797255ST23-004.png",
-          "cardSet": "对战进阶套组2025",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST23-004_c6724~zh-cn",
-          "uuid": "defe4c1e-7cb6-5a00-8a59-973b38426365",
-          "versionId": "a4b5efd6-f9e3-571a-b2b9-157ccce6effe",
-          "illustrationId": "49bb3092-0ea7-564a-be2a-fc018de3c1c9",
-          "language": "zh-cn",
-          "set": "ST31-ST34",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250856736ST23-004_01.png",
-          "cardSet": "基本卡组 红色蒙奇·D·路飞&紫色夏洛特·卡塔库栗【STC31&34】",
-          "source": "bandai",
-          "isReprint": true
         }
       ]
     },
@@ -749,11 +749,12 @@
           "cardSet": "-RED Shanks- [ST-23]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 829111,
             "tcgplayerProductIds": [
               633943
-            ],
-            "cardmarketProductId": 829111
+            ]
           },
+          "artist": "Yasushi Yamaguchi",
           "finishes": [
             "nonfoil"
           ],
@@ -761,7 +762,38 @@
             "name": "Yasopp",
             "match": "image-only-candidate",
             "distance": 4
-          },
+          }
+        },
+        {
+          "id": "ST23-005_c4923~zh-cn",
+          "uuid": "ffb21fa8-7514-54c7-b48d-f06bce66f84b",
+          "versionId": "e7e5d96b-c11d-581b-9333-6e80d75151a4",
+          "illustrationId": "01a2877d-9b29-5de7-a645-96e33581a927",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797255ST23-005.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST23-005~fr",
+          "uuid": "270273f7-56ab-56cb-bb63-980edcf525a1",
+          "versionId": "968ad90b-1193-52bc-9ef2-21e9f13a030c",
+          "illustrationId": "5ff0d240-22a3-5799-80d9-f96fe159a944",
+          "language": "fr",
+          "set": "ST23",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST23-005.webp",
+          "cardSet": "-ROUGE Shanks- [ST-23]",
+          "source": "bandai",
+          "twinOf": "ST23-005",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "Yasushi Yamaguchi"
         },
         {
@@ -786,24 +818,6 @@
           "artist": "Yasushi Yamaguchi"
         },
         {
-          "id": "ST23-005~fr",
-          "uuid": "270273f7-56ab-56cb-bb63-980edcf525a1",
-          "versionId": "968ad90b-1193-52bc-9ef2-21e9f13a030c",
-          "illustrationId": "5ff0d240-22a3-5799-80d9-f96fe159a944",
-          "language": "fr",
-          "set": "ST23",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST23-005.webp",
-          "cardSet": "-ROUGE Shanks- [ST-23]",
-          "source": "bandai",
-          "twinOf": "ST23-005",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Yasushi Yamaguchi"
-        },
-        {
           "id": "ST23-005~ko",
           "uuid": "bb01de8e-f532-59c1-ad3e-cf40d2082306",
           "versionId": "968ad90b-1193-52bc-9ef2-21e9f13a030c",
@@ -820,20 +834,6 @@
             "nonfoil"
           ],
           "artist": "Yasushi Yamaguchi"
-        },
-        {
-          "id": "ST23-005_c4923~zh-cn",
-          "uuid": "ffb21fa8-7514-54c7-b48d-f06bce66f84b",
-          "versionId": "e7e5d96b-c11d-581b-9333-6e80d75151a4",
-          "illustrationId": "01a2877d-9b29-5de7-a645-96e33581a927",
-          "language": "zh-cn",
-          "set": "CN-BATTLE-2025",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797255ST23-005.png",
-          "cardSet": "对战进阶套组2025",
-          "source": "bandai",
-          "isReprint": true
         }
       ]
     }

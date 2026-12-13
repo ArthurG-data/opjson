@@ -13,6 +13,7 @@ import collections
 import json
 import sys
 
+import decisions
 import opjson
 import tcgcsv
 from import_tcgplayer import CACHE, REVIEW, group_roles
@@ -25,8 +26,9 @@ def main() -> None:
     sets = opjson.load_sets()
     flat = opjson.flatten(sets, opjson.load_cards(), opjson.load_sealed())
     review = json.loads(REVIEW.read_text(encoding="utf-8")) if REVIEW.exists() else {"unmatched": [], "pending": []}
+    ignored_tcg = {int(k) for k in decisions.load_ignore().get("tcgplayer", {})}
 
-    where: dict[int, str] = {}
+    where: dict[int, str] = {pid: "ignored" for pid in ignored_tcg}
     for p in flat["printings"].values():
         for product_id in p.get("identifiers", {}).get("tcgplayerProductIds", []):
             where[product_id] = "printing:" + p.get("tcgplayer", {}).get("match", "?")

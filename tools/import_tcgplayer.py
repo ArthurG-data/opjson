@@ -48,6 +48,7 @@ from collections.abc import Iterable
 from dataclasses import dataclass
 from pathlib import Path
 
+import decisions
 import images
 import opjson
 import tcgcsv
@@ -176,11 +177,14 @@ def _key(text: str) -> str:
 # Words an event name carries that say who got the card, not which event it was: a Participant and a Participation
 # Pack are one role. A role the card set names must be the product's.
 EVENT_ROLES = {"participant": "participation", "participation": "participation", "winner": "winner",
-               "finalist": "finalist"}
-# Words that only dress an event name: "OP-06 Pre-Release Tournament" is Bandai's "Pre-Release OP06".
-EVENT_FILLER = {"pack", "set", "card", "cards", "tournament", "the", "of", "and"}
+               "finalist": "finalist", "champion": "champion"}
+# Words that only dress an event name: "OP-06 Pre-Release Tournament" is Bandai's "Pre-Release OP06",
+# and "Top Player Pack Vol. 2" is Bandai's "Top Player Pack 2".
+EVENT_FILLER = {"pack", "set", "card", "cards", "tournament", "the", "of", "and", "vol"}
 _SET_CODE = re.compile(r"\b(op|st|eb|prb)\s*-?\s*(\d{1,2})\b")
 _SET_RANGE = re.compile(r"\b(op|st|eb|prb)(\d{1,2})\s*-\s*(\d{1,2})\b")
+# TCGplayer labels the 25-26 Season 1 regional prizes "2025 Vol.1" while Bandai labels them "25-26 Season 1".
+_REGIONAL_25_26 = re.compile(r"\b2025\s+vol\.?\s*1\b")
 
 
 def event_tokens(texts: list[str]) -> tuple[frozenset[str], frozenset[str]]:
@@ -190,6 +194,7 @@ def event_tokens(texts: list[str]) -> tuple[frozenset[str], frozenset[str]]:
     for text in texts:
         text = re.sub(r"\[[^\]]*\]", " ", text).lower()
         text = re.sub(r"pre[ -]?release", "prerelease", text)
+        text = _REGIONAL_25_26.sub("25 26 season 1", text)
         text = _SET_CODE.sub(r"\1\2", text)
         text = _SET_RANGE.sub(r"\1\2 \1\3", text)
         for word in re.findall(r"[a-z0-9]+", text):
@@ -210,6 +215,11 @@ def names_event(product: tcgcsv.Product, card_set: str | None) -> bool:
     return len(in_tags) >= 2 and in_tags <= in_set and set_roles <= tag_roles
 
 
+def _exact_card_set(product: tcgcsv.Product, card_set: str | None) -> bool:
+    cs = _key(re.sub(r"\[[^\]]*\]", "", card_set or ""))
+    return bool(cs) and any(_key(t) == cs for t in product.base_name_and_tags()[1])
+
+
 def names_card_set(product: tcgcsv.Product, card_set: str | None, normalised: bool = False) -> bool:
     """Whether a tag of the product names this Bandai card set ("Ultra Deck: The Three Captains" names
     "-The Three Captains-[ST-10]"). With normalised, the event-name variants of names_event count too."""
@@ -228,7 +238,12 @@ def promo_copy(product: tcgcsv.Product, rules: list[dict]) -> bool:
 
 
 def card_set_pick(product: tcgcsv.Product, near: list[str], card_set_of, normalised: bool = False) -> str | None:
-    """The one printing in near whose Bandai card set a tag of the product names, else None."""
+    """The one printing in near whose Bandai card set a tag of the product names, else None.
+    Prefers an exact tag-to-cardSet key match (so "CS 25-26 Event Pack" does not tie with
+    "CS 25-26 Event Pack Finalist Ver.")."""
+    exact = [c for c in near if _exact_card_set(product, card_set_of(c))]
+    if len(exact) == 1:
+        return exact[0]
     hits = [c for c in near if names_card_set(product, card_set_of(c), normalised)]
     return hits[0] if len(hits) == 1 else None
 
@@ -737,12 +752,13 @@ class Matcher:
                 self.review.remove(entry)
 
 
-def singles_of(groups: list[dict]) -> tuple[list[tuple[dict, tcgcsv.Product]], list[dict]]:
+def singles_of(groups: list[dict], ignored: set[int] | None = None) -> tuple[list[tuple[dict, tcgcsv.Product]], list[dict]]:
     """([(group, product)] for every single of category 68, [review entry] for each whose Number is no card number)."""
+    ignored = ignored or set()
     singles, rejected = [], []
     for g in groups:
         for p in tcgcsv.products(g["groupId"], CACHE):
-            if not p.is_single:
+            if not p.is_single or p.product_id in ignored:
                 continue
             if p.number and not CARD_NUMBER.match(p.number):
                 rejected.append({"productId": p.product_id, "name": p.name, "number": p.number,
@@ -791,6 +807,7 @@ def write_minted(cards: dict[str, dict], files: dict, minted: list[tuple], finis
 
 def main() -> None:
     rules = json.loads(TAGS.read_text(encoding="utf-8"))["rules"]
+    ignored_tcg = {int(k) for k in decisions.load_ignore().get("tcgplayer", {})}
     sets = json.loads(SETS.read_text(encoding="utf-8"))
     set_ids = opjson.english_set_ids(sets)
     files = {f.stem: json.loads(f.read_text(encoding="utf-8")) for f in sorted(CARDS.glob("*.json"))}
@@ -798,7 +815,11 @@ def main() -> None:
     cards = {c["number"]: c for body in files.values() for c in body["cards"]}
     for c in cards.values():
         for p in c["printings"]:
-            for key in ("identifiers", "tcgplayer", "finishes", "treatments", "promoTypes"):
+            if "identifiers" in p:
+                p["identifiers"].pop("tcgplayerProductIds", None)
+                if not p["identifiers"]:
+                    p.pop("identifiers", None)
+            for key in ("tcgplayer", "finishes", "treatments", "promoTypes"):
                 p.pop(key, None)
         # Printings minted by a previous run are rebuilt from scratch.
         c["printings"] = [p for p in c["printings"] if p["source"] == "bandai"]
@@ -808,7 +829,7 @@ def main() -> None:
     roles = group_roles(groups, set_ids)
     hashes = images.HashCache()
     matcher = Matcher(printings, roles, rules, hashes)
-    singles, rejected = singles_of(groups)
+    singles, rejected = singles_of(groups, ignored=ignored_tcg)
     matcher.review += rejected
     recorded = json.loads(FINISH_RECORD.read_text(encoding="utf-8")) if FINISH_RECORD.exists() else {}
     finishes = product_finishes(recorded, (row for g in groups for row in tcgcsv.prices(g["groupId"], CACHE)))

@@ -1,3 +1,23 @@
 {
-  "_note": "Hand decisions on a Japanese printing's English twin, which win over the id rule and the image match (tools/twins.py). The value is the English printing id, or null for no twin. Cite the page or image that settles each one in a _why key beside it."
+  "_note": "Hand decisions on a Japanese printing's English twin, which win over the id rule and the image match (tools/twins.py). The value is the English printing id, or null for no twin. Cite the page or image that settles each one in a _why key beside it.",
+  "OP05-081_p1~ja": "OP05-081_p2",
+  "_why_OP05-081_p1~ja": "PRB-01 parallels are offset by +1 in EN (p1..p3 in JA = p2..p4 in EN); image distance 6 bits, art_corr 0.888 to OP05-081_p2.",
+  "OP05-081_p2~ja": "OP05-081_p3",
+  "_why_OP05-081_p2~ja": "PRB-01 parallels are offset by +1 in EN; image distance 6 bits, art_corr 0.886 to OP05-081_p3 (vs 77 bits to OP05-081_p2).",
+  "OP05-081_p3~ja": "OP05-081_p4",
+  "_why_OP05-081_p3~ja": "PRB-01 parallels are offset by +1 in EN; OP05-081_p4 is the remaining PRB-01 parallel after p1~ja->p2 and p2~ja->p3.",
+  "OP07-113_p1~ja": null,
+  "_why_OP07-113_p1~ja": "JA is V-Jump October issue promo (Vジャンプ10月特大号 応募者全員サービス); EN OP07-113_p1 is ONE PIECE DAY Dallas promo (distance 118 bits, art_corr 0.098).",
+  "P-029_p2~ja": "P-029_p3",
+  "_why_P-029_p2~ja": "PRB-01 parallels are offset by +1 in EN (p2..p3 in JA = p3..p4 in EN); image distance 6 bits, art_corr 0.870 to P-029_p3.",
+  "P-029_p3~ja": "P-029_p4",
+  "_why_P-029_p3~ja": "PRB-01 parallels are offset by +1 in EN; image distance 12 bits, art_corr 0.859 to P-029_p4 (vs 43 bits to P-029_p3).",
+  "P-078_p1~ja": null,
+  "_why_P-078_p1~ja": "JA is Sept 2024 Meetup promo (交流会 2024年9月開催記念品); EN P-078_p1 is Offline Regional Finalist Card Set 25-26 Season 1 (distance 125 bits, art_corr 0.051).",
+  "ST01-006_p1~ja": "ST01-006_p2",
+  "_why_ST01-006_p1~ja": "JA cardSet is プレミアムカードコレクション 25周年エディション = EN ST01-006_p2 (Premium Card Collection -25th Edition-), not ST01-006_p1 (FILM RED).",
+  "ST01-006_p4~ja": "ST01-006_p1",
+  "_why_ST01-006_p4~ja": "JA cardSet is プレミアムカードコレクション ‐ONE PIECE FILM RED ‐ = EN ST01-006_p1 (Premium Card Collection -FILM RED Edition-); image distance 4 bits, art_corr 0.983.",
+  "ST01-012_p5~ja": null,
+  "_why_ST01-012_p5~ja": "JA is Standard Battle Oct 2023 Winner promo (スタンダードバトル 2023年10月優勝記念品); EN ST01-012_p5 is a different promo (distance 142 bits)."
 }

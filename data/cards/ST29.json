@@ -58,6 +58,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-001.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "Hokuyuu",
           "identifiers": {
             "tcgplayerProductIds": [
               671534
@@ -70,8 +71,39 @@
             "name": "Monkey.D.Luffy (001)",
             "match": "image",
             "distance": 5
-          },
-          "artist": "Hokuyuu"
+          }
+        },
+        {
+          "id": "ST29-001_c5939~zh-cn",
+          "uuid": "a6c791e1-ce3f-54a9-be5b-b87f5fad2ebd",
+          "versionId": "e233c3f6-f04f-5026-893c-2cb87c48f4a7",
+          "illustrationId": "04882983-542c-5505-9e68-a8cdebab45e2",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "L",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943031ST29-001.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST29-001_c5940~zh-cn",
+          "uuid": "80872389-975a-5263-a763-502f240f7cc0",
+          "versionId": "545e7184-684f-592a-b4b0-73092d7e27bc",
+          "illustrationId": "b9972287-b5c7-5ee1-81b1-61b18670b6c3",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "L",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943032ST29-001_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST29-001_p1",
@@ -84,6 +116,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-001_p1.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "Hokuyuu",
+          "hasParallelStar": true,
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               671547
@@ -99,28 +134,30 @@
           },
           "treatments": [
             "parallel"
-          ],
-          "artist": "Hokuyuu",
-          "hasParallelStar": true,
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST29-001~ja",
-          "uuid": "88a5d845-1db6-555d-8883-aa08db332fbf",
-          "versionId": "4df1a75b-1a26-539c-a60d-0d854d1fe669",
-          "illustrationId": "4292e52a-a307-5252-ad30-ea728af755e7",
-          "language": "ja",
+          "id": "ST29-001_p1~fr",
+          "uuid": "ca03bdd1-3ef9-5110-9713-40a273af1fd4",
+          "versionId": "efe05574-53db-53b1-a4ba-772fda549dc7",
+          "illustrationId": "ee833a93-0e5f-5e55-a0bf-222787c99200",
+          "language": "fr",
           "set": "ST29",
           "rarity": "L",
           "block": "4",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-001.png",
-          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-001_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
           "source": "bandai",
-          "twinOf": "ST29-001",
+          "twinOf": "ST29-001_p1",
           "finishes": [
             "foil"
           ],
-          "artist": "Hokuyuu"
+          "artist": "Hokuyuu",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST29-001_p1~ja",
@@ -164,27 +201,22 @@
           "artist": "Hokuyuu"
         },
         {
-          "id": "ST29-001_p1~fr",
-          "uuid": "ca03bdd1-3ef9-5110-9713-40a273af1fd4",
-          "versionId": "efe05574-53db-53b1-a4ba-772fda549dc7",
-          "illustrationId": "ee833a93-0e5f-5e55-a0bf-222787c99200",
-          "language": "fr",
+          "id": "ST29-001~ja",
+          "uuid": "88a5d845-1db6-555d-8883-aa08db332fbf",
+          "versionId": "4df1a75b-1a26-539c-a60d-0d854d1fe669",
+          "illustrationId": "4292e52a-a307-5252-ad30-ea728af755e7",
+          "language": "ja",
           "set": "ST29",
           "rarity": "L",
           "block": "4",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-001_p1.webp",
-          "cardSet": "-EGG HEAD-[ST-29]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-001.png",
+          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
           "source": "bandai",
-          "twinOf": "ST29-001_p1",
+          "twinOf": "ST29-001",
           "finishes": [
             "foil"
           ],
-          "artist": "Hokuyuu",
-          "treatments": [
-            "parallel"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true
+          "artist": "Hokuyuu"
         },
         {
           "id": "ST29-001~ko",
@@ -203,38 +235,6 @@
             "foil"
           ],
           "artist": "Hokuyuu"
-        },
-        {
-          "id": "ST29-001_c5939~zh-cn",
-          "uuid": "a6c791e1-ce3f-54a9-be5b-b87f5fad2ebd",
-          "versionId": "e233c3f6-f04f-5026-893c-2cb87c48f4a7",
-          "illustrationId": "04882983-542c-5505-9e68-a8cdebab45e2",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "L",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943031ST29-001.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai",
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST29-001_c5940~zh-cn",
-          "uuid": "80872389-975a-5263-a763-502f240f7cc0",
-          "versionId": "545e7184-684f-592a-b4b0-73092d7e27bc",
-          "illustrationId": "b9972287-b5c7-5ee1-81b1-61b18670b6c3",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "L",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943032ST29-001_01.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai",
-          "finishes": [
-            "foil"
-          ]
         }
       ]
     },
@@ -297,6 +297,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-002.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "HISASHI HUJIWARA",
           "identifiers": {
             "tcgplayerProductIds": [
               671548
@@ -309,8 +310,33 @@
             "name": "Usopp",
             "match": "image",
             "distance": 6
-          },
-          "artist": "HISASHI HUJIWARA"
+          }
+        },
+        {
+          "id": "ST29-002_c5941~zh-cn",
+          "uuid": "aed49cd0-da38-526f-b465-0cee23cd6030",
+          "versionId": "08d82f97-b33e-5cad-a340-926796375f3b",
+          "illustrationId": "882691e8-4a3a-5ec5-b720-21d3766d7aac",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943032ST29-002.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-002_c5942~zh-cn",
+          "uuid": "20a568b8-09ba-5c85-a7db-c575b3f6223b",
+          "versionId": "ff1a1045-a44f-5099-b2fa-8dec6d62b86d",
+          "illustrationId": "7561154d-05c2-53b1-8008-5e84d1e3795d",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943033ST29-002_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         },
         {
           "id": "ST29-002_p1",
@@ -323,6 +349,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-002_p1.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "HISASHI HUJIWARA",
+          "isFullArt": true,
+          "isReprint": true,
           "identifiers": {
             "tcgplayerProductIds": [
               671550
@@ -339,28 +368,29 @@
           "treatments": [
             "full_art"
           ],
-          "artist": "HISASHI HUJIWARA",
-          "artOf": "ST29-002",
-          "isFullArt": true,
-          "isReprint": true
+          "artOf": "ST29-002"
         },
         {
-          "id": "ST29-002~ja",
-          "uuid": "94bcf802-14fe-5be3-bc39-2f03a324b435",
-          "versionId": "ac075dd2-3eef-5d4c-88ce-6213593976fd",
+          "id": "ST29-002_p1~fr",
+          "uuid": "23b6749e-0561-5594-8193-17a6504c8f1d",
+          "versionId": "5977fe75-4293-54e6-b49c-ba93746d0a22",
           "illustrationId": "442dee86-e75a-5502-b6af-01712b85be6f",
-          "language": "ja",
+          "language": "fr",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-002.png",
-          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-002_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
           "source": "bandai",
-          "twinOf": "ST29-002",
+          "twinOf": "ST29-002_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "HISASHI HUJIWARA"
+          "artist": "HISASHI HUJIWARA",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST29-002_p1~ja",
@@ -403,26 +433,22 @@
           "artist": "HISASHI HUJIWARA"
         },
         {
-          "id": "ST29-002_p1~fr",
-          "uuid": "23b6749e-0561-5594-8193-17a6504c8f1d",
-          "versionId": "5977fe75-4293-54e6-b49c-ba93746d0a22",
+          "id": "ST29-002~ja",
+          "uuid": "94bcf802-14fe-5be3-bc39-2f03a324b435",
+          "versionId": "ac075dd2-3eef-5d4c-88ce-6213593976fd",
           "illustrationId": "442dee86-e75a-5502-b6af-01712b85be6f",
-          "language": "fr",
+          "language": "ja",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-002_p1.webp",
-          "cardSet": "-EGG HEAD-[ST-29]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-002.png",
+          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
           "source": "bandai",
-          "twinOf": "ST29-002_p1",
+          "twinOf": "ST29-002",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "HISASHI HUJIWARA",
-          "treatments": [
-            "full_art"
-          ],
-          "isFullArt": true
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "ST29-002~ko",
@@ -441,32 +467,6 @@
             "nonfoil"
           ],
           "artist": "HISASHI HUJIWARA"
-        },
-        {
-          "id": "ST29-002_c5941~zh-cn",
-          "uuid": "aed49cd0-da38-526f-b465-0cee23cd6030",
-          "versionId": "08d82f97-b33e-5cad-a340-926796375f3b",
-          "illustrationId": "882691e8-4a3a-5ec5-b720-21d3766d7aac",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943032ST29-002.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST29-002_c5942~zh-cn",
-          "uuid": "20a568b8-09ba-5c85-a7db-c575b3f6223b",
-          "versionId": "ff1a1045-a44f-5099-b2fa-8dec6d62b86d",
-          "illustrationId": "7561154d-05c2-53b1-8008-5e84d1e3795d",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943033ST29-002_01.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
         }
       ]
     },
@@ -533,6 +533,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-003.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "Nekobayashi",
           "identifiers": {
             "tcgplayerProductIds": [
               671554
@@ -545,8 +546,33 @@
             "name": "Kaku",
             "match": "image",
             "distance": 5
-          },
-          "artist": "Nekobayashi"
+          }
+        },
+        {
+          "id": "ST29-003_c5943~zh-cn",
+          "uuid": "3e7c94bf-80fd-5706-b6fd-c5a2b710ca46",
+          "versionId": "e0dfbf7e-6c75-58e0-9a64-c78c29768542",
+          "illustrationId": "03029696-9a59-5593-99ce-7464ca57bd3e",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943035ST29-003.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-003_c5944~zh-cn",
+          "uuid": "72d465e9-d65d-5e51-9a30-be4596e62816",
+          "versionId": "b030465c-2e0d-5f48-b0c6-937b252cf4da",
+          "illustrationId": "8ea522cb-3eb3-5479-876d-d7c3ffd5d161",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943037ST29-003_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         },
         {
           "id": "ST29-003_p1",
@@ -559,6 +585,8 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-003_p1.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "Nekobayashi",
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               671555
@@ -574,27 +602,29 @@
           },
           "treatments": [
             "full_art"
-          ],
-          "artist": "Nekobayashi",
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST29-003~ja",
-          "uuid": "98d339d5-f740-50e4-ba84-227a9d315585",
-          "versionId": "6ffba36d-3b38-5d66-b92a-6fa2252a5168",
-          "illustrationId": "626cb047-19c7-57ce-96da-136cc7f031c3",
-          "language": "ja",
+          "id": "ST29-003_p1~fr",
+          "uuid": "6613ebe7-8137-5287-a7fd-56b72d554009",
+          "versionId": "4be2f4f6-3a5a-5302-a7cb-ea04858c16fa",
+          "illustrationId": "0be0607e-b61a-5aad-8e93-8b47f3925c2b",
+          "language": "fr",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-003.png",
-          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-003_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
           "source": "bandai",
-          "twinOf": "ST29-003",
+          "twinOf": "ST29-003_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "Nekobayashi"
+          "artist": "Nekobayashi",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST29-003_p1~ja",
@@ -637,26 +667,22 @@
           "artist": "Nekobayashi"
         },
         {
-          "id": "ST29-003_p1~fr",
-          "uuid": "6613ebe7-8137-5287-a7fd-56b72d554009",
-          "versionId": "4be2f4f6-3a5a-5302-a7cb-ea04858c16fa",
-          "illustrationId": "0be0607e-b61a-5aad-8e93-8b47f3925c2b",
-          "language": "fr",
+          "id": "ST29-003~ja",
+          "uuid": "98d339d5-f740-50e4-ba84-227a9d315585",
+          "versionId": "6ffba36d-3b38-5d66-b92a-6fa2252a5168",
+          "illustrationId": "626cb047-19c7-57ce-96da-136cc7f031c3",
+          "language": "ja",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-003_p1.webp",
-          "cardSet": "-EGG HEAD-[ST-29]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-003.png",
+          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
           "source": "bandai",
-          "twinOf": "ST29-003_p1",
+          "twinOf": "ST29-003",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "Nekobayashi",
-          "treatments": [
-            "full_art"
-          ],
-          "isFullArt": true
+          "artist": "Nekobayashi"
         },
         {
           "id": "ST29-003~ko",
@@ -675,32 +701,6 @@
             "nonfoil"
           ],
           "artist": "Nekobayashi"
-        },
-        {
-          "id": "ST29-003_c5943~zh-cn",
-          "uuid": "3e7c94bf-80fd-5706-b6fd-c5a2b710ca46",
-          "versionId": "e0dfbf7e-6c75-58e0-9a64-c78c29768542",
-          "illustrationId": "03029696-9a59-5593-99ce-7464ca57bd3e",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943035ST29-003.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST29-003_c5944~zh-cn",
-          "uuid": "72d465e9-d65d-5e51-9a30-be4596e62816",
-          "versionId": "b030465c-2e0d-5f48-b0c6-937b252cf4da",
-          "illustrationId": "8ea522cb-3eb3-5479-876d-d7c3ffd5d161",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943037ST29-003_01.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
         }
       ]
     },
@@ -768,6 +768,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-004.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "Kazuno Yuikawa",
           "identifiers": {
             "tcgplayerProductIds": [
               671557
@@ -780,8 +781,33 @@
             "name": "Sanji",
             "match": "image",
             "distance": 6
-          },
-          "artist": "Kazuno Yuikawa"
+          }
+        },
+        {
+          "id": "ST29-004_c5945~zh-cn",
+          "uuid": "51849cfe-c8f4-5d0a-876e-328b1c884d9b",
+          "versionId": "1efd3508-5b25-5ba2-8f65-4b896f76650d",
+          "illustrationId": "d4cd6877-67fe-5fcf-9748-5433cfdce016",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "SR",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943038ST29-004.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-004_c5946~zh-cn",
+          "uuid": "73eb901c-9061-59f8-a7d9-259ae430decc",
+          "versionId": "3a5c8d10-1fdf-5c92-9158-adc657be50e5",
+          "illustrationId": "6975078b-2377-58a7-b2b2-125af03fa124",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "SR",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943038ST29-004_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         },
         {
           "id": "ST29-004_p1",
@@ -794,6 +820,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-004_p1.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "Kazuno Yuikawa",
+          "isFullArt": true,
+          "isReprint": true,
           "identifiers": {
             "tcgplayerProductIds": [
               671558
@@ -810,28 +839,29 @@
           "treatments": [
             "full_art"
           ],
-          "artist": "Kazuno Yuikawa",
-          "artOf": "ST29-004",
-          "isFullArt": true,
-          "isReprint": true
+          "artOf": "ST29-004"
         },
         {
-          "id": "ST29-004~ja",
-          "uuid": "2f0ffb28-96be-5eb3-ba7a-2b80ef70ebd6",
-          "versionId": "94c1b60e-b16b-558b-89a0-67ef88c814c7",
+          "id": "ST29-004_p1~fr",
+          "uuid": "20add5ae-104d-54d6-83c7-a659b9ceb917",
+          "versionId": "16d3cd19-9fd6-5dda-8791-6e433ef71f7d",
           "illustrationId": "3e7fc8ca-93d3-56d6-b44a-380071f02b6d",
-          "language": "ja",
+          "language": "fr",
           "set": "ST29",
           "rarity": "SR",
           "block": "4",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-004.png",
-          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-004_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
           "source": "bandai",
-          "twinOf": "ST29-004",
+          "twinOf": "ST29-004_p1",
           "finishes": [
             "foil"
           ],
-          "artist": "Kazuno Yuikawa"
+          "artist": "Kazuno Yuikawa",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST29-004_p1~ja",
@@ -874,26 +904,22 @@
           "artist": "Kazuno Yuikawa"
         },
         {
-          "id": "ST29-004_p1~fr",
-          "uuid": "20add5ae-104d-54d6-83c7-a659b9ceb917",
-          "versionId": "16d3cd19-9fd6-5dda-8791-6e433ef71f7d",
+          "id": "ST29-004~ja",
+          "uuid": "2f0ffb28-96be-5eb3-ba7a-2b80ef70ebd6",
+          "versionId": "94c1b60e-b16b-558b-89a0-67ef88c814c7",
           "illustrationId": "3e7fc8ca-93d3-56d6-b44a-380071f02b6d",
-          "language": "fr",
+          "language": "ja",
           "set": "ST29",
           "rarity": "SR",
           "block": "4",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-004_p1.webp",
-          "cardSet": "-EGG HEAD-[ST-29]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-004.png",
+          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
           "source": "bandai",
-          "twinOf": "ST29-004_p1",
+          "twinOf": "ST29-004",
           "finishes": [
             "foil"
           ],
-          "artist": "Kazuno Yuikawa",
-          "treatments": [
-            "full_art"
-          ],
-          "isFullArt": true
+          "artist": "Kazuno Yuikawa"
         },
         {
           "id": "ST29-004~ko",
@@ -912,32 +938,6 @@
             "foil"
           ],
           "artist": "Kazuno Yuikawa"
-        },
-        {
-          "id": "ST29-004_c5945~zh-cn",
-          "uuid": "51849cfe-c8f4-5d0a-876e-328b1c884d9b",
-          "versionId": "1efd3508-5b25-5ba2-8f65-4b896f76650d",
-          "illustrationId": "d4cd6877-67fe-5fcf-9748-5433cfdce016",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "SR",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943038ST29-004.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST29-004_c5946~zh-cn",
-          "uuid": "73eb901c-9061-59f8-a7d9-259ae430decc",
-          "versionId": "3a5c8d10-1fdf-5c92-9158-adc657be50e5",
-          "illustrationId": "6975078b-2377-58a7-b2b2-125af03fa124",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "SR",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943038ST29-004_01.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
         }
       ]
     },
@@ -1000,6 +1000,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-005.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "kankurou",
           "identifiers": {
             "tcgplayerProductIds": [
               671559
@@ -1012,8 +1013,33 @@
             "name": "Jinbe",
             "match": "image",
             "distance": 5
-          },
-          "artist": "kankurou"
+          }
+        },
+        {
+          "id": "ST29-005_c5947~zh-cn",
+          "uuid": "637f791f-0e60-5de8-9b61-9c2f0323a453",
+          "versionId": "3043be51-2c69-5008-a69e-5f7e3a12507e",
+          "illustrationId": "5c357ac8-d8bc-5303-a70f-a2d0d80eed76",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943040ST29-005.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-005_c5948~zh-cn",
+          "uuid": "3216e6f2-a1b2-538c-aa39-f233ca02834a",
+          "versionId": "18b4af6e-3d8d-5a08-bc20-7b67e93ae211",
+          "illustrationId": "12664d7f-ee46-5467-96e9-d31d3ae80bcf",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943040ST29-005_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         },
         {
           "id": "ST29-005_p1",
@@ -1026,6 +1052,8 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-005_p1.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "kankurou",
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               671560
@@ -1041,58 +1069,29 @@
           },
           "treatments": [
             "full_art"
-          ],
-          "artist": "kankurou",
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST29-005~tcg707257",
-          "uuid": "2a11a8c1-54b5-5646-b836-80eee2d7ebe4",
-          "versionId": "2cea7106-9faa-5f71-8600-4c6f96e3474c",
-          "illustrationId": "fd11280b-1683-5d48-85f7-14bd11eb4e6d",
-          "set": "P",
-          "rarity": "C",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/707257_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              707257
-            ]
-          },
-          "tcgplayer": {
-            "name": "Jinbe (Round 1 Promo)",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "event_pack",
-              "category": "event"
-            }
-          ],
-          "block": "4",
-          "isReprint": true
-        },
-        {
-          "id": "ST29-005~ja",
-          "uuid": "30232711-75ca-52b4-8788-d99f4b07f921",
-          "versionId": "b8c12cc7-7589-52fd-89d3-e14cf550ecae",
-          "illustrationId": "6c76a401-8d3c-5cab-9245-bdda0c86895f",
-          "language": "ja",
+          "id": "ST29-005_p1~fr",
+          "uuid": "ed1a0fbe-8265-5841-8dad-5000f06d5fdc",
+          "versionId": "6678b42c-69e7-5169-87da-3bdc9626790d",
+          "illustrationId": "810a08c9-5b35-51bc-82f6-b581e471fe1c",
+          "language": "fr",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-005.png",
-          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-005_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
           "source": "bandai",
-          "twinOf": "ST29-005",
+          "twinOf": "ST29-005_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "kankurou"
+          "artist": "kankurou",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST29-005_p1~ja",
@@ -1135,26 +1134,22 @@
           "artist": "kankurou"
         },
         {
-          "id": "ST29-005_p1~fr",
-          "uuid": "ed1a0fbe-8265-5841-8dad-5000f06d5fdc",
-          "versionId": "6678b42c-69e7-5169-87da-3bdc9626790d",
-          "illustrationId": "810a08c9-5b35-51bc-82f6-b581e471fe1c",
-          "language": "fr",
+          "id": "ST29-005~ja",
+          "uuid": "30232711-75ca-52b4-8788-d99f4b07f921",
+          "versionId": "b8c12cc7-7589-52fd-89d3-e14cf550ecae",
+          "illustrationId": "6c76a401-8d3c-5cab-9245-bdda0c86895f",
+          "language": "ja",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-005_p1.webp",
-          "cardSet": "-EGG HEAD-[ST-29]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-005.png",
+          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
           "source": "bandai",
-          "twinOf": "ST29-005_p1",
+          "twinOf": "ST29-005",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "kankurou",
-          "treatments": [
-            "full_art"
-          ],
-          "isFullArt": true
+          "artist": "kankurou"
         },
         {
           "id": "ST29-005~ko",
@@ -1175,30 +1170,35 @@
           "artist": "kankurou"
         },
         {
-          "id": "ST29-005_c5947~zh-cn",
-          "uuid": "637f791f-0e60-5de8-9b61-9c2f0323a453",
-          "versionId": "3043be51-2c69-5008-a69e-5f7e3a12507e",
-          "illustrationId": "5c357ac8-d8bc-5303-a70f-a2d0d80eed76",
-          "language": "zh-cn",
-          "set": "ST29",
+          "id": "ST29-005~tcg707257",
+          "uuid": "2a11a8c1-54b5-5646-b836-80eee2d7ebe4",
+          "versionId": "2cea7106-9faa-5f71-8600-4c6f96e3474c",
+          "illustrationId": "fd11280b-1683-5d48-85f7-14bd11eb4e6d",
+          "set": "P",
           "rarity": "C",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/707257_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              707257
+            ]
+          },
+          "tcgplayer": {
+            "name": "Jinbe (Round 1 Promo)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "event_pack",
+              "category": "event"
+            }
+          ],
           "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943040ST29-005.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST29-005_c5948~zh-cn",
-          "uuid": "3216e6f2-a1b2-538c-aa39-f233ca02834a",
-          "versionId": "18b4af6e-3d8d-5a08-bc20-7b67e93ae211",
-          "illustrationId": "12664d7f-ee46-5467-96e9-d31d3ae80bcf",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943040ST29-005_01.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
+          "isReprint": true
         }
       ]
     },
@@ -1239,6 +1239,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-006.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "Hagane Tsurugi",
           "identifiers": {
             "tcgplayerProductIds": [
               671562
@@ -1251,8 +1252,33 @@
             "name": "Stussy",
             "match": "image",
             "distance": 3
-          },
-          "artist": "Hagane Tsurugi"
+          }
+        },
+        {
+          "id": "ST29-006_c5949~zh-cn",
+          "uuid": "9f8456aa-581c-5690-9850-f4d4357901f9",
+          "versionId": "e3ae9823-49a9-51b8-b663-27e95f3676cb",
+          "illustrationId": "702f4658-a03f-5271-9b36-3f9a5e5a8fad",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943041ST29-006.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-006_c5950~zh-cn",
+          "uuid": "c77d10a0-10ea-5095-b26d-53d106cf7596",
+          "versionId": "f9fa2288-df63-5646-a7c8-bdcb4041ef54",
+          "illustrationId": "1553dbc9-4307-5e74-b9c0-964e0f354ca8",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943042ST29-006_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         },
         {
           "id": "ST29-006_p1",
@@ -1265,6 +1291,8 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-006_p1.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "Hagane Tsurugi",
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               671563
@@ -1280,27 +1308,29 @@
           },
           "treatments": [
             "full_art"
-          ],
-          "artist": "Hagane Tsurugi",
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST29-006~ja",
-          "uuid": "2012ae2e-819f-55d1-b3fb-5ab3d10f9cb7",
-          "versionId": "da2cefbd-c826-5873-b6a1-752a49008ca9",
-          "illustrationId": "caf8f6d2-4a42-5ed9-b711-1190a53eb321",
-          "language": "ja",
+          "id": "ST29-006_p1~fr",
+          "uuid": "b39fb3ee-78a7-50bc-bc27-a037b54b548c",
+          "versionId": "7fd3be99-2e22-5281-baa1-04f7d48ecf4d",
+          "illustrationId": "84fbe54d-08d9-5eca-bc53-2edcd2493314",
+          "language": "fr",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-006.png",
-          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-006_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
           "source": "bandai",
-          "twinOf": "ST29-006",
+          "twinOf": "ST29-006_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "Hagane Tsurugi"
+          "artist": "Hagane Tsurugi",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST29-006_p1~ja",
@@ -1343,26 +1373,22 @@
           "artist": "Hagane Tsurugi"
         },
         {
-          "id": "ST29-006_p1~fr",
-          "uuid": "b39fb3ee-78a7-50bc-bc27-a037b54b548c",
-          "versionId": "7fd3be99-2e22-5281-baa1-04f7d48ecf4d",
-          "illustrationId": "84fbe54d-08d9-5eca-bc53-2edcd2493314",
-          "language": "fr",
+          "id": "ST29-006~ja",
+          "uuid": "2012ae2e-819f-55d1-b3fb-5ab3d10f9cb7",
+          "versionId": "da2cefbd-c826-5873-b6a1-752a49008ca9",
+          "illustrationId": "caf8f6d2-4a42-5ed9-b711-1190a53eb321",
+          "language": "ja",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-006_p1.webp",
-          "cardSet": "-EGG HEAD-[ST-29]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-006.png",
+          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
           "source": "bandai",
-          "twinOf": "ST29-006_p1",
+          "twinOf": "ST29-006",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "Hagane Tsurugi",
-          "treatments": [
-            "full_art"
-          ],
-          "isFullArt": true
+          "artist": "Hagane Tsurugi"
         },
         {
           "id": "ST29-006~ko",
@@ -1381,32 +1407,6 @@
             "nonfoil"
           ],
           "artist": "Hagane Tsurugi"
-        },
-        {
-          "id": "ST29-006_c5949~zh-cn",
-          "uuid": "9f8456aa-581c-5690-9850-f4d4357901f9",
-          "versionId": "e3ae9823-49a9-51b8-b663-27e95f3676cb",
-          "illustrationId": "702f4658-a03f-5271-9b36-3f9a5e5a8fad",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943041ST29-006.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST29-006_c5950~zh-cn",
-          "uuid": "c77d10a0-10ea-5095-b26d-53d106cf7596",
-          "versionId": "f9fa2288-df63-5646-a7c8-bdcb4041ef54",
-          "illustrationId": "1553dbc9-4307-5e74-b9c0-964e0f354ca8",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943042ST29-006_01.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
         }
       ]
     },
@@ -1475,6 +1475,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-007.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "kito",
           "identifiers": {
             "tcgplayerProductIds": [
               671595
@@ -1487,8 +1488,33 @@
             "name": "Tony Tony.Chopper",
             "match": "image",
             "distance": 8
-          },
-          "artist": "kito"
+          }
+        },
+        {
+          "id": "ST29-007_c5951~zh-cn",
+          "uuid": "8fc098db-821e-5b52-b3a6-c49462cde8bd",
+          "versionId": "879f063c-e423-57f1-8821-9ae24479f89f",
+          "illustrationId": "99a4dedc-7be1-5a6d-acb8-e37d0a3430e8",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943042ST29-007.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-007_c5952~zh-cn",
+          "uuid": "6da5e374-74b6-53b5-872d-9bf916e0af02",
+          "versionId": "3072f432-f90e-54f8-938b-03e386701f4e",
+          "illustrationId": "66517912-df24-593d-a770-ac67e2f7e3fc",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943043ST29-007_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         },
         {
           "id": "ST29-007_p1",
@@ -1501,6 +1527,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-007_p1.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "kito",
+          "isFullArt": true,
+          "isReprint": true,
           "identifiers": {
             "tcgplayerProductIds": [
               671596
@@ -1517,28 +1546,29 @@
           "treatments": [
             "full_art"
           ],
-          "artist": "kito",
-          "artOf": "ST29-007",
-          "isFullArt": true,
-          "isReprint": true
+          "artOf": "ST29-007"
         },
         {
-          "id": "ST29-007~ja",
-          "uuid": "a910a3be-3289-5b49-b23f-200e53c53da3",
-          "versionId": "1b59495b-fd38-54d7-890f-39fc08f6ab94",
+          "id": "ST29-007_p1~fr",
+          "uuid": "21e679c0-b83a-5607-b9c8-490954ad01ca",
+          "versionId": "a707c2cb-4aa9-51aa-acc3-0e4b8f835939",
           "illustrationId": "bfb06815-9a53-5543-844b-6bdc7a81ae7c",
-          "language": "ja",
+          "language": "fr",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-007.png",
-          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-007_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
           "source": "bandai",
-          "twinOf": "ST29-007",
+          "twinOf": "ST29-007_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "kito"
+          "artist": "kito",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST29-007_p1~ja",
@@ -1581,26 +1611,22 @@
           "artist": "kito"
         },
         {
-          "id": "ST29-007_p1~fr",
-          "uuid": "21e679c0-b83a-5607-b9c8-490954ad01ca",
-          "versionId": "a707c2cb-4aa9-51aa-acc3-0e4b8f835939",
+          "id": "ST29-007~ja",
+          "uuid": "a910a3be-3289-5b49-b23f-200e53c53da3",
+          "versionId": "1b59495b-fd38-54d7-890f-39fc08f6ab94",
           "illustrationId": "bfb06815-9a53-5543-844b-6bdc7a81ae7c",
-          "language": "fr",
+          "language": "ja",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-007_p1.webp",
-          "cardSet": "-EGG HEAD-[ST-29]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-007.png",
+          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
           "source": "bandai",
-          "twinOf": "ST29-007_p1",
+          "twinOf": "ST29-007",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "kito",
-          "treatments": [
-            "full_art"
-          ],
-          "isFullArt": true
+          "artist": "kito"
         },
         {
           "id": "ST29-007~ko",
@@ -1619,32 +1645,6 @@
             "nonfoil"
           ],
           "artist": "kito"
-        },
-        {
-          "id": "ST29-007_c5951~zh-cn",
-          "uuid": "8fc098db-821e-5b52-b3a6-c49462cde8bd",
-          "versionId": "879f063c-e423-57f1-8821-9ae24479f89f",
-          "illustrationId": "99a4dedc-7be1-5a6d-acb8-e37d0a3430e8",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943042ST29-007.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST29-007_c5952~zh-cn",
-          "uuid": "6da5e374-74b6-53b5-872d-9bf916e0af02",
-          "versionId": "3072f432-f90e-54f8-938b-03e386701f4e",
-          "illustrationId": "66517912-df24-593d-a770-ac67e2f7e3fc",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943043ST29-007_01.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
         }
       ]
     },
@@ -1711,6 +1711,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-008.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "kou takase",
           "identifiers": {
             "tcgplayerProductIds": [
               671597
@@ -1723,8 +1724,33 @@
             "name": "Nami",
             "match": "image",
             "distance": 8
-          },
-          "artist": "kou takase"
+          }
+        },
+        {
+          "id": "ST29-008_c5953~zh-cn",
+          "uuid": "af83dce9-a93a-525f-9dbc-26f3e2ab0f99",
+          "versionId": "910c6d10-6cc2-5fb0-92b1-02bb2fc0f77f",
+          "illustrationId": "1dcffa77-3e73-53cb-8301-f9af0a612137",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943044ST29-008.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-008_c5954~zh-cn",
+          "uuid": "458e098b-e26f-59a6-aae7-bc4845a9cdd0",
+          "versionId": "1b51e6f6-9744-5cbd-a6ad-713ab40b00ac",
+          "illustrationId": "031e2f3e-29a7-50f1-ba47-19aa79667faa",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943044ST29-008_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         },
         {
           "id": "ST29-008_p1",
@@ -1737,6 +1763,8 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-008_p1.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "kou takase",
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               671598
@@ -1752,58 +1780,29 @@
           },
           "treatments": [
             "full_art"
-          ],
-          "artist": "kou takase",
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST29-008~tcg707242",
-          "uuid": "20aebb61-e7b4-5590-9047-3bfaa051cb7f",
-          "versionId": "a2f39489-fd3b-5ad7-b17e-c866e49614dc",
-          "illustrationId": "23df3463-48d3-583b-9407-590819bea700",
-          "set": "P",
-          "rarity": "C",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/707242_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              707242
-            ]
-          },
-          "tcgplayer": {
-            "name": "Nami (Round 1 Promo)",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "event_pack",
-              "category": "event"
-            }
-          ],
-          "block": "4",
-          "isReprint": true
-        },
-        {
-          "id": "ST29-008~ja",
-          "uuid": "e60b0afe-908c-573c-b733-6af81021333f",
-          "versionId": "3658490c-c2e8-5786-b68e-d508f9303ca4",
-          "illustrationId": "9d58bd84-aa9f-5577-9a62-402eb5cf40f2",
-          "language": "ja",
+          "id": "ST29-008_p1~fr",
+          "uuid": "43d1b0d7-598a-5cd9-abc2-69af99f6d9ec",
+          "versionId": "c0316314-91be-515a-82b9-8c145b36087c",
+          "illustrationId": "577de265-29b8-5486-92c4-93ce6e8ca983",
+          "language": "fr",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-008.png",
-          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-008_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
           "source": "bandai",
-          "twinOf": "ST29-008",
+          "twinOf": "ST29-008_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "kou takase"
+          "artist": "kou takase",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST29-008_p1~ja",
@@ -1846,26 +1845,22 @@
           "artist": "kou takase"
         },
         {
-          "id": "ST29-008_p1~fr",
-          "uuid": "43d1b0d7-598a-5cd9-abc2-69af99f6d9ec",
-          "versionId": "c0316314-91be-515a-82b9-8c145b36087c",
-          "illustrationId": "577de265-29b8-5486-92c4-93ce6e8ca983",
-          "language": "fr",
+          "id": "ST29-008~ja",
+          "uuid": "e60b0afe-908c-573c-b733-6af81021333f",
+          "versionId": "3658490c-c2e8-5786-b68e-d508f9303ca4",
+          "illustrationId": "9d58bd84-aa9f-5577-9a62-402eb5cf40f2",
+          "language": "ja",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-008_p1.webp",
-          "cardSet": "-EGG HEAD-[ST-29]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-008.png",
+          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
           "source": "bandai",
-          "twinOf": "ST29-008_p1",
+          "twinOf": "ST29-008",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "kou takase",
-          "treatments": [
-            "full_art"
-          ],
-          "isFullArt": true
+          "artist": "kou takase"
         },
         {
           "id": "ST29-008~ko",
@@ -1886,30 +1881,35 @@
           "artist": "kou takase"
         },
         {
-          "id": "ST29-008_c5953~zh-cn",
-          "uuid": "af83dce9-a93a-525f-9dbc-26f3e2ab0f99",
-          "versionId": "910c6d10-6cc2-5fb0-92b1-02bb2fc0f77f",
-          "illustrationId": "1dcffa77-3e73-53cb-8301-f9af0a612137",
-          "language": "zh-cn",
-          "set": "ST29",
+          "id": "ST29-008~tcg707242",
+          "uuid": "20aebb61-e7b4-5590-9047-3bfaa051cb7f",
+          "versionId": "a2f39489-fd3b-5ad7-b17e-c866e49614dc",
+          "illustrationId": "23df3463-48d3-583b-9407-590819bea700",
+          "set": "P",
           "rarity": "C",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/707242_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              707242
+            ]
+          },
+          "tcgplayer": {
+            "name": "Nami (Round 1 Promo)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "event_pack",
+              "category": "event"
+            }
+          ],
           "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943044ST29-008.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST29-008_c5954~zh-cn",
-          "uuid": "458e098b-e26f-59a6-aae7-bc4845a9cdd0",
-          "versionId": "1b51e6f6-9744-5cbd-a6ad-713ab40b00ac",
-          "illustrationId": "031e2f3e-29a7-50f1-ba47-19aa79667faa",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943044ST29-008_01.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
+          "isReprint": true
         }
       ]
     },
@@ -1977,6 +1977,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-009.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "touge369",
           "identifiers": {
             "tcgplayerProductIds": [
               671599
@@ -1989,8 +1990,61 @@
             "name": "Nico Robin",
             "match": "image",
             "distance": 5
-          },
-          "artist": "touge369"
+          }
+        },
+        {
+          "id": "ST29-009_c5955~zh-cn",
+          "uuid": "d75082cd-220e-56f6-9a9a-56fdb5c04988",
+          "versionId": "1cf099b2-e56b-5c5f-8387-a56a2d45e405",
+          "illustrationId": "f5cfc9ab-68a0-5826-b798-03ee40e42dea",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943045ST29-009.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-009_c5956~zh-cn",
+          "uuid": "703b273f-473b-59f4-99a4-8e51946db9fa",
+          "versionId": "b797338f-5dc8-5c04-b3a0-9ae945a6b5d3",
+          "illustrationId": "5b141efd-382a-5fe6-9677-e7900647dad5",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943045ST29-009_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-009_c6622~zh-cn",
+          "uuid": "4a97af58-df9d-583f-a1e1-dd19c2d57acd",
+          "versionId": "8516d9ae-8bfd-5e53-9259-7df98e19ea23",
+          "illustrationId": "338717c3-16b4-55be-95f8-df694cad5ce1",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1780380979353ST29-009_02.png",
+          "cardSet": "发售纪念赛特典包 Vol.2",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST29-009_c6623~zh-cn",
+          "uuid": "570e36b0-8490-5094-910f-e84339e50cb8",
+          "versionId": "cf506ac0-ee09-5a63-8027-d75a17918349",
+          "illustrationId": "9e3a7579-5862-5ebb-8325-1e06804ae47e",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1780380979354ST29-009_03.png",
+          "cardSet": "发售纪念赛特典包 Vol.2",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST29-009_p1",
@@ -2003,6 +2057,8 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-009_p1.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "touge369",
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               671600
@@ -2018,27 +2074,29 @@
           },
           "treatments": [
             "full_art"
-          ],
-          "artist": "touge369",
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST29-009~ja",
-          "uuid": "c400e5fc-c6c9-595c-8465-9158db61aaf0",
-          "versionId": "e68633f4-2b47-5c5c-a80a-9944052490cc",
-          "illustrationId": "0c1b7d6a-83f4-5af5-ba9c-fee9e3341d76",
-          "language": "ja",
+          "id": "ST29-009_p1~fr",
+          "uuid": "9669fcdf-cea5-5f5f-8dab-be62600c91b6",
+          "versionId": "e777f800-7818-5f6b-90e4-cda0b0e1a202",
+          "illustrationId": "915e80e5-fce3-586a-b1cb-1504324127f0",
+          "language": "fr",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-009.png",
-          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-009_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
           "source": "bandai",
-          "twinOf": "ST29-009",
+          "twinOf": "ST29-009_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "touge369"
+          "artist": "touge369",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST29-009_p1~ja",
@@ -2095,26 +2153,22 @@
           "artist": "touge369"
         },
         {
-          "id": "ST29-009_p1~fr",
-          "uuid": "9669fcdf-cea5-5f5f-8dab-be62600c91b6",
-          "versionId": "e777f800-7818-5f6b-90e4-cda0b0e1a202",
-          "illustrationId": "915e80e5-fce3-586a-b1cb-1504324127f0",
-          "language": "fr",
+          "id": "ST29-009~ja",
+          "uuid": "c400e5fc-c6c9-595c-8465-9158db61aaf0",
+          "versionId": "e68633f4-2b47-5c5c-a80a-9944052490cc",
+          "illustrationId": "0c1b7d6a-83f4-5af5-ba9c-fee9e3341d76",
+          "language": "ja",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-009_p1.webp",
-          "cardSet": "-EGG HEAD-[ST-29]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-009.png",
+          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
           "source": "bandai",
-          "twinOf": "ST29-009_p1",
+          "twinOf": "ST29-009",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "touge369",
-          "treatments": [
-            "full_art"
-          ],
-          "isFullArt": true
+          "artist": "touge369"
         },
         {
           "id": "ST29-009~ko",
@@ -2133,60 +2187,6 @@
             "nonfoil"
           ],
           "artist": "touge369"
-        },
-        {
-          "id": "ST29-009_c5955~zh-cn",
-          "uuid": "d75082cd-220e-56f6-9a9a-56fdb5c04988",
-          "versionId": "1cf099b2-e56b-5c5f-8387-a56a2d45e405",
-          "illustrationId": "f5cfc9ab-68a0-5826-b798-03ee40e42dea",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943045ST29-009.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST29-009_c5956~zh-cn",
-          "uuid": "703b273f-473b-59f4-99a4-8e51946db9fa",
-          "versionId": "b797338f-5dc8-5c04-b3a0-9ae945a6b5d3",
-          "illustrationId": "5b141efd-382a-5fe6-9677-e7900647dad5",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943045ST29-009_01.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST29-009_c6622~zh-cn",
-          "uuid": "4a97af58-df9d-583f-a1e1-dd19c2d57acd",
-          "versionId": "8516d9ae-8bfd-5e53-9259-7df98e19ea23",
-          "illustrationId": "338717c3-16b4-55be-95f8-df694cad5ce1",
-          "language": "zh-cn",
-          "set": "OTHER",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1780380979353ST29-009_02.png",
-          "cardSet": "发售纪念赛特典包 Vol.2",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST29-009_c6623~zh-cn",
-          "uuid": "570e36b0-8490-5094-910f-e84339e50cb8",
-          "versionId": "cf506ac0-ee09-5a63-8027-d75a17918349",
-          "illustrationId": "9e3a7579-5862-5ebb-8325-1e06804ae47e",
-          "language": "zh-cn",
-          "set": "OTHER",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1780380979354ST29-009_03.png",
-          "cardSet": "发售纪念赛特典包 Vol.2",
-          "source": "bandai",
-          "isReprint": true
         }
       ]
     },
@@ -2228,6 +2228,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-010.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "kankurou",
           "identifiers": {
             "tcgplayerProductIds": [
               671601
@@ -2240,8 +2241,33 @@
             "name": "Franky",
             "match": "image",
             "distance": 3
-          },
-          "artist": "kankurou"
+          }
+        },
+        {
+          "id": "ST29-010_c5957~zh-cn",
+          "uuid": "e82ad7b5-ff04-5e0e-a528-54c21ddb0dd8",
+          "versionId": "122a2594-0270-577e-b5f4-422956ab3ea5",
+          "illustrationId": "2a126d5a-33e2-5808-b5cd-4ef3f9f693c5",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943046ST29-010.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-010_c5958~zh-cn",
+          "uuid": "08c1d9e7-27f9-5ebe-9429-fdbab53432bf",
+          "versionId": "d247b43d-f545-5c9f-ba75-73cfff9005ad",
+          "illustrationId": "13336a55-e64f-5be0-b134-afeac3ed8aa6",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943046ST29-010_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         },
         {
           "id": "ST29-010_p1",
@@ -2254,6 +2280,8 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-010_p1.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "kankurou",
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               671602
@@ -2269,27 +2297,29 @@
           },
           "treatments": [
             "full_art"
-          ],
-          "artist": "kankurou",
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST29-010~ja",
-          "uuid": "7f842adb-5949-5eda-b4d1-764bd8111f26",
-          "versionId": "4fc61afb-5644-5b02-8699-c6570b4d2c97",
-          "illustrationId": "a93a67e2-98b7-599e-8ba6-e3a90c82e52d",
-          "language": "ja",
+          "id": "ST29-010_p1~fr",
+          "uuid": "474b6bf7-a98c-54d4-be21-df3ed0f3266f",
+          "versionId": "df437d63-efcf-5728-b660-54e607f1ca79",
+          "illustrationId": "783bd42d-a860-57ad-9ccb-333889f97554",
+          "language": "fr",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-010.png",
-          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-010_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
           "source": "bandai",
-          "twinOf": "ST29-010",
+          "twinOf": "ST29-010_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "kankurou"
+          "artist": "kankurou",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST29-010_p1~ja",
@@ -2332,26 +2362,22 @@
           "artist": "kankurou"
         },
         {
-          "id": "ST29-010_p1~fr",
-          "uuid": "474b6bf7-a98c-54d4-be21-df3ed0f3266f",
-          "versionId": "df437d63-efcf-5728-b660-54e607f1ca79",
-          "illustrationId": "783bd42d-a860-57ad-9ccb-333889f97554",
-          "language": "fr",
+          "id": "ST29-010~ja",
+          "uuid": "7f842adb-5949-5eda-b4d1-764bd8111f26",
+          "versionId": "4fc61afb-5644-5b02-8699-c6570b4d2c97",
+          "illustrationId": "a93a67e2-98b7-599e-8ba6-e3a90c82e52d",
+          "language": "ja",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-010_p1.webp",
-          "cardSet": "-EGG HEAD-[ST-29]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-010.png",
+          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
           "source": "bandai",
-          "twinOf": "ST29-010_p1",
+          "twinOf": "ST29-010",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "kankurou",
-          "treatments": [
-            "full_art"
-          ],
-          "isFullArt": true
+          "artist": "kankurou"
         },
         {
           "id": "ST29-010~ko",
@@ -2370,32 +2396,6 @@
             "nonfoil"
           ],
           "artist": "kankurou"
-        },
-        {
-          "id": "ST29-010_c5957~zh-cn",
-          "uuid": "e82ad7b5-ff04-5e0e-a528-54c21ddb0dd8",
-          "versionId": "122a2594-0270-577e-b5f4-422956ab3ea5",
-          "illustrationId": "2a126d5a-33e2-5808-b5cd-4ef3f9f693c5",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943046ST29-010.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST29-010_c5958~zh-cn",
-          "uuid": "08c1d9e7-27f9-5ebe-9429-fdbab53432bf",
-          "versionId": "d247b43d-f545-5c9f-ba75-73cfff9005ad",
-          "illustrationId": "13336a55-e64f-5be0-b134-afeac3ed8aa6",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943046ST29-010_01.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
         }
       ]
     },
@@ -2457,6 +2457,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-011.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "HISASHI HUJIWARA",
           "identifiers": {
             "tcgplayerProductIds": [
               671603
@@ -2469,8 +2470,33 @@
             "name": "Brook",
             "match": "image",
             "distance": 5
-          },
-          "artist": "HISASHI HUJIWARA"
+          }
+        },
+        {
+          "id": "ST29-011_c5959~zh-cn",
+          "uuid": "61aec013-7ca7-58c2-b019-3a8d1c4ca583",
+          "versionId": "16e55e95-5134-5f2b-84cd-071c3537f94a",
+          "illustrationId": "19272f2e-0049-5f86-806b-60666b3624c1",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943047ST29-011.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-011_c5960~zh-cn",
+          "uuid": "39bb635b-9098-5949-bd30-c0288022eec0",
+          "versionId": "03e4bb21-29ad-566e-9570-a56282a9a79e",
+          "illustrationId": "5b2e1e87-6273-5b2f-ae35-faa3728429ef",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943048ST29-011_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         },
         {
           "id": "ST29-011_p1",
@@ -2483,6 +2509,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-011_p1.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "HISASHI HUJIWARA",
+          "isFullArt": true,
+          "isReprint": true,
           "identifiers": {
             "tcgplayerProductIds": [
               671604
@@ -2499,28 +2528,29 @@
           "treatments": [
             "full_art"
           ],
-          "artist": "HISASHI HUJIWARA",
-          "artOf": "ST29-011",
-          "isFullArt": true,
-          "isReprint": true
+          "artOf": "ST29-011"
         },
         {
-          "id": "ST29-011~ja",
-          "uuid": "5bfc87a5-ec1f-5991-af2b-2accef08447a",
-          "versionId": "14eb468a-d6e3-5799-ada4-e4e4c40c31cf",
+          "id": "ST29-011_p1~fr",
+          "uuid": "511dc964-7eb1-5b79-bbc7-76bd5b398a45",
+          "versionId": "3aa79023-1327-52e4-be9d-f5a544534aaf",
           "illustrationId": "22c28ea2-10f8-5ddc-a345-74ae2bd0ddef",
-          "language": "ja",
+          "language": "fr",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-011.png",
-          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-011_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
           "source": "bandai",
-          "twinOf": "ST29-011",
+          "twinOf": "ST29-011_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "HISASHI HUJIWARA"
+          "artist": "HISASHI HUJIWARA",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST29-011_p1~ja",
@@ -2563,26 +2593,22 @@
           "artist": "HISASHI HUJIWARA"
         },
         {
-          "id": "ST29-011_p1~fr",
-          "uuid": "511dc964-7eb1-5b79-bbc7-76bd5b398a45",
-          "versionId": "3aa79023-1327-52e4-be9d-f5a544534aaf",
+          "id": "ST29-011~ja",
+          "uuid": "5bfc87a5-ec1f-5991-af2b-2accef08447a",
+          "versionId": "14eb468a-d6e3-5799-ada4-e4e4c40c31cf",
           "illustrationId": "22c28ea2-10f8-5ddc-a345-74ae2bd0ddef",
-          "language": "fr",
+          "language": "ja",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-011_p1.webp",
-          "cardSet": "-EGG HEAD-[ST-29]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-011.png",
+          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
           "source": "bandai",
-          "twinOf": "ST29-011_p1",
+          "twinOf": "ST29-011",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "HISASHI HUJIWARA",
-          "treatments": [
-            "full_art"
-          ],
-          "isFullArt": true
+          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "ST29-011~ko",
@@ -2601,32 +2627,6 @@
             "nonfoil"
           ],
           "artist": "HISASHI HUJIWARA"
-        },
-        {
-          "id": "ST29-011_c5959~zh-cn",
-          "uuid": "61aec013-7ca7-58c2-b019-3a8d1c4ca583",
-          "versionId": "16e55e95-5134-5f2b-84cd-071c3537f94a",
-          "illustrationId": "19272f2e-0049-5f86-806b-60666b3624c1",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943047ST29-011.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST29-011_c5960~zh-cn",
-          "uuid": "39bb635b-9098-5949-bd30-c0288022eec0",
-          "versionId": "03e4bb21-29ad-566e-9570-a56282a9a79e",
-          "illustrationId": "5b2e1e87-6273-5b2f-ae35-faa3728429ef",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943048ST29-011_01.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
         }
       ]
     },
@@ -2695,6 +2695,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-012.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "Misa Matoki",
           "identifiers": {
             "tcgplayerProductIds": [
               671605
@@ -2707,7 +2708,24 @@
             "name": "Monkey.D.Luffy (012)",
             "match": "image",
             "distance": 7
-          },
+          }
+        },
+        {
+          "id": "ST29-012_c5961~zh-cn",
+          "uuid": "f6c17805-a234-5ef3-bfb1-178ab0aa886f",
+          "versionId": "7a762391-9c1e-5cd2-899b-4fc18f8c61db",
+          "illustrationId": "a565a278-70cc-54aa-ac4a-f292c82e7021",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943048ST29-012.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai",
+          "twinOf": "ST29-012",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "Misa Matoki"
         },
         {
@@ -2721,6 +2739,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-012_p1.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "Misa Matoki",
+          "isFullArt": true,
+          "isReprint": true,
           "identifiers": {
             "tcgplayerProductIds": [
               671606
@@ -2737,28 +2758,29 @@
           "treatments": [
             "full_art"
           ],
-          "artist": "Misa Matoki",
-          "artOf": "ST29-012",
-          "isFullArt": true,
-          "isReprint": true
+          "artOf": "ST29-012"
         },
         {
-          "id": "ST29-012~ja",
-          "uuid": "c29a0bdd-0b3e-53e2-87e1-71ff93147f85",
-          "versionId": "7a762391-9c1e-5cd2-899b-4fc18f8c61db",
+          "id": "ST29-012_p1~fr",
+          "uuid": "ae4433dd-dfa3-5b1c-aa69-c2b10816d987",
+          "versionId": "d088d450-863d-55c8-bb52-94f0d96f180f",
           "illustrationId": "a565a278-70cc-54aa-ac4a-f292c82e7021",
-          "language": "ja",
+          "language": "fr",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-012.png",
-          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-012_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
           "source": "bandai",
-          "twinOf": "ST29-012",
+          "twinOf": "ST29-012_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "Misa Matoki"
+          "artist": "Misa Matoki",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST29-012_p1~ja",
@@ -2801,26 +2823,22 @@
           "artist": "Misa Matoki"
         },
         {
-          "id": "ST29-012_p1~fr",
-          "uuid": "ae4433dd-dfa3-5b1c-aa69-c2b10816d987",
-          "versionId": "d088d450-863d-55c8-bb52-94f0d96f180f",
+          "id": "ST29-012~ja",
+          "uuid": "c29a0bdd-0b3e-53e2-87e1-71ff93147f85",
+          "versionId": "7a762391-9c1e-5cd2-899b-4fc18f8c61db",
           "illustrationId": "a565a278-70cc-54aa-ac4a-f292c82e7021",
-          "language": "fr",
+          "language": "ja",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-012_p1.webp",
-          "cardSet": "-EGG HEAD-[ST-29]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-012.png",
+          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
           "source": "bandai",
-          "twinOf": "ST29-012_p1",
+          "twinOf": "ST29-012",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "Misa Matoki",
-          "treatments": [
-            "full_art"
-          ],
-          "isFullArt": true
+          "artist": "Misa Matoki"
         },
         {
           "id": "ST29-012~ko",
@@ -2833,24 +2851,6 @@
           "block": "4",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152215_e9febdce46ed453da68df5536033ab1d",
           "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
-          "source": "bandai",
-          "twinOf": "ST29-012",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Misa Matoki"
-        },
-        {
-          "id": "ST29-012_c5961~zh-cn",
-          "uuid": "f6c17805-a234-5ef3-bfb1-178ab0aa886f",
-          "versionId": "7a762391-9c1e-5cd2-899b-4fc18f8c61db",
-          "illustrationId": "a565a278-70cc-54aa-ac4a-f292c82e7021",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943048ST29-012.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
           "source": "bandai",
           "twinOf": "ST29-012",
           "finishes": [
@@ -2918,6 +2918,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-013.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "Morechand",
           "identifiers": {
             "tcgplayerProductIds": [
               671607
@@ -2930,8 +2931,33 @@
             "name": "Rob Lucci",
             "match": "image",
             "distance": 3
-          },
-          "artist": "Morechand"
+          }
+        },
+        {
+          "id": "ST29-013_c5963~zh-cn",
+          "uuid": "d4d20de1-f1d9-5f3e-8aa6-9b1aaaf686d6",
+          "versionId": "5a50bd71-ce4a-5f3f-8601-b12da8178c11",
+          "illustrationId": "48f2f8a7-62b6-59ee-aa2c-d74b2c1897db",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943049ST29-013.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-013_c5964~zh-cn",
+          "uuid": "24afa413-d08a-529c-bb27-1c02f4067660",
+          "versionId": "6443c0cb-4911-53d6-87ec-90b721d68de5",
+          "illustrationId": "9f80b0a7-d9d1-564d-a3a7-5bc583c1f29a",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943050ST29-013_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         },
         {
           "id": "ST29-013_p1",
@@ -2944,6 +2970,8 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-013_p1.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "Morechand",
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               671608
@@ -2959,27 +2987,29 @@
           },
           "treatments": [
             "full_art"
-          ],
-          "artist": "Morechand",
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST29-013~ja",
-          "uuid": "064ba2f1-8296-55bb-8bcb-97b2f15f12e6",
-          "versionId": "bd0aa143-54d2-55a6-9fe0-2a5b0eac91ef",
-          "illustrationId": "9d503b56-720d-5dbd-a9fe-20e3cd4caf99",
-          "language": "ja",
+          "id": "ST29-013_p1~fr",
+          "uuid": "f5cd29d2-847f-5077-bbb9-0ad9e1ccbc93",
+          "versionId": "518c2a61-f10c-5860-8db3-c739ee04c77f",
+          "illustrationId": "99b68333-fb65-59ad-8fa4-73f6728fdbea",
+          "language": "fr",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-013.png",
-          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-013_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
           "source": "bandai",
-          "twinOf": "ST29-013",
+          "twinOf": "ST29-013_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "Morechand"
+          "artist": "Morechand",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST29-013_p1~ja",
@@ -3022,26 +3052,22 @@
           "artist": "Morechand"
         },
         {
-          "id": "ST29-013_p1~fr",
-          "uuid": "f5cd29d2-847f-5077-bbb9-0ad9e1ccbc93",
-          "versionId": "518c2a61-f10c-5860-8db3-c739ee04c77f",
-          "illustrationId": "99b68333-fb65-59ad-8fa4-73f6728fdbea",
-          "language": "fr",
+          "id": "ST29-013~ja",
+          "uuid": "064ba2f1-8296-55bb-8bcb-97b2f15f12e6",
+          "versionId": "bd0aa143-54d2-55a6-9fe0-2a5b0eac91ef",
+          "illustrationId": "9d503b56-720d-5dbd-a9fe-20e3cd4caf99",
+          "language": "ja",
           "set": "ST29",
           "rarity": "C",
           "block": "4",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-013_p1.webp",
-          "cardSet": "-EGG HEAD-[ST-29]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-013.png",
+          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
           "source": "bandai",
-          "twinOf": "ST29-013_p1",
+          "twinOf": "ST29-013",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "Morechand",
-          "treatments": [
-            "full_art"
-          ],
-          "isFullArt": true
+          "artist": "Morechand"
         },
         {
           "id": "ST29-013~ko",
@@ -3060,32 +3086,6 @@
             "nonfoil"
           ],
           "artist": "Morechand"
-        },
-        {
-          "id": "ST29-013_c5963~zh-cn",
-          "uuid": "d4d20de1-f1d9-5f3e-8aa6-9b1aaaf686d6",
-          "versionId": "5a50bd71-ce4a-5f3f-8601-b12da8178c11",
-          "illustrationId": "48f2f8a7-62b6-59ee-aa2c-d74b2c1897db",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943049ST29-013.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST29-013_c5964~zh-cn",
-          "uuid": "24afa413-d08a-529c-bb27-1c02f4067660",
-          "versionId": "6443c0cb-4911-53d6-87ec-90b721d68de5",
-          "illustrationId": "9f80b0a7-d9d1-564d-a3a7-5bc583c1f29a",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943050ST29-013_01.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
         }
       ]
     },
@@ -3149,6 +3149,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-014.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "Nijihayashi",
           "identifiers": {
             "tcgplayerProductIds": [
               671609
@@ -3161,8 +3162,33 @@
             "name": "Roronoa Zoro",
             "match": "image",
             "distance": 6
-          },
-          "artist": "Nijihayashi"
+          }
+        },
+        {
+          "id": "ST29-014_c5965~zh-cn",
+          "uuid": "748438fb-e1d8-5e3d-a976-f5238c346381",
+          "versionId": "c22a3c73-d4a3-5ff0-8831-b84746750746",
+          "illustrationId": "d40a6f88-817b-5a42-b8b4-f387df567583",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "SR",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943051ST29-014.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST29-014_c5966~zh-cn",
+          "uuid": "583e6569-a9f8-5c0e-9de2-fc732b1aa9e2",
+          "versionId": "d1d363ab-4c0d-5c43-898b-2e73990f87cf",
+          "illustrationId": "359e4500-cb6c-5bb5-954b-b1f0192db240",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "SR",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943051ST29-014_01.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai"
         },
         {
           "id": "ST29-014_p1",
@@ -3175,6 +3201,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST29-014_p1.png",
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
+          "artist": "Nijihayashi",
+          "isFullArt": true,
+          "isReprint": true,
           "identifiers": {
             "tcgplayerProductIds": [
               671610
@@ -3191,28 +3220,29 @@
           "treatments": [
             "full_art"
           ],
-          "artist": "Nijihayashi",
-          "artOf": "ST29-014",
-          "isFullArt": true,
-          "isReprint": true
+          "artOf": "ST29-014"
         },
         {
-          "id": "ST29-014~ja",
-          "uuid": "00df8478-6da2-53c9-b3f3-c311706ced71",
-          "versionId": "5589b14f-a6f1-5c80-b296-547324c08d64",
+          "id": "ST29-014_p1~fr",
+          "uuid": "9e2d3bab-9595-5250-941a-6d2b9314bc21",
+          "versionId": "5e318c28-074c-52a6-95f3-410f6dffb921",
           "illustrationId": "993bd6bc-a90b-56ec-b1a4-ce7bab802591",
-          "language": "ja",
+          "language": "fr",
           "set": "ST29",
           "rarity": "SR",
           "block": "4",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-014.png",
-          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-014_p1.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
           "source": "bandai",
-          "twinOf": "ST29-014",
+          "twinOf": "ST29-014_p1",
           "finishes": [
             "foil"
           ],
-          "artist": "Nijihayashi"
+          "artist": "Nijihayashi",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST29-014_p1~ja",
@@ -3255,26 +3285,22 @@
           "artist": "Nijihayashi"
         },
         {
-          "id": "ST29-014_p1~fr",
-          "uuid": "9e2d3bab-9595-5250-941a-6d2b9314bc21",
-          "versionId": "5e318c28-074c-52a6-95f3-410f6dffb921",
+          "id": "ST29-014~ja",
+          "uuid": "00df8478-6da2-53c9-b3f3-c311706ced71",
+          "versionId": "5589b14f-a6f1-5c80-b296-547324c08d64",
           "illustrationId": "993bd6bc-a90b-56ec-b1a4-ce7bab802591",
-          "language": "fr",
+          "language": "ja",
           "set": "ST29",
           "rarity": "SR",
           "block": "4",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-014_p1.webp",
-          "cardSet": "-EGG HEAD-[ST-29]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST29-014.png",
+          "cardSet": "スタートデッキ EGGHEAD【ST-29】",
           "source": "bandai",
-          "twinOf": "ST29-014_p1",
+          "twinOf": "ST29-014",
           "finishes": [
             "foil"
           ],
-          "artist": "Nijihayashi",
-          "treatments": [
-            "full_art"
-          ],
-          "isFullArt": true
+          "artist": "Nijihayashi"
         },
         {
           "id": "ST29-014~ko",
@@ -3293,32 +3319,6 @@
             "foil"
           ],
           "artist": "Nijihayashi"
-        },
-        {
-          "id": "ST29-014_c5965~zh-cn",
-          "uuid": "748438fb-e1d8-5e3d-a976-f5238c346381",
-          "versionId": "c22a3c73-d4a3-5ff0-8831-b84746750746",
-          "illustrationId": "d40a6f88-817b-5a42-b8b4-f387df567583",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "SR",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943051ST29-014.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST29-014_c5966~zh-cn",
-          "uuid": "583e6569-a9f8-5c0e-9de2-fc732b1aa9e2",
-          "versionId": "d1d363ab-4c0d-5c43-898b-2e73990f87cf",
-          "illustrationId": "359e4500-cb6c-5bb5-954b-b1f0192db240",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "SR",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943051ST29-014_01.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
-          "source": "bandai"
         }
       ]
     },
@@ -3382,10 +3382,10 @@
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 865589,
             "tcgplayerProductIds": [
               671611
-            ],
-            "cardmarketProductId": 865589
+            ]
           },
           "finishes": [
             "nonfoil"
@@ -3395,6 +3395,40 @@
             "match": "image-only-candidate",
             "distance": 3
           }
+        },
+        {
+          "id": "ST29-015_c5967~zh-cn",
+          "uuid": "c220f830-9909-5b69-81db-7aa4e1487a83",
+          "versionId": "1d0728fb-6da1-5101-8d80-5979edbf89e6",
+          "illustrationId": "6ec49b82-a702-5a43-8139-af3f0c46965b",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943052ST29-015.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai",
+          "twinOf": "ST29-015",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-015~fr",
+          "uuid": "3609ed9a-bd38-567c-83b5-13d8b559fafe",
+          "versionId": "1d0728fb-6da1-5101-8d80-5979edbf89e6",
+          "illustrationId": "6ec49b82-a702-5a43-8139-af3f0c46965b",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-015.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-015",
+          "finishes": [
+            "nonfoil"
+          ]
         },
         {
           "id": "ST29-015~ja",
@@ -3417,23 +3451,6 @@
           }
         },
         {
-          "id": "ST29-015~fr",
-          "uuid": "3609ed9a-bd38-567c-83b5-13d8b559fafe",
-          "versionId": "1d0728fb-6da1-5101-8d80-5979edbf89e6",
-          "illustrationId": "6ec49b82-a702-5a43-8139-af3f0c46965b",
-          "language": "fr",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-015.webp",
-          "cardSet": "-EGG HEAD-[ST-29]",
-          "source": "bandai",
-          "twinOf": "ST29-015",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
           "id": "ST29-015~ko",
           "uuid": "6d34496f-381f-5ed2-a9a7-f548e312dabe",
           "versionId": "1d0728fb-6da1-5101-8d80-5979edbf89e6",
@@ -3444,23 +3461,6 @@
           "block": "4",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152241_fe98bf919d6041e29277fcc7a9b91d72",
           "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
-          "source": "bandai",
-          "twinOf": "ST29-015",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST29-015_c5967~zh-cn",
-          "uuid": "c220f830-9909-5b69-81db-7aa4e1487a83",
-          "versionId": "1d0728fb-6da1-5101-8d80-5979edbf89e6",
-          "illustrationId": "6ec49b82-a702-5a43-8139-af3f0c46965b",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943052ST29-015.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
           "source": "bandai",
           "twinOf": "ST29-015",
           "finishes": [
@@ -3526,10 +3526,10 @@
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 865590,
             "tcgplayerProductIds": [
               671612
-            ],
-            "cardmarketProductId": 865590
+            ]
           },
           "finishes": [
             "nonfoil"
@@ -3539,6 +3539,40 @@
             "match": "image-only-candidate",
             "distance": 7
           }
+        },
+        {
+          "id": "ST29-016_c5968~zh-cn",
+          "uuid": "18567993-5b2c-5516-9161-0fb450ca039a",
+          "versionId": "4b5c7804-fa78-592f-a602-cc45bdd682f6",
+          "illustrationId": "a96c0bb4-40cb-5034-88b1-14ede300692c",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943053ST29-016.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai",
+          "twinOf": "ST29-016",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-016~fr",
+          "uuid": "bf2f107e-f06d-59e3-8e58-a697071c7560",
+          "versionId": "4b5c7804-fa78-592f-a602-cc45bdd682f6",
+          "illustrationId": "a96c0bb4-40cb-5034-88b1-14ede300692c",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-016.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-016",
+          "finishes": [
+            "nonfoil"
+          ]
         },
         {
           "id": "ST29-016~ja",
@@ -3561,23 +3595,6 @@
           }
         },
         {
-          "id": "ST29-016~fr",
-          "uuid": "bf2f107e-f06d-59e3-8e58-a697071c7560",
-          "versionId": "4b5c7804-fa78-592f-a602-cc45bdd682f6",
-          "illustrationId": "a96c0bb4-40cb-5034-88b1-14ede300692c",
-          "language": "fr",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-016.webp",
-          "cardSet": "-EGG HEAD-[ST-29]",
-          "source": "bandai",
-          "twinOf": "ST29-016",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
           "id": "ST29-016~ko",
           "uuid": "03dfe68c-ee35-532a-a611-b152405ec30b",
           "versionId": "4b5c7804-fa78-592f-a602-cc45bdd682f6",
@@ -3588,23 +3605,6 @@
           "block": "4",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152249_af246fa833084b5db2f99ce6d740d742",
           "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
-          "source": "bandai",
-          "twinOf": "ST29-016",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST29-016_c5968~zh-cn",
-          "uuid": "18567993-5b2c-5516-9161-0fb450ca039a",
-          "versionId": "4b5c7804-fa78-592f-a602-cc45bdd682f6",
-          "illustrationId": "a96c0bb4-40cb-5034-88b1-14ede300692c",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943053ST29-016.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
           "source": "bandai",
           "twinOf": "ST29-016",
           "finishes": [
@@ -3673,10 +3673,10 @@
           "cardSet": "-Egghead- [ST-29]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 865591,
             "tcgplayerProductIds": [
               671614
-            ],
-            "cardmarketProductId": 865591
+            ]
           },
           "finishes": [
             "nonfoil"
@@ -3686,6 +3686,40 @@
             "match": "image-only-candidate",
             "distance": 5
           }
+        },
+        {
+          "id": "ST29-017_c5969~zh-cn",
+          "uuid": "d5a4755e-1a4d-57b7-a4bd-63d222642fd1",
+          "versionId": "e6e9f016-557f-59e2-a22d-45af47467757",
+          "illustrationId": "67966087-a034-5c75-9b19-734335099184",
+          "language": "zh-cn",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943053ST29-017.png",
+          "cardSet": "基本卡组 艾格赫德【STC-29】",
+          "source": "bandai",
+          "twinOf": "ST29-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST29-017~fr",
+          "uuid": "376bc05b-7f16-5c27-a8d8-1717a3bae408",
+          "versionId": "e6e9f016-557f-59e2-a22d-45af47467757",
+          "illustrationId": "67966087-a034-5c75-9b19-734335099184",
+          "language": "fr",
+          "set": "ST29",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-017.webp",
+          "cardSet": "-EGG HEAD-[ST-29]",
+          "source": "bandai",
+          "twinOf": "ST29-017",
+          "finishes": [
+            "nonfoil"
+          ]
         },
         {
           "id": "ST29-017~ja",
@@ -3708,23 +3742,6 @@
           }
         },
         {
-          "id": "ST29-017~fr",
-          "uuid": "376bc05b-7f16-5c27-a8d8-1717a3bae408",
-          "versionId": "e6e9f016-557f-59e2-a22d-45af47467757",
-          "illustrationId": "67966087-a034-5c75-9b19-734335099184",
-          "language": "fr",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST29-017.webp",
-          "cardSet": "-EGG HEAD-[ST-29]",
-          "source": "bandai",
-          "twinOf": "ST29-017",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
           "id": "ST29-017~ko",
           "uuid": "8b6ad0e5-97de-59fb-8061-405ed95109cc",
           "versionId": "e6e9f016-557f-59e2-a22d-45af47467757",
@@ -3735,23 +3752,6 @@
           "block": "4",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260914_152257_8f84fe652f4b4e609d5d40fac5390b42",
           "cardSet": "[STK-29] 스타트 덱 EGGHEAD",
-          "source": "bandai",
-          "twinOf": "ST29-017",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST29-017_c5969~zh-cn",
-          "uuid": "d5a4755e-1a4d-57b7-a4bd-63d222642fd1",
-          "versionId": "e6e9f016-557f-59e2-a22d-45af47467757",
-          "illustrationId": "67966087-a034-5c75-9b19-734335099184",
-          "language": "zh-cn",
-          "set": "ST29",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943053ST29-017.png",
-          "cardSet": "基本卡组 艾格赫德【STC-29】",
           "source": "bandai",
           "twinOf": "ST29-017",
           "finishes": [

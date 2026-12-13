@@ -57,6 +57,7 @@ jobs:
       # Every Bandai image is checked only for a release tag: about 5,000 requests the TCGplayer check does not need.
       - run: uv run python tools/validate.py --online ${{ startsWith(github.ref, 'refs/tags/v') && '--images' || '' }}
       - run: uv run python tools/legality.py --online
+      - run: uv run python tools/stats.py
 
   # A tag pushed by hand, for a minor version. A release that already exists gets its files again, so a second run
   # is safe.

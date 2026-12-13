@@ -48,13 +48,22 @@ def find_key_art(page: str, page_url: str) -> str | None:
     return None
 
 
+_PAGE_ALIASES = {"ld01": "LT01"}
+_MULTI_OR_NON_SET = ("treasure-boosters-set.php", "st01-04.php", "st01-04_pre.php", "st15-20.php")
+
+
 def page_sets(page: str, page_url: str) -> list[str]:
     """The sets a page is about: the codes its logos name, else the code in its address."""
     codes = sorted({c for _, cs in import_logos.find_logos(page, page_url) for c in cs})
     if codes:
         return codes
     code = import_logos.page_code(page_url)
-    return [code] if code else []
+    if code:
+        return [code]
+    stem = page_url.rstrip("/").rsplit("/", 1)[-1].rsplit(".", 1)[0].lower()
+    if stem in _PAGE_ALIASES:
+        return [_PAGE_ALIASES[stem]]
+    return []
 
 
 def key_art(set_id: str, url: str, source: str) -> dict:
@@ -110,6 +119,8 @@ def main() -> None:
         codes = page_sets(page, page_url)
         if "/products/other/" in page_url and not codes:
             continue  # sleeves, play mats and other goods: no set
+        if not codes and page_url.endswith(_MULTI_OR_NON_SET):
+            continue  # multi-deck group pages and mixed booster collections have no single set key art
         if len(codes) != 1 or codes[0] not in by_id:
             review.append({"page": page_url, "keyArt": url, "codes": codes,
                            "reason": "names no set" if not codes else

@@ -360,9 +360,11 @@ def validate(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] |
                     errors.append(f"{where}: pool set {item['set']} has no {lang} release")
             if p["contentsStatus"] == "unknown" and any(contents.values()):
                 errors.append(f"{where}: lists contents but says contentsStatus unknown")
-            if p["contentsStatus"] == "complete" and any("count" not in i for k in ("sealed", "cards")
-                                                       for i in contents.get(k, [])):
-                errors.append(f"{where}: complete contents need a count on every item")
+            if p["contentsStatus"] == "complete" and (
+                not any(contents.values())
+                or any("count" not in i for k in ("sealed", "cards", "pool", "other") for i in contents.get(k, []))
+            ):
+                errors.append(f"{where}: complete contents need at least one item and a count on every item")
     return errors
 
 

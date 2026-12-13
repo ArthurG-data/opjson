@@ -59,11 +59,12 @@
           "cardSet": "-Blue Donquixote Doflamingo- [ST-17]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 794652,
             "tcgplayerProductIds": [
               581016
-            ],
-            "cardmarketProductId": 794652
+            ]
           },
+          "artist": "Morechand",
           "finishes": [
             "nonfoil"
           ],
@@ -71,7 +72,38 @@
             "name": "Crocodile",
             "match": "image-only-candidate",
             "distance": 1
-          },
+          }
+        },
+        {
+          "id": "ST17-001_c4104~zh-cn",
+          "uuid": "062273bc-a1b7-58e9-a437-ddf0ed4e2ee6",
+          "versionId": "d5febca3-2a25-5296-8ae7-4dfab094c4c6",
+          "illustrationId": "1a3a15cb-1ba1-58b3-9ee0-1f5900e1ab37",
+          "language": "zh-cn",
+          "set": "CN-TRAINING",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887410ST17-001.png",
+          "cardSet": "豪华训练套装",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST17-001~fr",
+          "uuid": "e34debf4-d34b-558e-8c83-359023b0c7cf",
+          "versionId": "940093c8-8220-5d07-99f8-a40bf403075c",
+          "illustrationId": "3db015ef-9910-5c2d-9417-8e07d123f553",
+          "language": "fr",
+          "set": "ST17",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-001.webp",
+          "cardSet": "–BLEU Don Quijote Doflamingo- [ST-17]",
+          "source": "bandai",
+          "twinOf": "ST17-001",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "Morechand"
         },
         {
@@ -96,24 +128,6 @@
           "artist": "Morechand"
         },
         {
-          "id": "ST17-001~fr",
-          "uuid": "e34debf4-d34b-558e-8c83-359023b0c7cf",
-          "versionId": "940093c8-8220-5d07-99f8-a40bf403075c",
-          "illustrationId": "3db015ef-9910-5c2d-9417-8e07d123f553",
-          "language": "fr",
-          "set": "ST17",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-001.webp",
-          "cardSet": "–BLEU Don Quijote Doflamingo- [ST-17]",
-          "source": "bandai",
-          "twinOf": "ST17-001",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Morechand"
-        },
-        {
           "id": "ST17-001~ko",
           "uuid": "1ac11469-2dfc-534f-9550-f5b8fa0802e7",
           "versionId": "041e5b02-e021-57b4-a757-2c142c644c6a",
@@ -124,20 +138,6 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102201_2897708fca",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-001_c4104~zh-cn",
-          "uuid": "062273bc-a1b7-58e9-a437-ddf0ed4e2ee6",
-          "versionId": "d5febca3-2a25-5296-8ae7-4dfab094c4c6",
-          "illustrationId": "1a3a15cb-1ba1-58b3-9ee0-1f5900e1ab37",
-          "language": "zh-cn",
-          "set": "CN-TRAINING",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887410ST17-001.png",
-          "cardSet": "豪华训练套装",
           "source": "bandai",
           "isReprint": true
         }
@@ -202,11 +202,12 @@
           "cardSet": "-Blue Donquixote Doflamingo- [ST-17]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 794653,
             "tcgplayerProductIds": [
               581017
-            ],
-            "cardmarketProductId": 794653
+            ]
           },
+          "artist": "Yuu Shimotsuki",
           "finishes": [
             "foil"
           ],
@@ -214,210 +215,7 @@
             "name": "Trafalgar Law (ST17-002)",
             "match": "image-only-candidate",
             "distance": 2
-          },
-          "artist": "Yuu Shimotsuki"
-        },
-        {
-          "id": "ST17-002_p1",
-          "uuid": "9782e5f7-8829-56d7-9562-d4722963197a",
-          "versionId": "7fd64382-63de-58c4-b415-56c247d63745",
-          "illustrationId": "057e910c-5539-521b-9d3c-1dc5f1757eaa",
-          "set": "PRB02",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-002_p1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              653914
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Trafalgar Law - ST17-002 (Alternate Art)",
-            "match": "image",
-            "distance": 2
-          },
-          "treatments": [
-            "alternate_art"
-          ],
-          "artist": "Morechand",
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST17-002_r1",
-          "uuid": "e9d77944-39cf-55b8-8d07-44e9dd9b801c",
-          "versionId": "fc2820ad-6ed5-5a50-928f-585638186d74",
-          "illustrationId": "24c86a5c-cac2-5ef1-82aa-e9beaab911a9",
-          "set": "PRB02",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-002_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656045
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Trafalgar Law - ST17-002 (Reprint)",
-            "match": "image",
-            "distance": 2
-          },
-          "treatments": [
-            "reprint"
-          ],
-          "artist": "Yuu Shimotsuki",
-          "artOf": "ST17-002",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-002~ja",
-          "uuid": "d39afe40-b0a2-5444-b93a-063153701cd0",
-          "versionId": "b18fc7bc-f0f8-56a2-b0c4-10420c261307",
-          "illustrationId": "24c86a5c-cac2-5ef1-82aa-e9beaab911a9",
-          "language": "ja",
-          "set": "ST17",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-002.png",
-          "cardSet": "スタートデッキ 青 ドンキホーテ・ドフラミンゴ【ST-17】",
-          "source": "bandai",
-          "twinOf": "ST17-002",
-          "finishes": [
-            "foil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 802132
-          },
-          "artist": "Yuu Shimotsuki"
-        },
-        {
-          "id": "ST17-002_p1~ja",
-          "uuid": "255e5267-ea7b-5a1c-9812-47a23c208872",
-          "versionId": "7fd64382-63de-58c4-b415-56c247d63745",
-          "illustrationId": "057e910c-5539-521b-9d3c-1dc5f1757eaa",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-002_p1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST17-002_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Morechand",
-          "treatments": [
-            "alternate_art"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST17-002_r1~ja",
-          "uuid": "dee82b67-d2c5-5483-a552-1ea8c885ee00",
-          "versionId": "fc2820ad-6ed5-5a50-928f-585638186d74",
-          "illustrationId": "24c86a5c-cac2-5ef1-82aa-e9beaab911a9",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-002_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST17-002_r1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Yuu Shimotsuki",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-002~fr",
-          "uuid": "c06fcf78-5baa-5cad-b93b-05dd15bf0094",
-          "versionId": "b18fc7bc-f0f8-56a2-b0c4-10420c261307",
-          "illustrationId": "24c86a5c-cac2-5ef1-82aa-e9beaab911a9",
-          "language": "fr",
-          "set": "ST17",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-002.webp",
-          "cardSet": "–BLEU Don Quijote Doflamingo- [ST-17]",
-          "source": "bandai",
-          "twinOf": "ST17-002",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Yuu Shimotsuki"
-        },
-        {
-          "id": "ST17-002_p1~fr",
-          "uuid": "4a34b9dc-710d-57db-9002-b90fca5709b4",
-          "versionId": "7fd64382-63de-58c4-b415-56c247d63745",
-          "illustrationId": "057e910c-5539-521b-9d3c-1dc5f1757eaa",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-002_p1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST17-002_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Morechand",
-          "treatments": [
-            "alternate_art"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST17-002_r1~fr",
-          "uuid": "f4788fd3-7949-5199-bd23-3160707133c0",
-          "versionId": "fc2820ad-6ed5-5a50-928f-585638186d74",
-          "illustrationId": "24c86a5c-cac2-5ef1-82aa-e9beaab911a9",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-002_r1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST17-002_r1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Yuu Shimotsuki",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-002~ko",
-          "uuid": "81783fc7-a6e8-5d33-ab45-fe8014eadc4d",
-          "versionId": "2bdc9df4-54ed-578d-b1ea-280e8ad90829",
-          "illustrationId": "a0e4e8df-2482-5d48-9819-2e4cf582b057",
-          "language": "ko",
-          "set": "P",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102216_03ec53073c",
-          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai",
-          "isReprint": true
+          }
         },
         {
           "id": "ST17-002_c4105~zh-cn",
@@ -466,6 +264,208 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST17-002_p1",
+          "uuid": "9782e5f7-8829-56d7-9562-d4722963197a",
+          "versionId": "7fd64382-63de-58c4-b415-56c247d63745",
+          "illustrationId": "057e910c-5539-521b-9d3c-1dc5f1757eaa",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-002_p1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Morechand",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              653914
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Trafalgar Law - ST17-002 (Alternate Art)",
+            "match": "image",
+            "distance": 2
+          },
+          "treatments": [
+            "alternate_art"
+          ]
+        },
+        {
+          "id": "ST17-002_p1~fr",
+          "uuid": "4a34b9dc-710d-57db-9002-b90fca5709b4",
+          "versionId": "7fd64382-63de-58c4-b415-56c247d63745",
+          "illustrationId": "057e910c-5539-521b-9d3c-1dc5f1757eaa",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-002_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST17-002_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Morechand",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST17-002_p1~ja",
+          "uuid": "255e5267-ea7b-5a1c-9812-47a23c208872",
+          "versionId": "7fd64382-63de-58c4-b415-56c247d63745",
+          "illustrationId": "057e910c-5539-521b-9d3c-1dc5f1757eaa",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-002_p1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST17-002_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Morechand",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST17-002_r1",
+          "uuid": "e9d77944-39cf-55b8-8d07-44e9dd9b801c",
+          "versionId": "fc2820ad-6ed5-5a50-928f-585638186d74",
+          "illustrationId": "24c86a5c-cac2-5ef1-82aa-e9beaab911a9",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-002_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Yuu Shimotsuki",
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656045
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Trafalgar Law - ST17-002 (Reprint)",
+            "match": "image",
+            "distance": 2
+          },
+          "treatments": [
+            "reprint"
+          ],
+          "artOf": "ST17-002"
+        },
+        {
+          "id": "ST17-002_r1~fr",
+          "uuid": "f4788fd3-7949-5199-bd23-3160707133c0",
+          "versionId": "fc2820ad-6ed5-5a50-928f-585638186d74",
+          "illustrationId": "24c86a5c-cac2-5ef1-82aa-e9beaab911a9",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-002_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST17-002_r1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Yuu Shimotsuki",
+          "isReprint": true
+        },
+        {
+          "id": "ST17-002_r1~ja",
+          "uuid": "dee82b67-d2c5-5483-a552-1ea8c885ee00",
+          "versionId": "fc2820ad-6ed5-5a50-928f-585638186d74",
+          "illustrationId": "24c86a5c-cac2-5ef1-82aa-e9beaab911a9",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-002_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST17-002_r1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Yuu Shimotsuki",
+          "isReprint": true
+        },
+        {
+          "id": "ST17-002~fr",
+          "uuid": "c06fcf78-5baa-5cad-b93b-05dd15bf0094",
+          "versionId": "b18fc7bc-f0f8-56a2-b0c4-10420c261307",
+          "illustrationId": "24c86a5c-cac2-5ef1-82aa-e9beaab911a9",
+          "language": "fr",
+          "set": "ST17",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-002.webp",
+          "cardSet": "–BLEU Don Quijote Doflamingo- [ST-17]",
+          "source": "bandai",
+          "twinOf": "ST17-002",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Yuu Shimotsuki"
+        },
+        {
+          "id": "ST17-002~ja",
+          "uuid": "d39afe40-b0a2-5444-b93a-063153701cd0",
+          "versionId": "b18fc7bc-f0f8-56a2-b0c4-10420c261307",
+          "illustrationId": "24c86a5c-cac2-5ef1-82aa-e9beaab911a9",
+          "language": "ja",
+          "set": "ST17",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-002.png",
+          "cardSet": "スタートデッキ 青 ドンキホーテ・ドフラミンゴ【ST-17】",
+          "source": "bandai",
+          "twinOf": "ST17-002",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802132
+          },
+          "artist": "Yuu Shimotsuki"
+        },
+        {
+          "id": "ST17-002~ko",
+          "uuid": "81783fc7-a6e8-5d33-ab45-fe8014eadc4d",
+          "versionId": "2bdc9df4-54ed-578d-b1ea-280e8ad90829",
+          "illustrationId": "a0e4e8df-2482-5d48-9819-2e4cf582b057",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102216_03ec53073c",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -528,11 +528,12 @@
           "cardSet": "-Blue Donquixote Doflamingo- [ST-17]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 794654,
             "tcgplayerProductIds": [
               581018
-            ],
-            "cardmarketProductId": 794654
+            ]
           },
+          "artist": "shosuke",
           "finishes": [
             "nonfoil"
           ],
@@ -540,377 +541,7 @@
             "name": "Buggy",
             "match": "image-only-candidate",
             "distance": 4
-          },
-          "artist": "shosuke"
-        },
-        {
-          "id": "ST17-003_p1",
-          "uuid": "2c8b3bd5-965d-5d9e-85a9-4f530e66963b",
-          "versionId": "780d83ee-1d01-5fae-8816-0ad289d58440",
-          "illustrationId": "44a909dd-dfd6-5bc4-a20c-051f7080ae63",
-          "set": "P",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-003_p1.png",
-          "cardSet": "CS 25-26 Top Player Pack",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              649677
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Buggy (CS 25-26 Top Player Pack)",
-            "match": "image",
-            "distance": 4
-          },
-          "promoTypes": [
-            {
-              "type": "championship",
-              "category": "championship"
-            },
-            {
-              "type": "placement",
-              "category": "placement"
-            }
-          ],
-          "artist": "touge369",
-          "stamp": "Championship",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-003_p2",
-          "uuid": "6489c03b-22f3-5eee-8038-1384a4803adb",
-          "versionId": "c31321ca-2ec4-5897-8590-8e26a26e0ed8",
-          "illustrationId": "44a909dd-dfd6-5bc4-a20c-051f7080ae63",
-          "set": "P",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-003_p2.png",
-          "cardSet": "CS 25-26 Finalist Card Set 1",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              649661
-            ]
-          },
-          "tcgplayer": {
-            "name": "Buggy (CS 25-26 Finalist Card Set 1)",
-            "match": "image+cardset",
-            "distance": 3
-          },
-          "promoTypes": [
-            {
-              "type": "championship",
-              "category": "championship"
-            },
-            {
-              "type": "placement",
-              "category": "placement"
-            }
-          ],
-          "artist": "shosuke",
-          "artOf": "ST17-003_p1",
-          "stamp": "Championship",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-003_p3",
-          "uuid": "6c99a477-ab62-5f72-94f8-b13a1fb48091",
-          "versionId": "f331357c-b918-5daa-b3d7-569c4835a96a",
-          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-003_p3.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656043
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Buggy - ST17-003 (Pirate Foil)",
-            "match": "image+name",
-            "distance": 4
-          },
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "artist": "SHINRA AGENCY Co. Ltd.",
-          "artOf": "ST17-003",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-003_p4",
-          "uuid": "f9ff4cbb-5a30-5cd2-b4b1-6c192cd74e2d",
-          "versionId": "ba9f1fee-451d-5b07-b0a4-d02a2c40ebf5",
-          "illustrationId": "20973073-938b-5bce-91d4-4b7f2b99847c",
-          "set": "OTHER",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-003_p4.png",
-          "cardSet": "Seven Warlords of the Sea Binder Set",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              648105
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Buggy (Seven Warlords of the Sea Binder Set)",
-            "match": "image",
-            "distance": 18
-          },
-          "promoTypes": [
-            {
-              "type": "retail_product",
-              "category": "retail"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST17-003_r1",
-          "uuid": "7065da10-4bd8-55e5-87bb-6bfe4a3cd0ea",
-          "versionId": "beb8b050-235c-5a84-876d-d379c4d7f62b",
-          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-003_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656041
-            ]
-          },
-          "finishes": [
-            "nonfoil"
-          ],
-          "tcgplayer": {
-            "name": "Buggy - ST17-003 (Reprint)",
-            "match": "image+name",
-            "distance": 5
-          },
-          "treatments": [
-            "reprint"
-          ],
-          "artist": "SHINRA AGENCY Co. Ltd.",
-          "artOf": "ST17-003",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-003~tcg619210",
-          "uuid": "073cd2e7-7bb4-58ce-a0c9-111b931164cc",
-          "versionId": "60c14288-e0ed-5a49-8568-d3c67deb9b68",
-          "illustrationId": "ae681d95-16e3-5665-9778-1887b07fbdc0",
-          "set": "P",
-          "rarity": "C",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/619210_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              619210
-            ]
-          },
-          "tcgplayer": {
-            "name": "Buggy (Judge Pack Vol. 5)",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "judgegift",
-              "category": "program"
-            }
-          ],
-          "block": "3",
-          "stamp": "Judge",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-003~ja",
-          "uuid": "aafd6a6c-b348-52ef-ad6c-0d04cf603bc7",
-          "versionId": "b061d969-6eb6-57ca-86c1-0f7937b065b3",
-          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
-          "language": "ja",
-          "set": "ST17",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-003.png",
-          "cardSet": "スタートデッキ 青 ドンキホーテ・ドフラミンゴ【ST-17】",
-          "source": "bandai",
-          "twinOf": "ST17-003",
-          "finishes": [
-            "nonfoil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 802133
-          },
-          "artist": "shosuke"
-        },
-        {
-          "id": "ST17-003_p1~ja",
-          "uuid": "4c0fb1f8-a60b-52f9-b91d-a12d9d1f49cb",
-          "versionId": "780d83ee-1d01-5fae-8816-0ad289d58440",
-          "illustrationId": "44a909dd-dfd6-5bc4-a20c-051f7080ae63",
-          "language": "ja",
-          "set": "P",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-003_p1.png",
-          "cardSet": "最強ジャンプ5月号応募者全員サービス（2025年4月4日売）",
-          "source": "bandai",
-          "twinOf": "ST17-003_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "touge369",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-003_p2~ja",
-          "uuid": "f063d826-260c-5670-ba68-dbfefabed41e",
-          "versionId": "f331357c-b918-5daa-b3d7-569c4835a96a",
-          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-003_p2.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST17-003_p3",
-          "artist": "SHINRA AGENCY Co. Ltd.",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "finishes": [
-            "foil"
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST17-003_p3~ja",
-          "uuid": "c83c07a8-83c3-5a61-a6b0-af8540c51cbd",
-          "versionId": "3fc4b500-4d23-5b2c-8a6c-ed2fdfb4b5d8",
-          "illustrationId": "1ab9ab69-9ed8-5194-be8f-7c9ecfd08acd",
-          "language": "ja",
-          "set": "OTHER",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-003_p3.png",
-          "cardSet": "ONE PIECE カードゲーム China 2nd ANNIVERSARY SET",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-003_r1~ja",
-          "uuid": "843b561a-bc82-587e-bca6-190cccb49bdb",
-          "versionId": "beb8b050-235c-5a84-876d-d379c4d7f62b",
-          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-003_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST17-003_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "SHINRA AGENCY Co. Ltd.",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-003~fr",
-          "uuid": "4f8ad737-02fb-576d-9ad2-156b788faa2c",
-          "versionId": "b061d969-6eb6-57ca-86c1-0f7937b065b3",
-          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
-          "language": "fr",
-          "set": "ST17",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-003.webp",
-          "cardSet": "–BLEU Don Quijote Doflamingo- [ST-17]",
-          "source": "bandai",
-          "twinOf": "ST17-003",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "shosuke"
-        },
-        {
-          "id": "ST17-003_p1~fr",
-          "uuid": "3a5519a1-3b44-58a5-a5b2-9acdd6a8506f",
-          "versionId": "f3d81ee2-1189-5101-84d0-b29e831869f2",
-          "illustrationId": "40a51276-10f0-56f5-a63b-3fb3ca81d94c",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-003_p1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST17-003_r1~fr",
-          "uuid": "71722bdc-7e91-5304-b42c-49ef91c989da",
-          "versionId": "beb8b050-235c-5a84-876d-d379c4d7f62b",
-          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-003_r1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST17-003_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "SHINRA AGENCY Co. Ltd.",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-003~ko",
-          "uuid": "deffe88b-ff75-5a2c-a18e-d471fad56bdb",
-          "versionId": "913c1ba7-066d-55bd-ac39-1528d48f0ef0",
-          "illustrationId": "aea1cb18-54ef-5aa4-9b1f-0942803f6c87",
-          "language": "ko",
-          "set": "P",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102255_8ceda4eec2",
-          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai",
-          "isReprint": true
+          }
         },
         {
           "id": "ST17-003_c4106~zh-cn",
@@ -981,6 +612,375 @@
           "cardSet": "航海王卡牌对战 Special Card Set vol.1",
           "source": "bandai",
           "isReprint": true
+        },
+        {
+          "id": "ST17-003_p1",
+          "uuid": "2c8b3bd5-965d-5d9e-85a9-4f530e66963b",
+          "versionId": "780d83ee-1d01-5fae-8816-0ad289d58440",
+          "illustrationId": "44a909dd-dfd6-5bc4-a20c-051f7080ae63",
+          "set": "P",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-003_p1.png",
+          "cardSet": "CS 25-26 Top Player Pack",
+          "source": "bandai",
+          "artist": "touge369",
+          "stamp": "Championship",
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              649677
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Buggy (CS 25-26 Top Player Pack)",
+            "match": "image",
+            "distance": 4
+          },
+          "promoTypes": [
+            {
+              "type": "championship",
+              "category": "championship"
+            },
+            {
+              "type": "placement",
+              "category": "placement"
+            }
+          ]
+        },
+        {
+          "id": "ST17-003_p1~fr",
+          "uuid": "3a5519a1-3b44-58a5-a5b2-9acdd6a8506f",
+          "versionId": "f3d81ee2-1189-5101-84d0-b29e831869f2",
+          "illustrationId": "40a51276-10f0-56f5-a63b-3fb3ca81d94c",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-003_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST17-003_p1~ja",
+          "uuid": "4c0fb1f8-a60b-52f9-b91d-a12d9d1f49cb",
+          "versionId": "780d83ee-1d01-5fae-8816-0ad289d58440",
+          "illustrationId": "44a909dd-dfd6-5bc4-a20c-051f7080ae63",
+          "language": "ja",
+          "set": "P",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-003_p1.png",
+          "cardSet": "最強ジャンプ5月号応募者全員サービス（2025年4月4日売）",
+          "source": "bandai",
+          "twinOf": "ST17-003_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "touge369",
+          "isReprint": true
+        },
+        {
+          "id": "ST17-003_p2",
+          "uuid": "6489c03b-22f3-5eee-8038-1384a4803adb",
+          "versionId": "c31321ca-2ec4-5897-8590-8e26a26e0ed8",
+          "illustrationId": "44a909dd-dfd6-5bc4-a20c-051f7080ae63",
+          "set": "P",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-003_p2.png",
+          "cardSet": "CS 25-26 Finalist Card Set 1",
+          "source": "bandai",
+          "artist": "shosuke",
+          "stamp": "Championship",
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              649661
+            ]
+          },
+          "tcgplayer": {
+            "name": "Buggy (CS 25-26 Finalist Card Set 1)",
+            "match": "image+cardset",
+            "distance": 3
+          },
+          "promoTypes": [
+            {
+              "type": "championship",
+              "category": "championship"
+            },
+            {
+              "type": "placement",
+              "category": "placement"
+            }
+          ],
+          "artOf": "ST17-003_p1"
+        },
+        {
+          "id": "ST17-003_p2~ja",
+          "uuid": "f063d826-260c-5670-ba68-dbfefabed41e",
+          "versionId": "f331357c-b918-5daa-b3d7-569c4835a96a",
+          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-003_p2.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST17-003_p3",
+          "artist": "SHINRA AGENCY Co. Ltd.",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "finishes": [
+            "foil"
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST17-003_p3",
+          "uuid": "6c99a477-ab62-5f72-94f8-b13a1fb48091",
+          "versionId": "f331357c-b918-5daa-b3d7-569c4835a96a",
+          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-003_p3.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "SHINRA AGENCY Co. Ltd.",
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656043
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Buggy - ST17-003 (Pirate Foil)",
+            "match": "image+name",
+            "distance": 4
+          },
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "artOf": "ST17-003"
+        },
+        {
+          "id": "ST17-003_p3~ja",
+          "uuid": "c83c07a8-83c3-5a61-a6b0-af8540c51cbd",
+          "versionId": "3fc4b500-4d23-5b2c-8a6c-ed2fdfb4b5d8",
+          "illustrationId": "1ab9ab69-9ed8-5194-be8f-7c9ecfd08acd",
+          "language": "ja",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-003_p3.png",
+          "cardSet": "ONE PIECE カードゲーム China 2nd ANNIVERSARY SET",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST17-003_p4",
+          "uuid": "f9ff4cbb-5a30-5cd2-b4b1-6c192cd74e2d",
+          "versionId": "ba9f1fee-451d-5b07-b0a4-d02a2c40ebf5",
+          "illustrationId": "20973073-938b-5bce-91d4-4b7f2b99847c",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-003_p4.png",
+          "cardSet": "Seven Warlords of the Sea Binder Set",
+          "source": "bandai",
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              648105
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Buggy (Seven Warlords of the Sea Binder Set)",
+            "match": "image",
+            "distance": 18
+          },
+          "promoTypes": [
+            {
+              "type": "retail_product",
+              "category": "retail"
+            }
+          ]
+        },
+        {
+          "id": "ST17-003_r1",
+          "uuid": "7065da10-4bd8-55e5-87bb-6bfe4a3cd0ea",
+          "versionId": "beb8b050-235c-5a84-876d-d379c4d7f62b",
+          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-003_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "shosuke",
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656041
+            ]
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "tcgplayer": {
+            "name": "Buggy - ST17-003 (Reprint)",
+            "match": "image+name",
+            "distance": 5
+          },
+          "treatments": [
+            "reprint"
+          ],
+          "artOf": "ST17-003"
+        },
+        {
+          "id": "ST17-003_r1~fr",
+          "uuid": "71722bdc-7e91-5304-b42c-49ef91c989da",
+          "versionId": "beb8b050-235c-5a84-876d-d379c4d7f62b",
+          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-003_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST17-003_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "SHINRA AGENCY Co. Ltd.",
+          "isReprint": true
+        },
+        {
+          "id": "ST17-003_r1~ja",
+          "uuid": "843b561a-bc82-587e-bca6-190cccb49bdb",
+          "versionId": "beb8b050-235c-5a84-876d-d379c4d7f62b",
+          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-003_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST17-003_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "SHINRA AGENCY Co. Ltd.",
+          "isReprint": true
+        },
+        {
+          "id": "ST17-003~fr",
+          "uuid": "4f8ad737-02fb-576d-9ad2-156b788faa2c",
+          "versionId": "b061d969-6eb6-57ca-86c1-0f7937b065b3",
+          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
+          "language": "fr",
+          "set": "ST17",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-003.webp",
+          "cardSet": "–BLEU Don Quijote Doflamingo- [ST-17]",
+          "source": "bandai",
+          "twinOf": "ST17-003",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "shosuke"
+        },
+        {
+          "id": "ST17-003~ja",
+          "uuid": "aafd6a6c-b348-52ef-ad6c-0d04cf603bc7",
+          "versionId": "b061d969-6eb6-57ca-86c1-0f7937b065b3",
+          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
+          "language": "ja",
+          "set": "ST17",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-003.png",
+          "cardSet": "スタートデッキ 青 ドンキホーテ・ドフラミンゴ【ST-17】",
+          "source": "bandai",
+          "twinOf": "ST17-003",
+          "finishes": [
+            "nonfoil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802133
+          },
+          "artist": "shosuke"
+        },
+        {
+          "id": "ST17-003~ko",
+          "uuid": "deffe88b-ff75-5a2c-a18e-d471fad56bdb",
+          "versionId": "913c1ba7-066d-55bd-ac39-1528d48f0ef0",
+          "illustrationId": "aea1cb18-54ef-5aa4-9b1f-0942803f6c87",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102255_8ceda4eec2",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST17-003~tcg619210",
+          "uuid": "073cd2e7-7bb4-58ce-a0c9-111b931164cc",
+          "versionId": "60c14288-e0ed-5a49-8568-d3c67deb9b68",
+          "illustrationId": "ae681d95-16e3-5665-9778-1887b07fbdc0",
+          "set": "P",
+          "rarity": "C",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/619210_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              619210
+            ]
+          },
+          "tcgplayer": {
+            "name": "Buggy (Judge Pack Vol. 5)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "judgegift",
+              "category": "program"
+            }
+          ],
+          "block": "3",
+          "stamp": "Judge",
+          "isReprint": true
         }
       ]
     },
@@ -1043,11 +1043,12 @@
           "cardSet": "-Blue Donquixote Doflamingo- [ST-17]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 794655,
             "tcgplayerProductIds": [
               581019
-            ],
-            "cardmarketProductId": 794655
+            ]
           },
+          "artist": "Misa Matoki",
           "finishes": [
             "foil"
           ],
@@ -1055,8 +1056,57 @@
             "name": "Boa Hancock",
             "match": "image-only-candidate",
             "distance": 2
-          },
-          "artist": "Misa Matoki"
+          }
+        },
+        {
+          "id": "ST17-004_c4107~zh-cn",
+          "uuid": "c827fe9e-e19b-5e08-8dc1-ec07de816b19",
+          "versionId": "99860955-2f23-5ea4-99fd-b2da3442d700",
+          "illustrationId": "0c0fee85-d91d-55a8-8517-dbcd59391c74",
+          "language": "zh-cn",
+          "set": "CN-TRAINING",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887415ST17-004.png",
+          "cardSet": "豪华训练套装",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST17-004_c4301~zh-cn",
+          "uuid": "3e9dfdae-6d59-5a70-9bae-52449bdb13a0",
+          "versionId": "d5ce5942-7b00-56c1-80a7-1fcaf650710f",
+          "illustrationId": "d28de648-8a85-5db8-9fc3-54c967e19b4b",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1736149379573ST17-004_01.png",
+          "cardSet": "5包现开赛特典包",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST17-004_c7160~zh-cn",
+          "uuid": "290205e9-da79-51f1-a264-67840b055341",
+          "versionId": "6e8c0f46-ea6a-5c7c-b487-69a13f48fb04",
+          "illustrationId": "e0f002ef-80f8-5574-b509-c7dd04930fb8",
+          "language": "zh-cn",
+          "set": "EB05",
+          "rarity": "SP",
+          "block": "4",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/79ee56ea11674fab9ae98005f126e06b/ST17-004_02.png",
+          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST17-004_p1",
@@ -1070,11 +1120,15 @@
           "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 920092,
             "tcgplayerProductIds": [
               722773
-            ],
-            "cardmarketProductId": 920092
+            ]
           },
+          "artist": "Peach Momoko",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
           "finishes": [
             "foil"
           ],
@@ -1085,10 +1139,164 @@
           },
           "treatments": [
             "sp"
+          ]
+        },
+        {
+          "id": "ST17-004_p1~fr",
+          "uuid": "23aefa1f-fff1-56a4-b79c-dfe1a98f4d0f",
+          "versionId": "75b4ef1a-7753-5210-9864-f1748e5aefdb",
+          "illustrationId": "f3878289-b21a-5bef-b740-c1c1232a4dce",
+          "language": "fr",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-004_p1.webp",
+          "cardSet": "Promo Pack Vol.0",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST17-004_p1~ja",
+          "uuid": "b3ea7497-bc30-5296-ae00-e69b3df9547f",
+          "versionId": "e82ec36a-6449-5be4-8506-e2e6cfb9de90",
+          "illustrationId": "ae1bbabb-a14b-563b-af31-6dda8c98f1b8",
+          "language": "ja",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-004_p1.png",
+          "cardSet": "プレミアムブースター ONE PIECE CARD THE BEST ストレージボックスセット",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST17-004_p2~fr",
+          "uuid": "5cd93df6-a8c8-5cbe-8a9b-df64a323ab40",
+          "versionId": "a260851e-a93b-5ddf-a8d7-c4e95ab43b7e",
+          "illustrationId": "2dd2a755-a3f0-57e9-976c-0fed7cdc07b9",
+          "language": "fr",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-004_p2.webp",
+          "cardSet": "Promo Pack Vol.0",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST17-004_p2~ja",
+          "uuid": "d1eb78d4-aabb-5fe1-86e5-9a80062d13fa",
+          "versionId": "5ca42201-a2b0-55b1-8240-f40eb57dfe36",
+          "illustrationId": "874ba134-0719-52b6-8de9-ea1d5e41276e",
+          "language": "ja",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-004_p2.png",
+          "cardSet": "プレミアムブースター ONE PIECE CARD THE BEST ストレージボックスセット",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST17-004_p3~fr",
+          "uuid": "54de4264-0c2f-533f-8b58-43b115c9febc",
+          "versionId": "dc83262f-d094-53c7-a470-7ec33d330de3",
+          "illustrationId": "0dfe48b2-414a-5f1d-b6ba-18999d8622e6",
+          "language": "fr",
+          "set": "EB05",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-004_p3.webp",
+          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
+          "source": "bandai",
+          "treatments": [
+            "sp"
           ],
-          "artist": "Peach Momoko",
           "hasParallelStar": true,
           "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST17-004_p3~ja",
+          "uuid": "98bc2bd8-6c19-51bb-898d-b6e9b225f808",
+          "versionId": "7aa2f5fc-baad-55f5-9c87-19c0e5dfe9a6",
+          "illustrationId": "a56a7e08-4882-5a93-bbc7-1331acdd5a5c",
+          "language": "ja",
+          "set": "EB05",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-004_p3.png",
+          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
+          "source": "bandai",
+          "twinOf": "ST17-004_p1",
+          "identifiers": {
+            "cardmarketProductId": 924757
+          },
+          "artist": "Peach Momoko",
+          "treatments": [
+            "sp"
+          ],
+          "finishes": [
+            "foil"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST17-004~fr",
+          "uuid": "f56c80c2-5f58-5b7e-840b-27e09b829b5f",
+          "versionId": "74ea9639-3a3f-5c13-ab37-e4fbdd12ff74",
+          "illustrationId": "da4dede4-99e0-5603-b9a3-df6d3b62f832",
+          "language": "fr",
+          "set": "ST17",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-004.webp",
+          "cardSet": "–BLEU Don Quijote Doflamingo- [ST-17]",
+          "source": "bandai",
+          "twinOf": "ST17-004",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Misa Matoki"
+        },
+        {
+          "id": "ST17-004~ja",
+          "uuid": "bfb43763-c0b6-5c9f-8db6-d1080dc0e355",
+          "versionId": "74ea9639-3a3f-5c13-ab37-e4fbdd12ff74",
+          "illustrationId": "da4dede4-99e0-5603-b9a3-df6d3b62f832",
+          "language": "ja",
+          "set": "ST17",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-004.png",
+          "cardSet": "スタートデッキ 青 ドンキホーテ・ドフラミンゴ【ST-17】",
+          "source": "bandai",
+          "twinOf": "ST17-004",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802134
+          },
+          "artist": "Misa Matoki"
+        },
+        {
+          "id": "ST17-004~ko",
+          "uuid": "209bea4a-9532-5994-8a62-88df863b5aae",
+          "versionId": "7b6ed2f7-937f-5c05-9104-f96debae07fd",
+          "illustrationId": "a922903c-03d6-5025-84e9-1c848b222812",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102322_5de349fc05",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
+          "source": "bandai",
           "isReprint": true
         },
         {
@@ -1156,214 +1364,6 @@
           ],
           "block": "3",
           "isReprint": true
-        },
-        {
-          "id": "ST17-004~ja",
-          "uuid": "bfb43763-c0b6-5c9f-8db6-d1080dc0e355",
-          "versionId": "74ea9639-3a3f-5c13-ab37-e4fbdd12ff74",
-          "illustrationId": "da4dede4-99e0-5603-b9a3-df6d3b62f832",
-          "language": "ja",
-          "set": "ST17",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-004.png",
-          "cardSet": "スタートデッキ 青 ドンキホーテ・ドフラミンゴ【ST-17】",
-          "source": "bandai",
-          "twinOf": "ST17-004",
-          "finishes": [
-            "foil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 802134
-          },
-          "artist": "Misa Matoki"
-        },
-        {
-          "id": "ST17-004_p1~ja",
-          "uuid": "b3ea7497-bc30-5296-ae00-e69b3df9547f",
-          "versionId": "e82ec36a-6449-5be4-8506-e2e6cfb9de90",
-          "illustrationId": "ae1bbabb-a14b-563b-af31-6dda8c98f1b8",
-          "language": "ja",
-          "set": "OTHER",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-004_p1.png",
-          "cardSet": "プレミアムブースター ONE PIECE CARD THE BEST ストレージボックスセット",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-004_p2~ja",
-          "uuid": "d1eb78d4-aabb-5fe1-86e5-9a80062d13fa",
-          "versionId": "5ca42201-a2b0-55b1-8240-f40eb57dfe36",
-          "illustrationId": "874ba134-0719-52b6-8de9-ea1d5e41276e",
-          "language": "ja",
-          "set": "OTHER",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-004_p2.png",
-          "cardSet": "プレミアムブースター ONE PIECE CARD THE BEST ストレージボックスセット",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-004_p3~ja",
-          "uuid": "98bc2bd8-6c19-51bb-898d-b6e9b225f808",
-          "versionId": "7aa2f5fc-baad-55f5-9c87-19c0e5dfe9a6",
-          "illustrationId": "a56a7e08-4882-5a93-bbc7-1331acdd5a5c",
-          "language": "ja",
-          "set": "EB05",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-004_p3.png",
-          "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
-          "source": "bandai",
-          "twinOf": "ST17-004_p1",
-          "identifiers": {
-            "cardmarketProductId": 924757
-          },
-          "artist": "Peach Momoko",
-          "treatments": [
-            "sp"
-          ],
-          "finishes": [
-            "foil"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST17-004~fr",
-          "uuid": "f56c80c2-5f58-5b7e-840b-27e09b829b5f",
-          "versionId": "74ea9639-3a3f-5c13-ab37-e4fbdd12ff74",
-          "illustrationId": "da4dede4-99e0-5603-b9a3-df6d3b62f832",
-          "language": "fr",
-          "set": "ST17",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-004.webp",
-          "cardSet": "–BLEU Don Quijote Doflamingo- [ST-17]",
-          "source": "bandai",
-          "twinOf": "ST17-004",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Misa Matoki"
-        },
-        {
-          "id": "ST17-004_p1~fr",
-          "uuid": "23aefa1f-fff1-56a4-b79c-dfe1a98f4d0f",
-          "versionId": "75b4ef1a-7753-5210-9864-f1748e5aefdb",
-          "illustrationId": "f3878289-b21a-5bef-b740-c1c1232a4dce",
-          "language": "fr",
-          "set": "P",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-004_p1.webp",
-          "cardSet": "Promo Pack Vol.0",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-004_p2~fr",
-          "uuid": "5cd93df6-a8c8-5cbe-8a9b-df64a323ab40",
-          "versionId": "a260851e-a93b-5ddf-a8d7-c4e95ab43b7e",
-          "illustrationId": "2dd2a755-a3f0-57e9-976c-0fed7cdc07b9",
-          "language": "fr",
-          "set": "P",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-004_p2.webp",
-          "cardSet": "Promo Pack Vol.0",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-004_p3~fr",
-          "uuid": "54de4264-0c2f-533f-8b58-43b115c9febc",
-          "versionId": "dc83262f-d094-53c7-a470-7ec33d330de3",
-          "illustrationId": "0dfe48b2-414a-5f1d-b6ba-18999d8622e6",
-          "language": "fr",
-          "set": "EB05",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-004_p3.webp",
-          "cardSet": "EXTRA BOOSTER -ONE PIECE HEROINES EDITION vol.2- [EB-05]",
-          "source": "bandai",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST17-004~ko",
-          "uuid": "209bea4a-9532-5994-8a62-88df863b5aae",
-          "versionId": "7b6ed2f7-937f-5c05-9104-f96debae07fd",
-          "illustrationId": "a922903c-03d6-5025-84e9-1c848b222812",
-          "language": "ko",
-          "set": "P",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102322_5de349fc05",
-          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-004_c4107~zh-cn",
-          "uuid": "c827fe9e-e19b-5e08-8dc1-ec07de816b19",
-          "versionId": "99860955-2f23-5ea4-99fd-b2da3442d700",
-          "illustrationId": "0c0fee85-d91d-55a8-8517-dbcd59391c74",
-          "language": "zh-cn",
-          "set": "CN-TRAINING",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887415ST17-004.png",
-          "cardSet": "豪华训练套装",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-004_c4301~zh-cn",
-          "uuid": "3e9dfdae-6d59-5a70-9bae-52449bdb13a0",
-          "versionId": "d5ce5942-7b00-56c1-80a7-1fcaf650710f",
-          "illustrationId": "d28de648-8a85-5db8-9fc3-54c967e19b4b",
-          "language": "zh-cn",
-          "set": "OTHER",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1736149379573ST17-004_01.png",
-          "cardSet": "5包现开赛特典包",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-004_c7160~zh-cn",
-          "uuid": "290205e9-da79-51f1-a264-67840b055341",
-          "versionId": "6e8c0f46-ea6a-5c7c-b487-69a13f48fb04",
-          "illustrationId": "e0f002ef-80f8-5574-b509-c7dd04930fb8",
-          "language": "zh-cn",
-          "set": "EB05",
-          "rarity": "SP",
-          "block": "4",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/79ee56ea11674fab9ae98005f126e06b/ST17-004_02.png",
-          "cardSet": "特别补充包 ONE PIECE Heroines Edition vol.2 【EB-05】",
-          "source": "bandai",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
         }
       ]
     },
@@ -1427,11 +1427,12 @@
           "cardSet": "-Blue Donquixote Doflamingo- [ST-17]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 794656,
             "tcgplayerProductIds": [
               581020
-            ],
-            "cardmarketProductId": 794656
+            ]
           },
+          "artist": "Hayaken-sarena",
           "finishes": [
             "nonfoil"
           ],
@@ -1439,295 +1440,7 @@
             "name": "Marshall.D.Teach",
             "match": "image-only-candidate",
             "distance": 2
-          },
-          "artist": "Hayaken-sarena"
-        },
-        {
-          "id": "ST17-005_p1",
-          "uuid": "61c1b7b6-d180-511d-929d-13bc6ac55911",
-          "versionId": "e0ce0b84-5ee5-5a16-89a8-0e088fade2f9",
-          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-005_p1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656040
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Marshall.D.Teach - ST17-005 (Pirate Foil)",
-            "match": "image+name",
-            "distance": 3
-          },
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "artist": "Hayaken-sarena",
-          "artOf": "ST17-005",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-005_p2",
-          "uuid": "8d904167-d87d-57ac-90dc-326f00d8eeed",
-          "versionId": "61df24f8-9d23-54b0-b07e-b1f564a09f94",
-          "illustrationId": "0f0a2c6a-a3e1-5aee-aa99-190da10b2855",
-          "set": "OTHER",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-005_p2.png",
-          "cardSet": "Seven Warlords of the Sea Binder Set",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              648107
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Marshall.D.Teach (Seven Warlords of the Sea Binder Set)",
-            "match": "image",
-            "distance": 15
-          },
-          "promoTypes": [
-            {
-              "type": "retail_product",
-              "category": "retail"
-            }
-          ],
-          "artist": "Anderson",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-005_r1",
-          "uuid": "66d28a8c-b351-51fe-9bcf-ebffa3b6bb53",
-          "versionId": "12dd47aa-7ddf-58f5-ad2d-3caa08f30465",
-          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-005_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656039
-            ]
-          },
-          "finishes": [
-            "nonfoil"
-          ],
-          "tcgplayer": {
-            "name": "Marshall.D.Teach - ST17-005",
-            "match": "image-other-set",
-            "distance": 3
-          },
-          "artist": "Hayaken-sarena",
-          "artOf": "ST17-005",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-005~tcg668204",
-          "uuid": "4d12bdd4-9f81-5d6b-9dfb-47656cf09ce2",
-          "versionId": "c921b687-a81f-5f27-af0e-d94ac1212572",
-          "illustrationId": "00fae88f-0b93-57e5-8afc-249dda0ed12e",
-          "set": "P",
-          "rarity": "C",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/668204_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              668204
-            ]
-          },
-          "tcgplayer": {
-            "name": "Marshall.D.Teach (Judge Pack Vol. 7)",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "judgegift",
-              "category": "program"
-            }
-          ],
-          "block": "3",
-          "stamp": "Judge",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-005~ja",
-          "uuid": "32afdd00-812d-5b15-9516-641a23ab4f34",
-          "versionId": "38c1c8d8-4b15-5119-b6d4-5bf6548fe7cc",
-          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
-          "language": "ja",
-          "set": "ST17",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-005.png",
-          "cardSet": "スタートデッキ 青 ドンキホーテ・ドフラミンゴ【ST-17】",
-          "source": "bandai",
-          "twinOf": "ST17-005",
-          "finishes": [
-            "nonfoil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 802135
-          },
-          "artist": "Hayaken-sarena"
-        },
-        {
-          "id": "ST17-005_p1~ja",
-          "uuid": "4fb70152-3c4b-5ab2-a66f-a5dcb66e0e72",
-          "versionId": "e0ce0b84-5ee5-5a16-89a8-0e088fade2f9",
-          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-005_p1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST17-005_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Hayaken-sarena",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST17-005_p2~ja",
-          "uuid": "9cfbbddd-3ad0-5ec0-990c-ef05baece6ef",
-          "versionId": "61df24f8-9d23-54b0-b07e-b1f564a09f94",
-          "illustrationId": "0f0a2c6a-a3e1-5aee-aa99-190da10b2855",
-          "language": "ja",
-          "set": "OTHER",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-005_p2.png",
-          "cardSet": "ONE PIECE カードゲーム China 2nd ANNIVERSARY SET",
-          "source": "bandai",
-          "twinOf": "ST17-005_p2",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Anderson",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-005_r1~ja",
-          "uuid": "e17ec483-c2eb-5179-bd48-e5b8771df8c7",
-          "versionId": "12dd47aa-7ddf-58f5-ad2d-3caa08f30465",
-          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-005_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST17-005_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Hayaken-sarena",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-005~fr",
-          "uuid": "2a938cf9-ec71-5765-b499-587159ab8586",
-          "versionId": "38c1c8d8-4b15-5119-b6d4-5bf6548fe7cc",
-          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
-          "language": "fr",
-          "set": "ST17",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-005.webp",
-          "cardSet": "–BLEU Don Quijote Doflamingo- [ST-17]",
-          "source": "bandai",
-          "twinOf": "ST17-005",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Hayaken-sarena"
-        },
-        {
-          "id": "ST17-005_p1~fr",
-          "uuid": "85e0b9db-c833-5b26-af8b-35b20b7e3cc4",
-          "versionId": "e0ce0b84-5ee5-5a16-89a8-0e088fade2f9",
-          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-005_p1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST17-005_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Hayaken-sarena",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST17-005_r1~fr",
-          "uuid": "c6b674ff-c91a-56de-8015-004163fae018",
-          "versionId": "12dd47aa-7ddf-58f5-ad2d-3caa08f30465",
-          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-005_r1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST17-005_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Hayaken-sarena",
-          "isReprint": true
-        },
-        {
-          "id": "ST17-005~ko",
-          "uuid": "5c42715f-cf76-5da0-8655-46eccdef545e",
-          "versionId": "3e54f786-d405-517e-b343-645757115717",
-          "illustrationId": "da56cd17-890f-5b4e-a86f-629eef5b4dd8",
-          "language": "ko",
-          "set": "P",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102331_b80a44faaf",
-          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai",
-          "isReprint": true
+          }
         },
         {
           "id": "ST17-005_c4108~zh-cn",
@@ -1783,6 +1496,293 @@
           "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895783ST17-005_03.png",
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
           "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST17-005_p1",
+          "uuid": "61c1b7b6-d180-511d-929d-13bc6ac55911",
+          "versionId": "e0ce0b84-5ee5-5a16-89a8-0e088fade2f9",
+          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-005_p1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Hayaken-sarena",
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656040
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Marshall.D.Teach - ST17-005 (Pirate Foil)",
+            "match": "image+name",
+            "distance": 3
+          },
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "artOf": "ST17-005"
+        },
+        {
+          "id": "ST17-005_p1~fr",
+          "uuid": "85e0b9db-c833-5b26-af8b-35b20b7e3cc4",
+          "versionId": "e0ce0b84-5ee5-5a16-89a8-0e088fade2f9",
+          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-005_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST17-005_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Hayaken-sarena",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST17-005_p1~ja",
+          "uuid": "4fb70152-3c4b-5ab2-a66f-a5dcb66e0e72",
+          "versionId": "e0ce0b84-5ee5-5a16-89a8-0e088fade2f9",
+          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-005_p1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST17-005_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Hayaken-sarena",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST17-005_p2",
+          "uuid": "8d904167-d87d-57ac-90dc-326f00d8eeed",
+          "versionId": "61df24f8-9d23-54b0-b07e-b1f564a09f94",
+          "illustrationId": "0f0a2c6a-a3e1-5aee-aa99-190da10b2855",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-005_p2.png",
+          "cardSet": "Seven Warlords of the Sea Binder Set",
+          "source": "bandai",
+          "artist": "Anderson",
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              648107
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Marshall.D.Teach (Seven Warlords of the Sea Binder Set)",
+            "match": "image",
+            "distance": 15
+          },
+          "promoTypes": [
+            {
+              "type": "retail_product",
+              "category": "retail"
+            }
+          ]
+        },
+        {
+          "id": "ST17-005_p2~ja",
+          "uuid": "9cfbbddd-3ad0-5ec0-990c-ef05baece6ef",
+          "versionId": "61df24f8-9d23-54b0-b07e-b1f564a09f94",
+          "illustrationId": "0f0a2c6a-a3e1-5aee-aa99-190da10b2855",
+          "language": "ja",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-005_p2.png",
+          "cardSet": "ONE PIECE カードゲーム China 2nd ANNIVERSARY SET",
+          "source": "bandai",
+          "twinOf": "ST17-005_p2",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Anderson",
+          "isReprint": true
+        },
+        {
+          "id": "ST17-005_r1",
+          "uuid": "66d28a8c-b351-51fe-9bcf-ebffa3b6bb53",
+          "versionId": "12dd47aa-7ddf-58f5-ad2d-3caa08f30465",
+          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST17-005_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Hayaken-sarena",
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656039
+            ]
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "tcgplayer": {
+            "name": "Marshall.D.Teach - ST17-005",
+            "match": "image-other-set",
+            "distance": 3
+          },
+          "artOf": "ST17-005"
+        },
+        {
+          "id": "ST17-005_r1~fr",
+          "uuid": "c6b674ff-c91a-56de-8015-004163fae018",
+          "versionId": "12dd47aa-7ddf-58f5-ad2d-3caa08f30465",
+          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-005_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST17-005_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Hayaken-sarena",
+          "isReprint": true
+        },
+        {
+          "id": "ST17-005_r1~ja",
+          "uuid": "e17ec483-c2eb-5179-bd48-e5b8771df8c7",
+          "versionId": "12dd47aa-7ddf-58f5-ad2d-3caa08f30465",
+          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-005_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST17-005_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Hayaken-sarena",
+          "isReprint": true
+        },
+        {
+          "id": "ST17-005~fr",
+          "uuid": "2a938cf9-ec71-5765-b499-587159ab8586",
+          "versionId": "38c1c8d8-4b15-5119-b6d4-5bf6548fe7cc",
+          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
+          "language": "fr",
+          "set": "ST17",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST17-005.webp",
+          "cardSet": "–BLEU Don Quijote Doflamingo- [ST-17]",
+          "source": "bandai",
+          "twinOf": "ST17-005",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Hayaken-sarena"
+        },
+        {
+          "id": "ST17-005~ja",
+          "uuid": "32afdd00-812d-5b15-9516-641a23ab4f34",
+          "versionId": "38c1c8d8-4b15-5119-b6d4-5bf6548fe7cc",
+          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
+          "language": "ja",
+          "set": "ST17",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-005.png",
+          "cardSet": "スタートデッキ 青 ドンキホーテ・ドフラミンゴ【ST-17】",
+          "source": "bandai",
+          "twinOf": "ST17-005",
+          "finishes": [
+            "nonfoil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802135
+          },
+          "artist": "Hayaken-sarena"
+        },
+        {
+          "id": "ST17-005~ko",
+          "uuid": "5c42715f-cf76-5da0-8655-46eccdef545e",
+          "versionId": "3e54f786-d405-517e-b343-645757115717",
+          "illustrationId": "da56cd17-890f-5b4e-a86f-629eef5b4dd8",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102331_b80a44faaf",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST17-005~tcg668204",
+          "uuid": "4d12bdd4-9f81-5d6b-9dfb-47656cf09ce2",
+          "versionId": "c921b687-a81f-5f27-af0e-d94ac1212572",
+          "illustrationId": "00fae88f-0b93-57e5-8afc-249dda0ed12e",
+          "set": "P",
+          "rarity": "C",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/668204_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              668204
+            ]
+          },
+          "tcgplayer": {
+            "name": "Marshall.D.Teach (Judge Pack Vol. 7)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "judgegift",
+              "category": "program"
+            }
+          ],
+          "block": "3",
+          "stamp": "Judge",
           "isReprint": true
         }
       ]

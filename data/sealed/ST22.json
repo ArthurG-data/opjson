@@ -7,8 +7,77 @@
       "language": "ja",
       "category": "starter_deck",
       "name": "エース&ニューゲート",
-      "contentsStatus": "unknown",
-      "contents": {},
+      "contentsStatus": "partial",
+      "contents": {
+        "cards": [
+          {
+            "printing": "ST22-001~ja"
+          },
+          {
+            "printing": "ST22-002~ja"
+          },
+          {
+            "printing": "ST22-003~ja"
+          },
+          {
+            "printing": "ST22-004~ja"
+          },
+          {
+            "printing": "ST22-005~ja"
+          },
+          {
+            "printing": "ST22-006~ja"
+          },
+          {
+            "printing": "ST22-007~ja"
+          },
+          {
+            "printing": "ST22-008~ja"
+          },
+          {
+            "printing": "ST22-009~ja"
+          },
+          {
+            "printing": "ST22-010~ja"
+          },
+          {
+            "printing": "ST22-011~ja"
+          },
+          {
+            "printing": "ST22-012~ja"
+          },
+          {
+            "printing": "ST22-013~ja"
+          },
+          {
+            "printing": "ST22-014~ja"
+          },
+          {
+            "printing": "ST22-015~ja"
+          },
+          {
+            "printing": "ST22-016~ja"
+          },
+          {
+            "printing": "ST22-017~ja"
+          }
+        ],
+        "other": [
+          {
+            "name": "DON!! Card",
+            "count": 10
+          },
+          {
+            "name": "Playsheet",
+            "count": 1
+          },
+          {
+            "name": "Bonus Pack",
+            "count": 1,
+            "notes": "3 cards from 14 types"
+          }
+        ]
+      },
       "sources": [
         "https://www.onepiece-cardgame.com/products/decks/st22.php",
         "https://www.onepiece-cardgame.com/cardlist/?series=550022"
@@ -126,6 +195,21 @@
           {
             "printing": "ST22-017"
           }
+        ],
+        "other": [
+          {
+            "name": "DON!! Card",
+            "count": 10
+          },
+          {
+            "name": "Playsheet",
+            "count": 1
+          },
+          {
+            "name": "Bonus Pack",
+            "count": 1,
+            "notes": "3 cards from 14 types"
+          }
         ]
       },
       "sources": [
@@ -144,11 +228,12 @@
           628449
         ]
       },
-      "contentsStatus": "partial",
+      "contentsStatus": "complete",
       "contents": {
         "sealed": [
           {
-            "product": "starter-deck-22-ace-newgate"
+            "product": "starter-deck-22-ace-newgate",
+            "count": 6
           }
         ]
       },

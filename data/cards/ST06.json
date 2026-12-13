@@ -54,10 +54,10 @@
           "cardSet": "-Absolute Justice- [ST-06]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 701244,
             "tcgplayerProductIds": [
               485247
-            ],
-            "cardmarketProductId": 701244
+            ]
           },
           "finishes": [
             "foil"
@@ -67,6 +67,23 @@
             "match": "image-only-candidate",
             "distance": 3
           }
+        },
+        {
+          "id": "ST06-001_c1816~zh-cn",
+          "uuid": "749dcabd-f149-5cd0-b7ec-6bc83c6656a0",
+          "versionId": "8428b006-0356-5375-b570-a8752006c41f",
+          "illustrationId": "470b0030-5d69-5141-ba9d-60092d343bd9",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166361ST06-001.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-001",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST06-001~ja",
@@ -96,23 +113,6 @@
           "block": "1",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130141000948",
           "cardSet": "[STK-06] 스타트 덱 해군",
-          "source": "bandai",
-          "twinOf": "ST06-001",
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST06-001_c1816~zh-cn",
-          "uuid": "749dcabd-f149-5cd0-b7ec-6bc83c6656a0",
-          "versionId": "8428b006-0356-5375-b570-a8752006c41f",
-          "illustrationId": "470b0030-5d69-5141-ba9d-60092d343bd9",
-          "language": "zh-cn",
-          "set": "ST06",
-          "rarity": "L",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166361ST06-001.png",
-          "cardSet": "基本卡组 绝对正义【STC-06】",
           "source": "bandai",
           "twinOf": "ST06-001",
           "finishes": [
@@ -175,11 +175,12 @@
           "cardSet": "-Absolute Justice- [ST-06]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 701245,
             "tcgplayerProductIds": [
               485248
-            ],
-            "cardmarketProductId": 701245
+            ]
           },
+          "artist": "BISAI",
           "finishes": [
             "nonfoil"
           ],
@@ -187,38 +188,38 @@
             "name": "Koby",
             "match": "image-only-candidate",
             "distance": 2
-          },
-          "artist": "BISAI"
+          }
         },
         {
-          "id": "ST06-002~tcg483106",
-          "uuid": "f943b0ca-7842-566a-9671-1184a8907b00",
-          "versionId": "c16ee594-2d18-506a-9bb9-d9d6d4ec85d4",
-          "illustrationId": "636d886c-074b-5cda-9436-24366345564a",
-          "set": "P",
-          "rarity": "P",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/483106_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              483106
-            ]
-          },
-          "tcgplayer": {
-            "name": "Koby (Promotion Pack 2023)",
-            "match": "minted",
-            "distance": null
-          },
+          "id": "ST06-002_c1817~zh-cn",
+          "uuid": "9d4b6874-397b-5580-896e-fa47796ea504",
+          "versionId": "8ac6a118-bfc2-50e7-84f7-2f36ec903010",
+          "illustrationId": "d77be7d3-fa9a-5dbe-8be6-7fbd8dcc5a43",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166364ST06-002.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-002",
           "finishes": [
             "nonfoil"
           ],
-          "promoTypes": [
-            {
-              "type": "retail_product",
-              "category": "retail"
-            }
-          ],
+          "artist": "BISAI"
+        },
+        {
+          "id": "ST06-002_c2430~zh-cn",
+          "uuid": "3cb4f3e2-d80f-54eb-a637-620a55245ab6",
+          "versionId": "45550cd2-5966-58ff-8d2b-2eb48c709025",
+          "illustrationId": "4750c2db-0aa8-5b9d-b0e6-eec1b90e7df1",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
           "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1695091492136ST06-002SP.png",
+          "cardSet": "锦标赛2023 3on3宣传包Vol.1",
+          "source": "bandai",
           "isReprint": true
         },
         {
@@ -258,35 +259,34 @@
           "artist": "BISAI"
         },
         {
-          "id": "ST06-002_c1817~zh-cn",
-          "uuid": "9d4b6874-397b-5580-896e-fa47796ea504",
-          "versionId": "8ac6a118-bfc2-50e7-84f7-2f36ec903010",
-          "illustrationId": "d77be7d3-fa9a-5dbe-8be6-7fbd8dcc5a43",
-          "language": "zh-cn",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166364ST06-002.png",
-          "cardSet": "基本卡组 绝对正义【STC-06】",
-          "source": "bandai",
-          "twinOf": "ST06-002",
+          "id": "ST06-002~tcg483106",
+          "uuid": "f943b0ca-7842-566a-9671-1184a8907b00",
+          "versionId": "c16ee594-2d18-506a-9bb9-d9d6d4ec85d4",
+          "illustrationId": "636d886c-074b-5cda-9436-24366345564a",
+          "set": "P",
+          "rarity": "P",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/483106_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              483106
+            ]
+          },
+          "tcgplayer": {
+            "name": "Koby (Promotion Pack 2023)",
+            "match": "minted",
+            "distance": null
+          },
           "finishes": [
             "nonfoil"
           ],
-          "artist": "BISAI"
-        },
-        {
-          "id": "ST06-002_c2430~zh-cn",
-          "uuid": "3cb4f3e2-d80f-54eb-a637-620a55245ab6",
-          "versionId": "45550cd2-5966-58ff-8d2b-2eb48c709025",
-          "illustrationId": "4750c2db-0aa8-5b9d-b0e6-eec1b90e7df1",
-          "language": "zh-cn",
-          "set": "OTHER",
-          "rarity": "C",
+          "promoTypes": [
+            {
+              "type": "retail_product",
+              "category": "retail"
+            }
+          ],
           "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1695091492136ST06-002SP.png",
-          "cardSet": "锦标赛2023 3on3宣传包Vol.1",
-          "source": "bandai",
           "isReprint": true
         }
       ]
@@ -328,10 +328,10 @@
           "cardSet": "-Absolute Justice- [ST-06]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 701246,
             "tcgplayerProductIds": [
               486320
-            ],
-            "cardmarketProductId": 701246
+            ]
           },
           "finishes": [
             "nonfoil"
@@ -341,6 +341,23 @@
             "match": "image-only-candidate",
             "distance": 4
           }
+        },
+        {
+          "id": "ST06-003_c1818~zh-cn",
+          "uuid": "052f4345-a5f5-5fb1-b969-1797d209bbe3",
+          "versionId": "47675526-3e8e-591b-bedb-8ffec00d8e1c",
+          "illustrationId": "ba06b381-1f79-59db-8ca1-4b6be18c5489",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166365ST06-003.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-003",
+          "finishes": [
+            "nonfoil"
+          ]
         },
         {
           "id": "ST06-003~ja",
@@ -370,23 +387,6 @@
           "block": "1",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130141208229",
           "cardSet": "[STK-06] 스타트 덱 해군",
-          "source": "bandai",
-          "twinOf": "ST06-003",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST06-003_c1818~zh-cn",
-          "uuid": "052f4345-a5f5-5fb1-b969-1797d209bbe3",
-          "versionId": "47675526-3e8e-591b-bedb-8ffec00d8e1c",
-          "illustrationId": "ba06b381-1f79-59db-8ca1-4b6be18c5489",
-          "language": "zh-cn",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166365ST06-003.png",
-          "cardSet": "基本卡组 绝对正义【STC-06】",
           "source": "bandai",
           "twinOf": "ST06-003",
           "finishes": [
@@ -453,11 +453,12 @@
           "cardSet": "-Absolute Justice- [ST-06]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 701247,
             "tcgplayerProductIds": [
               485250
-            ],
-            "cardmarketProductId": 701247
+            ]
           },
+          "artist": "Nijihayashi",
           "finishes": [
             "foil"
           ],
@@ -465,20 +466,19 @@
             "name": "Smoker",
             "match": "image-only-candidate",
             "distance": 3
-          },
-          "artist": "Nijihayashi"
+          }
         },
         {
-          "id": "ST06-004~ja",
-          "uuid": "43023597-11a7-5da1-83a6-b85f4d77736e",
+          "id": "ST06-004_c1819~zh-cn",
+          "uuid": "8a946f6a-a554-5442-944b-9eee376c6c1d",
           "versionId": "579a8f26-828f-5a9c-b4db-797904877388",
           "illustrationId": "e882081e-5059-5c51-b1fe-1dc064b1c1f0",
-          "language": "ja",
+          "language": "zh-cn",
           "set": "ST06",
           "rarity": "SR",
           "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-004.png",
-          "cardSet": "海軍【ST-06】",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166367ST06-004.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
           "source": "bandai",
           "twinOf": "ST06-004",
           "finishes": [
@@ -501,6 +501,24 @@
           "isReprint": true
         },
         {
+          "id": "ST06-004~ja",
+          "uuid": "43023597-11a7-5da1-83a6-b85f4d77736e",
+          "versionId": "579a8f26-828f-5a9c-b4db-797904877388",
+          "illustrationId": "e882081e-5059-5c51-b1fe-1dc064b1c1f0",
+          "language": "ja",
+          "set": "ST06",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-004.png",
+          "cardSet": "海軍【ST-06】",
+          "source": "bandai",
+          "twinOf": "ST06-004",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Nijihayashi"
+        },
+        {
           "id": "ST06-004~ko",
           "uuid": "df1bef93-3754-58c6-a1e4-a0920e4053e5",
           "versionId": "579a8f26-828f-5a9c-b4db-797904877388",
@@ -511,24 +529,6 @@
           "block": "1",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130141316951",
           "cardSet": "[STK-06] 스타트 덱 해군",
-          "source": "bandai",
-          "twinOf": "ST06-004",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Nijihayashi"
-        },
-        {
-          "id": "ST06-004_c1819~zh-cn",
-          "uuid": "8a946f6a-a554-5442-944b-9eee376c6c1d",
-          "versionId": "579a8f26-828f-5a9c-b4db-797904877388",
-          "illustrationId": "e882081e-5059-5c51-b1fe-1dc064b1c1f0",
-          "language": "zh-cn",
-          "set": "ST06",
-          "rarity": "SR",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166367ST06-004.png",
-          "cardSet": "基本卡组 绝对正义【STC-06】",
           "source": "bandai",
           "twinOf": "ST06-004",
           "finishes": [
@@ -592,10 +592,10 @@
           "cardSet": "-Absolute Justice- [ST-06]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 701248,
             "tcgplayerProductIds": [
               486321
-            ],
-            "cardmarketProductId": 701248
+            ]
           },
           "finishes": [
             "nonfoil"
@@ -605,6 +605,23 @@
             "match": "image-only-candidate",
             "distance": 3
           }
+        },
+        {
+          "id": "ST06-005_c1820~zh-cn",
+          "uuid": "c8ec7c71-5ac9-5bb5-bb91-7f94bfdb04fc",
+          "versionId": "14c64686-6502-57d3-861e-d7e313057a67",
+          "illustrationId": "6f1aabd1-2d0c-5fb3-87a6-52295cdc7637",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166367ST06-005.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-005",
+          "finishes": [
+            "nonfoil"
+          ]
         },
         {
           "id": "ST06-005~ja",
@@ -634,23 +651,6 @@
           "block": "1",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130141434589",
           "cardSet": "[STK-06] 스타트 덱 해군",
-          "source": "bandai",
-          "twinOf": "ST06-005",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST06-005_c1820~zh-cn",
-          "uuid": "c8ec7c71-5ac9-5bb5-bb91-7f94bfdb04fc",
-          "versionId": "14c64686-6502-57d3-861e-d7e313057a67",
-          "illustrationId": "6f1aabd1-2d0c-5fb3-87a6-52295cdc7637",
-          "language": "zh-cn",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166367ST06-005.png",
-          "cardSet": "基本卡组 绝对正义【STC-06】",
           "source": "bandai",
           "twinOf": "ST06-005",
           "finishes": [
@@ -717,10 +717,10 @@
           "cardSet": "-Absolute Justice- [ST-06]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 701249,
             "tcgplayerProductIds": [
               485252
-            ],
-            "cardmarketProductId": 701249
+            ]
           },
           "finishes": [
             "nonfoil"
@@ -730,6 +730,73 @@
             "match": "image-only-candidate",
             "distance": 5
           }
+        },
+        {
+          "id": "ST06-006_c1821~zh-cn",
+          "uuid": "91cf70e8-67a7-5595-a02c-ebb79b43ca2f",
+          "versionId": "9de8b261-aafc-5113-a490-25a87bf522c0",
+          "illustrationId": "5653dc92-00f0-56b0-a7c7-a76b42c2512e",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166368ST06-006.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-006",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-006_c2194~zh-cn",
+          "uuid": "2531afbb-82b7-5d2d-b9e1-3770f5a9d87e",
+          "versionId": "270a34ae-147a-5157-8263-ba696f09519f",
+          "illustrationId": "28b49087-4a16-5711-8d41-322ecf4d37b5",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1686120660542ST06-006.png",
+          "cardSet": "标准对战包Vol.3",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST06-006_c3185~zh-cn",
+          "uuid": "28e53990-ee96-54e1-a3fe-8feef658a259",
+          "versionId": "0a485949-b1c7-5596-b3ee-d92c45d49118",
+          "illustrationId": "4b51bd56-c106-5ab7-88c5-e80f474b4daf",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1716796060725ST06-006_03.png",
+          "cardSet": "锦标赛2024 参加纪念宣传包B",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST06-006_c3362~zh-cn",
+          "uuid": "909600aa-4297-59cd-a34e-0dafaabc37cd",
+          "versionId": "afa34ec9-d6bf-5c85-940a-90cb83192cb2",
+          "illustrationId": "174a8133-80bb-557a-b1ac-31d04e003939",
+          "language": "zh-cn",
+          "set": "OP08",
+          "rarity": "SP",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1720666299301ST06-006_03.png",
+          "cardSet": "补充包 传说的强者【OPC-08】",
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST06-006_p1",
@@ -742,6 +809,8 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST06-006_p1.png",
           "cardSet": "Tournament Pack Vol.4",
           "source": "bandai",
+          "artist": "Nekobayashi",
+          "isReprint": true,
           "identifiers": {
             "tcgplayerProductIds": [
               503246
@@ -760,6 +829,61 @@
               "type": "event_pack",
               "category": "event"
             }
+          ]
+        },
+        {
+          "id": "ST06-006_p1~fr",
+          "uuid": "9add3ccf-995b-519d-a893-f0fd7e200c27",
+          "versionId": "92196ea2-958c-5d8c-a7be-1f47ffcba51b",
+          "illustrationId": "41da7180-3736-5289-8653-2a76c8336420",
+          "language": "fr",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-006_p1.webp",
+          "cardSet": "Pack d’Événement de Sortie ST-15～ST-20",
+          "source": "bandai",
+          "twinOf": "ST06-006_p1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Nekobayashi",
+          "isReprint": true
+        },
+        {
+          "id": "ST06-006_p1~ja",
+          "uuid": "eec51ab3-e9cd-54a5-86cd-5c9fb61730f5",
+          "versionId": "92196ea2-958c-5d8c-a7be-1f47ffcba51b",
+          "illustrationId": "41da7180-3736-5289-8653-2a76c8336420",
+          "language": "ja",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-006_p1.png",
+          "cardSet": "スタンダードバトルパック Vol.3",
+          "source": "bandai",
+          "twinOf": "ST06-006_p1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Nekobayashi",
+          "isReprint": true
+        },
+        {
+          "id": "ST06-006_p1~ko",
+          "uuid": "5face332-2b37-54f8-8dc2-3e616dadabd0",
+          "versionId": "92196ea2-958c-5d8c-a7be-1f47ffcba51b",
+          "illustrationId": "41da7180-3736-5289-8653-2a76c8336420",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202411040430414576",
+          "cardSet": "【프로모션】 스탠다드 배틀 2024 Vol.3",
+          "source": "bandai",
+          "twinOf": "ST06-006_p1",
+          "finishes": [
+            "nonfoil"
           ],
           "artist": "Nekobayashi",
           "isReprint": true
@@ -776,11 +900,15 @@
           "cardSet": "-TWO LEGENDS- [OP-08]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 788036,
             "tcgplayerProductIds": [
               558168
-            ],
-            "cardmarketProductId": 788036
+            ]
           },
+          "artist": "Nekobayashi",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
           "finishes": [
             "foil"
           ],
@@ -791,8 +919,69 @@
           },
           "treatments": [
             "sp"
+          ]
+        },
+        {
+          "id": "ST06-006_p2~fr",
+          "uuid": "e7fdba38-a48d-5a10-b4a4-e99ceaf09733",
+          "versionId": "391872d9-9a3c-5315-8fa7-62e21805e5ce",
+          "illustrationId": "f67e6dbd-5c1d-5fa2-9f4f-c792ffb3b424",
+          "language": "fr",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-006_p2.webp",
+          "cardSet": "Pack Winner d’Événement de Sortie ST-15～ST-20",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST06-006_p2~ja",
+          "uuid": "7a9eb7b8-57f8-55d9-a61c-dd2d9b57fc8b",
+          "versionId": "07450dfd-d5ee-5696-9a4c-97cf2a9b88d0",
+          "illustrationId": "ff832627-d054-5bf2-b9a8-2fe2146c607a",
+          "language": "ja",
+          "set": "OP08",
+          "rarity": "SP",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-006_p2.png",
+          "cardSet": "ブースターパック 二つの伝説【OP-08】",
+          "source": "bandai",
+          "twinOf": "ST06-006_p2",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 771772
+          },
+          "artist": "Nekobayashi",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST06-006_p2~ko",
+          "uuid": "a1e28935-9bad-5431-b569-6521ce2b0834",
+          "versionId": "07450dfd-d5ee-5696-9a4c-97cf2a9b88d0",
+          "illustrationId": "ff832627-d054-5bf2-b9a8-2fe2146c607a",
+          "language": "ko",
+          "set": "OP08",
+          "rarity": "SP",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250918_215607_aecc331b65",
+          "cardSet": "[OPK-08] 부스터 팩 두 전설",
+          "source": "bandai",
+          "twinOf": "ST06-006_p2",
+          "finishes": [
+            "foil"
           ],
           "artist": "Nekobayashi",
+          "treatments": [
+            "sp"
+          ],
           "hasParallelStar": true,
           "isFullArt": true,
           "isReprint": true
@@ -808,6 +997,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST06-006_p3.png",
           "cardSet": "ST15-20 Release Event",
           "source": "bandai",
+          "artist": "Nekobayashi",
+          "stamp": "Release Event",
+          "isReprint": true,
           "identifiers": {
             "tcgplayerProductIds": [
               588180
@@ -831,10 +1023,7 @@
               "category": "event"
             }
           ],
-          "artist": "Nekobayashi",
-          "artOf": "ST06-006_p1",
-          "stamp": "Release Event",
-          "isReprint": true
+          "artOf": "ST06-006_p1"
         },
         {
           "id": "ST06-006_p4",
@@ -849,6 +1038,40 @@
           "source": "bandai",
           "artist": "Hashimoto Q",
           "isReprint": true
+        },
+        {
+          "id": "ST06-006~ja",
+          "uuid": "51d91d95-a942-539c-b8d3-6bee1e0b9388",
+          "versionId": "9de8b261-aafc-5113-a490-25a87bf522c0",
+          "illustrationId": "5653dc92-00f0-56b0-a7c7-a76b42c2512e",
+          "language": "ja",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-006.png",
+          "cardSet": "海軍【ST-06】",
+          "source": "bandai",
+          "twinOf": "ST06-006",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-006~ko",
+          "uuid": "2774700c-1c18-5b85-9623-83cffc960b79",
+          "versionId": "9de8b261-aafc-5113-a490-25a87bf522c0",
+          "illustrationId": "5653dc92-00f0-56b0-a7c7-a76b42c2512e",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130141560863",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-006",
+          "finishes": [
+            "nonfoil"
+          ]
         },
         {
           "id": "ST06-006~tcg503250",
@@ -988,229 +1211,6 @@
           "block": "1",
           "stamp": "Release Event",
           "isReprint": true
-        },
-        {
-          "id": "ST06-006~ja",
-          "uuid": "51d91d95-a942-539c-b8d3-6bee1e0b9388",
-          "versionId": "9de8b261-aafc-5113-a490-25a87bf522c0",
-          "illustrationId": "5653dc92-00f0-56b0-a7c7-a76b42c2512e",
-          "language": "ja",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-006.png",
-          "cardSet": "海軍【ST-06】",
-          "source": "bandai",
-          "twinOf": "ST06-006",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST06-006_p1~ja",
-          "uuid": "eec51ab3-e9cd-54a5-86cd-5c9fb61730f5",
-          "versionId": "92196ea2-958c-5d8c-a7be-1f47ffcba51b",
-          "illustrationId": "41da7180-3736-5289-8653-2a76c8336420",
-          "language": "ja",
-          "set": "P",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-006_p1.png",
-          "cardSet": "スタンダードバトルパック Vol.3",
-          "source": "bandai",
-          "twinOf": "ST06-006_p1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Nekobayashi",
-          "isReprint": true
-        },
-        {
-          "id": "ST06-006_p2~ja",
-          "uuid": "7a9eb7b8-57f8-55d9-a61c-dd2d9b57fc8b",
-          "versionId": "07450dfd-d5ee-5696-9a4c-97cf2a9b88d0",
-          "illustrationId": "ff832627-d054-5bf2-b9a8-2fe2146c607a",
-          "language": "ja",
-          "set": "OP08",
-          "rarity": "SP",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-006_p2.png",
-          "cardSet": "ブースターパック 二つの伝説【OP-08】",
-          "source": "bandai",
-          "twinOf": "ST06-006_p2",
-          "finishes": [
-            "foil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 771772
-          },
-          "artist": "Nekobayashi",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST06-006_p1~fr",
-          "uuid": "9add3ccf-995b-519d-a893-f0fd7e200c27",
-          "versionId": "92196ea2-958c-5d8c-a7be-1f47ffcba51b",
-          "illustrationId": "41da7180-3736-5289-8653-2a76c8336420",
-          "language": "fr",
-          "set": "P",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-006_p1.webp",
-          "cardSet": "Pack d’Événement de Sortie ST-15～ST-20",
-          "source": "bandai",
-          "twinOf": "ST06-006_p1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Nekobayashi",
-          "isReprint": true
-        },
-        {
-          "id": "ST06-006_p2~fr",
-          "uuid": "e7fdba38-a48d-5a10-b4a4-e99ceaf09733",
-          "versionId": "391872d9-9a3c-5315-8fa7-62e21805e5ce",
-          "illustrationId": "f67e6dbd-5c1d-5fa2-9f4f-c792ffb3b424",
-          "language": "fr",
-          "set": "P",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-006_p2.webp",
-          "cardSet": "Pack Winner d’Événement de Sortie ST-15～ST-20",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST06-006~ko",
-          "uuid": "2774700c-1c18-5b85-9623-83cffc960b79",
-          "versionId": "9de8b261-aafc-5113-a490-25a87bf522c0",
-          "illustrationId": "5653dc92-00f0-56b0-a7c7-a76b42c2512e",
-          "language": "ko",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130141560863",
-          "cardSet": "[STK-06] 스타트 덱 해군",
-          "source": "bandai",
-          "twinOf": "ST06-006",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST06-006_p1~ko",
-          "uuid": "5face332-2b37-54f8-8dc2-3e616dadabd0",
-          "versionId": "92196ea2-958c-5d8c-a7be-1f47ffcba51b",
-          "illustrationId": "41da7180-3736-5289-8653-2a76c8336420",
-          "language": "ko",
-          "set": "P",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202411040430414576",
-          "cardSet": "【프로모션】 스탠다드 배틀 2024 Vol.3",
-          "source": "bandai",
-          "twinOf": "ST06-006_p1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Nekobayashi",
-          "isReprint": true
-        },
-        {
-          "id": "ST06-006_p2~ko",
-          "uuid": "a1e28935-9bad-5431-b569-6521ce2b0834",
-          "versionId": "07450dfd-d5ee-5696-9a4c-97cf2a9b88d0",
-          "illustrationId": "ff832627-d054-5bf2-b9a8-2fe2146c607a",
-          "language": "ko",
-          "set": "OP08",
-          "rarity": "SP",
-          "block": "1",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250918_215607_aecc331b65",
-          "cardSet": "[OPK-08] 부스터 팩 두 전설",
-          "source": "bandai",
-          "twinOf": "ST06-006_p2",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Nekobayashi",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST06-006_c1821~zh-cn",
-          "uuid": "91cf70e8-67a7-5595-a02c-ebb79b43ca2f",
-          "versionId": "9de8b261-aafc-5113-a490-25a87bf522c0",
-          "illustrationId": "5653dc92-00f0-56b0-a7c7-a76b42c2512e",
-          "language": "zh-cn",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166368ST06-006.png",
-          "cardSet": "基本卡组 绝对正义【STC-06】",
-          "source": "bandai",
-          "twinOf": "ST06-006",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST06-006_c2194~zh-cn",
-          "uuid": "2531afbb-82b7-5d2d-b9e1-3770f5a9d87e",
-          "versionId": "270a34ae-147a-5157-8263-ba696f09519f",
-          "illustrationId": "28b49087-4a16-5711-8d41-322ecf4d37b5",
-          "language": "zh-cn",
-          "set": "OTHER",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1686120660542ST06-006.png",
-          "cardSet": "标准对战包Vol.3",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST06-006_c3185~zh-cn",
-          "uuid": "28e53990-ee96-54e1-a3fe-8feef658a259",
-          "versionId": "0a485949-b1c7-5596-b3ee-d92c45d49118",
-          "illustrationId": "4b51bd56-c106-5ab7-88c5-e80f474b4daf",
-          "language": "zh-cn",
-          "set": "OTHER",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1716796060725ST06-006_03.png",
-          "cardSet": "锦标赛2024 参加纪念宣传包B",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST06-006_c3362~zh-cn",
-          "uuid": "909600aa-4297-59cd-a34e-0dafaabc37cd",
-          "versionId": "afa34ec9-d6bf-5c85-940a-90cb83192cb2",
-          "illustrationId": "174a8133-80bb-557a-b1ac-31d04e003939",
-          "language": "zh-cn",
-          "set": "OP08",
-          "rarity": "SP",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1720666299301ST06-006_03.png",
-          "cardSet": "补充包 传说的强者【OPC-08】",
-          "source": "bandai",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
         }
       ]
     },
@@ -1268,10 +1268,10 @@
           "cardSet": "-Absolute Justice- [ST-06]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 701250,
             "tcgplayerProductIds": [
               486322
-            ],
-            "cardmarketProductId": 701250
+            ]
           },
           "finishes": [
             "nonfoil"
@@ -1281,6 +1281,23 @@
             "match": "image-only-candidate",
             "distance": 0
           }
+        },
+        {
+          "id": "ST06-007_c1822~zh-cn",
+          "uuid": "2f1ab536-6056-5ccd-b4f5-4e4d577579e5",
+          "versionId": "b1ff4ee9-c351-5a03-8392-21c7b46ede07",
+          "illustrationId": "c23842fe-2175-54f5-85c5-7ba598333d55",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166368ST06-007.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-007",
+          "finishes": [
+            "nonfoil"
+          ]
         },
         {
           "id": "ST06-007~ja",
@@ -1310,23 +1327,6 @@
           "block": "1",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130142051728",
           "cardSet": "[STK-06] 스타트 덱 해군",
-          "source": "bandai",
-          "twinOf": "ST06-007",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST06-007_c1822~zh-cn",
-          "uuid": "2f1ab536-6056-5ccd-b4f5-4e4d577579e5",
-          "versionId": "b1ff4ee9-c351-5a03-8392-21c7b46ede07",
-          "illustrationId": "c23842fe-2175-54f5-85c5-7ba598333d55",
-          "language": "zh-cn",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166368ST06-007.png",
-          "cardSet": "基本卡组 绝对正义【STC-06】",
           "source": "bandai",
           "twinOf": "ST06-007",
           "finishes": [
@@ -1392,10 +1392,10 @@
           "cardSet": "-Absolute Justice- [ST-06]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 701251,
             "tcgplayerProductIds": [
               486323
-            ],
-            "cardmarketProductId": 701251
+            ]
           },
           "finishes": [
             "nonfoil"
@@ -1405,6 +1405,65 @@
             "match": "image-only-candidate",
             "distance": 2
           }
+        },
+        {
+          "id": "ST06-008_c1823~zh-cn",
+          "uuid": "66fb0dd4-32e9-5f55-98be-36c943a509f5",
+          "versionId": "ce301870-af5d-59b3-ba36-81e54d5d457f",
+          "illustrationId": "731b1ce1-ac0a-55be-956a-0b37927286c4",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166368ST06-008.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-008_c3396~zh-cn",
+          "uuid": "6a989353-e1fd-5faf-8329-02d5e32903d7",
+          "versionId": "f7f76b15-f94f-515a-9886-9cf51e556186",
+          "illustrationId": "b18a68f1-3292-5358-b017-42c3b67aa6b3",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1722497396452ST06-008_01.png",
+          "cardSet": "豪华卡牌收藏 精选套装 Vol.2",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST06-008_c5172~zh-cn",
+          "uuid": "221eeffa-7df7-5b5f-898f-2a9c51209f68",
+          "versionId": "ce2ee358-48bd-5f9a-a1e6-2ca9ceaabd28",
+          "illustrationId": "f6bf6ee8-50ab-584f-b4d7-55998e49f920",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895741ST06-008_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST06-008_c5173~zh-cn",
+          "uuid": "4257248e-99c5-5093-8990-4549e6782175",
+          "versionId": "600d1d35-2663-524e-8d04-dca0aefc2cc2",
+          "illustrationId": "1f3f1325-011a-5d90-805b-eac62dd7375d",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895742ST06-008_03.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST06-008_p1",
@@ -1417,6 +1476,8 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST06-008_p1.png",
           "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
           "source": "bandai",
+          "artist": "Nico-Tine",
+          "isReprint": true,
           "identifiers": {
             "tcgplayerProductIds": [
               656186
@@ -1436,8 +1497,84 @@
               "category": "foil-pattern"
             }
           ],
+          "artOf": "ST06-008"
+        },
+        {
+          "id": "ST06-008_p1~fr",
+          "uuid": "94c3fc8b-9e5c-5eab-a38d-1f1535d70846",
+          "versionId": "60c0a07f-befa-56ac-ad2c-e3cce8b125e7",
+          "illustrationId": "731b1ce1-ac0a-55be-956a-0b37927286c4",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-008_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST06-008_p1",
+          "finishes": [
+            "foil"
+          ],
           "artist": "Nico-Tine",
-          "artOf": "ST06-008",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST06-008_p1~ja",
+          "uuid": "ec3b3678-c61b-55d5-87f2-09b7cb49dacc",
+          "versionId": "500560a1-d70a-51e8-88cc-18da8c29810e",
+          "illustrationId": "7f0d7d5e-51e3-5e18-ba0c-3879c261574f",
+          "language": "ja",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-008_p1.png",
+          "cardSet": "プレミアムカードコレクション - ベストセレクションvol.2 -",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST06-008_p2~ja",
+          "uuid": "1bb03cc8-7157-553f-8968-1d5e6ece1799",
+          "versionId": "60c0a07f-befa-56ac-ad2c-e3cce8b125e7",
+          "illustrationId": "731b1ce1-ac0a-55be-956a-0b37927286c4",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-008_p2.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST06-008_p1",
+          "artist": "Nico-Tine",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "finishes": [
+            "foil"
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST06-008_p3~ja",
+          "uuid": "e1d0001f-4f13-52d5-9697-fe6ff82e6a6d",
+          "versionId": "7405170a-82cf-543e-8535-16fbced682f2",
+          "illustrationId": "02b77abf-db45-56eb-b9d2-1f8097879fd9",
+          "language": "ja",
+          "set": "P",
+          "rarity": "C",
+          "block": "4",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-008_p3.png",
+          "cardSet": "プロモーションカードセット2026",
+          "source": "bandai",
           "isReprint": true
         },
         {
@@ -1451,6 +1588,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST06-008_r1.png",
           "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
           "source": "bandai",
+          "isReprint": true,
           "identifiers": {
             "tcgplayerProductIds": [
               656184
@@ -1467,8 +1605,77 @@
           "treatments": [
             "reprint"
           ],
-          "artOf": "ST06-008",
+          "artOf": "ST06-008"
+        },
+        {
+          "id": "ST06-008_r1~fr",
+          "uuid": "3d270670-c879-50d1-8e3f-55e865127da5",
+          "versionId": "6f9599ba-3c67-53f9-b0a7-b8560b059423",
+          "illustrationId": "731b1ce1-ac0a-55be-956a-0b37927286c4",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-008_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST06-008_r1",
+          "finishes": [
+            "nonfoil"
+          ],
           "isReprint": true
+        },
+        {
+          "id": "ST06-008_r1~ja",
+          "uuid": "b8a607d4-e8d9-5be4-abf2-fe372ce43dd9",
+          "versionId": "6f9599ba-3c67-53f9-b0a7-b8560b059423",
+          "illustrationId": "731b1ce1-ac0a-55be-956a-0b37927286c4",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-008_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST06-008_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST06-008~ja",
+          "uuid": "5167536b-d682-52e9-8612-c174811c7ad6",
+          "versionId": "ce301870-af5d-59b3-ba36-81e54d5d457f",
+          "illustrationId": "731b1ce1-ac0a-55be-956a-0b37927286c4",
+          "language": "ja",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-008.png",
+          "cardSet": "海軍【ST-06】",
+          "source": "bandai",
+          "twinOf": "ST06-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-008~ko",
+          "uuid": "976ba892-f8d6-5fab-b390-c69131ff80b0",
+          "versionId": "ce301870-af5d-59b3-ba36-81e54d5d457f",
+          "illustrationId": "731b1ce1-ac0a-55be-956a-0b37927286c4",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130142128215",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-008",
+          "finishes": [
+            "nonfoil"
+          ]
         },
         {
           "id": "ST06-008~tcg544625",
@@ -1532,213 +1739,6 @@
           ],
           "block": "1",
           "isReprint": true
-        },
-        {
-          "id": "ST06-008~ja",
-          "uuid": "5167536b-d682-52e9-8612-c174811c7ad6",
-          "versionId": "ce301870-af5d-59b3-ba36-81e54d5d457f",
-          "illustrationId": "731b1ce1-ac0a-55be-956a-0b37927286c4",
-          "language": "ja",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-008.png",
-          "cardSet": "海軍【ST-06】",
-          "source": "bandai",
-          "twinOf": "ST06-008",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST06-008_p1~ja",
-          "uuid": "ec3b3678-c61b-55d5-87f2-09b7cb49dacc",
-          "versionId": "500560a1-d70a-51e8-88cc-18da8c29810e",
-          "illustrationId": "7f0d7d5e-51e3-5e18-ba0c-3879c261574f",
-          "language": "ja",
-          "set": "OTHER",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-008_p1.png",
-          "cardSet": "プレミアムカードコレクション - ベストセレクションvol.2 -",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST06-008_p2~ja",
-          "uuid": "1bb03cc8-7157-553f-8968-1d5e6ece1799",
-          "versionId": "60c0a07f-befa-56ac-ad2c-e3cce8b125e7",
-          "illustrationId": "731b1ce1-ac0a-55be-956a-0b37927286c4",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-008_p2.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST06-008_p1",
-          "artist": "Nico-Tine",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "finishes": [
-            "foil"
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST06-008_p3~ja",
-          "uuid": "e1d0001f-4f13-52d5-9697-fe6ff82e6a6d",
-          "versionId": "7405170a-82cf-543e-8535-16fbced682f2",
-          "illustrationId": "02b77abf-db45-56eb-b9d2-1f8097879fd9",
-          "language": "ja",
-          "set": "P",
-          "rarity": "C",
-          "block": "4",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-008_p3.png",
-          "cardSet": "プロモーションカードセット2026",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST06-008_r1~ja",
-          "uuid": "b8a607d4-e8d9-5be4-abf2-fe372ce43dd9",
-          "versionId": "6f9599ba-3c67-53f9-b0a7-b8560b059423",
-          "illustrationId": "731b1ce1-ac0a-55be-956a-0b37927286c4",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-008_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST06-008_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST06-008_p1~fr",
-          "uuid": "94c3fc8b-9e5c-5eab-a38d-1f1535d70846",
-          "versionId": "60c0a07f-befa-56ac-ad2c-e3cce8b125e7",
-          "illustrationId": "731b1ce1-ac0a-55be-956a-0b37927286c4",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-008_p1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST06-008_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Nico-Tine",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST06-008_r1~fr",
-          "uuid": "3d270670-c879-50d1-8e3f-55e865127da5",
-          "versionId": "6f9599ba-3c67-53f9-b0a7-b8560b059423",
-          "illustrationId": "731b1ce1-ac0a-55be-956a-0b37927286c4",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-008_r1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST06-008_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST06-008~ko",
-          "uuid": "976ba892-f8d6-5fab-b390-c69131ff80b0",
-          "versionId": "ce301870-af5d-59b3-ba36-81e54d5d457f",
-          "illustrationId": "731b1ce1-ac0a-55be-956a-0b37927286c4",
-          "language": "ko",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130142128215",
-          "cardSet": "[STK-06] 스타트 덱 해군",
-          "source": "bandai",
-          "twinOf": "ST06-008",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST06-008_c1823~zh-cn",
-          "uuid": "66fb0dd4-32e9-5f55-98be-36c943a509f5",
-          "versionId": "ce301870-af5d-59b3-ba36-81e54d5d457f",
-          "illustrationId": "731b1ce1-ac0a-55be-956a-0b37927286c4",
-          "language": "zh-cn",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166368ST06-008.png",
-          "cardSet": "基本卡组 绝对正义【STC-06】",
-          "source": "bandai",
-          "twinOf": "ST06-008",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST06-008_c3396~zh-cn",
-          "uuid": "6a989353-e1fd-5faf-8329-02d5e32903d7",
-          "versionId": "f7f76b15-f94f-515a-9886-9cf51e556186",
-          "illustrationId": "b18a68f1-3292-5358-b017-42c3b67aa6b3",
-          "language": "zh-cn",
-          "set": "OTHER",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1722497396452ST06-008_01.png",
-          "cardSet": "豪华卡牌收藏 精选套装 Vol.2",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST06-008_c5172~zh-cn",
-          "uuid": "221eeffa-7df7-5b5f-898f-2a9c51209f68",
-          "versionId": "ce2ee358-48bd-5f9a-a1e6-2ca9ceaabd28",
-          "illustrationId": "f6bf6ee8-50ab-584f-b4d7-55998e49f920",
-          "language": "zh-cn",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895741ST06-008_02.png",
-          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST06-008_c5173~zh-cn",
-          "uuid": "4257248e-99c5-5093-8990-4549e6782175",
-          "versionId": "600d1d35-2663-524e-8d04-dca0aefc2cc2",
-          "illustrationId": "1f3f1325-011a-5d90-805b-eac62dd7375d",
-          "language": "zh-cn",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895742ST06-008_03.png",
-          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai",
-          "isReprint": true
         }
       ]
     },
@@ -1779,10 +1779,10 @@
           "cardSet": "-Absolute Justice- [ST-06]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 701252,
             "tcgplayerProductIds": [
               486324
-            ],
-            "cardmarketProductId": 701252
+            ]
           },
           "finishes": [
             "nonfoil"
@@ -1792,6 +1792,23 @@
             "match": "image-only-candidate",
             "distance": 0
           }
+        },
+        {
+          "id": "ST06-009_c1824~zh-cn",
+          "uuid": "2a6383fd-e74c-5ac4-8e3e-9fa1bd068e44",
+          "versionId": "13be5043-febc-54e2-ad82-b76698c92193",
+          "illustrationId": "7b30a587-63d0-57dc-95e7-2b9c5277211e",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166368ST06-009.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-009",
+          "finishes": [
+            "nonfoil"
+          ]
         },
         {
           "id": "ST06-009~ja",
@@ -1821,23 +1838,6 @@
           "block": "1",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130142192381",
           "cardSet": "[STK-06] 스타트 덱 해군",
-          "source": "bandai",
-          "twinOf": "ST06-009",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST06-009_c1824~zh-cn",
-          "uuid": "2a6383fd-e74c-5ac4-8e3e-9fa1bd068e44",
-          "versionId": "13be5043-febc-54e2-ad82-b76698c92193",
-          "illustrationId": "7b30a587-63d0-57dc-95e7-2b9c5277211e",
-          "language": "zh-cn",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166368ST06-009.png",
-          "cardSet": "基本卡组 绝对正义【STC-06】",
           "source": "bandai",
           "twinOf": "ST06-009",
           "finishes": [
@@ -1904,11 +1904,12 @@
           "cardSet": "-Absolute Justice- [ST-06]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 701253,
             "tcgplayerProductIds": [
               485251
-            ],
-            "cardmarketProductId": 701253
+            ]
           },
+          "artist": "BISAI",
           "finishes": [
             "nonfoil"
           ],
@@ -1916,295 +1917,7 @@
             "name": "Helmeppo",
             "match": "image-only-candidate",
             "distance": 0
-          },
-          "artist": "BISAI"
-        },
-        {
-          "id": "ST06-010_p2",
-          "uuid": "107fc157-cef8-591f-afc0-2adb6b3404da",
-          "versionId": "d4e3cc6c-e67d-5feb-a504-94a4cebdf533",
-          "illustrationId": "9bda74e5-7510-5dc7-a45a-e25458d05022",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST06-010_p2.png",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              593673
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Helmeppo (Jolly Roger Foil)",
-            "match": "image",
-            "distance": 4
-          },
-          "promoTypes": [
-            {
-              "type": "jolly_roger_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "artist": "BISAI",
-          "isReprint": true
-        },
-        {
-          "id": "ST06-010_p3",
-          "uuid": "fe90c331-8836-57b5-9509-4bbc5b65e954",
-          "versionId": "ef365ecc-898c-5ca7-a3b5-9a0957600be9",
-          "illustrationId": "7bc9b94a-1f57-5e6a-b5d1-e4b55bd512b6",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST06-010_p3.png",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              593674
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Helmeppo (Full Art)",
-            "match": "image",
-            "distance": 7
-          },
-          "treatments": [
-            "full_art"
-          ],
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST06-010_r1",
-          "uuid": "b32510e8-b94a-5b48-b5ea-c4a93b9eb104",
-          "versionId": "89afeeb0-9c81-5556-9825-f6a189e17ae1",
-          "illustrationId": "5000bdc0-d8bf-5e78-80e9-32a1e9a81a72",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST06-010_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              594322
-            ]
-          },
-          "finishes": [
-            "nonfoil"
-          ],
-          "tcgplayer": {
-            "name": "Helmeppo (Reprint)",
-            "match": "image",
-            "distance": 0
-          },
-          "treatments": [
-            "reprint"
-          ],
-          "artist": "BISAI",
-          "artOf": "ST06-010",
-          "isReprint": true
-        },
-        {
-          "id": "ST06-010~tcg499431",
-          "uuid": "73d0c2a8-795e-524c-ba37-f8f2554ca61e",
-          "versionId": "9e41eea1-117b-599d-903a-8e8e10d3f672",
-          "illustrationId": "26a21bc7-ba0b-5673-85de-7960e1f71abf",
-          "set": "P",
-          "rarity": "P",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/499431_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              499431
-            ]
-          },
-          "tcgplayer": {
-            "name": "Helmeppo (Judge)",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "judgegift",
-              "category": "program"
-            }
-          ],
-          "block": "1",
-          "stamp": "Judge",
-          "isReprint": true
-        },
-        {
-          "id": "ST06-010~ja",
-          "uuid": "7b1205f8-7de6-5690-85fe-7cd43a7751bf",
-          "versionId": "0ff9b1ed-0942-5433-add7-41708b91c0a8",
-          "illustrationId": "5000bdc0-d8bf-5e78-80e9-32a1e9a81a72",
-          "language": "ja",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-010.png",
-          "cardSet": "海軍【ST-06】",
-          "source": "bandai",
-          "twinOf": "ST06-010",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "BISAI"
-        },
-        {
-          "id": "ST06-010_p1~ja",
-          "uuid": "b8cbb992-08ca-5dee-9d06-fdbb4bb0d6f7",
-          "versionId": "34b112bd-ba9c-5486-b1d2-7ab0849be14c",
-          "illustrationId": "632c41f2-8eef-5db7-ba60-37b1149a120a",
-          "language": "ja",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-010_p1.png",
-          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
-          "source": "bandai",
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST06-010_p2~ja",
-          "uuid": "33038d47-9723-52ce-852b-f3dbf02ada65",
-          "versionId": "d4e3cc6c-e67d-5feb-a504-94a4cebdf533",
-          "illustrationId": "9bda74e5-7510-5dc7-a45a-e25458d05022",
-          "language": "ja",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-010_p2.png",
-          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
-          "source": "bandai",
-          "twinOf": "ST06-010_p2",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "BISAI",
-          "promoTypes": [
-            {
-              "type": "jolly_roger_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST06-010_r1~ja",
-          "uuid": "bb1ae004-f77f-56e5-9366-723a46e73a21",
-          "versionId": "89afeeb0-9c81-5556-9825-f6a189e17ae1",
-          "illustrationId": "5000bdc0-d8bf-5e78-80e9-32a1e9a81a72",
-          "language": "ja",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-010_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
-          "source": "bandai",
-          "twinOf": "ST06-010_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "BISAI",
-          "isReprint": true
-        },
-        {
-          "id": "ST06-010_p1~fr",
-          "uuid": "4ab2701f-932d-535f-afdb-170d29222a32",
-          "versionId": "f7bbe605-13a6-51b3-8dd3-b0dc555f24d8",
-          "illustrationId": "24133048-ac98-5647-bb0c-c06d4a5ce135",
-          "language": "fr",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-010_p1.webp",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST06-010_p2~fr",
-          "uuid": "6dfba9a0-67b3-56e9-8350-e43eff51522c",
-          "versionId": "d4e3cc6c-e67d-5feb-a504-94a4cebdf533",
-          "illustrationId": "9bda74e5-7510-5dc7-a45a-e25458d05022",
-          "language": "fr",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-010_p2.webp",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "twinOf": "ST06-010_p2",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "BISAI",
-          "promoTypes": [
-            {
-              "type": "jolly_roger_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST06-010_p3~fr",
-          "uuid": "d9a64ff7-ad6e-5ab4-8d4c-e7fa6d7b5989",
-          "versionId": "ef365ecc-898c-5ca7-a3b5-9a0957600be9",
-          "illustrationId": "7bc9b94a-1f57-5e6a-b5d1-e4b55bd512b6",
-          "language": "fr",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-010_p3.webp",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "twinOf": "ST06-010_p3",
-          "finishes": [
-            "foil"
-          ],
-          "treatments": [
-            "full_art"
-          ],
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST06-010~ko",
-          "uuid": "c817481c-dd8c-5c1f-ac2d-c1c3dc32a751",
-          "versionId": "0ff9b1ed-0942-5433-add7-41708b91c0a8",
-          "illustrationId": "5000bdc0-d8bf-5e78-80e9-32a1e9a81a72",
-          "language": "ko",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130142271252",
-          "cardSet": "[STK-06] 스타트 덱 해군",
-          "source": "bandai",
-          "twinOf": "ST06-010",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "BISAI"
+          }
         },
         {
           "id": "ST06-010_c1825~zh-cn",
@@ -2265,6 +1978,293 @@
           "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
           "source": "bandai",
           "isReprint": true
+        },
+        {
+          "id": "ST06-010_p1~fr",
+          "uuid": "4ab2701f-932d-535f-afdb-170d29222a32",
+          "versionId": "f7bbe605-13a6-51b3-8dd3-b0dc555f24d8",
+          "illustrationId": "24133048-ac98-5647-bb0c-c06d4a5ce135",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-010_p1.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST06-010_p1~ja",
+          "uuid": "b8cbb992-08ca-5dee-9d06-fdbb4bb0d6f7",
+          "versionId": "34b112bd-ba9c-5486-b1d2-7ab0849be14c",
+          "illustrationId": "632c41f2-8eef-5db7-ba60-37b1149a120a",
+          "language": "ja",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-010_p1.png",
+          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST06-010_p2",
+          "uuid": "107fc157-cef8-591f-afc0-2adb6b3404da",
+          "versionId": "d4e3cc6c-e67d-5feb-a504-94a4cebdf533",
+          "illustrationId": "9bda74e5-7510-5dc7-a45a-e25458d05022",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST06-010_p2.png",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "artist": "BISAI",
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              593673
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Helmeppo (Jolly Roger Foil)",
+            "match": "image",
+            "distance": 4
+          },
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ]
+        },
+        {
+          "id": "ST06-010_p2~fr",
+          "uuid": "6dfba9a0-67b3-56e9-8350-e43eff51522c",
+          "versionId": "d4e3cc6c-e67d-5feb-a504-94a4cebdf533",
+          "illustrationId": "9bda74e5-7510-5dc7-a45a-e25458d05022",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-010_p2.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST06-010_p2",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "BISAI",
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST06-010_p2~ja",
+          "uuid": "33038d47-9723-52ce-852b-f3dbf02ada65",
+          "versionId": "d4e3cc6c-e67d-5feb-a504-94a4cebdf533",
+          "illustrationId": "9bda74e5-7510-5dc7-a45a-e25458d05022",
+          "language": "ja",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-010_p2.png",
+          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
+          "source": "bandai",
+          "twinOf": "ST06-010_p2",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "BISAI",
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST06-010_p3",
+          "uuid": "fe90c331-8836-57b5-9509-4bbc5b65e954",
+          "versionId": "ef365ecc-898c-5ca7-a3b5-9a0957600be9",
+          "illustrationId": "7bc9b94a-1f57-5e6a-b5d1-e4b55bd512b6",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST06-010_p3.png",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "isFullArt": true,
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              593674
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Helmeppo (Full Art)",
+            "match": "image",
+            "distance": 7
+          },
+          "treatments": [
+            "full_art"
+          ]
+        },
+        {
+          "id": "ST06-010_p3~fr",
+          "uuid": "d9a64ff7-ad6e-5ab4-8d4c-e7fa6d7b5989",
+          "versionId": "ef365ecc-898c-5ca7-a3b5-9a0957600be9",
+          "illustrationId": "7bc9b94a-1f57-5e6a-b5d1-e4b55bd512b6",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-010_p3.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST06-010_p3",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST06-010_r1",
+          "uuid": "b32510e8-b94a-5b48-b5ea-c4a93b9eb104",
+          "versionId": "89afeeb0-9c81-5556-9825-f6a189e17ae1",
+          "illustrationId": "5000bdc0-d8bf-5e78-80e9-32a1e9a81a72",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST06-010_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "artist": "BISAI",
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              594322
+            ]
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "tcgplayer": {
+            "name": "Helmeppo (Reprint)",
+            "match": "image",
+            "distance": 0
+          },
+          "treatments": [
+            "reprint"
+          ],
+          "artOf": "ST06-010"
+        },
+        {
+          "id": "ST06-010_r1~ja",
+          "uuid": "bb1ae004-f77f-56e5-9366-723a46e73a21",
+          "versionId": "89afeeb0-9c81-5556-9825-f6a189e17ae1",
+          "illustrationId": "5000bdc0-d8bf-5e78-80e9-32a1e9a81a72",
+          "language": "ja",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-010_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
+          "source": "bandai",
+          "twinOf": "ST06-010_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "BISAI",
+          "isReprint": true
+        },
+        {
+          "id": "ST06-010~ja",
+          "uuid": "7b1205f8-7de6-5690-85fe-7cd43a7751bf",
+          "versionId": "0ff9b1ed-0942-5433-add7-41708b91c0a8",
+          "illustrationId": "5000bdc0-d8bf-5e78-80e9-32a1e9a81a72",
+          "language": "ja",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-010.png",
+          "cardSet": "海軍【ST-06】",
+          "source": "bandai",
+          "twinOf": "ST06-010",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "BISAI"
+        },
+        {
+          "id": "ST06-010~ko",
+          "uuid": "c817481c-dd8c-5c1f-ac2d-c1c3dc32a751",
+          "versionId": "0ff9b1ed-0942-5433-add7-41708b91c0a8",
+          "illustrationId": "5000bdc0-d8bf-5e78-80e9-32a1e9a81a72",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130142271252",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-010",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "BISAI"
+        },
+        {
+          "id": "ST06-010~tcg499431",
+          "uuid": "73d0c2a8-795e-524c-ba37-f8f2554ca61e",
+          "versionId": "9e41eea1-117b-599d-903a-8e8e10d3f672",
+          "illustrationId": "26a21bc7-ba0b-5673-85de-7960e1f71abf",
+          "set": "P",
+          "rarity": "P",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/499431_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              499431
+            ]
+          },
+          "tcgplayer": {
+            "name": "Helmeppo (Judge)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "judgegift",
+              "category": "program"
+            }
+          ],
+          "block": "1",
+          "stamp": "Judge",
+          "isReprint": true
         }
       ]
     },
@@ -2305,11 +2305,12 @@
           "cardSet": "-Absolute Justice- [ST-06]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 701254,
             "tcgplayerProductIds": [
               486326
-            ],
-            "cardmarketProductId": 701254
+            ]
           },
+          "artist": "HISASHI HUJIWARA",
           "finishes": [
             "nonfoil"
           ],
@@ -2317,7 +2318,24 @@
             "name": "Momonga",
             "match": "image-only-candidate",
             "distance": 4
-          },
+          }
+        },
+        {
+          "id": "ST06-011_c1826~zh-cn",
+          "uuid": "7dbdeab2-6d74-573f-8d80-84cf32c5275f",
+          "versionId": "6b401a08-dfc1-5719-8a58-5411d91d527d",
+          "illustrationId": "b12a5b54-69e0-546c-8df8-c9a81a2db3c4",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166369ST06-011.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-011",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "HISASHI HUJIWARA"
         },
         {
@@ -2349,24 +2367,6 @@
           "block": "1",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130142364531",
           "cardSet": "[STK-06] 스타트 덱 해군",
-          "source": "bandai",
-          "twinOf": "ST06-011",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "HISASHI HUJIWARA"
-        },
-        {
-          "id": "ST06-011_c1826~zh-cn",
-          "uuid": "7dbdeab2-6d74-573f-8d80-84cf32c5275f",
-          "versionId": "6b401a08-dfc1-5719-8a58-5411d91d527d",
-          "illustrationId": "b12a5b54-69e0-546c-8df8-c9a81a2db3c4",
-          "language": "zh-cn",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166369ST06-011.png",
-          "cardSet": "基本卡组 绝对正义【STC-06】",
           "source": "bandai",
           "twinOf": "ST06-011",
           "finishes": [
@@ -2429,10 +2429,10 @@
           "cardSet": "-Absolute Justice- [ST-06]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 701255,
             "tcgplayerProductIds": [
               485253
-            ],
-            "cardmarketProductId": 701255
+            ]
           },
           "finishes": [
             "foil"
@@ -2444,35 +2444,34 @@
           }
         },
         {
-          "id": "ST06-012~tcg535278",
-          "uuid": "bf5fbdeb-c70f-572b-be03-244fc3c2de09",
-          "versionId": "d9514138-4a42-5be3-ac11-1931adb435a1",
-          "illustrationId": "6de89578-e002-5594-9d23-973be8658991",
-          "set": "P",
+          "id": "ST06-012_c1827~zh-cn",
+          "uuid": "b2f4be0f-273f-540f-9c62-46cc89372095",
+          "versionId": "b155011b-b570-5b43-8388-2fa245e4a1c9",
+          "illustrationId": "532f14f3-e424-5927-ba3c-ea377f61adcd",
+          "language": "zh-cn",
+          "set": "ST06",
           "rarity": "SR",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/535278_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              535278
-            ]
-          },
-          "tcgplayer": {
-            "name": "Monkey.D.Garp (Treasure Cup)",
-            "match": "minted",
-            "distance": null
-          },
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166369ST06-012.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-012",
           "finishes": [
             "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "treasure_cup",
-              "category": "championship"
-            }
-          ],
+          ]
+        },
+        {
+          "id": "ST06-012_c3381~zh-cn",
+          "uuid": "946fc7cf-38c8-5a62-a2d0-7bec1181b859",
+          "versionId": "dfeb4020-aae3-56f1-8aec-9bbe2b1f3411",
+          "illustrationId": "6b910231-e07f-51d3-bdb4-ac955a3b18ab",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
           "block": "1",
-          "stamp": "Treasure Cup",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1722421427441ST06-012_03.png",
+          "cardSet": "锦标赛2024",
+          "source": "bandai",
           "isReprint": true
         },
         {
@@ -2510,34 +2509,35 @@
           ]
         },
         {
-          "id": "ST06-012_c1827~zh-cn",
-          "uuid": "b2f4be0f-273f-540f-9c62-46cc89372095",
-          "versionId": "b155011b-b570-5b43-8388-2fa245e4a1c9",
-          "illustrationId": "532f14f3-e424-5927-ba3c-ea377f61adcd",
-          "language": "zh-cn",
-          "set": "ST06",
+          "id": "ST06-012~tcg535278",
+          "uuid": "bf5fbdeb-c70f-572b-be03-244fc3c2de09",
+          "versionId": "d9514138-4a42-5be3-ac11-1931adb435a1",
+          "illustrationId": "6de89578-e002-5594-9d23-973be8658991",
+          "set": "P",
           "rarity": "SR",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166369ST06-012.png",
-          "cardSet": "基本卡组 绝对正义【STC-06】",
-          "source": "bandai",
-          "twinOf": "ST06-012",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/535278_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              535278
+            ]
+          },
+          "tcgplayer": {
+            "name": "Monkey.D.Garp (Treasure Cup)",
+            "match": "minted",
+            "distance": null
+          },
           "finishes": [
             "foil"
-          ]
-        },
-        {
-          "id": "ST06-012_c3381~zh-cn",
-          "uuid": "946fc7cf-38c8-5a62-a2d0-7bec1181b859",
-          "versionId": "dfeb4020-aae3-56f1-8aec-9bbe2b1f3411",
-          "illustrationId": "6b910231-e07f-51d3-bdb4-ac955a3b18ab",
-          "language": "zh-cn",
-          "set": "OTHER",
-          "rarity": "SR",
+          ],
+          "promoTypes": [
+            {
+              "type": "treasure_cup",
+              "category": "championship"
+            }
+          ],
           "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1722421427441ST06-012_03.png",
-          "cardSet": "锦标赛2024",
-          "source": "bandai",
+          "stamp": "Treasure Cup",
           "isReprint": true
         }
       ]
@@ -2579,11 +2579,12 @@
           "cardSet": "-Absolute Justice- [ST-06]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 701256,
             "tcgplayerProductIds": [
               486328
-            ],
-            "cardmarketProductId": 701256
+            ]
           },
+          "artist": "HISASHI HUJIWARA",
           "finishes": [
             "nonfoil"
           ],
@@ -2591,7 +2592,24 @@
             "name": "T-Bone",
             "match": "image-only-candidate",
             "distance": 1
-          },
+          }
+        },
+        {
+          "id": "ST06-013_c1828~zh-cn",
+          "uuid": "d172d742-95de-5a5c-8d3b-6452aaf3b2eb",
+          "versionId": "361a0c86-13a1-593b-8164-fbf7f9e7839d",
+          "illustrationId": "f59e79e1-0054-59aa-a571-7e5ce08c1dad",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166369ST06-013.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-013",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "HISASHI HUJIWARA"
         },
         {
@@ -2623,24 +2641,6 @@
           "block": "1",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130142528520",
           "cardSet": "[STK-06] 스타트 덱 해군",
-          "source": "bandai",
-          "twinOf": "ST06-013",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "HISASHI HUJIWARA"
-        },
-        {
-          "id": "ST06-013_c1828~zh-cn",
-          "uuid": "d172d742-95de-5a5c-8d3b-6452aaf3b2eb",
-          "versionId": "361a0c86-13a1-593b-8164-fbf7f9e7839d",
-          "illustrationId": "f59e79e1-0054-59aa-a571-7e5ce08c1dad",
-          "language": "zh-cn",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166369ST06-013.png",
-          "cardSet": "基本卡组 绝对正义【STC-06】",
           "source": "bandai",
           "twinOf": "ST06-013",
           "finishes": [
@@ -2709,10 +2709,10 @@
           "cardSet": "-Absolute Justice- [ST-06]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 701257,
             "tcgplayerProductIds": [
               486329
-            ],
-            "cardmarketProductId": 701257
+            ]
           },
           "finishes": [
             "nonfoil"
@@ -2722,254 +2722,6 @@
             "match": "image-only-candidate",
             "distance": 2
           }
-        },
-        {
-          "id": "ST06-014_p2",
-          "uuid": "4d751a78-7563-5d83-8f3b-08600ab26d1f",
-          "versionId": "33b9f4e2-6e4f-527c-8aa9-014edded3a4a",
-          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST06-014_p2.png",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              593675
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Shockwave (Jolly Roger Foil)",
-            "match": "image+order",
-            "distance": 1
-          },
-          "promoTypes": [
-            {
-              "type": "jolly_roger_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "artOf": "ST06-014",
-          "isReprint": true
-        },
-        {
-          "id": "ST06-014_p3",
-          "uuid": "46abac44-e375-5e25-8025-f701e06c4f67",
-          "versionId": "8d0600f2-48a6-559d-9f4c-6edecda32053",
-          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST06-014_p3.png",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              593903
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Shockwave (Textured Foil)",
-            "match": "image+order",
-            "distance": 3
-          },
-          "promoTypes": [
-            {
-              "type": "textured",
-              "category": "foil-pattern"
-            }
-          ],
-          "artOf": "ST06-014",
-          "isReprint": true
-        },
-        {
-          "id": "ST06-014_r1",
-          "uuid": "a27c5b9d-b7ec-5e3c-97c6-97feb1029fc7",
-          "versionId": "9f2a9c06-4ec6-54d4-870e-9ac1854d997c",
-          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST06-014_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artOf": "ST06-014",
-          "isReprint": true
-        },
-        {
-          "id": "ST06-014~ja",
-          "uuid": "27949c71-ce80-5133-a2a8-cd5c47795cbc",
-          "versionId": "eb9578fc-fade-59e8-a768-ddd8d78d3d6f",
-          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
-          "language": "ja",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-014.png",
-          "cardSet": "海軍【ST-06】",
-          "source": "bandai",
-          "twinOf": "ST06-014",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST06-014_p1~ja",
-          "uuid": "f83ffb82-8288-5963-9872-52e6f0320e29",
-          "versionId": "8d0600f2-48a6-559d-9f4c-6edecda32053",
-          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
-          "language": "ja",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-014_p1.png",
-          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
-          "source": "bandai",
-          "twinOf": "ST06-014_p3",
-          "promoTypes": [
-            {
-              "type": "textured",
-              "category": "foil-pattern"
-            }
-          ],
-          "finishes": [
-            "foil"
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST06-014_p2~ja",
-          "uuid": "64948643-a9b4-5801-8c9a-ce15d6244faa",
-          "versionId": "33b9f4e2-6e4f-527c-8aa9-014edded3a4a",
-          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
-          "language": "ja",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-014_p2.png",
-          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
-          "source": "bandai",
-          "twinOf": "ST06-014_p2",
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "jolly_roger_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST06-014_r1~ja",
-          "uuid": "6d981c93-421b-5658-8925-ca4ec336fc00",
-          "versionId": "9f2a9c06-4ec6-54d4-870e-9ac1854d997c",
-          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
-          "language": "ja",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-014_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
-          "source": "bandai",
-          "twinOf": "ST06-014_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST06-014_p1~fr",
-          "uuid": "fcada4c1-261f-59bf-8220-5ba1a687a15e",
-          "versionId": "ec7a8a35-b79a-5b41-ac9d-18904ced766a",
-          "illustrationId": "e9374f7f-1e5c-5f14-8715-36b0ea1048e1",
-          "language": "fr",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-014_p1.webp",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST06-014_p2~fr",
-          "uuid": "ff4d99a7-a051-55e1-b826-e9807dd29d41",
-          "versionId": "33b9f4e2-6e4f-527c-8aa9-014edded3a4a",
-          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
-          "language": "fr",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-014_p2.webp",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "twinOf": "ST06-014_p2",
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "jolly_roger_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST06-014_p3~fr",
-          "uuid": "a3c31647-0654-543e-9a57-5dc312f24ac7",
-          "versionId": "8d0600f2-48a6-559d-9f4c-6edecda32053",
-          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
-          "language": "fr",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-014_p3.webp",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "twinOf": "ST06-014_p3",
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "textured",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST06-014~ko",
-          "uuid": "01923d48-2c39-5180-a14c-ea746a2fb399",
-          "versionId": "eb9578fc-fade-59e8-a768-ddd8d78d3d6f",
-          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
-          "language": "ko",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130143018161",
-          "cardSet": "[STK-06] 스타트 덱 해군",
-          "source": "bandai",
-          "twinOf": "ST06-014",
-          "finishes": [
-            "nonfoil"
-          ]
         },
         {
           "id": "ST06-014_c1829~zh-cn",
@@ -3029,6 +2781,254 @@
           "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
           "source": "bandai",
           "isReprint": true
+        },
+        {
+          "id": "ST06-014_p1~fr",
+          "uuid": "fcada4c1-261f-59bf-8220-5ba1a687a15e",
+          "versionId": "ec7a8a35-b79a-5b41-ac9d-18904ced766a",
+          "illustrationId": "e9374f7f-1e5c-5f14-8715-36b0ea1048e1",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-014_p1.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST06-014_p1~ja",
+          "uuid": "f83ffb82-8288-5963-9872-52e6f0320e29",
+          "versionId": "8d0600f2-48a6-559d-9f4c-6edecda32053",
+          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
+          "language": "ja",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-014_p1.png",
+          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
+          "source": "bandai",
+          "twinOf": "ST06-014_p3",
+          "promoTypes": [
+            {
+              "type": "textured",
+              "category": "foil-pattern"
+            }
+          ],
+          "finishes": [
+            "foil"
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST06-014_p2",
+          "uuid": "4d751a78-7563-5d83-8f3b-08600ab26d1f",
+          "versionId": "33b9f4e2-6e4f-527c-8aa9-014edded3a4a",
+          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST06-014_p2.png",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              593675
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Shockwave (Jolly Roger Foil)",
+            "match": "image+order",
+            "distance": 1
+          },
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "artOf": "ST06-014"
+        },
+        {
+          "id": "ST06-014_p2~fr",
+          "uuid": "ff4d99a7-a051-55e1-b826-e9807dd29d41",
+          "versionId": "33b9f4e2-6e4f-527c-8aa9-014edded3a4a",
+          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-014_p2.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST06-014_p2",
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST06-014_p2~ja",
+          "uuid": "64948643-a9b4-5801-8c9a-ce15d6244faa",
+          "versionId": "33b9f4e2-6e4f-527c-8aa9-014edded3a4a",
+          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
+          "language": "ja",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-014_p2.png",
+          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
+          "source": "bandai",
+          "twinOf": "ST06-014_p2",
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST06-014_p3",
+          "uuid": "46abac44-e375-5e25-8025-f701e06c4f67",
+          "versionId": "8d0600f2-48a6-559d-9f4c-6edecda32053",
+          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST06-014_p3.png",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              593903
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Shockwave (Textured Foil)",
+            "match": "image+order",
+            "distance": 3
+          },
+          "promoTypes": [
+            {
+              "type": "textured",
+              "category": "foil-pattern"
+            }
+          ],
+          "artOf": "ST06-014"
+        },
+        {
+          "id": "ST06-014_p3~fr",
+          "uuid": "a3c31647-0654-543e-9a57-5dc312f24ac7",
+          "versionId": "8d0600f2-48a6-559d-9f4c-6edecda32053",
+          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST06-014_p3.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST06-014_p3",
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "textured",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST06-014_r1",
+          "uuid": "a27c5b9d-b7ec-5e3c-97c6-97feb1029fc7",
+          "versionId": "9f2a9c06-4ec6-54d4-870e-9ac1854d997c",
+          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST06-014_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "isReprint": true,
+          "finishes": [
+            "nonfoil"
+          ],
+          "artOf": "ST06-014"
+        },
+        {
+          "id": "ST06-014_r1~ja",
+          "uuid": "6d981c93-421b-5658-8925-ca4ec336fc00",
+          "versionId": "9f2a9c06-4ec6-54d4-870e-9ac1854d997c",
+          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
+          "language": "ja",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-014_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
+          "source": "bandai",
+          "twinOf": "ST06-014_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST06-014~ja",
+          "uuid": "27949c71-ce80-5133-a2a8-cd5c47795cbc",
+          "versionId": "eb9578fc-fade-59e8-a768-ddd8d78d3d6f",
+          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
+          "language": "ja",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST06-014.png",
+          "cardSet": "海軍【ST-06】",
+          "source": "bandai",
+          "twinOf": "ST06-014",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST06-014~ko",
+          "uuid": "01923d48-2c39-5180-a14c-ea746a2fb399",
+          "versionId": "eb9578fc-fade-59e8-a768-ddd8d78d3d6f",
+          "illustrationId": "341efb1f-2960-5229-9f0a-7aae18065b79",
+          "language": "ko",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130143018161",
+          "cardSet": "[STK-06] 스타트 덱 해군",
+          "source": "bandai",
+          "twinOf": "ST06-014",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -3086,10 +3086,10 @@
           "cardSet": "-Absolute Justice- [ST-06]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 701258,
             "tcgplayerProductIds": [
               485254
-            ],
-            "cardmarketProductId": 701258
+            ]
           },
           "finishes": [
             "nonfoil"
@@ -3099,6 +3099,23 @@
             "match": "image-only-candidate",
             "distance": 1
           }
+        },
+        {
+          "id": "ST06-015_c1830~zh-cn",
+          "uuid": "177d2e3d-4fe1-5d04-bed9-74d14f86e775",
+          "versionId": "a7b560c6-f5ba-5f7d-af09-62ebc8337fe0",
+          "illustrationId": "93715c23-8f47-5b40-9cb9-fdfaee0d7eaf",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166370ST06-015.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-015",
+          "finishes": [
+            "nonfoil"
+          ]
         },
         {
           "id": "ST06-015~ja",
@@ -3128,23 +3145,6 @@
           "block": "1",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130143123597",
           "cardSet": "[STK-06] 스타트 덱 해군",
-          "source": "bandai",
-          "twinOf": "ST06-015",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST06-015_c1830~zh-cn",
-          "uuid": "177d2e3d-4fe1-5d04-bed9-74d14f86e775",
-          "versionId": "a7b560c6-f5ba-5f7d-af09-62ebc8337fe0",
-          "illustrationId": "93715c23-8f47-5b40-9cb9-fdfaee0d7eaf",
-          "language": "zh-cn",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166370ST06-015.png",
-          "cardSet": "基本卡组 绝对正义【STC-06】",
           "source": "bandai",
           "twinOf": "ST06-015",
           "finishes": [
@@ -3207,10 +3207,10 @@
           "cardSet": "-Absolute Justice- [ST-06]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 701259,
             "tcgplayerProductIds": [
               486330
-            ],
-            "cardmarketProductId": 701259
+            ]
           },
           "finishes": [
             "nonfoil"
@@ -3220,6 +3220,23 @@
             "match": "image-only-candidate",
             "distance": 4
           }
+        },
+        {
+          "id": "ST06-016_c1831~zh-cn",
+          "uuid": "82aa974a-21b1-5b7c-953c-fde534a4128f",
+          "versionId": "682250ca-42f8-5ff6-8998-bceb22f01092",
+          "illustrationId": "10ebeefc-ad1f-57b1-9374-55f87e8b3da3",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166370ST06-016.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-016",
+          "finishes": [
+            "nonfoil"
+          ]
         },
         {
           "id": "ST06-016~ja",
@@ -3249,23 +3266,6 @@
           "block": "1",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130143220790",
           "cardSet": "[STK-06] 스타트 덱 해군",
-          "source": "bandai",
-          "twinOf": "ST06-016",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST06-016_c1831~zh-cn",
-          "uuid": "82aa974a-21b1-5b7c-953c-fde534a4128f",
-          "versionId": "682250ca-42f8-5ff6-8998-bceb22f01092",
-          "illustrationId": "10ebeefc-ad1f-57b1-9374-55f87e8b3da3",
-          "language": "zh-cn",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166370ST06-016.png",
-          "cardSet": "基本卡组 绝对正义【STC-06】",
           "source": "bandai",
           "twinOf": "ST06-016",
           "finishes": [
@@ -3324,10 +3324,10 @@
           "cardSet": "-Absolute Justice- [ST-06]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 701260,
             "tcgplayerProductIds": [
               486331
-            ],
-            "cardmarketProductId": 701260
+            ]
           },
           "finishes": [
             "nonfoil"
@@ -3337,6 +3337,23 @@
             "match": "image-only-candidate",
             "distance": 0
           }
+        },
+        {
+          "id": "ST06-017_c1832~zh-cn",
+          "uuid": "3e4ede2e-f009-592e-ab15-95907cddb39d",
+          "versionId": "2fb26694-bc50-5085-85c4-3f08c39b189e",
+          "illustrationId": "129649e6-880f-5df4-9ee6-a3b323635925",
+          "language": "zh-cn",
+          "set": "ST06",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166370ST06-017.png",
+          "cardSet": "基本卡组 绝对正义【STC-06】",
+          "source": "bandai",
+          "twinOf": "ST06-017",
+          "finishes": [
+            "nonfoil"
+          ]
         },
         {
           "id": "ST06-017~ja",
@@ -3366,23 +3383,6 @@
           "block": "1",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=202406130143285322",
           "cardSet": "[STK-06] 스타트 덱 해군",
-          "source": "bandai",
-          "twinOf": "ST06-017",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST06-017_c1832~zh-cn",
-          "uuid": "3e4ede2e-f009-592e-ab15-95907cddb39d",
-          "versionId": "2fb26694-bc50-5085-85c4-3f08c39b189e",
-          "illustrationId": "129649e6-880f-5df4-9ee6-a3b323635925",
-          "language": "zh-cn",
-          "set": "ST06",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1672730166370ST06-017.png",
-          "cardSet": "基本卡组 绝对正义【STC-06】",
           "source": "bandai",
           "twinOf": "ST06-017",
           "finishes": [

@@ -34,16 +34,30 @@ def test_next_version_without_a_tag_fails(tmp_path):
 
 
 def run_release(tmp_path, release_exists):
-    """Run tools/release.sh v1.2.3 abc123 with a uv that writes two assets, their SHA256SUMS and a file an older
+    """Run tools/release.sh v1.2.3 abc123 with a uv that writes assets, their SHA256SUMS and a file an older
     build left in dist/, and a gh that records its arguments. Returns the uv and gh calls."""
     repo, bin_dir = tmp_path / "repo", tmp_path / "bin"
+    repo_with_tags(repo, "v1.2.2")
     (repo / "tools").mkdir(parents=True)
     bin_dir.mkdir()
     shutil.copy(TOOLS / "release.sh", repo / "tools" / "release.sh")
     (bin_dir / "uv").write_text(f"""#!/usr/bin/env bash
 echo "$*" >> {tmp_path}/uv.log
-mkdir -p dist && touch dist/a.json dist/a.json.gz dist/Old.json
-printf '%s  a.json\\n%s  a.json.gz\\n' 1111 2222 > dist/SHA256SUMS
+mkdir -p dist
+case "$*" in
+  *tools/build.py*)
+    printf '{{"meta": {{"date": "2026-12-13"}}}}' > dist/AllSets.json
+    touch dist/a.json dist/a.json.gz dist/Old.json
+    printf '%s  a.json\\n%s  a.json.gz\\n' 1111 2222 > dist/SHA256SUMS
+    ;;
+  *tools/changelog.py*)
+    touch dist/Changes.json dist/Changes.json.gz dist/CHANGES.md
+    ;;
+  *tools/package.py*)
+    touch dist/opjson.sqlite.gz
+    printf '%s  a.json\\n%s  a.json.gz\\n%s  opjson.sqlite.gz\\n' 1111 2222 3333 > dist/SHA256SUMS
+    ;;
+esac
 """)
     (bin_dir / "gh").write_text(f"""#!/usr/bin/env bash
 echo "$*" >> {tmp_path}/gh.log
@@ -58,12 +72,20 @@ echo "$*" >> {tmp_path}/gh.log
 
 def test_release_builds_the_tag_and_creates_its_release_with_every_asset_sha256sums_lists(tmp_path):
     uv, gh = run_release(tmp_path, release_exists=False)
-    assert uv == ["run python tools/build.py --version 1.2.3"]
-    assert gh[-1].split() == ["release", "create", "v1.2.3", "dist/SHA256SUMS", "dist/a.json", "dist/a.json.gz",
-                              "--generate-notes", "--target", "abc123"]
+    assert uv == [
+        "run python tools/build.py --version 1.2.3",
+        "run python tools/changelog.py --since v1.2.2 --version 1.2.3 --date 2026-12-13",
+        "run python tools/package.py",
+    ]
+    assert gh[-1].split() == [
+        "release", "create", "v1.2.3", "dist/SHA256SUMS", "dist/a.json", "dist/a.json.gz", "dist/opjson.sqlite.gz",
+        "--generate-notes", "--target", "abc123",
+    ]
 
 
 def test_release_replaces_the_assets_of_a_release_that_exists(tmp_path):
     _, gh = run_release(tmp_path, release_exists=True)
-    assert gh[-1].split() == ["release", "upload", "v1.2.3", "dist/SHA256SUMS", "dist/a.json", "dist/a.json.gz",
-                              "--clobber"]
+    assert gh[-1].split() == [
+        "release", "upload", "v1.2.3", "dist/SHA256SUMS", "dist/a.json", "dist/a.json.gz", "dist/opjson.sqlite.gz",
+        "--clobber",
+    ]

@@ -156,6 +156,20 @@ def _strip_meta(schema: dict) -> dict:
     return {k: v for k, v in schema.items() if k not in ("$schema", "$id")}
 
 
+def _companion_meta() -> dict:
+    """Shared meta schema for companion release files (Legality.json, AllRules.json, AllTranslations.json)."""
+    return {
+        "type": "object",
+        "additionalProperties": False,
+        "required": ["version", "date"],
+        "properties": {
+            "version": {"type": "string", "minLength": 1},
+            "date": {"type": "string", "format": "date"},
+            "sources": _strip_meta(_source("sources.schema.json")),
+        },
+    }
+
+
 def rules_schema() -> dict:
     """Release schema for AllRules.json (rules, errata, and official Q&A rulings)."""
     return {
@@ -166,15 +180,7 @@ def rules_schema() -> dict:
         "additionalProperties": False,
         "required": ["meta", "data"],
         "properties": {
-            "meta": {
-                "type": "object",
-                "additionalProperties": False,
-                "required": ["version", "date"],
-                "properties": {
-                    "version": {"type": "string", "minLength": 1},
-                    "date": {"type": "string", "format": "date"},
-                },
-            },
+            "meta": _companion_meta(),
             "data": {
                 "type": "object",
                 "additionalProperties": False,
@@ -199,15 +205,7 @@ def translations_schema() -> dict:
         "additionalProperties": False,
         "required": ["meta", "data"],
         "properties": {
-            "meta": {
-                "type": "object",
-                "additionalProperties": False,
-                "required": ["version", "date"],
-                "properties": {
-                    "version": {"type": "string", "minLength": 1},
-                    "date": {"type": "string", "format": "date"},
-                },
-            },
+            "meta": _companion_meta(),
             "data": _strip_meta(_source("translations.schema.json")),
         },
     }
@@ -229,15 +227,7 @@ def legality_schema() -> dict:
         "additionalProperties": False,
         "required": ["meta", "data"],
         "properties": {
-            "meta": {
-                "type": "object",
-                "additionalProperties": False,
-                "required": ["version", "date"],
-                "properties": {
-                    "version": {"type": "string", "minLength": 1},
-                    "date": {"type": "string", "format": "date"},
-                },
-            },
+            "meta": _companion_meta(),
             "data": {
                 "type": "object",
                 "additionalProperties": False,

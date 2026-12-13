@@ -178,3 +178,13 @@ def test_offline_errors_checks_the_uuids_json_a_build_would_write(monkeypatch):
         return doc
     monkeypatch.setattr(uuids_file, "document", document_without_the_sets)
     assert any("set OP01" in e and "not in Uuids.json" in e for e in validate.offline_errors(sets, files, sealed, registry))
+
+
+def test_offline_errors_validates_sources_manifest():
+    sets, files, sealed, registry = copy.deepcopy(_SETS), _files(), {}, uuids.empty()
+    uuids.assign(sets, files, sealed, registry)
+    good = {"bandai": {"en": {"pages": 1, "fetchedThrough": "2026-12-13"}}}
+    assert validate.offline_errors(sets, files, sealed, registry, sources_manifest=good) == []
+    bad = {"unknown": {}}
+    assert any("sources.json" in e for e in validate.offline_errors(sets, files, sealed, registry, sources_manifest=bad))
+

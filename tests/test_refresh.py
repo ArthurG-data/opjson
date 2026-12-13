@@ -15,25 +15,50 @@ def stems(commands):
 def test_a_daily_run_crawls_again_and_refreshes_nothing_weekly():
     got = stems(refresh.commands(weekly=False, cached=False))
     assert [s for s, _ in got] == [
-        "crawl_bandai", "import_bandai", "images", "check_blocks", "import_tcgplayer", "link_reprint_art",
-        "infer_finishes", "import_logos", "import_sealed", "import_key_art", "import_limitless", "crawl_bandai",
-        "import_bandai_ja", "import_sealed_ja", "images", "link_twins", "uuids", "readme_counts"]
-    assert got[2] == ("images", ["fetch"]) and got[14] == ("images", ["fetch"])
+        "crawl_bandai", "import_bandai", "import_texts", "images", "check_blocks", "import_tcgplayer",
+        "link_reprint_art", "import_logos", "import_sealed", "import_key_art", "import_limitless",
+        "crawl_bandai", "import_bandai_ja", "import_sealed_ja",
+        "crawl_bandai", "import_bandai_lang",
+        "crawl_bandai", "import_bandai_lang",
+        "import_bandai_cn", "import_bandai_kr", "import_rules", "import_cardmarket",
+        "images", "link_twins", "enrich", "enrich_sealed", "infer_finishes",
+        "build_translations", "sources", "uuids", "readme_counts",
+    ]
     assert got[0] == ("crawl_bandai", ["--refresh"])
-    assert got[11] == ("crawl_bandai", ["--language", "ja", "--refresh"])
+    assert got[3] == ("images", ["fetch"]) and got[22] == ("images", ["fetch"])
+    assert ("check_blocks", ["--fill-missing"]) in got
+    assert ("crawl_bandai", ["--language", "ja", "--refresh"]) in got
+    assert ("crawl_bandai", ["--language", "fr", "--refresh"]) in got
+    assert ("crawl_bandai", ["--language", "asia-en", "--refresh"]) in got
     assert ("import_logos", []) in got and ("import_bandai_ja", []) in got
+    assert ("import_bandai_cn", []) in got and ("import_bandai_kr", []) in got
+    assert ("import_rules", []) in got and ("import_cardmarket", []) in got
 
 
-def test_a_weekly_run_refreshes_the_english_and_japanese_product_pages_once():
-    got = dict((s, a) for s, a in stems(refresh.commands(weekly=True, cached=False)) if s != "crawl_bandai")
-    assert got["import_logos"] == ["--refresh"] and got["import_bandai_ja"] == ["--refresh-products"]
+def test_a_weekly_run_refreshes_slow_sources_once():
+    got = stems(refresh.commands(weekly=True, cached=False))
+    assert ("import_logos", ["--refresh"]) in got
+    assert ("import_bandai_ja", ["--refresh-products"]) in got
+    assert ("import_bandai_lang", ["--language", "fr", "--refresh-products"]) in got
+    assert ("import_bandai_lang", ["--language", "asia-en"]) in got
+    assert ("import_bandai_cn", ["--refresh"]) in got
+    assert ("import_bandai_kr", ["--refresh"]) in got
+    assert ("import_rules", ["--refresh"]) in got
+    assert ("import_cardmarket", ["--fetch"]) in got
     # import_logos has just fetched the pages import_key_art reads, into the same cache.
-    assert got["import_key_art"] == []
+    assert ("import_key_art", []) in got
 
 
-def test_a_cached_run_reads_the_cached_series_pages():
-    got = stems(refresh.commands(weekly=False, cached=True))
-    assert got[0] == ("crawl_bandai", []) and got[11] == ("crawl_bandai", ["--language", "ja"])
+def test_a_cached_run_reads_cached_pages_without_crawling():
+    got = stems(refresh.commands(weekly=True, cached=True))
+    assert ("crawl_bandai", []) in got
+    assert ("crawl_bandai", ["--language", "ja"]) in got
+    assert ("crawl_bandai", ["--language", "fr"]) in got
+    assert ("crawl_bandai", ["--language", "asia-en"]) in got
+    assert ("import_bandai_cn", []) in got
+    assert ("import_bandai_kr", []) in got
+    assert ("import_rules", []) in got
+    assert ("import_cardmarket", []) in got
 
 
 def test_prepare_forgets_misses_clears_limitless_weekly_and_moves_tcgcsv_aside(tmp_path):

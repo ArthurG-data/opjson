@@ -28,6 +28,7 @@ import decisions
 import legality
 import opjson
 import release_schema
+import sources
 import tcgcsv
 import uuids
 import uuids_file
@@ -108,11 +109,12 @@ def offline_errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, d
                    before: dict | None = None, settlements: dict | None = None,
                    rules: dict[str, dict] | None = None, translations: dict | None = None,
                    legality_data: tuple[dict, dict, dict] | None = None,
-                   blocks: dict | None = None, overrides: dict[str, dict] | None = None) -> list[str]:
+                   blocks: dict | None = None, overrides: dict[str, dict] | None = None,
+                   sources_manifest: dict | None = None) -> list[str]:
     """Every problem found without the network: the data and its references, then every record's UUID against
     registry, then the record files and Uuids.json a build would write, then legality, rules, translations, blocks,
-    and print overrides when given, then, given an earlier registry, any UUID it gave that registry dropped or changed,
-    unless settlements (mappings/uuid_settlements.json) names its key."""
+    print overrides, and sources.json when given, then, given an earlier registry, any UUID it gave that registry
+    dropped or changed, unless settlements (mappings/uuid_settlements.json) names its key."""
     errors = opjson.validate(sets, files, sealed) or uuids.errors(sets, files, sealed, registry)
     if not errors:
         flat = opjson.flatten(sets, files, sealed)
@@ -148,6 +150,8 @@ def offline_errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, d
             errors = opjson.validate_blocks(blocks)
         if not errors and overrides is not None:
             errors = decisions.validate_overrides(files, overrides)
+        if not errors and sources_manifest is not None:
+            errors = sources.problems(sources_manifest)
     if before is not None:
         errors += uuids.history_errors(before, registry, settlements)
     return errors
@@ -163,7 +167,8 @@ def main() -> None:
     errors = offline_errors(sets, files, sealed, uuids.load(), registry_at(args.since) if args.since else None,
                             uuids.load_settlements(), rules=opjson.load_rules(),
                             translations=opjson.load_translations(), legality_data=legality.load(),
-                            blocks=opjson.load_blocks(), overrides=decisions.load_print_overrides())
+                            blocks=opjson.load_blocks(), overrides=decisions.load_print_overrides(),
+                            sources_manifest=sources.load() or None)
     if not errors and args.online:
         errors = online_errors(sets, files, sealed, images=args.images)
     for e in errors:

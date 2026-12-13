@@ -29,6 +29,7 @@ from pathlib import Path
 import legality
 import opjson
 import release_schema
+import sources
 import uuids
 import uuids_file
 
@@ -42,10 +43,11 @@ class Invalid(Exception):
 
 def outputs(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], formats: dict, designations: dict,
             bans: dict, meta: dict, registry: dict, rules: dict[str, dict] | None = None,
-            translations: dict | None = None) -> dict[str, dict]:
+            translations: dict | None = None, sources_manifest: dict | None = None) -> dict[str, dict]:
     """{file name: document} for the release data files and their release schemas. Raises
-    Invalid, listing every problem, when the cards, their UUIDs, the legality data, the rules data, or the
-    translations are invalid, or a file breaks its release schema, so that a build writes every file or none."""
+    Invalid, listing every problem, when the cards, their UUIDs, the legality data, the rules data, the
+    translations, or sources.json are invalid, or a file breaks its release schema, so that a build writes every file
+    or none."""
     errors = opjson.validate(sets, files, sealed) or uuids.errors(sets, files, sealed, registry)
     flat = opjson.flatten(sets, files, sealed)
     if not errors:
@@ -54,22 +56,25 @@ def outputs(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], f
         errors = opjson.validate_rules(rules, set(flat["cards"]))
     if not errors and translations is not None:
         errors = opjson.validate_translations(translations)
+    if not errors and sources_manifest:
+        errors = sources.problems(sources_manifest)
+    release_meta = {**meta, "sources": sources.meta_sources(sources_manifest)} if sources_manifest else dict(meta)
     if not errors:
-        c_leg, c_pairs, p_leg = legality.compute_legalities(flat, formats, designations, bans, meta["date"])
+        c_leg, c_pairs, p_leg = legality.compute_legalities(flat, formats, designations, bans, release_meta["date"])
         for number, card in flat["cards"].items():
             card["legalities"] = c_leg[number]
             if number in c_pairs:
                 card["bannedPairs"] = c_pairs[number]
         for pid, printing in flat["printings"].items():
             printing["legalities"] = p_leg[pid]
-    docs = release_schema.documents(flat, meta)
-    uuids_doc = uuids_file.document(flat, registry, meta) if not errors else {}
-    legality_doc = {"meta": meta, "data": {
+    docs = release_schema.documents(flat, release_meta)
+    uuids_doc = uuids_file.document(flat, registry, release_meta) if not errors else {}
+    legality_doc = {"meta": release_meta, "data": {
         "formats": formats["formats"],
         "blockDesignations": [{"source": designations["source"], **d} for d in designations["designations"]],
         "bans": bans["events"]}}
-    rules_doc = {"meta": meta, "data": rules} if (not errors and rules is not None) else None
-    translations_doc = {"meta": meta, "data": translations} if (not errors and translations is not None) else None
+    rules_doc = {"meta": release_meta, "data": rules} if (not errors and rules is not None) else None
+    translations_doc = {"meta": release_meta, "data": translations} if (not errors and translations is not None) else None
     if not errors:
         errors = (release_schema.errors(docs)
                   or uuids_file.errors(uuids_doc, flat)
@@ -81,7 +86,7 @@ def outputs(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], f
     if errors:
         raise Invalid("\n".join(errors))
     docs["Uuids.json"] = uuids_doc
-    docs["AllUuids.json"] = {"meta": meta, "data": registry}
+    docs["AllUuids.json"] = {"meta": release_meta, "data": registry}
     docs["Legality.json"] = legality_doc
     extra_schemas: dict[str, dict] = {"Legality.schema.json": release_schema.legality_schema()}
     if rules_doc is not None:
@@ -133,7 +138,8 @@ def main() -> None:
     try:
         meta = {"version": args.version, "date": data_date()}
         docs = outputs(opjson.load_sets(), opjson.load_cards(), opjson.load_sealed(), *legality.load(), meta,
-                       uuids.load(), rules=opjson.load_rules(), translations=opjson.load_translations())
+                       uuids.load(), rules=opjson.load_rules(), translations=opjson.load_translations(),
+                       sources_manifest=sources.load() or None)
     except Invalid as e:
         sys.exit(f"refusing to build:\n{e}")
     files = assets(docs)

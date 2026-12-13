@@ -191,3 +191,18 @@ def test_a_uuids_json_that_does_not_describe_the_records_stops_the_build(monkeyp
                                                                                           "sets": {}, "products": {}}})
     with pytest.raises(build.Invalid, match="not in Uuids.json"):
         outputs(*stamped())
+
+
+def test_build_embeds_meta_sources_and_rejects_invalid_manifest():
+    manifest = {
+        "bandai": {"en": {"pages": 62, "fetchedThrough": "2026-11-28"}},
+        "tcgcsv": {"modifiedOn": "2026-11-25", "groups": 90},
+    }
+    sets, cards, sealed, registry = stamped()
+    docs = build.outputs(sets, cards, sealed, FORMATS, DESIG, BANS, META, registry, sources_manifest=manifest)
+    for name in (*RECORD_FILES, "Uuids.json", "AllUuids.json", "Legality.json"):
+        assert docs[name]["meta"]["sources"] == manifest
+    with pytest.raises(build.Invalid, match="sources.json"):
+        build.outputs(sets, cards, sealed, FORMATS, DESIG, BANS, META, registry,
+                      sources_manifest={"bogus": {}})
+

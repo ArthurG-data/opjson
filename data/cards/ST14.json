@@ -7,7 +7,9 @@
       "name": "Monkey.D.Luffy",
       "names": {
         "en": "Monkey.D.Luffy",
-        "ja": "モンキー・D・ルフィ"
+        "ja": "モンキー・D・ルフィ",
+        "ko": "몽키 D. 루피",
+        "zh-cn": "蒙奇·D·路飞"
       },
       "category": "Leader",
       "power": 5000,
@@ -27,6 +29,12 @@
         },
         "ja": {
           "effect": "【ドン‼×1】自分のキャラすべてを、コスト+1。自分のコスト8以上のキャラがいる場合、このリーダーのパワー+1000。"
+        },
+        "ko": {
+          "effect": "【두웅!!×1】자신의 모든 캐릭터의 코스트 +1. 자신의 코스트 8 이상인 캐릭터가 있을 경우, 이 리더의 파워 +1000."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×1】我方所有角色费用+1。我方场上存在费用为8或更高的角色的场合，此领袖的力量+1000。"
         }
       },
       "keywords": [
@@ -73,6 +81,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST14-001~ko",
+          "uuid": "af753480-458f-5ae3-8b21-e3a0cc7755d5",
+          "versionId": "24f2b9ae-0dc4-591c-972e-beb76f1d1db7",
+          "language": "ko",
+          "set": "ST14",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250822_101504_610bbd75fd",
+          "cardSet": "[STK-14] 스타트 덱 3D2Y",
+          "source": "bandai",
+          "twinOf": "ST14-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST14-001_c3195~zh-cn",
+          "uuid": "cc3db455-fe39-5c4c-a1a7-e30edebdf2cb",
+          "versionId": "24f2b9ae-0dc4-591c-972e-beb76f1d1db7",
+          "language": "zh-cn",
+          "set": "ST14",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1718956827390ST14-001.png",
+          "cardSet": "基本卡组 两年后再出发【STC-14】",
+          "source": "bandai",
+          "twinOf": "ST14-001",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -83,7 +123,9 @@
       "name": "Usopp",
       "names": {
         "en": "Usopp",
-        "ja": "ウソップ"
+        "ja": "ウソップ",
+        "ko": "우솝",
+        "zh-cn": "撒谎布"
       },
       "category": "Character",
       "cost": 3,
@@ -104,6 +146,12 @@
         },
         "ja": {
           "effect": "【ドン‼×1】【アタック時】自分のコスト8以上のキャラがいる場合、相手のコスト4以下のキャラ1枚までを、KOする。"
+        },
+        "ko": {
+          "effect": "【두웅!!×1】【어택 시】자신의 코스트 8 이상인 캐릭터가 있을 경우, 상대의 코스트 4 이하인 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×1】【攻击时】我方场上存在费用为8或更高的角色的场合，将对方最多1张费用不高于4的角色KO。"
         }
       },
       "keywords": [
@@ -151,6 +199,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST14-002~ko",
+          "uuid": "d71c73f9-f8f1-5647-99e2-8d49d9ad4053",
+          "versionId": "8e568db1-5c21-5b22-aafd-cd0b2f6a9970",
+          "language": "ko",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250822_101531_6d1ee0c8a1",
+          "cardSet": "[STK-14] 스타트 덱 3D2Y",
+          "source": "bandai",
+          "twinOf": "ST14-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-002_c3196~zh-cn",
+          "uuid": "07525b42-3044-55eb-9cd1-423055bcc690",
+          "versionId": "8e568db1-5c21-5b22-aafd-cd0b2f6a9970",
+          "language": "zh-cn",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1718956859285ST14-002.png",
+          "cardSet": "基本卡组 两年后再出发【STC-14】",
+          "source": "bandai",
+          "twinOf": "ST14-002",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -161,7 +241,10 @@
       "name": "Sanji",
       "names": {
         "en": "Sanji",
-        "ja": "サンジ"
+        "ja": "サンジ",
+        "fr": "Sanji",
+        "ko": "상디",
+        "zh-cn": "山智"
       },
       "category": "Character",
       "cost": 5,
@@ -181,6 +264,15 @@
         },
         "ja": {
           "effect": "【登場時】自分のコスト6以上のキャラがいる場合、相手のコスト5以下のキャラ1枚までを、KOする。"
+        },
+        "fr": {
+          "effect": "[Jouée] Si vous avez un Personnage ayant un coût de 6 ou plus, mettez KO jusqu'à 1 Personnage adverse ayant un coût de 5 ou moins."
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 코스트 6 이상인 캐릭터가 있을 경우, 상대의 코스트 5 이하인 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】我方场上存在费用为6或更高的角色的场合，将对方最多1张费用不高于5的角色KO。"
         }
       },
       "keywords": [
@@ -271,6 +363,82 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST14-003_p1~fr",
+          "uuid": "c1b7c8e2-ed69-5f54-a6fd-99460cd006ec",
+          "versionId": "a8723abf-d2a7-5d64-a7d5-a447a12496fc",
+          "language": "fr",
+          "set": "OP10",
+          "rarity": "SP CARD",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST14-003_p1.webp",
+          "cardSet": "-SANG ROYAL- [OP-10]",
+          "source": "bandai",
+          "twinOf": "ST14-003_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST14-003~ko",
+          "uuid": "722745bc-3cfc-5a54-90be-7df5dc9e4619",
+          "versionId": "b1c6cd5e-4a35-5329-aaf6-717c5d402ca7",
+          "language": "ko",
+          "set": "ST14",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250822_101646_59469e5035",
+          "cardSet": "[STK-14] 스타트 덱 3D2Y",
+          "source": "bandai",
+          "twinOf": "ST14-003",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST14-003_p1~ko",
+          "uuid": "b64b1fbe-c4f9-5b87-a995-fa40cd1f4c89",
+          "versionId": "a8723abf-d2a7-5d64-a7d5-a447a12496fc",
+          "language": "ko",
+          "set": "OP10",
+          "rarity": "SP CARD",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260122_183932_764feb5eb9",
+          "cardSet": "[OPK-10] 부스터 팩 왕족의 혈통",
+          "source": "bandai",
+          "twinOf": "ST14-003_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST14-003_c3197~zh-cn",
+          "uuid": "3f8d8984-b7a9-5c3f-8e93-61993f508b2c",
+          "versionId": "b1c6cd5e-4a35-5329-aaf6-717c5d402ca7",
+          "language": "zh-cn",
+          "set": "ST14",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1718956827396ST14-003.png",
+          "cardSet": "基本卡组 两年后再出发【STC-14】",
+          "source": "bandai",
+          "twinOf": "ST14-003",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST14-003_c4292~zh-cn",
+          "uuid": "7046df6c-b560-54b5-9f86-e3bc2429f637",
+          "versionId": "22b473ec-7480-5a24-96bb-88d654aed1c0",
+          "language": "zh-cn",
+          "set": "OP10",
+          "rarity": "SP CARD",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1735798276559ST14-003_01.png",
+          "cardSet": "补充包 王之血脉【OPC-10】",
+          "source": "bandai"
         }
       ]
     },
@@ -281,7 +449,9 @@
       "name": "Jinbe",
       "names": {
         "en": "Jinbe",
-        "ja": "ジンベエ"
+        "ja": "ジンベエ",
+        "ko": "징베",
+        "zh-cn": "甚平"
       },
       "category": "Character",
       "cost": 3,
@@ -303,6 +473,12 @@
         },
         "ja": {
           "effect": "【起動メイン】【ターン1回】自分の黒の特徴《麦わらの一味》を持つキャラ1枚までを、次の相手のターン終了時まで、コスト+2。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】다음 상대의 턴 종료 시까지, 자신의 흑색인 《밀짚모자 일당》 특징을 가진 캐릭터 1장까지의 코스트 +2."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】【每回合1次】直到下个对方的回合结束时为止，我方最多1张拥有《草帽一伙》特征的黑色角色费用+2。"
         }
       },
       "keywords": [
@@ -350,6 +526,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST14-004~ko",
+          "uuid": "53d8ce54-4e43-505a-bfdb-0bd802f42e8c",
+          "versionId": "473d7922-3e82-530a-a0ae-e33ffa47930f",
+          "language": "ko",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250822_101656_88df129101",
+          "cardSet": "[STK-14] 스타트 덱 3D2Y",
+          "source": "bandai",
+          "twinOf": "ST14-004",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-004_c3198~zh-cn",
+          "uuid": "b1e3b9a2-7e30-5aec-bb68-14b07ed6788e",
+          "versionId": "473d7922-3e82-530a-a0ae-e33ffa47930f",
+          "language": "zh-cn",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1718956827397ST14-004.png",
+          "cardSet": "基本卡组 两年后再出发【STC-14】",
+          "source": "bandai",
+          "twinOf": "ST14-004",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -360,7 +568,9 @@
       "name": "Tony Tony.Chopper",
       "names": {
         "en": "Tony Tony.Chopper",
-        "ja": "トニートニー・チョッパー"
+        "ja": "トニートニー・チョッパー",
+        "ko": "토니토니 쵸파",
+        "zh-cn": "托尼托尼·乔巴"
       },
       "category": "Character",
       "cost": 4,
@@ -417,6 +627,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST14-005~ko",
+          "uuid": "282f6a3c-b566-5228-af27-07536a2ccd34",
+          "versionId": "2c64d6cc-82dc-5116-ba0e-69bff71d43b0",
+          "language": "ko",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250822_101939_9e899d1da0",
+          "cardSet": "[STK-14] 스타트 덱 3D2Y",
+          "source": "bandai",
+          "twinOf": "ST14-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-005_c3199~zh-cn",
+          "uuid": "6bf1daa7-ff11-591b-b43d-ad34b0058e06",
+          "versionId": "2c64d6cc-82dc-5116-ba0e-69bff71d43b0",
+          "language": "zh-cn",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1718956827398ST14-005.png",
+          "cardSet": "基本卡组 两年后再出发【STC-14】",
+          "source": "bandai",
+          "twinOf": "ST14-005",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -427,7 +669,9 @@
       "name": "Nami",
       "names": {
         "en": "Nami",
-        "ja": "ナミ"
+        "ja": "ナミ",
+        "ko": "나미",
+        "zh-cn": "奈美"
       },
       "category": "Character",
       "cost": 3,
@@ -448,6 +692,12 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】自分のコスト8以上のキャラがいて、自分の手札が6枚以下の場合、カード1枚を引く。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【등장 시】자신의 코스트 8 이상인 캐릭터가 있고, 자신의 패가 6장 이하인 경우, 카드를 1장 뽑는다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌） \n【登场时】我方场上存在费用为8或更高的角色，且我方手牌不多于6张的场合，抽取1张卡牌。"
         }
       },
       "keywords": [
@@ -495,6 +745,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST14-006~ko",
+          "uuid": "eb5df793-c062-5f81-9d4f-1b19ee213985",
+          "versionId": "0d6400c1-5123-54f9-a430-371f4f7f7571",
+          "language": "ko",
+          "set": "ST14",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250822_102231_93ec518562",
+          "cardSet": "[STK-14] 스타트 덱 3D2Y",
+          "source": "bandai",
+          "twinOf": "ST14-006",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST14-006_c3200~zh-cn",
+          "uuid": "ba3470bb-c353-598f-8691-380afc337ba9",
+          "versionId": "0d6400c1-5123-54f9-a430-371f4f7f7571",
+          "language": "zh-cn",
+          "set": "ST14",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1718956827398ST14-006.png",
+          "cardSet": "基本卡组 两年后再出发【STC-14】",
+          "source": "bandai",
+          "twinOf": "ST14-006",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -505,7 +787,10 @@
       "name": "Nico Robin",
       "names": {
         "en": "Nico Robin",
-        "ja": "ニコ・ロビン"
+        "ja": "ニコ・ロビン",
+        "fr": "Nico Robin",
+        "ko": "니코 로빈",
+        "zh-cn": "妮古·罗宾"
       },
       "category": "Character",
       "cost": 6,
@@ -526,6 +811,15 @@
         },
         "ja": {
           "effect": "【登場時】/【アタック時】自分のコスト8以上のキャラがいる場合、相手のキャラ1枚までを、このターン中、コスト-5。"
+        },
+        "fr": {
+          "effect": "[Jouée]/[En attaquant] Si vous avez un Personnage ayant un coût de 8 ou plus, réduisez de −5 le coût de jusqu'à 1 Personnage adverse pour tout le tour."
+        },
+        "ko": {
+          "effect": "【등장 시】/【어택 시】자신의 코스트 8 이상인 캐릭터가 있을 경우, 이번 턴 동안, 상대의 캐릭터 1장까지의 코스트 -5."
+        },
+        "zh-cn": {
+          "effect": "【登场时】/【攻击时】我方场上存在费用为8或更高的角色的场合，本回合中，对方最多1张角色费用-5。"
         }
       },
       "keywords": [
@@ -665,6 +959,94 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST14-007_p1~fr",
+          "uuid": "6b233897-3733-56fb-baf5-9b1dfc4f2867",
+          "versionId": "0a7b0829-11bf-597f-839b-80b67a9b858d",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST14-007_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST14-007_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST14-007_r1~fr",
+          "uuid": "a48c8fbe-bcf3-5c0f-bb6a-18b54eb3c563",
+          "versionId": "1d6f386f-06f3-549d-b0db-b9d2a1bc87e8",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST14-007_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST14-007_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-007~ko",
+          "uuid": "58593b78-031d-5d39-bd91-894be3ca9ccb",
+          "versionId": "0618360e-e0d3-5c46-bb79-c8ec260ee8da",
+          "language": "ko",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250822_102245_a330607582",
+          "cardSet": "[STK-14] 스타트 덱 3D2Y",
+          "source": "bandai",
+          "twinOf": "ST14-007",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-007_c3201~zh-cn",
+          "uuid": "9d3de4bc-feae-5efd-a98b-92f1ac65b561",
+          "versionId": "0618360e-e0d3-5c46-bb79-c8ec260ee8da",
+          "language": "zh-cn",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1718956827398ST14-007.png",
+          "cardSet": "基本卡组 两年后再出发【STC-14】",
+          "source": "bandai",
+          "twinOf": "ST14-007",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-007_c5192~zh-cn",
+          "uuid": "7006bd09-d951-5201-a874-643e02a46435",
+          "versionId": "eb4e1fea-2ecd-590c-9ddb-d29e4d33c31f",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895760ST14-007_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST14-007_c5193~zh-cn",
+          "uuid": "8c8ec68f-aa37-52d4-87bb-3e1e860c575a",
+          "versionId": "8e8b2862-7736-5c3b-88a4-716b5ef2a777",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895761ST14-007_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -675,7 +1057,9 @@
       "name": "Haredas",
       "names": {
         "en": "Haredas",
-        "ja": "ハレダス"
+        "ja": "ハレダス",
+        "ko": "하레다스",
+        "zh-cn": "哈雷达斯"
       },
       "category": "Character",
       "cost": 1,
@@ -695,6 +1079,12 @@
         },
         "ja": {
           "effect": "【起動メイン】このキャラをレストにできる：自分の黒の特徴《麦わらの一味》を持つキャラ1枚までを、次の相手のターン終了時まで、コスト+2。その後、自分のコスト8以上のキャラがいる場合、カード1枚を引き、自分の手札1枚を捨てる。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】이 캐릭터를 레스트할 수 있다: 다음 상대의 턴 종료시까지, 자신의 흑색인 《밀짚모자 일당》 특징을 가진 캐릭터 1장까지의 코스트 +2. 그 후, 자신의 코스트 8 이상인 캐릭터가 있을 경우, 카드를 1장 뽑고 자신의 패 1장을 버린다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以将此角色转为休息状态：直到下个对方的回合结束时为止，我方最多1张拥有《草帽一伙》特征的黑色角色费用+2。之后，我方场上存在费用为8或更高的角色的场合，抽取1张卡牌，丢弃我方的1张手牌。"
         }
       },
       "keywords": [
@@ -741,6 +1131,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST14-008~ko",
+          "uuid": "bbc849e1-3f22-58cb-a4bf-45d50b882e2b",
+          "versionId": "8d3fccb6-fa1c-5dc3-918a-1eddce5d762b",
+          "language": "ko",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250822_102507_dda832dbf8",
+          "cardSet": "[STK-14] 스타트 덱 3D2Y",
+          "source": "bandai",
+          "twinOf": "ST14-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-008_c3202~zh-cn",
+          "uuid": "2bd7a25e-9db2-5149-8f25-e0d82c4732a2",
+          "versionId": "8d3fccb6-fa1c-5dc3-918a-1eddce5d762b",
+          "language": "zh-cn",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1718956827399ST14-008.png",
+          "cardSet": "基本卡组 两年后再出发【STC-14】",
+          "source": "bandai",
+          "twinOf": "ST14-008",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -751,7 +1173,9 @@
       "name": "Franky",
       "names": {
         "en": "Franky",
-        "ja": "フランキー"
+        "ja": "フランキー",
+        "ko": "프랑키",
+        "zh-cn": "弗兰奇"
       },
       "category": "Character",
       "cost": 5,
@@ -772,6 +1196,12 @@
         },
         "ja": {
           "effect": "【ドン‼×1】【相手のターン中】自分のコスト6以上のキャラがいる場合、このキャラは相手の効果でKOされず、パワー+2000。"
+        },
+        "ko": {
+          "effect": "【두웅!!×1】【상대의 턴 동안】자신의 코스트 6 이상인 캐릭터가 있을 경우, 이 캐릭터는 상대의 효과로는 KO 당하지 않으며, 파워 +2000."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×1】【对方的回合中】我方场上存在费用为6或更高的角色的场合，此角色不会因对方的效果而被KO，且力量+2000。"
         }
       },
       "keywords": [
@@ -819,6 +1249,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST14-009~ko",
+          "uuid": "788a3a22-4f15-5b61-8110-a540e24ac4c2",
+          "versionId": "dd38795b-9119-59f5-ae2c-d5eb1758bfa2",
+          "language": "ko",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250822_102518_4733978609",
+          "cardSet": "[STK-14] 스타트 덱 3D2Y",
+          "source": "bandai",
+          "twinOf": "ST14-009",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-009_c3203~zh-cn",
+          "uuid": "6fec13ff-e64e-5c64-a21f-f61525cb54dc",
+          "versionId": "dd38795b-9119-59f5-ae2c-d5eb1758bfa2",
+          "language": "zh-cn",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1718956827399ST14-009.png",
+          "cardSet": "基本卡组 两年后再出发【STC-14】",
+          "source": "bandai",
+          "twinOf": "ST14-009",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -829,7 +1291,10 @@
       "name": "Brook",
       "names": {
         "en": "Brook",
-        "ja": "ブルック"
+        "ja": "ブルック",
+        "fr": "Brook",
+        "ko": "브룩",
+        "zh-cn": "布鲁克"
       },
       "category": "Character",
       "cost": 5,
@@ -1021,6 +1486,130 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST14-010~fr",
+          "uuid": "71ec9cca-9410-59c0-9a33-86a786b4839d",
+          "versionId": "226ed4bf-9336-5e4c-936f-a8f2eb8b151e",
+          "language": "fr",
+          "set": "ST26",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST14-010.webp",
+          "cardSet": "-VIOLET/NOIR Monkey D. Luffy- [ST-26]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST14-010_p1~fr",
+          "uuid": "c3b11ef9-4112-5e5a-a2a2-e058cff918d3",
+          "versionId": "225e631d-0b87-5e61-bce4-fd7538c01ea4",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST14-010_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST14-010_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST14-010_p2~fr",
+          "uuid": "05b22c7d-dc1e-5d44-a293-e2d5756e08ea",
+          "versionId": "cc7d137a-ae1a-5975-ac68-cefbc08437c6",
+          "language": "fr",
+          "set": "P",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST14-010_p2.webp",
+          "cardSet": "Pack Promo –Équipage de Chapeau de Paille",
+          "source": "bandai"
+        },
+        {
+          "id": "ST14-010_r2~fr",
+          "uuid": "bbb0a5f0-2370-5de1-95cf-1cba872a3945",
+          "versionId": "17257a2f-4a2a-5035-8377-03d6636b1625",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST14-010_r2.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST14-010_r2",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-010~ko",
+          "uuid": "cdafc6c7-c817-5aa4-b55b-caf67a2e34b6",
+          "versionId": "46eca114-3172-5299-969a-34f27896c827",
+          "language": "ko",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250822_102543_5c16aed67c",
+          "cardSet": "[STK-14] 스타트 덱 3D2Y",
+          "source": "bandai",
+          "twinOf": "ST14-010",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-010_p1~ko",
+          "uuid": "397c4105-3a7c-5e8b-acf7-abd0b2ec7aa8",
+          "versionId": "3d034dd8-7204-51b3-8e68-4a38839b3812",
+          "language": "ko",
+          "set": "ST26",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_192644_ff1a620417184021bceea79da4e26177",
+          "cardSet": "[STK-26] 스타트 덱 자흑 몽키 D. 루피",
+          "source": "bandai"
+        },
+        {
+          "id": "ST14-010_c3204~zh-cn",
+          "uuid": "f7ced630-4876-572b-94ed-90bfbdbcf3e9",
+          "versionId": "46eca114-3172-5299-969a-34f27896c827",
+          "language": "zh-cn",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1718956827400ST14-010.png",
+          "cardSet": "基本卡组 两年后再出发【STC-14】",
+          "source": "bandai",
+          "twinOf": "ST14-010",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-010_c5194~zh-cn",
+          "uuid": "8cf06fe5-1bd8-5678-b6a0-29a4e7dcc5bc",
+          "versionId": "49045012-3f6d-5897-9dff-a2d264e42580",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895762ST14-010_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST14-010_c5195~zh-cn",
+          "uuid": "4bbf3985-b694-5615-8b46-4161d8c7862f",
+          "versionId": "2b1430f0-e9b1-5b86-a0f9-68b6832f3fd4",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895765ST14-010_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -1031,7 +1620,9 @@
       "name": "Heracles",
       "names": {
         "en": "Heracles",
-        "ja": "ヘラクレス"
+        "ja": "ヘラクレス",
+        "ko": "헤라클레스",
+        "zh-cn": "海格力斯"
       },
       "category": "Character",
       "cost": 1,
@@ -1052,6 +1643,12 @@
         },
         "ja": {
           "effect": "【起動メイン】このキャラをレストにできる：自分の黒の特徴《麦わらの一味》を持つキャラ1枚までを、次の相手のターン終了時まで、コスト+2。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】이 캐릭터를 레스트할 수 있다: 다음 상대의 턴 종료시까지, 자신의 흑색인 《밀짚모자 일당》 특징을 가진 캐릭터 1장까지의 코스트 +2."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以将此角色转为休息状态：直到下个对方的回合结束时为止，我方最多1张拥有《草帽一伙》特征的黑色角色费用+2。"
         }
       },
       "keywords": [
@@ -1098,6 +1695,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST14-011~ko",
+          "uuid": "b8edd164-9a73-5504-86d5-c9870ebc5328",
+          "versionId": "d1c51ec4-63e5-5ed5-b7d8-0b5047adbaf1",
+          "language": "ko",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250822_102559_57513e1636",
+          "cardSet": "[STK-14] 스타트 덱 3D2Y",
+          "source": "bandai",
+          "twinOf": "ST14-011",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-011_c3205~zh-cn",
+          "uuid": "978f4c35-41ac-5619-ad49-d438e8a16d90",
+          "versionId": "d1c51ec4-63e5-5ed5-b7d8-0b5047adbaf1",
+          "language": "zh-cn",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1718956827400ST14-011.png",
+          "cardSet": "基本卡组 两年后再出发【STC-14】",
+          "source": "bandai",
+          "twinOf": "ST14-011",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1108,7 +1737,9 @@
       "name": "Monkey.D.Luffy",
       "names": {
         "en": "Monkey.D.Luffy",
-        "ja": "モンキー・D・ルフィ"
+        "ja": "モンキー・D・ルフィ",
+        "ko": "몽키 D. 루피",
+        "zh-cn": "蒙奇·D·路飞"
       },
       "category": "Character",
       "cost": 8,
@@ -1128,6 +1759,12 @@
         },
         "ja": {
           "effect": "自分のコスト10以上のキャラがいる場合、このキャラは【速攻】を得る。\n(このカードは登場したターンにアタックできる)"
+        },
+        "ko": {
+          "effect": "자신의 코스트 10 이상인 캐릭터가 있을 경우, 이 캐릭터는 【속공】을 얻는다.\n(이 카드는 등장한 턴에 어택할 수 있다)"
+        },
+        "zh-cn": {
+          "effect": "我方场上存在费用为10或更高的角色的场合，此角色获得【速攻】效果。\n（此卡牌在登场的回合中可以进行攻击）"
         }
       },
       "keywords": [
@@ -1174,6 +1811,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST14-012~ko",
+          "uuid": "abe947b6-131b-5114-a27d-1b2369be9d29",
+          "versionId": "c1e08571-deba-50bb-a857-58119b4ddf9c",
+          "language": "ko",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250822_102619_5795dd09e9",
+          "cardSet": "[STK-14] 스타트 덱 3D2Y",
+          "source": "bandai",
+          "twinOf": "ST14-012",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-012_c3206~zh-cn",
+          "uuid": "5187238a-abd4-50dc-b075-aabf67cfcca2",
+          "versionId": "c1e08571-deba-50bb-a857-58119b4ddf9c",
+          "language": "zh-cn",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1718956827401ST14-012.png",
+          "cardSet": "基本卡组 两年后再出发【STC-14】",
+          "source": "bandai",
+          "twinOf": "ST14-012",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1184,7 +1853,10 @@
       "name": "Roronoa Zoro",
       "names": {
         "en": "Roronoa Zoro",
-        "ja": "ロロノア・ゾロ"
+        "ja": "ロロノア・ゾロ",
+        "fr": "Roronoa Zoro",
+        "ko": "롤로노아 조로",
+        "zh-cn": "罗罗诺亚·佐罗"
       },
       "category": "Character",
       "cost": 6,
@@ -1332,6 +2004,94 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST14-013_p1~fr",
+          "uuid": "d5297f10-07c4-5a7c-8633-e28e1937fd49",
+          "versionId": "ebfef761-40d3-5785-b3e8-0adec05fdccc",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST14-013_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST14-013_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST14-013_r1~fr",
+          "uuid": "0231d1d1-2f3f-5cf5-891b-b96fc3eed7aa",
+          "versionId": "582c425c-eaea-5eee-b8d9-a1b83a207fef",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST14-013_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST14-013_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-013~ko",
+          "uuid": "f91a6703-f25e-5c9d-a17e-e92f20b4012c",
+          "versionId": "2c7b4404-752e-5dc1-bd6f-9efcf40d0e0b",
+          "language": "ko",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250822_102641_ddb5dc28c3",
+          "cardSet": "[STK-14] 스타트 덱 3D2Y",
+          "source": "bandai",
+          "twinOf": "ST14-013",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-013_c3207~zh-cn",
+          "uuid": "bc33ca2f-f9df-5f3a-9396-97eb23a2be79",
+          "versionId": "2c7b4404-752e-5dc1-bd6f-9efcf40d0e0b",
+          "language": "zh-cn",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1718956827401ST14-013.png",
+          "cardSet": "基本卡组 两年后再出发【STC-14】",
+          "source": "bandai",
+          "twinOf": "ST14-013",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-013_c5196~zh-cn",
+          "uuid": "3026da7e-694f-57c1-9d6b-ec9006cdc93b",
+          "versionId": "2d404c3e-c473-5d68-8c33-69a808640cdc",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895766ST14-013_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST14-013_c5197~zh-cn",
+          "uuid": "090ab289-0775-5bf2-89df-e757a6a09682",
+          "versionId": "6ec1e870-3d38-5a1a-bf5f-6b71f5618373",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895767ST14-013_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -1342,7 +2102,9 @@
       "name": "Gum-Gum Giant Rifle",
       "names": {
         "en": "Gum-Gum Giant Rifle",
-        "ja": "ゴムゴムの巨人の回転弾"
+        "ja": "ゴムゴムの巨人の回転弾",
+        "ko": "고무고무 거인의 라이플",
+        "zh-cn": "橡皮橡皮巨人回转弹"
       },
       "category": "Event",
       "cost": 1,
@@ -1360,6 +2122,14 @@
         "ja": {
           "effect": "【カウンター】コスト8以上のキャラがいる場合、自分のリーダーかキャラ1枚までを、このバトル中、パワー+3000。",
           "trigger": "【トリガー】自分のトラッシュからコスト2以下のキャラカード1枚までを、手札に加える。"
+        },
+        "ko": {
+          "effect": "【카운터】코스트 8 이상인 캐릭터가 있을 경우, 이번 배틀 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +3000.",
+          "trigger": "【트리거】자신의 트래시에서 코스트 2 이하인 캐릭터 카드를 1장까지 패에 더한다."
+        },
+        "zh-cn": {
+          "effect": "【反击】场上存在费用为8或更高的角色的场合，本次战斗中，我方最多1张领袖或角色力量+3000。",
+          "trigger": "【触发】将我方废弃区中最多1张费用不高于2的角色卡牌加入手牌。"
         }
       },
       "keywords": [
@@ -1408,6 +2178,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST14-014~ko",
+          "uuid": "4e275cce-08ee-523b-baf1-ef4707ccc8ff",
+          "versionId": "24c9c6f6-a593-5422-b146-806ab3a4cf5b",
+          "language": "ko",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250822_102703_ffca9ce45b",
+          "cardSet": "[STK-14] 스타트 덱 3D2Y",
+          "source": "bandai",
+          "twinOf": "ST14-014",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-014_c3208~zh-cn",
+          "uuid": "4bf2c8c0-b910-5da1-81eb-4fbe22babb79",
+          "versionId": "24c9c6f6-a593-5422-b146-806ab3a4cf5b",
+          "language": "zh-cn",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1718956827402ST14-014.png",
+          "cardSet": "基本卡组 两年后再出发【STC-14】",
+          "source": "bandai",
+          "twinOf": "ST14-014",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1418,7 +2220,9 @@
       "name": "Gum-Gum Diable Three-Swords Style Mouten Jet Six Hundred Pound Phoenix Cannon",
       "names": {
         "en": "Gum-Gum Diable Three-Swords Style Mouten Jet Six Hundred Pound Phoenix Cannon",
-        "ja": "ゴムゴムの悪魔風三刀流羊肉JET六百煩悩攻城砲"
+        "ja": "ゴムゴムの悪魔風三刀流羊肉JET六百煩悩攻城砲",
+        "ko": "고무고무디아블삼검류양고기JET육백번뇌공성포",
+        "zh-cn": "橡皮橡皮恶魔风三刀流羊肉JET六百烦恼攻城炮"
       },
       "category": "Event",
       "cost": 2,
@@ -1436,6 +2240,14 @@
         "ja": {
           "effect": "【メイン】自分のリーダーかキャラ1枚までを、このターン中、パワー+3000。その後、自分のコスト8以上のキャラがいる場合、相手のコスト2以下のキャラ1枚までを、KOする。",
           "trigger": "【トリガー】自分のコスト8以上のキャラがいる場合、相手のコスト5以下のキャラ1枚までを、KOする。"
+        },
+        "ko": {
+          "effect": "【메인】이번 턴 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +3000. 그 후, 자신의 코스트 8 이상인 캐릭터가 있을 경우, 상대의 코스트 2 이하인 캐릭터를 1장까지 KO 시킨다.",
+          "trigger": "자신의 코스트 8 이상인 캐릭터가 있을 경우, 상대의 코스트 5 이하인 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "【主要】本回合中，我方最多1张领袖或角色力量+3000。之后，我方场上存在费用为8或更高的角色的场合，将对方最多1张费用不高于2的角色KO。",
+          "trigger": "【触发】我方场上存在费用为8或更高的角色的场合，将对方最多1张费用不高于5的角色KO。"
         }
       },
       "keywords": [
@@ -1483,6 +2295,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST14-015~ko",
+          "uuid": "6726a19b-b58d-53f6-93a9-ee08accbd00f",
+          "versionId": "dbf28b56-ac3c-5b8c-886a-3fbaf77d0b4d",
+          "language": "ko",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250822_102749_faf7b2e9a4",
+          "cardSet": "[STK-14] 스타트 덱 3D2Y",
+          "source": "bandai",
+          "twinOf": "ST14-015",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-015_c3209~zh-cn",
+          "uuid": "9c8ce764-ea60-5d37-a026-6d1277b1eb33",
+          "versionId": "dbf28b56-ac3c-5b8c-886a-3fbaf77d0b4d",
+          "language": "zh-cn",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1718956827403ST14-015.png",
+          "cardSet": "基本卡组 两年后再出发【STC-14】",
+          "source": "bandai",
+          "twinOf": "ST14-015",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1493,7 +2337,10 @@
       "name": "I Have My Crew!!",
       "names": {
         "en": "I Have My Crew!!",
-        "ja": "仲間がいる゛よ!!!!"
+        "ja": "仲間がいる゛よ!!!!",
+        "fr": "Il me reste tous mes amis !!",
+        "ko": "동료가 있어!!!!",
+        "zh-cn": "我还有伙伴们!!!"
       },
       "category": "Event",
       "cost": 1,
@@ -1511,6 +2358,18 @@
         "ja": {
           "effect": "【メイン】カード1枚を引く。その後、自分のキャラ1枚までを、次の相手のターン終了時まで、コスト+3。",
           "trigger": "【トリガー】相手のコスト3以下のキャラ1枚までを、KOする。"
+        },
+        "fr": {
+          "effect": "[Principale] Piochez 1 carte. Puis, augmentez de +3 le coût de jusqu'à 1 de vos Personnages jusqu'à la fin du prochain tour adverse.",
+          "trigger": "[Déclenchement] Mettez KO jusqu'à 1 Personnage adverse ayant un coût de 3 ou moins."
+        },
+        "ko": {
+          "effect": "【메인】카드를 1장 뽑는다. 그 후, 다음 상대의 턴 종료 시까지, 자신의 캐릭터 1장까지의 코스트 +3.",
+          "trigger": "상대의 코스트 3 이하인 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "【主要】抽取1张卡牌。之后，直到下个对方的回合结束时为止，我方最多1张角色费用+3。",
+          "trigger": "【触发】将对方最多1张费用不高于3的角色KO。"
         }
       },
       "keywords": [
@@ -1648,6 +2507,94 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST14-016_p1~fr",
+          "uuid": "2d776424-8c01-54af-a1af-16310c5ba9d4",
+          "versionId": "a85e7a05-232a-56c1-9be2-9e0d81b8fcf3",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST14-016_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST14-016_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST14-016_r1~fr",
+          "uuid": "81ab9908-0bb8-567b-8336-16762fbd6d74",
+          "versionId": "6a82fc79-181c-5651-8f32-eb5dd5435be4",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST14-016_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST14-016_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-016~ko",
+          "uuid": "69a3acd4-d59b-5474-b246-b2274007185f",
+          "versionId": "66b1f779-8d8a-5464-980d-90fe85c1e6e6",
+          "language": "ko",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250822_102759_2c6f6f0ea9",
+          "cardSet": "[STK-14] 스타트 덱 3D2Y",
+          "source": "bandai",
+          "twinOf": "ST14-016",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-016_c3210~zh-cn",
+          "uuid": "b9f7f87f-3a9e-59a3-b0ee-2cd684e425ad",
+          "versionId": "66b1f779-8d8a-5464-980d-90fe85c1e6e6",
+          "language": "zh-cn",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1718956827403ST14-016.png",
+          "cardSet": "基本卡组 两年后再出发【STC-14】",
+          "source": "bandai",
+          "twinOf": "ST14-016",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-016_c5198~zh-cn",
+          "uuid": "4020a638-a78c-53c5-bb69-cc4ee233c083",
+          "versionId": "d1acb725-c3a1-56c2-a3be-833c247f14af",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895768ST14-016_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST14-016_c5199~zh-cn",
+          "uuid": "18b3b474-0dae-5fb7-9574-3722f82e9b12",
+          "versionId": "28dcec48-49dc-5ea7-b75f-b5ae9c997948",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895769ST14-016_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -1658,7 +2605,10 @@
       "name": "Thousand Sunny",
       "names": {
         "en": "Thousand Sunny",
-        "ja": "サウザンド・サニー号"
+        "ja": "サウザンド・サニー号",
+        "fr": "Thousand Sunny",
+        "ko": "사우전드 써니 호",
+        "zh-cn": "千里·阳光号"
       },
       "category": "Stage",
       "cost": 1,
@@ -1674,6 +2624,15 @@
         },
         "ja": {
           "effect": "自分の黒の特徴《麦わらの一味》を持つキャラすべてを、コスト+1。\n【登場時】自分のリーダーが特徴《麦わらの一味》を持つ場合、カード1枚を引く。"
+        },
+        "fr": {
+          "effect": "Augmentez de +1 le coût de tous vos Personnages noirs de type {Équipage de Chapeau de paille}.\n[Jouée] Si votre Leader est de type {Équipage de Chapeau de paille}, piochez 1 carte."
+        },
+        "ko": {
+          "effect": "자신의 흑색인 《밀짚모자 일당》 특징을 가진 모든 캐릭터의 코스트 +1.\n【등장 시】자신의 리더가 《밀짚모자 일당》 특징을 가진 경우, 카드를 1장 뽑는다."
+        },
+        "zh-cn": {
+          "effect": "我方所有拥有《草帽一伙》特征的黑色角色费用+1。\n【登场时】我方领袖拥有《草帽一伙》特征的场合，抽取1张卡牌。"
         }
       },
       "keywords": [
@@ -1809,6 +2768,94 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST14-017_p1~fr",
+          "uuid": "9e984e5f-bcab-58e8-b415-ac01d3024243",
+          "versionId": "09856cf7-0db1-52a8-bb53-b61b4a492c7c",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST14-017_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST14-017_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST14-017_r1~fr",
+          "uuid": "69a16100-ec48-582c-8f49-a9561c958192",
+          "versionId": "c1634d1e-453e-533f-ba0b-25fcabb204ce",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST14-017_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST14-017_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-017~ko",
+          "uuid": "24c4981e-d22a-520b-9318-29fa0813af36",
+          "versionId": "fbfab146-bfc5-5ba7-955f-d2cfd9477fd3",
+          "language": "ko",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250822_102809_59d7c901f2",
+          "cardSet": "[STK-14] 스타트 덱 3D2Y",
+          "source": "bandai",
+          "twinOf": "ST14-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-017_c3211~zh-cn",
+          "uuid": "6cc955b4-50e5-5796-865e-947b73d9d7d9",
+          "versionId": "fbfab146-bfc5-5ba7-955f-d2cfd9477fd3",
+          "language": "zh-cn",
+          "set": "ST14",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1718956827404ST14-017.png",
+          "cardSet": "基本卡组 两年后再出发【STC-14】",
+          "source": "bandai",
+          "twinOf": "ST14-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST14-017_c5200~zh-cn",
+          "uuid": "c902bd65-d9df-5c78-a713-5c45e7ad3e51",
+          "versionId": "7005e13e-bb15-5e3b-9195-8b9f628d3557",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895770ST14-017_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST14-017_c5201~zh-cn",
+          "uuid": "139d24ef-6146-5753-875f-64e308334471",
+          "versionId": "10dbd386-0c1d-5890-98be-f8a9f37fd547",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895770ST14-017_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     }

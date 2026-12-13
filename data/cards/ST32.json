@@ -7,7 +7,9 @@
       "name": "Kin'emon",
       "names": {
         "en": "Kin'emon",
-        "ja": "錦えもん"
+        "ja": "錦えもん",
+        "fr": "Kinémon",
+        "zh-cn": "锦卫门"
       },
       "category": "Character",
       "cost": 1,
@@ -29,6 +31,12 @@
         },
         "ja": {
           "effect": "【登場時】自分の、属性(斬)を持つリーダーかドン!!1枚をレストにできる：カード2枚を引き、自分の手札1枚を捨てる。"
+        },
+        "fr": {
+          "effect": "[Jouée] Vous pouvez épuiser votre Leader ayant l'attribut , ou 1 de vos cartes DON!! : Piochez 2 cartes et défaussez 1 carte de votre main."
+        },
+        "zh-cn": {
+          "effect": "【登场时】可以将我方拥有属性（斩）的领袖或我方1张咚!!转为休息状态：抽取2张卡牌，丢弃我方的1张手牌。"
         }
       },
       "keywords": [
@@ -87,6 +95,38 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST32-001_p1.png",
           "cardSet": "プロモーションパックEX vol.5",
           "source": "bandai"
+        },
+        {
+          "id": "ST32-001~fr",
+          "uuid": "95e3b57f-e46a-5153-afa3-d49a21cd73e6",
+          "versionId": "26090c09-76ea-5917-8b2c-75711e691186",
+          "language": "fr",
+          "set": "ST32",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST32-001.webp",
+          "cardSet": "DECK POUR DÉBUTANT -VERT Roronoa Zoro- [ST-32]",
+          "source": "bandai",
+          "twinOf": "ST32-001",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST32-001_c6755~zh-cn",
+          "uuid": "8295de87-fb14-5763-bb15-d67f967787ec",
+          "versionId": "26090c09-76ea-5917-8b2c-75711e691186",
+          "language": "zh-cn",
+          "set": "ST32-ST36",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250845193ST32-001.png",
+          "cardSet": "基本卡组 绿色罗罗诺亚·佐罗&黄色尤斯塔斯·基德【STC32&36】",
+          "source": "bandai",
+          "twinOf": "ST32-001",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -97,7 +137,9 @@
       "name": "Kouzuki Oden",
       "names": {
         "en": "Kouzuki Oden",
-        "ja": "光月おでん"
+        "ja": "光月おでん",
+        "fr": "Oden Kozuki",
+        "zh-cn": "光月御殿"
       },
       "category": "Character",
       "cost": 5,
@@ -119,6 +161,12 @@
         },
         "ja": {
           "effect": "【登場時】カード1枚を引き、相手の元々のコスト6以下のキャラ1枚までは、次の相手のエンドフェイズ終了時まで、レストにできない。"
+        },
+        "fr": {
+          "effect": "[Jouée] Piochez 1 carte et jusqu'à 1 Personnage adverse ayant un coût de base de 6 ou moins ne peut pas être épuisé jusqu'à la fin de la prochaine phase de Fin de votre adversaire."
+        },
+        "zh-cn": {
+          "effect": "【登场时】抽取1张卡牌，直到下个对方的结束阶段结束时为止，对方最多1张原本的费用不高于6的角色无法转为休息状态。"
         }
       },
       "keywords": [
@@ -209,6 +257,66 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST32-002~fr",
+          "uuid": "e614ee97-7242-53f5-9bcc-8082a6630afa",
+          "versionId": "9c5a06ac-20ef-5227-867f-7c70a027a4d6",
+          "language": "fr",
+          "set": "ST32",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST32-002.webp",
+          "cardSet": "DECK POUR DÉBUTANT -VERT Roronoa Zoro- [ST-32]",
+          "source": "bandai",
+          "twinOf": "ST32-002",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST32-002_p1~fr",
+          "uuid": "2cf9a7e0-b223-5912-b439-b5d3af94c214",
+          "versionId": "a4256503-72af-5710-ba56-e12be733ebb0",
+          "language": "fr",
+          "set": "OP17",
+          "rarity": "SP CARD",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST32-002_p1.webp",
+          "cardSet": "BOOSTER -LES GUERRIERS LES PLUS PUISSANTS AU MONDE- [OP-17]",
+          "source": "bandai",
+          "twinOf": "ST32-002_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST32-002_c6756~zh-cn",
+          "uuid": "d589b056-3f5e-5f05-8f40-e2f619caf3f7",
+          "versionId": "9c5a06ac-20ef-5227-867f-7c70a027a4d6",
+          "language": "zh-cn",
+          "set": "ST32-ST36",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250845194ST32-002.png",
+          "cardSet": "基本卡组 绿色罗罗诺亚·佐罗&黄色尤斯塔斯·基德【STC32&36】",
+          "source": "bandai",
+          "twinOf": "ST32-002",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST32-002_c6991~zh-cn",
+          "uuid": "6d87e489-1005-5a3c-80d6-d65be16f9151",
+          "versionId": "64eaafb6-08b0-56cc-881b-ecff09c25f2d",
+          "language": "zh-cn",
+          "set": "OP17",
+          "rarity": "SP CARD",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1a472dbad43a474a8c67469d7499fb78.png",
+          "cardSet": "补充包 最强斗士【OP-17】",
+          "source": "bandai"
         }
       ]
     },
@@ -219,7 +327,9 @@
       "name": "Dracule Mihawk",
       "names": {
         "en": "Dracule Mihawk",
-        "ja": "ジュラキュール・ミホーク"
+        "ja": "ジュラキュール・ミホーク",
+        "fr": "Dracule Mihawk",
+        "zh-cn": "杰拉基尔·米霍克"
       },
       "category": "Character",
       "cost": 6,
@@ -240,6 +350,12 @@
         },
         "ja": {
           "effect": "【自分のターン中】このキャラがレストになった時、カード1枚を引き、自分の手札1枚を捨てる。\n【登場時】自分のリーダーが属性(斬)を持つ場合、自分の手札からコスト5以下の、「ペローナ」か属性(斬)を持つキャラカード1枚までを、登場させる。"
+        },
+        "fr": {
+          "effect": "[Votre tour] Quand ce Personnage est épuisé, piochez 1 carte et défaussez 1 carte de votre main.\n[Jouée] Si votre Leader a l'attribut , jouez jusqu'à 1 [Perona] ou jusqu'à 1 carte Personnage ayant l'attribut , de votre main ayant un coût de 5 ou moins."
+        },
+        "zh-cn": {
+          "effect": "【我方的回合中】当此角色转为休息状态时，抽取1张卡牌，丢弃我方的1张手牌。\n【登场时】我方领袖拥有属性（斩）的场合，将我方手牌中最多1张费用不高于5的“佩罗娜”或费用不高于5且拥有属性（斩）的角色卡牌登场。"
         }
       },
       "keywords": [
@@ -299,6 +415,50 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST32-003_p1.png",
           "cardSet": "フラッグシップバトル2026 10月優勝記念品",
           "source": "bandai"
+        },
+        {
+          "id": "ST32-003~fr",
+          "uuid": "fb71aa46-4c7d-54f5-821c-62801aa46967",
+          "versionId": "052672da-2758-5f76-852a-0adbaac34470",
+          "language": "fr",
+          "set": "ST32",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST32-003.webp",
+          "cardSet": "DECK POUR DÉBUTANT -VERT Roronoa Zoro- [ST-32]",
+          "source": "bandai",
+          "twinOf": "ST32-003",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST32-003_c6757~zh-cn",
+          "uuid": "51d49208-6920-55e8-bed4-0998994ef279",
+          "versionId": "052672da-2758-5f76-852a-0adbaac34470",
+          "language": "zh-cn",
+          "set": "ST32-ST36",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250845194ST32-003.png",
+          "cardSet": "基本卡组 绿色罗罗诺亚·佐罗&黄色尤斯塔斯·基德【STC32&36】",
+          "source": "bandai",
+          "twinOf": "ST32-003",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST32-003_c7056~zh-cn",
+          "uuid": "03a664fc-c0f0-54e7-b121-cb649d379d16",
+          "versionId": "3623e7e7-f16e-5b3e-a38a-b4c737931c03",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/0138aee1d9c542d7915ae7dd4d8c18e7/ST32-003_01.png",
+          "cardSet": "旗舰战 优胜奖品",
+          "source": "bandai"
         }
       ]
     },
@@ -309,7 +469,9 @@
       "name": "Silvers Rayleigh",
       "names": {
         "en": "Silvers Rayleigh",
-        "ja": "シルバーズ・レイリー"
+        "ja": "シルバーズ・レイリー",
+        "fr": "Silvers Rayleigh",
+        "zh-cn": "希尔巴兹·雷利"
       },
       "category": "Character",
       "cost": 4,
@@ -330,6 +492,12 @@
         },
         "ja": {
           "effect": "自分のリーダーが属性(斬)を持つ場合、このキャラは【速攻：キャラ】を得る。\n(このカードは登場したターンにキャラへアタックできる)\n【登場時】相手のコスト2以下のキャラ2枚までを、レストにする。"
+        },
+        "fr": {
+          "effect": "Si votre Leader a l'attribut , ce Personnage gagne [Initiative : Personnage].\n(Cette carte peut attaquer un Personnage durant le tour où elle est jouée.)\n[Jouée] Épuisez jusqu'à 2 Personnages adverses ayant un coût de 2 ou moins."
+        },
+        "zh-cn": {
+          "effect": "我方领袖拥有属性（斩）的场合，此角色获得【速攻：角色】效果。\n（此卡牌可以在登场的回合中攻击角色）\n【登场时】将对方最多2张费用不高于2的角色转为休息状态。"
         }
       },
       "keywords": [
@@ -377,6 +545,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST32-004~fr",
+          "uuid": "006b20e0-1737-530a-a25f-e9fffec238f9",
+          "versionId": "4f6ecf2b-fd05-5963-a66b-a7c469bd2f7a",
+          "language": "fr",
+          "set": "ST32",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST32-004.webp",
+          "cardSet": "DECK POUR DÉBUTANT -VERT Roronoa Zoro- [ST-32]",
+          "source": "bandai",
+          "twinOf": "ST32-004",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST32-004_c6758~zh-cn",
+          "uuid": "04655035-a9ff-5696-ab99-61d54cf51c95",
+          "versionId": "4f6ecf2b-fd05-5963-a66b-a7c469bd2f7a",
+          "language": "zh-cn",
+          "set": "ST32-ST36",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250845194ST32-004.png",
+          "cardSet": "基本卡组 绿色罗罗诺亚·佐罗&黄色尤斯塔斯·基德【STC32&36】",
+          "source": "bandai",
+          "twinOf": "ST32-004",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -387,7 +587,9 @@
       "name": "Roronoa Zoro",
       "names": {
         "en": "Roronoa Zoro",
-        "ja": "ロロノア・ゾロ"
+        "ja": "ロロノア・ゾロ",
+        "fr": "Roronoa Zoro",
+        "zh-cn": "罗罗诺亚·佐罗"
       },
       "category": "Character",
       "cost": 1,
@@ -409,6 +611,12 @@
         },
         "ja": {
           "effect": "【速攻：キャラ】(このカードは登場したターンにキャラへアタックできる)\n【登場時】自分のリーダーが属性(斬)を持つ場合、相手のコスト2以下のキャラ1枚までを、レストにする。"
+        },
+        "fr": {
+          "effect": "[Initiative : Personnage] (Cette carte peut attaquer un Personnage durant le tour où elle est jouée.)\n[Jouée] Si votre Leader a l'attribut , épuisez jusqu'à 1 Personnage adverse ayant un coût de 2 ou moins."
+        },
+        "zh-cn": {
+          "effect": "【速攻：角色】（此卡牌可以在登场的回合中攻击角色）\n【登场时】我方领袖拥有属性（斩）的场合，将对方最多1张费用不高于2的角色转为休息状态。"
         }
       },
       "keywords": [
@@ -456,6 +664,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST32-005~fr",
+          "uuid": "4fb56fb5-a45f-5da9-aabd-b82f81e2afe8",
+          "versionId": "ecdfce41-6e28-562f-ab5b-08a5662d225a",
+          "language": "fr",
+          "set": "ST32",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST32-005.webp",
+          "cardSet": "DECK POUR DÉBUTANT -VERT Roronoa Zoro- [ST-32]",
+          "source": "bandai",
+          "twinOf": "ST32-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST32-005_c6759~zh-cn",
+          "uuid": "ea1fe574-6e81-5914-9047-4c418c3a043a",
+          "versionId": "ecdfce41-6e28-562f-ab5b-08a5662d225a",
+          "language": "zh-cn",
+          "set": "ST32-ST36",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250845195ST32-005.png",
+          "cardSet": "基本卡组 绿色罗罗诺亚·佐罗&黄色尤斯塔斯·基德【STC32&36】",
+          "source": "bandai",
+          "twinOf": "ST32-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST32-005_c6806~zh-cn",
+          "uuid": "ac4e33b0-3df2-58ff-bd0b-8a4e5fb00cf3",
+          "versionId": "ba01ad32-7da0-5400-9786-3809ecad1282",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783303652617ST32-005_01.png",
+          "cardSet": "宣传卡包",
+          "source": "bandai"
         }
       ]
     }

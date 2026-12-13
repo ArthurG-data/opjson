@@ -7,7 +7,9 @@
       "name": "Sanji",
       "names": {
         "en": "Sanji",
-        "ja": "サンジ"
+        "ja": "サンジ",
+        "fr": "Sanji",
+        "zh-cn": "山智"
       },
       "category": "Character",
       "cost": 5,
@@ -28,6 +30,12 @@
         },
         "ja": {
           "effect": "【ドン!!×2】このキャラは【速攻】を得る。\n(このカードは登場したターンにアタックできる)\n【登場時】カード1枚を引き、自分の手札から「サンジ」以外のコスト5以下の特徴《麦わらの一味》を持つキャラカード1枚までを、登場させる。"
+        },
+        "fr": {
+          "effect": "[DON!! x2] Ce Personnage gagne [Initiative].\n(Cette carte peut attaquer durant le tour où elle est jouée.)\n[Jouée] Piochez 1 carte et jouez jusqu'à 1 carte Personnage de type {Équipage de Chapeau de paille} de votre main ayant un coût de 5 ou moins autre que [Sanji]."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×2】此角色获得【速攻】效果。\n（此卡牌在登场的回合中可以进行攻击）\n【登场时】抽取1张卡牌，将我方手牌中最多1张“山智”以外的费用不高于5且拥有《草帽一伙》特征的角色卡牌登场。"
         }
       },
       "keywords": [
@@ -76,6 +84,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST31-001~fr",
+          "uuid": "02ae1d21-5942-5c81-a60c-e4de3cd9f824",
+          "versionId": "10c41916-77d8-5e59-8c91-e8ed9c0eabc5",
+          "language": "fr",
+          "set": "ST31",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST31-001.webp",
+          "cardSet": "DECK POUR DÉBUTANT -ROUGE Monkey D. Luffy- [ST-31]",
+          "source": "bandai",
+          "twinOf": "ST31-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST31-001_c6725~zh-cn",
+          "uuid": "448341b3-8068-59c2-b51b-27b4c289f414",
+          "versionId": "10c41916-77d8-5e59-8c91-e8ed9c0eabc5",
+          "language": "zh-cn",
+          "set": "ST31-ST34",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250856736ST31-001.png",
+          "cardSet": "基本卡组 红色蒙奇·D·路飞&紫色夏洛特·卡塔库栗【STC31&34】",
+          "source": "bandai",
+          "twinOf": "ST31-001",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -86,7 +126,9 @@
       "name": "Jinbe",
       "names": {
         "en": "Jinbe",
-        "ja": "ジンベエ"
+        "ja": "ジンベエ",
+        "fr": "Jinbe",
+        "zh-cn": "甚平"
       },
       "category": "Character",
       "cost": 5,
@@ -108,6 +150,12 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】カード1枚を引き、自分の手札からコスト1の特徴《麦わらの一味》を持つカード1枚までを、登場させる。"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Jouée] Piochez 1 carte et jouez jusqu'à 1 carte de type {Équipage de Chapeau de paille} de votre main ayant un coût de 1."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】抽取1张卡牌，将我方手牌中最多1张费用为1且拥有《草帽一伙》特征的卡牌登场。"
         }
       },
       "keywords": [
@@ -155,6 +203,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST31-002~fr",
+          "uuid": "cb76558d-ebfc-5cc3-9093-b1137a988443",
+          "versionId": "912cc5a6-48f0-5992-9f8d-91fa66e978c8",
+          "language": "fr",
+          "set": "ST31",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST31-002.webp",
+          "cardSet": "DECK POUR DÉBUTANT -ROUGE Monkey D. Luffy- [ST-31]",
+          "source": "bandai",
+          "twinOf": "ST31-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST31-002_c6726~zh-cn",
+          "uuid": "036782ef-a3aa-5c05-a58c-0ad86050cf57",
+          "versionId": "912cc5a6-48f0-5992-9f8d-91fa66e978c8",
+          "language": "zh-cn",
+          "set": "ST31-ST34",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250856736ST31-002.png",
+          "cardSet": "基本卡组 红色蒙奇·D·路飞&紫色夏洛特·卡塔库栗【STC31&34】",
+          "source": "bandai",
+          "twinOf": "ST31-002",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -165,7 +245,9 @@
       "name": "Brook",
       "names": {
         "en": "Brook",
-        "ja": "ブルック"
+        "ja": "ブルック",
+        "fr": "Brook",
+        "zh-cn": "布鲁克"
       },
       "category": "Character",
       "cost": 2,
@@ -186,6 +268,12 @@
         },
         "ja": {
           "effect": "【相手のターン中】自分の付与されているドン!!が合計3枚以上ある場合、このキャラは【ブロッカー】を得て、パワー+3000。\n(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        },
+        "fr": {
+          "effect": "[Tour adverse] Si vous avez un total de 3 cartes DON!! attachées ou plus, ce Personnage gagne [Bloqueur] et +3000 de puissance."
+        },
+        "zh-cn": {
+          "effect": "【对方的回合中】我方合计存在3张或更多被赋予中的咚!!的场合，此角色获得【阻挡者】效果，力量+3000。\n（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）"
         }
       },
       "keywords": [
@@ -233,6 +321,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST31-003~fr",
+          "uuid": "ff4ce074-6fd2-5950-b5e3-2b34623e13b6",
+          "versionId": "1afe7a49-1390-5ad6-9ecc-ae8fe1ca8fdc",
+          "language": "fr",
+          "set": "ST31",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST31-003.webp",
+          "cardSet": "DECK POUR DÉBUTANT -ROUGE Monkey D. Luffy- [ST-31]",
+          "source": "bandai",
+          "twinOf": "ST31-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST31-003_c6727~zh-cn",
+          "uuid": "bb667a89-9fee-5094-a917-0d086f5911cd",
+          "versionId": "1afe7a49-1390-5ad6-9ecc-ae8fe1ca8fdc",
+          "language": "zh-cn",
+          "set": "ST31-ST34",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250856737ST31-003.png",
+          "cardSet": "基本卡组 红色蒙奇·D·路飞&紫色夏洛特·卡塔库栗【STC31&34】",
+          "source": "bandai",
+          "twinOf": "ST31-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST31-003_c6805~zh-cn",
+          "uuid": "49f7e40a-401f-5801-9ac9-ec6a57dae192",
+          "versionId": "86b2ad59-874e-5b90-b4d6-cd5f9c44605e",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783303652613ST31-003_01.png",
+          "cardSet": "宣传卡包",
+          "source": "bandai"
         }
       ]
     },
@@ -243,7 +375,9 @@
       "name": "Monkey.D.Luffy",
       "names": {
         "en": "Monkey.D.Luffy",
-        "ja": "モンキー・Ｄ・ルフィ"
+        "ja": "モンキー・Ｄ・ルフィ",
+        "fr": "Monkey D. Luffy",
+        "zh-cn": "蒙奇·D·路飞"
       },
       "category": "Character",
       "cost": 7,
@@ -264,6 +398,12 @@
         },
         "ja": {
           "effect": "自分の付与されているドン!!が合計3枚以上ある場合、このキャラは【速攻】を得る。\n(このカードは登場したターンにアタックできる)\n【登場時】自分の場の特徴《麦わらの一味》を持つカード1枚につき、相手のキャラ1枚までを、このターン中、パワー-1000。"
+        },
+        "fr": {
+          "effect": "Si vous avez un total de 3 cartes DON!! attachées ou plus, ce Personnage gagne [Initiative].\n(Cette carte peut attaquer durant le tour où elle est jouée.)\n[Jouée] Pour chaque carte de type {Équipage de Chapeau de paille} sur votre terrain, jusqu'à 1 Personnage adverse reçoit −1000 de puissance pour tout le tour."
+        },
+        "zh-cn": {
+          "effect": "我方合计存在3张或更多被赋予中的咚!!的场合，此角色获得【速攻】效果。\n（此卡牌在登场的回合中可以进行攻击）\n【登场时】我方场上每有1张拥有《草帽一伙》特征的卡牌，本回合中，对方最多1张角色力量-1000。"
         }
       },
       "keywords": [
@@ -355,6 +495,66 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST31-004~fr",
+          "uuid": "50fa4872-4c3d-5d44-bac4-b201542258bb",
+          "versionId": "e481a2fe-82f7-54c1-b53e-9d5e089104a2",
+          "language": "fr",
+          "set": "ST31",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST31-004.webp",
+          "cardSet": "DECK POUR DÉBUTANT -ROUGE Monkey D. Luffy- [ST-31]",
+          "source": "bandai",
+          "twinOf": "ST31-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST31-004_p1~fr",
+          "uuid": "041021a2-9326-5d12-b6c4-8570755f6b60",
+          "versionId": "fb00a046-1097-50e1-b33a-6c40be0836fe",
+          "language": "fr",
+          "set": "OP17",
+          "rarity": "SP CARD",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST31-004_p1.webp",
+          "cardSet": "BOOSTER -LES GUERRIERS LES PLUS PUISSANTS AU MONDE- [OP-17]",
+          "source": "bandai",
+          "twinOf": "ST31-004_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST31-004_c6728~zh-cn",
+          "uuid": "5a4ec5b4-28c5-5316-b5ae-ef42cdb1af80",
+          "versionId": "e481a2fe-82f7-54c1-b53e-9d5e089104a2",
+          "language": "zh-cn",
+          "set": "ST31-ST34",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250856737ST31-004.png",
+          "cardSet": "基本卡组 红色蒙奇·D·路飞&紫色夏洛特·卡塔库栗【STC31&34】",
+          "source": "bandai",
+          "twinOf": "ST31-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST31-004_c6990~zh-cn",
+          "uuid": "837258eb-ac05-53af-aa99-7d9c9ec3e350",
+          "versionId": "fc5cf187-40bc-5e51-a375-ab677cd97d09",
+          "language": "zh-cn",
+          "set": "OP17",
+          "rarity": "SP CARD",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/75b9799847054ef1a1f673f151f57982.png",
+          "cardSet": "补充包 最强斗士【OP-17】",
+          "source": "bandai"
         }
       ]
     },
@@ -365,7 +565,9 @@
       "name": "Thousand Sunny",
       "names": {
         "en": "Thousand Sunny",
-        "ja": "サウザンド・サニー号"
+        "ja": "サウザンド・サニー号",
+        "fr": "Thousand Sunny",
+        "zh-cn": "千里·阳光号"
       },
       "category": "Stage",
       "cost": 1,
@@ -381,6 +583,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のデッキの上から5枚を見て、特徴《麦わらの一味》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。\n【起動メイン】このステージをレストにできる：自分の「モンキー・Ｄ・ルフィ」1枚にレストのドン!!1枚までを、付与する。"
+        },
+        "fr": {
+          "effect": "[Jouée] Regardez 5 cartes du dessus de votre deck, révélez jusqu'à 1 carte de type {Équipage de Chapeau de paille} et ajoutez-la à votre main. Puis, placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix.\n[Activation : Principale] Vous pouvez épuiser ce Lieu : Donnez jusqu'à 1 carte DON!! épuisée à 1 de vos [Monkey D. Luffy]."
+        },
+        "zh-cn": {
+          "effect": "【登场时】确认我方卡组最上方的5张卡牌，公开其中最多1张拥有《草帽一伙》特征的卡牌并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方。\n【启动主要】可以将此舞台转为休息状态：赋予我方1张“蒙奇·D·路飞”最多1张休息状态的咚!!。"
         }
       },
       "keywords": [
@@ -423,6 +631,38 @@
           "block": "5",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST31-005.png",
           "cardSet": "スタートデッキ 赤 モンキー・D・ルフィ【ST-31】",
+          "source": "bandai",
+          "twinOf": "ST31-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST31-005~fr",
+          "uuid": "9f39f01f-79a0-54c8-85dc-a34b6a2402bc",
+          "versionId": "b6d1f86e-e98b-507a-b67e-0eb1bcdba723",
+          "language": "fr",
+          "set": "ST31",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST31-005.webp",
+          "cardSet": "DECK POUR DÉBUTANT -ROUGE Monkey D. Luffy- [ST-31]",
+          "source": "bandai",
+          "twinOf": "ST31-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST31-005_c6729~zh-cn",
+          "uuid": "81e890b3-116f-55b2-bec0-02e27683ddfb",
+          "versionId": "b6d1f86e-e98b-507a-b67e-0eb1bcdba723",
+          "language": "zh-cn",
+          "set": "ST31-ST34",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250856737ST31-005.png",
+          "cardSet": "基本卡组 红色蒙奇·D·路飞&紫色夏洛特·卡塔库栗【STC31&34】",
           "source": "bandai",
           "twinOf": "ST31-005",
           "finishes": [

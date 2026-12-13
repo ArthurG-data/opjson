@@ -7,7 +7,9 @@
       "name": "Monkey.D.Luffy",
       "names": {
         "en": "Monkey.D.Luffy",
-        "ja": "モンキー・Ｄ・ルフィ"
+        "ja": "モンキー・Ｄ・ルフィ",
+        "fr": "Monkey D. Luffy",
+        "zh-cn": "蒙奇·D·路飞"
       },
       "category": "Leader",
       "power": 5000,
@@ -23,6 +25,14 @@
         "Alabasta",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "fr": {
+          "effect": "Vous ne pouvez mettre dans votre deck que des cartes de type {Royaume d'Alabasta} selon les règles.\n[En attaquant] Piochez 2 cartes. Puis, à la fin de ce tour, défaussez des cartes de votre main jusqu'à n'en avoir plus que 7."
+        },
+        "zh-cn": {
+          "effect": "规则上，我方只能将拥有《阿拉巴斯坦王国》特征的卡牌放入卡组。\n【攻击时】抽取2张卡牌。之后，当本回合结束时，丢弃手牌直到我方手牌变为7张。"
+        }
+      },
       "printings": [
         {
           "id": "ST37-001",
@@ -57,6 +67,32 @@
           "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-001"
+        },
+        {
+          "id": "ST37-001~fr",
+          "uuid": "3f29dd5d-0534-58cd-ba53-d8576c6c7325",
+          "versionId": "126a2078-dc67-5aeb-87b6-81276d893435",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-001.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-001"
+        },
+        {
+          "id": "ST37-001_c7392~zh-cn",
+          "uuid": "bc3b4de8-829b-585f-9dfd-43be10e33c09",
+          "versionId": "126a2078-dc67-5aeb-87b6-81276d893435",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/65e077adf415446a8d79fe0c90dbafbb/ST37-001.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-001"
         }
       ]
     },
@@ -67,7 +103,9 @@
       "name": "Usopp",
       "names": {
         "en": "Usopp",
-        "ja": "ウソップ"
+        "ja": "ウソップ",
+        "fr": "Usopp",
+        "zh-cn": "撒谎布"
       },
       "category": "Character",
       "cost": 2,
@@ -83,6 +121,14 @@
         "Alabasta",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[En cas de KO] Mettez KO jusqu'à 1 Personnage adverse ayant 2000 de puissance ou moins."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【KO时】将对方最多1张力量不高于2000的角色KO。"
+        }
+      },
       "printings": [
         {
           "id": "ST37-002",
@@ -117,6 +163,32 @@
           "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-002"
+        },
+        {
+          "id": "ST37-002~fr",
+          "uuid": "025b1b0a-785e-561e-af75-2acad3375bda",
+          "versionId": "840be65f-7fed-5759-a43e-21dd64299054",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-002.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-002"
+        },
+        {
+          "id": "ST37-002_c7393~zh-cn",
+          "uuid": "6fc88fda-7072-5807-b446-f3668884193b",
+          "versionId": "840be65f-7fed-5759-a43e-21dd64299054",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/9f194b78a0f94149a34b1e7745cc3612/ST37-002.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-002"
         }
       ]
     },
@@ -127,7 +199,9 @@
       "name": "Sanji",
       "names": {
         "en": "Sanji",
-        "ja": "サンジ"
+        "ja": "サンジ",
+        "fr": "Sanji",
+        "zh-cn": "山智"
       },
       "category": "Character",
       "cost": 2,
@@ -143,6 +217,14 @@
         "Alabasta",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "fr": {
+          "effect": "[Jouée] Si votre Leader est de type {Royaume d'Alabasta}, mettez KO jusqu'à 1 Personnage adverse ayant 4000 de puissance de base ou moins."
+        },
+        "zh-cn": {
+          "effect": "【登场时】我方领袖拥有《阿拉巴斯坦王国》特征的场合，将对方最多1张原本的力量不高于4000的角色KO。"
+        }
+      },
       "printings": [
         {
           "id": "ST37-003",
@@ -177,6 +259,32 @@
           "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-003"
+        },
+        {
+          "id": "ST37-003~fr",
+          "uuid": "f4164556-8e42-548b-9eda-b08d35d43587",
+          "versionId": "f4129ee8-9253-5679-8169-47d9edcc404c",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-003.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-003"
+        },
+        {
+          "id": "ST37-003_c7394~zh-cn",
+          "uuid": "9d387cb1-f27d-5e5f-85fc-441abe0ae20f",
+          "versionId": "f4129ee8-9253-5679-8169-47d9edcc404c",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/4dd89404b0bf4b4e9bd23c032a97e7f3/ST37-003.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-003"
         }
       ]
     },
@@ -187,7 +295,9 @@
       "name": "Tony Tony.Chopper",
       "names": {
         "en": "Tony Tony.Chopper",
-        "ja": "トニートニー・チョッパー"
+        "ja": "トニートニー・チョッパー",
+        "fr": "Tony-Tony Chopper",
+        "zh-cn": "托尼托尼·乔巴"
       },
       "category": "Character",
       "cost": 4,
@@ -238,6 +348,32 @@
           "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-004"
+        },
+        {
+          "id": "ST37-004~fr",
+          "uuid": "8f28f36c-f658-5d5a-894c-44aa50c4a7c0",
+          "versionId": "d9f49a6a-8ed8-53ec-9d05-6aebb12d2292",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-004.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-004"
+        },
+        {
+          "id": "ST37-004_c7395~zh-cn",
+          "uuid": "3ec5e451-a4fa-53be-a15b-187e3a2bcbd9",
+          "versionId": "d9f49a6a-8ed8-53ec-9d05-6aebb12d2292",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/7c966c1ed7b746148094a440562d057a/ST37-004.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-004"
         }
       ]
     },
@@ -248,7 +384,9 @@
       "name": "Nami",
       "names": {
         "en": "Nami",
-        "ja": "ナミ"
+        "ja": "ナミ",
+        "fr": "Nami",
+        "zh-cn": "奈美"
       },
       "category": "Character",
       "cost": 1,
@@ -264,6 +402,14 @@
         "Alabasta",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "fr": {
+          "effect": "[Activation : Principale] Vous pouvez placer ce Personnage dans votre Défausse : Si votre Leader est de type {Royaume d'Alabasta}, jusqu'à 1 Personnage adverse reçoit −2000 de puissance pour tout le tour."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以将此角色放置到废弃区：我方领袖拥有《阿拉巴斯坦王国》特征的场合，本回合中，对方最多1张角色力量-2000。"
+        }
+      },
       "printings": [
         {
           "id": "ST37-005",
@@ -298,6 +444,32 @@
           "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-005"
+        },
+        {
+          "id": "ST37-005~fr",
+          "uuid": "bb899f26-cd96-5964-ac8d-ccb7f7a2a1ce",
+          "versionId": "94bce154-328b-59da-871b-168bbc6ef4b1",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-005.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-005"
+        },
+        {
+          "id": "ST37-005_c7396~zh-cn",
+          "uuid": "73ff4e0b-efbc-5ee8-ab49-bc2bc94a96f2",
+          "versionId": "94bce154-328b-59da-871b-168bbc6ef4b1",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/a37bcb579ed94d85980b5ee110bb7d38/ST37-005.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-005"
         }
       ]
     },
@@ -308,7 +480,9 @@
       "name": "Portgas.D.Ace",
       "names": {
         "en": "Portgas.D.Ace",
-        "ja": "ポートガス・Ｄ・エース"
+        "ja": "ポートガス・Ｄ・エース",
+        "fr": "Portgas D. Ace",
+        "zh-cn": "波特夹斯·D·艾斯"
       },
       "category": "Character",
       "cost": 8,
@@ -323,6 +497,14 @@
         "Alabasta",
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Jouée] Jusqu'à 1 Personnage adverse reçoit −3000 de puissance pour tout le tour."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】本回合中，对方最多1张角色力量-3000。"
+        }
+      },
       "printings": [
         {
           "id": "ST37-006",
@@ -357,6 +539,32 @@
           "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-006"
+        },
+        {
+          "id": "ST37-006~fr",
+          "uuid": "26360398-8751-5ec2-9a9b-9d5dd08d448d",
+          "versionId": "14cd6bfd-4f30-508f-8d0c-e3b0c7d3284d",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-006.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-006"
+        },
+        {
+          "id": "ST37-006_c7397~zh-cn",
+          "uuid": "65de0715-384e-553e-b98f-b7304117721a",
+          "versionId": "14cd6bfd-4f30-508f-8d0c-e3b0c7d3284d",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/8635be5274d44acbbfc9a35474943b6b/ST37-006.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-006"
         }
       ]
     },
@@ -367,7 +575,9 @@
       "name": "Monkey.D.Luffy",
       "names": {
         "en": "Monkey.D.Luffy",
-        "ja": "モンキー・Ｄ・ルフィ"
+        "ja": "モンキー・Ｄ・ルフィ",
+        "fr": "Monkey D. Luffy",
+        "zh-cn": "蒙奇·D·路飞"
       },
       "category": "Character",
       "cost": 7,
@@ -382,6 +592,14 @@
         "Alabasta",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "fr": {
+          "effect": "[Initiative] (Cette carte peut attaquer durant le tour où elle est jouée.)\n[Activation : Principale] [Une fois par tour] Vous pouvez défausser 1 carte de votre main : Annulez les effets de jusqu'à 1 Personnage adverse ayant 10000 de puissance ou moins pour tout le tour."
+        },
+        "zh-cn": {
+          "effect": "【速攻】（此卡牌在登场的回合中可以进行攻击）\n【启动主要】【每回合1次】可以丢弃我方的1张手牌：本回合中，对方最多1张力量不高于10000的角色的效果无效。"
+        }
+      },
       "printings": [
         {
           "id": "ST37-007",
@@ -416,6 +634,32 @@
           "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-007"
+        },
+        {
+          "id": "ST37-007~fr",
+          "uuid": "23961d06-95c2-575c-9e57-542ecedcd88b",
+          "versionId": "c09a58ac-1927-5bba-8b0b-8c074d83f0f6",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-007.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-007"
+        },
+        {
+          "id": "ST37-007_c7398~zh-cn",
+          "uuid": "79d6cf1d-aff9-5cc8-bccc-c00b0f86c80e",
+          "versionId": "c09a58ac-1927-5bba-8b0b-8c074d83f0f6",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/dd244e24870c4f62aa8d9ce09257e3a5/ST37-007.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-007"
         }
       ]
     },
@@ -426,7 +670,9 @@
       "name": "Roronoa Zoro",
       "names": {
         "en": "Roronoa Zoro",
-        "ja": "ロロノア・ゾロ"
+        "ja": "ロロノア・ゾロ",
+        "fr": "Roronoa Zoro",
+        "zh-cn": "罗罗诺亚·佐罗"
       },
       "category": "Character",
       "cost": 2,
@@ -441,6 +687,14 @@
         "Alabasta",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "fr": {
+          "effect": "[DON!! x1] Ce Personnage gagne +1000 de puissance."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×1】此角色的力量+1000。"
+        }
+      },
       "printings": [
         {
           "id": "ST37-008",
@@ -475,6 +729,32 @@
           "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-008"
+        },
+        {
+          "id": "ST37-008~fr",
+          "uuid": "4042cebb-9748-5566-ace1-974f059f9f63",
+          "versionId": "36f6ff2a-b922-5484-855d-44aca83ff582",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-008.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-008"
+        },
+        {
+          "id": "ST37-008_c7399~zh-cn",
+          "uuid": "7d52ae87-d351-531d-902e-b251d98aa8a9",
+          "versionId": "36f6ff2a-b922-5484-855d-44aca83ff582",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/125d4156a45049a8aa9d2682f62ad174/ST37-008.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-008"
         }
       ]
     },
@@ -485,7 +765,9 @@
       "name": "Igaram",
       "names": {
         "en": "Igaram",
-        "ja": "イガラム"
+        "ja": "イガラム",
+        "fr": "Igaram",
+        "zh-cn": "伊格拉姆"
       },
       "category": "Character",
       "cost": 1,
@@ -500,6 +782,14 @@
       "types": [
         "Alabasta"
       ],
+      "texts": {
+        "fr": {
+          "effect": "Si un de vos Personnages de type {Royaume d'Alabasta} devait quitter le terrain à cause d'un effet adverse, vous pouvez placer ce Personnage au-dessous du deck de son propriétaire à la place."
+        },
+        "zh-cn": {
+          "effect": "我方拥有《阿拉巴斯坦王国》特征的角色因对方的效果将要离开场上的场合，可以改为将此角色放回其持有者的卡组最下方，使该角色不离场。"
+        }
+      },
       "printings": [
         {
           "id": "ST37-009",
@@ -534,6 +824,32 @@
           "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-009"
+        },
+        {
+          "id": "ST37-009~fr",
+          "uuid": "52acf44e-19e0-5ac7-94ae-f93386ac2b41",
+          "versionId": "095baef3-5274-5416-bc14-8302246f429a",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-009.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-009"
+        },
+        {
+          "id": "ST37-009_c7400~zh-cn",
+          "uuid": "dc800cce-77e5-5a9d-af30-a578fc249588",
+          "versionId": "095baef3-5274-5416-bc14-8302246f429a",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/580d767aeb6d4755a024d1cd7db8e361/ST37-009.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-009"
         }
       ]
     },
@@ -544,7 +860,9 @@
       "name": "Koza",
       "names": {
         "en": "Koza",
-        "ja": "コーザ"
+        "ja": "コーザ",
+        "fr": "Koza",
+        "zh-cn": "寇沙"
       },
       "category": "Character",
       "cost": 2,
@@ -559,6 +877,14 @@
       "types": [
         "Alabasta"
       ],
+      "texts": {
+        "fr": {
+          "effect": "[Jouée] Piochez 1 carte et défaussez 1 carte de votre main.\n[En cas de KO] Votre adversaire défausse 1 carte de sa main."
+        },
+        "zh-cn": {
+          "effect": "【登场时】抽取1张卡牌，丢弃我方的1张手牌。\n【KO时】对方丢弃其1张手牌。"
+        }
+      },
       "printings": [
         {
           "id": "ST37-010",
@@ -593,6 +919,32 @@
           "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-010"
+        },
+        {
+          "id": "ST37-010~fr",
+          "uuid": "70e4162f-6208-5dd2-85c2-f0b671fff464",
+          "versionId": "899e93a7-b85e-586d-a7e0-62cf7c6040eb",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-010.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-010"
+        },
+        {
+          "id": "ST37-010_c7401~zh-cn",
+          "uuid": "ebeeb7cd-f115-53b8-9949-5e6b6f6309a1",
+          "versionId": "899e93a7-b85e-586d-a7e0-62cf7c6040eb",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/ce010ba3018345b39fecbb809ba6ded6/ST37-010.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-010"
         }
       ]
     },
@@ -603,7 +955,9 @@
       "name": "Smoker",
       "names": {
         "en": "Smoker",
-        "ja": "スモーカー"
+        "ja": "スモーカー",
+        "fr": "Smoker",
+        "zh-cn": "斯摩格"
       },
       "category": "Character",
       "cost": 6,
@@ -653,6 +1007,32 @@
           "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-011"
+        },
+        {
+          "id": "ST37-011~fr",
+          "uuid": "e5bf7ace-d5ff-5f56-a400-cc2cc012f36d",
+          "versionId": "32232a47-3deb-5371-a76c-90ed1149e93a",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-011.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-011"
+        },
+        {
+          "id": "ST37-011_c7402~zh-cn",
+          "uuid": "93020c74-e10a-5236-8c7b-88727c803c4e",
+          "versionId": "32232a47-3deb-5371-a76c-90ed1149e93a",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/5cd9f917742b4708a6a0ba1c45699e75/ST37-011.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-011"
         }
       ]
     },
@@ -663,7 +1043,9 @@
       "name": "Chaka & Pell",
       "names": {
         "en": "Chaka & Pell",
-        "ja": "チャカ＆ペル"
+        "ja": "チャカ＆ペル",
+        "fr": "Chaka et Pell",
+        "zh-cn": "恰卡&佩鲁"
       },
       "category": "Character",
       "cost": 5,
@@ -677,6 +1059,14 @@
       "types": [
         "Alabasta"
       ],
+      "texts": {
+        "fr": {
+          "effect": "[Initiative] (Cette carte peut attaquer durant le tour où elle est jouée.)\n[Attaque adverse] [Une fois par tour] Vous pouvez défausser 1 carte de votre main : Si votre Leader est de type {Royaume d'Alabasta}, ce Personnage devient la cible de l'attaque."
+        },
+        "zh-cn": {
+          "effect": "【速攻】（此卡牌在登场的回合中可以进行攻击）\n【对方的攻击时】【每回合1次】可以丢弃我方的1张手牌：我方领袖拥有《阿拉巴斯坦王国》特征的场合，将攻击对象改为此角色。"
+        }
+      },
       "printings": [
         {
           "id": "ST37-012",
@@ -711,6 +1101,32 @@
           "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-012"
+        },
+        {
+          "id": "ST37-012~fr",
+          "uuid": "3ef0e7d0-244d-5bcf-989e-dc0b12808240",
+          "versionId": "6fcebc26-8ccf-57cb-9d96-b05ee22b6b3b",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-012.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-012"
+        },
+        {
+          "id": "ST37-012_c7403~zh-cn",
+          "uuid": "a712f300-e956-537e-8488-c82c23ce306f",
+          "versionId": "6fcebc26-8ccf-57cb-9d96-b05ee22b6b3b",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/05a3feb5dc4e4e82a29fb3930c84f0dc/ST37-012.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-012"
         }
       ]
     },
@@ -721,7 +1137,9 @@
       "name": "Nefeltari Vivi & Karoo",
       "names": {
         "en": "Nefeltari Vivi & Karoo",
-        "ja": "ネフェルタリ・ビビ＆カルー"
+        "ja": "ネフェルタリ・ビビ＆カルー",
+        "fr": "Nefertari Vivi et Kaloo",
+        "zh-cn": "奈菲特·薇薇&卡鲁"
       },
       "category": "Character",
       "cost": 3,
@@ -737,6 +1155,14 @@
         "Animal",
         "Alabasta"
       ],
+      "texts": {
+        "fr": {
+          "effect": "[En cas de KO] Jouez jusqu'à 1 carte Personnage de votre main ayant un coût de 5 ou moins.\n[Activation : Principale] [Une fois par tour] Vous pouvez défausser 1 carte de votre main : Donnez jusqu'à 1 carte DON!! épuisée à votre Leader ou à 1 de vos Personnages. Puis, si votre adversaire a 5 cartes ou plus dans sa main, il défausse 1 carte de sa main."
+        },
+        "zh-cn": {
+          "effect": "【KO时】将我方手牌中最多1张费用不高于5的角色卡牌登场。\n【启动主要】【每回合1次】可以丢弃我方的1张手牌：赋予我方1张领袖或角色最多1张休息状态的咚!!。之后，对方持有5张或更多手牌的场合，对方丢弃其1张手牌。"
+        }
+      },
       "printings": [
         {
           "id": "ST37-013",
@@ -771,6 +1197,32 @@
           "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-013"
+        },
+        {
+          "id": "ST37-013~fr",
+          "uuid": "54a422d4-08b9-53ae-b24c-d9918dec82fa",
+          "versionId": "3f6915a5-b122-5d5c-8f28-27c2fbe24263",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-013.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-013"
+        },
+        {
+          "id": "ST37-013_c7404~zh-cn",
+          "uuid": "86b15541-7b17-5f98-a67b-275a015e4e29",
+          "versionId": "3f6915a5-b122-5d5c-8f28-27c2fbe24263",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/ef0e09460d384a6db965d7590e2c23bc/ST37-013.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-013"
         }
       ]
     },
@@ -781,7 +1233,9 @@
       "name": "Eyelashes",
       "names": {
         "en": "Eyelashes",
-        "ja": "マツゲ"
+        "ja": "マツゲ",
+        "fr": "Longs-cils",
+        "zh-cn": "睫毛"
       },
       "category": "Character",
       "cost": 1,
@@ -797,6 +1251,14 @@
         "Animal",
         "Alabasta"
       ],
+      "texts": {
+        "fr": {
+          "effect": "Si tous vos Personnages sont de type {Royaume d'Alabasta}, ce Personnage gagne [Bloqueur].\n(Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)"
+        },
+        "zh-cn": {
+          "effect": "我方场上的角色仅为拥有《阿拉巴斯坦王国》特征的角色的场合，此角色获得【阻挡者】效果。\n（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）"
+        }
+      },
       "printings": [
         {
           "id": "ST37-014",
@@ -831,6 +1293,32 @@
           "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-014"
+        },
+        {
+          "id": "ST37-014~fr",
+          "uuid": "f9d0d25f-faa2-5e6c-a615-b2606b516f0d",
+          "versionId": "f57b7f1a-c048-566b-b5a0-b2005576d73a",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-014.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-014"
+        },
+        {
+          "id": "ST37-014_c7405~zh-cn",
+          "uuid": "cd1fe65c-e835-5bb2-9758-20f48dfa3b06",
+          "versionId": "f57b7f1a-c048-566b-b5a0-b2005576d73a",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/5ac7daf2bef64a61acfa236398fd49c9/ST37-014.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-014"
         }
       ]
     },
@@ -841,7 +1329,9 @@
       "name": "You're the One Who's a Minnow!!!",
       "names": {
         "en": "You're the One Who's a Minnow!!!",
-        "ja": "お前の方が 小物だろ!!!"
+        "ja": "お前の方が 小物だろ!!!",
+        "fr": "C'est toi le misérable avorton !!",
+        "zh-cn": "你才是……废物!!!"
       },
       "category": "Event",
       "cost": 1,
@@ -852,6 +1342,16 @@
         "Alabasta",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "fr": {
+          "effect": "[Contre] Si tous vos Personnages sont de type {Royaume d'Alabasta}, jusqu'à 1 de vos Leaders ou Personnages gagne +4000 de puissance pour tout le combat.",
+          "trigger": "[Déclenchement] Placez dans sa Défausse jusqu'à 1 Personnage adverse ayant 5000 de puissance ou moins."
+        },
+        "zh-cn": {
+          "effect": "【反击】我方场上的角色仅为拥有《阿拉巴斯坦王国》特征的角色的场合，本次战斗中，我方最多1张领袖或角色力量+4000。",
+          "trigger": "【触发】将对方最多1张力量不高于5000的角色放置到废弃区。"
+        }
+      },
       "printings": [
         {
           "id": "ST37-015",
@@ -886,6 +1386,32 @@
           "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-015"
+        },
+        {
+          "id": "ST37-015~fr",
+          "uuid": "052bd9bb-ad1e-5bcc-bc0d-715e24f0dd21",
+          "versionId": "f3a8e31f-7389-5ab6-81bc-bbfacb5b0651",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-015.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-015"
+        },
+        {
+          "id": "ST37-015_c7406~zh-cn",
+          "uuid": "698b21d6-a15a-5f72-816e-042a88c99e2c",
+          "versionId": "f3a8e31f-7389-5ab6-81bc-bbfacb5b0651",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/4ef5a8a940b04e5b856a83c22acbd65f/ST37-015.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-015"
         }
       ]
     },
@@ -896,7 +1422,9 @@
       "name": "You Still Don't Get It!!",
       "names": {
         "en": "You Still Don't Get It!!",
-        "ja": "お前は何もわかっちゃいねェ…!!!"
+        "ja": "お前は何もわかっちゃいねェ…!!!",
+        "fr": "Décidément, tu comprends vraiment rien à rien !!",
+        "zh-cn": "你真是什么都不明白啊!!"
       },
       "category": "Event",
       "cost": 1,
@@ -907,6 +1435,14 @@
         "Alabasta",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "fr": {
+          "effect": "[Principale] Si votre Leader est de type {Royaume d'Alabasta}, mettez KO jusqu'à 1 Personnage adverse ayant 3000 de puissance de base ou moins.\n[Contre] Votre Leader gagne +3000 de puissance pour tout le combat."
+        },
+        "zh-cn": {
+          "effect": "【主要】我方领袖拥有《阿拉巴斯坦王国》特征的场合，将对方最多1张原本的力量不高于3000的角色KO。\n【反击】本次战斗中，我方领袖力量+3000。"
+        }
+      },
       "printings": [
         {
           "id": "ST37-016",
@@ -941,6 +1477,32 @@
           "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-016"
+        },
+        {
+          "id": "ST37-016~fr",
+          "uuid": "97728bb4-40bb-5110-89cb-aa2d69aaf543",
+          "versionId": "ddbd2ad8-a57c-5e4c-863d-78d5b81d52a8",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-016.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-016"
+        },
+        {
+          "id": "ST37-016_c7407~zh-cn",
+          "uuid": "b86847c8-46e5-5893-ab15-cb17b89ff20f",
+          "versionId": "ddbd2ad8-a57c-5e4c-863d-78d5b81d52a8",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/a0566451d4eb414ca8370a89db28efd0/ST37-016.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-016"
         }
       ]
     },
@@ -951,7 +1513,9 @@
       "name": "I'm Gonna Defeat You!!!",
       "names": {
         "en": "I'm Gonna Defeat You!!!",
-        "ja": "おれはお前を越えていく!!!!"
+        "ja": "おれはお前を越えていく!!!!",
+        "fr": "Je te surpasserai !!",
+        "zh-cn": "我要超越你!!"
       },
       "category": "Event",
       "cost": 6,
@@ -962,6 +1526,16 @@
         "Alabasta",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "fr": {
+          "effect": "[Principale] Si tous vos Personnages sont de type {Royaume d'Alabasta}, placez dans sa Défausse jusqu'à 1 Personnage adverse ayant 10000 de puissance de base ou moins.",
+          "trigger": "[Déclenchement] Jusqu'à 1 Leader ou Personnage adverse reçoit −3000 de puissance pour tout le tour."
+        },
+        "zh-cn": {
+          "effect": "【主要】我方场上的角色仅为拥有《阿拉巴斯坦王国》特征的角色的场合，将对方最多1张原本的力量不高于10000的角色放置到废弃区。",
+          "trigger": "【触发】本回合中，对方最多1张领袖或角色力量-3000。"
+        }
+      },
       "printings": [
         {
           "id": "ST37-017",
@@ -994,6 +1568,32 @@
           "block": "5",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-017.png",
           "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-017"
+        },
+        {
+          "id": "ST37-017~fr",
+          "uuid": "9fab0622-5e9a-570f-9882-9a8046758645",
+          "versionId": "898cdaf3-d424-5c93-932f-00aa4afdac15",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-017.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-017"
+        },
+        {
+          "id": "ST37-017_c7408~zh-cn",
+          "uuid": "556e323d-b4a5-5f30-a8a3-3361abf011a6",
+          "versionId": "898cdaf3-d424-5c93-932f-00aa4afdac15",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/b6c2eb1ec7014c24b3aad929e1999798/ST37-017.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-017"
         }

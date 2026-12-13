@@ -113,7 +113,9 @@ def identity(kind: str, record: dict) -> str:
     if kind == "printings":
         if record["source"] == "tcgplayer":
             return f"tcgplayer:{products[0]}"
-        return f"bandai:{opjson.language(record)}:{record['id'].removesuffix('~ja')}"
+        lang = opjson.language(record)
+        raw_id = record["id"].removesuffix(f"~{lang}") if lang != "en" else record["id"]
+        return f"bandai:{lang}:{raw_id}"
     return f"tcgplayer:{products[0]}" if products else f"id:{record['id']}"
 
 
@@ -190,18 +192,19 @@ def _stamp(record: dict, after: str, u: str, field: str) -> None:
 
 
 def _versions(files: dict[str, dict]) -> dict[str, dict]:
-    """{version key: {"id": key, "printings": [...]}}: an English printing with its Japanese twin. The key is
-    ``en:<English printing's UUID>``, or ``ja:<Japanese printing's UUID>`` for one with no twin, so it is read
-    after the printings are stamped."""
+    """{version key: {"id": key, "printings": [...]}}: an English printing with its non-English twins. The key is
+    ``en:<English printing's UUID>``, or ``<lang>:<printing's UUID>`` for a non-English printing with no twin,
+    so it is read after the printings are stamped."""
     out: dict[str, dict] = {}
     for body in files.values():
         for card in body["cards"]:
             uuid_of = {p["id"]: p.get("uuid") for p in card["printings"]}
             for p in card["printings"]:
-                if opjson.language(p) == "en":
+                lang = opjson.language(p)
+                if lang == "en":
                     key = f"en:{p.get('uuid')}"
                 else:
-                    key = f"en:{uuid_of.get(p['twinOf'])}" if "twinOf" in p else f"ja:{p.get('uuid')}"
+                    key = f"en:{uuid_of.get(p['twinOf'])}" if "twinOf" in p else f"{lang}:{p.get('uuid')}"
                 out.setdefault(key, {"id": key, "printings": []})["printings"].append(p)
     return out
 

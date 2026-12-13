@@ -7,7 +7,9 @@
       "name": "Eustass\"Captain\"Kid",
       "names": {
         "en": "Eustass\"Captain\"Kid",
-        "ja": "ユースタス・キッド"
+        "ja": "ユースタス・キッド",
+        "ko": "유스타스 키드",
+        "zh-cn": "尤斯塔斯·基德"
       },
       "category": "Leader",
       "power": 5000,
@@ -28,6 +30,12 @@
         },
         "ja": {
           "effect": "【起動メイン】【ターン1回】③(コストエリアのドン!!を指定の数レストにできる)，自分の手札1枚を捨てることができる：このリーダーをアクティブにする。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】③(코스트 에리의 두웅!!을 지정된 수만큼 레스트 할 수 있다), 자신의 패를 1장 버릴 수 있다: 이 리더를 액티브로 한다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要 】【每回合1次】③（可以将费用区中指定数量的咚!!转为休息状态），可以丢弃我方的1张手牌：将此领袖转为活跃状态。"
         }
       },
       "keywords": [
@@ -142,6 +150,50 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST02-001_p1.png",
           "cardSet": "ファミリーデッキセット",
           "source": "bandai"
+        },
+        {
+          "id": "ST02-001~ko",
+          "uuid": "4ff4e5d9-fc02-5d15-84d5-7433746a4b88",
+          "versionId": "98b33e4c-4394-5135-bffd-746ba543fda0",
+          "language": "ko",
+          "set": "ST02",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211052416753",
+          "cardSet": "[STK-02] 스타트 덱 최악의 세대",
+          "source": "bandai",
+          "twinOf": "ST02-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST02-001_c1765~zh-cn",
+          "uuid": "b8705c50-8656-5805-b869-40b7305b86c4",
+          "versionId": "98b33e4c-4394-5135-bffd-746ba543fda0",
+          "language": "zh-cn",
+          "set": "ST02",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722342409ST02-001.png",
+          "cardSet": "基本卡组 超亿的新星们【STC-02】",
+          "source": "bandai",
+          "twinOf": "ST02-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST02-001_c4138~zh-cn",
+          "uuid": "20bfe307-09f7-5438-b72d-07da0a05f840",
+          "versionId": "f2ce3ce7-6b65-5e28-a26b-f94c3241bcb9",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1734597512990ST02-001.jpg",
+          "cardSet": "航海王卡牌对战 2024万代卡牌节限定卡册",
+          "source": "bandai"
         }
       ]
     },
@@ -152,7 +204,9 @@
       "name": "Vito",
       "names": {
         "en": "Vito",
-        "ja": "ヴィト"
+        "ja": "ヴィト",
+        "ko": "비토",
+        "zh-cn": "维特"
       },
       "category": "Character",
       "cost": 3,
@@ -251,6 +305,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST02-002~ko",
+          "uuid": "129ff9c7-1659-55e3-9c75-3b0d9ad1909a",
+          "versionId": "cea7b8d7-ba73-53c0-89a1-762c323b3ff1",
+          "language": "ko",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211052548307",
+          "cardSet": "[STK-02] 스타트 덱 최악의 세대",
+          "source": "bandai",
+          "twinOf": "ST02-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-002_c1766~zh-cn",
+          "uuid": "a9f9b005-18de-5532-8ecc-af956f6ac23a",
+          "versionId": "cea7b8d7-ba73-53c0-89a1-762c323b3ff1",
+          "language": "zh-cn",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722342410ST02-002.png",
+          "cardSet": "基本卡组 超亿的新星们【STC-02】",
+          "source": "bandai",
+          "twinOf": "ST02-002",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -261,7 +347,9 @@
       "name": "Urouge",
       "names": {
         "en": "Urouge",
-        "ja": "ウルージ"
+        "ja": "ウルージ",
+        "ko": "우루지",
+        "zh-cn": "乌鲁吉"
       },
       "category": "Character",
       "cost": 2,
@@ -283,6 +371,12 @@
         },
         "ja": {
           "effect": "【ドン!!×1】自分のキャラが3枚以上いる場合、このキャラのパワー+2000。"
+        },
+        "ko": {
+          "effect": "【두웅!!x1】자신의 캐릭터가 3장 이상일 경우, 이 캐릭터의 파워 +2000."
+        },
+        "zh-cn": {
+          "effect": "【咚‼×1】我方场上存在3张或更多角色的场合，此角色的力量+2000。"
         }
       },
       "keywords": [
@@ -372,6 +466,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST02-003~ko",
+          "uuid": "98b24e40-8606-5599-a039-2fcce6c175e8",
+          "versionId": "b47a20ab-a5b1-56e0-9ba7-5bc89a2d3e65",
+          "language": "ko",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211053046377",
+          "cardSet": "[STK-02] 스타트 덱 최악의 세대",
+          "source": "bandai",
+          "twinOf": "ST02-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-003_c1767~zh-cn",
+          "uuid": "f3cce5d7-871c-5c63-8fc7-a7094776bc67",
+          "versionId": "b47a20ab-a5b1-56e0-9ba7-5bc89a2d3e65",
+          "language": "zh-cn",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722342411ST02-003.png",
+          "cardSet": "基本卡组 超亿的新星们【STC-02】",
+          "source": "bandai",
+          "twinOf": "ST02-003",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -382,7 +508,10 @@
       "name": "Capone\"Gang\"Bege",
       "names": {
         "en": "Capone\"Gang\"Bege",
-        "ja": "カポネ・ベッジ"
+        "ja": "カポネ・ベッジ",
+        "fr": "Capone \"Gang\" Bege",
+        "ko": "카포네 벳지",
+        "zh-cn": "卡彭·班吉"
       },
       "category": "Character",
       "cost": 1,
@@ -403,6 +532,15 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트하고 어택 대상을 이 카드로 할 수 있다)"
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）"
         }
       },
       "keywords": [
@@ -692,6 +830,158 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST02-004_p1~fr",
+          "uuid": "e83feea3-19d7-5ed7-a0f3-40ee7b36e1e8",
+          "versionId": "2be8df1f-308e-56ca-b429-03e76c7e6902",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST02-004_p1.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST02-004_p2~fr",
+          "uuid": "b69f1565-4554-5a26-bec7-2a3ea95e5c9e",
+          "versionId": "f6239cb5-5972-5718-8dd3-17379e00832e",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST02-004_p2.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST02-004_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST02-004_p3~fr",
+          "uuid": "e0a5ff49-d627-5d6c-b2fb-3a232720aa74",
+          "versionId": "2f12ab0f-4932-531e-9342-daba7e19a529",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST02-004_p3.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST02-004_p3",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST02-004_p4~fr",
+          "uuid": "66e41998-030c-5f4c-b967-171d0aa6cf71",
+          "versionId": "6e3496b1-6688-5ab3-9c02-fe3d601e76c9",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST02-004_p4.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST02-004_p4",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST02-004~ko",
+          "uuid": "33b7608f-e06f-5ac2-b115-0a11c24c5976",
+          "versionId": "ce362d8a-e30a-5758-bb4e-3fa77ecc4dea",
+          "language": "ko",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202504090516337269",
+          "cardSet": "[STK-02] 스타트 덱 최악의 세대",
+          "source": "bandai",
+          "twinOf": "ST02-004",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-004_c1768~zh-cn",
+          "uuid": "97caded5-f5a8-59fb-9a52-c70338e0abf0",
+          "versionId": "ce362d8a-e30a-5758-bb4e-3fa77ecc4dea",
+          "language": "zh-cn",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722342412ST02-004.png",
+          "cardSet": "基本卡组 超亿的新星们【STC-02】",
+          "source": "bandai",
+          "twinOf": "ST02-004",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-004_c3393~zh-cn",
+          "uuid": "1f6a38aa-c611-5af2-ae27-373f35858fa1",
+          "versionId": "104075d9-9e1c-5d43-bcd4-47cf2c0d1772",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1722497124602ST02-004_04.png",
+          "cardSet": "豪华卡牌收藏 精选套装 Vol.2",
+          "source": "bandai"
+        },
+        {
+          "id": "ST02-004_c3689~zh-cn",
+          "uuid": "0f428e65-a42f-5a53-97c3-9e5ba66bc311",
+          "versionId": "e33860eb-d467-517d-8621-8ac4dd08dbba",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190569ST02-004_05.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST02-004_c3690~zh-cn",
+          "uuid": "ee87ba64-5d39-5342-8db7-fab73bc2553e",
+          "versionId": "3d46131d-cf9b-5819-9bc4-ce74dc0b9007",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190569ST02-004_06.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST02-004_c3691~zh-cn",
+          "uuid": "014c73d3-777b-5119-8126-154b3418d530",
+          "versionId": "64a2b524-20fd-533d-ab23-fbb5f2c7139a",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190569ST02-004_07.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST02-004_c3692~zh-cn",
+          "uuid": "effd835a-da3e-53ac-a1ab-490c373e44b3",
+          "versionId": "8ebfc082-2873-5630-81c7-8ecffdb9d4a9",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190570ST02-004_08.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
         }
       ]
     },
@@ -702,7 +992,9 @@
       "name": "Killer",
       "names": {
         "en": "Killer",
-        "ja": "キラー"
+        "ja": "キラー",
+        "ko": "킬러",
+        "zh-cn": "基拉"
       },
       "category": "Character",
       "cost": 3,
@@ -726,6 +1018,14 @@
         "ja": {
           "effect": "【登場時】相手のレストのコスト3以下のキャラ1枚までを、KOする。",
           "trigger": "【トリガー】このカードを登場させる。"
+        },
+        "ko": {
+          "effect": "【등장 시】상대의 레스트 상태인 코스트 3 이하인 캐릭터를 1장까지 KO 시킨다.",
+          "trigger": "이 카드를 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】将对方最多1张处于休息状态且费用不高于3的角色KO。",
+          "trigger": "【触发】此卡牌登场。"
         }
       },
       "keywords": [
@@ -839,6 +1139,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST02-005~ko",
+          "uuid": "c2565cc4-442a-5cb7-bb87-baa8f0343e3c",
+          "versionId": "9811b034-9f50-5f47-8881-1f33f05ddc5a",
+          "language": "ko",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211053217929",
+          "cardSet": "[STK-02] 스타트 덱 최악의 세대",
+          "source": "bandai",
+          "twinOf": "ST02-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-005_c1769~zh-cn",
+          "uuid": "ed305cab-ec67-5423-9181-8f695ffa1dab",
+          "versionId": "9811b034-9f50-5f47-8881-1f33f05ddc5a",
+          "language": "zh-cn",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722342412ST02-005.png",
+          "cardSet": "基本卡组 超亿的新星们【STC-02】",
+          "source": "bandai",
+          "twinOf": "ST02-005",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -849,7 +1181,9 @@
       "name": "Koby",
       "names": {
         "en": "Koby",
-        "ja": "コビー"
+        "ja": "コビー",
+        "ko": "코비",
+        "zh-cn": "可比"
       },
       "category": "Character",
       "cost": 4,
@@ -948,6 +1282,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST02-006~ko",
+          "uuid": "719d0673-6680-56b8-9ead-0174d07ac7e2",
+          "versionId": "253e7ce5-a1c0-5384-9c48-7ba3d17ac041",
+          "language": "ko",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211053308289",
+          "cardSet": "[STK-02] 스타트 덱 최악의 세대",
+          "source": "bandai",
+          "twinOf": "ST02-006",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-006_c1770~zh-cn",
+          "uuid": "9c1f3e58-bf5e-5049-8a92-68fce523c6d9",
+          "versionId": "253e7ce5-a1c0-5384-9c48-7ba3d17ac041",
+          "language": "zh-cn",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722342413ST02-006.png",
+          "cardSet": "基本卡组 超亿的新星们【STC-02】",
+          "source": "bandai",
+          "twinOf": "ST02-006",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -958,7 +1324,10 @@
       "name": "Jewelry Bonney",
       "names": {
         "en": "Jewelry Bonney",
-        "ja": "ジュエリー・ボニー"
+        "ja": "ジュエリー・ボニー",
+        "fr": "Jewelry Bonney",
+        "ko": "쥬얼리 보니",
+        "zh-cn": "杰丽·邦妮"
       },
       "category": "Character",
       "cost": 1,
@@ -980,6 +1349,15 @@
         },
         "ja": {
           "effect": "【起動メイン】①(コストエリアのドン!!を指定の数レストにできる)，このキャラをレストにできる：自分のデッキの上から5枚を見て、特徴《超新星》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        },
+        "fr": {
+          "effect": "[Activation : Principale] Vous pouvez épuiser 1 de vos cartes DON!! et ce Personnage : Regardez 5 cartes du dessus de votre deck, révélez jusqu'à 1 carte de type {Supernovae} et ajoutez-la à votre main. Puis, placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix."
+        },
+        "ko": {
+          "effect": "【기동: 메인】①(코스트 에리어의 두웅!!을 지정된 수만큼 레스트 할 수 있다), 이 캐릭터를 레스트 할 수 있다: 자신의 덱 위에서 5장을 보고, 《초신성》 특징을 가진 카드를 1장까지 공개하여 패에 더한다. 그 후, 남은 카드는 원하는 순서대로 덱 맨 아래로 되돌린다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】➀（可以将费用区中指定数量的咚!!转为休息状态），可以将此角色转为休息状态：确认我方卡组最上方的5张卡牌，公开其中最多1张拥有《超新星》特征的卡牌并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方。"
         }
       },
       "keywords": [
@@ -1344,6 +1722,162 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST02-007_p1~fr",
+          "uuid": "ccf98fbf-1ecb-5fde-8592-07a22abd3246",
+          "versionId": "fcec5826-5786-574a-a292-6ca99662d8f8",
+          "language": "fr",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST02-007_p1.webp",
+          "cardSet": "Dash Pack Vol.1",
+          "source": "bandai",
+          "twinOf": "ST02-007_p1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-007_p2~fr",
+          "uuid": "5a16eaf0-fe11-57a2-898b-69148e2c8643",
+          "versionId": "eb4534e0-ac12-5825-984e-204e27e4a8da",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST02-007_p2.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST02-007_r1~fr",
+          "uuid": "3257d58d-7d2a-5aa8-babc-cafc0cd50607",
+          "versionId": "6855098f-781a-5505-9fc8-eeb2b8eb8142",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST02-007_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST02-007_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-007~ko",
+          "uuid": "c7a27dda-6d2b-565a-b027-8e85aff97ee6",
+          "versionId": "c373b595-ed66-50bb-a094-07f76ee23a9f",
+          "language": "ko",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211053395362",
+          "cardSet": "[STK-02] 스타트 덱 최악의 세대",
+          "source": "bandai",
+          "twinOf": "ST02-007",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-007_p1~ko",
+          "uuid": "c9da4d74-1d79-535a-846b-3bf219220081",
+          "versionId": "fcec5826-5786-574a-a292-6ca99662d8f8",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202407120358231258",
+          "cardSet": "【프로모션】 스탠다드 배틀 팩 2024 Vol.2",
+          "source": "bandai",
+          "twinOf": "ST02-007_p1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-007_p2~ko",
+          "uuid": "add7e88f-b949-53be-b195-c8e3d723f5d8",
+          "versionId": "5c141863-137c-5e46-9270-6a4a5ff118f2",
+          "language": "ko",
+          "set": "OP08",
+          "rarity": "SP CARD",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250918_215533_95228f7391",
+          "cardSet": "[OPK-08] 부스터 팩 두 전설",
+          "source": "bandai",
+          "twinOf": "ST02-007_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST02-007_c1771~zh-cn",
+          "uuid": "ec8250c8-6487-5ee9-b610-a45070c5e623",
+          "versionId": "c373b595-ed66-50bb-a094-07f76ee23a9f",
+          "language": "zh-cn",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722342413ST02-007.png",
+          "cardSet": "基本卡组 超亿的新星们【STC-02】",
+          "source": "bandai",
+          "twinOf": "ST02-007",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-007_c1996~zh-cn",
+          "uuid": "be5296f0-512a-56d2-a868-ca86b281a964",
+          "versionId": "ae121bd4-65ef-5ec6-af1c-b3317bc8b667",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1677221882566ST02-007_D.png",
+          "cardSet": "标准对战包Vol.2",
+          "source": "bandai"
+        },
+        {
+          "id": "ST02-007_c3359~zh-cn",
+          "uuid": "8a2420a0-5a1d-5d6f-b6a6-4e8785a22f46",
+          "versionId": "be964925-21bb-5ba5-9e11-18efc54850c4",
+          "language": "zh-cn",
+          "set": "OP08",
+          "rarity": "SP CARD",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1720666299300ST02-007_03.png",
+          "cardSet": "补充包 传说的强者【OPC-08】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST02-007_c5170~zh-cn",
+          "uuid": "dc0c64fb-dccb-53ea-90ef-aaaa7fc5cbe7",
+          "versionId": "169e0f54-4d15-5ab4-b077-94049eae5fbc",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895739ST02-007_04.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST02-007_c5171~zh-cn",
+          "uuid": "932047f3-85f7-5af8-b7e6-c9ac18509ca2",
+          "versionId": "794863e8-0e3a-589b-ae34-191f87ae82e0",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895740ST02-007_05.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -1354,7 +1888,9 @@
       "name": "Scratchmen Apoo",
       "names": {
         "en": "Scratchmen Apoo",
-        "ja": "スクラッチメン・アプー"
+        "ja": "スクラッチメン・アプー",
+        "ko": "스크래치멘 아푸",
+        "zh-cn": "打碟人·阿保"
       },
       "category": "Character",
       "cost": 2,
@@ -1376,6 +1912,12 @@
         },
         "ja": {
           "effect": "【ドン!!×1】【アタック時】相手のドン!!1枚までを、レストにする。"
+        },
+        "ko": {
+          "effect": "【두웅!!x1】【어택 시】상대의 두웅!!을 1장까지 레스트 한다."
+        },
+        "zh-cn": {
+          "effect": "【咚‼×1】【攻击时】将对方最多1张咚‼转为休息状态。"
         }
       },
       "keywords": [
@@ -1689,6 +2231,66 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST02-008~ko",
+          "uuid": "e95c7cd0-4d0e-5021-8b2a-8265cca554fc",
+          "versionId": "b309e179-0f71-52c6-9b8d-20d73e3b6a7a",
+          "language": "ko",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211053475658",
+          "cardSet": "[STK-02] 스타트 덱 최악의 세대",
+          "source": "bandai",
+          "twinOf": "ST02-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-008_p1~ko",
+          "uuid": "78279cfd-749a-5b07-9901-ad4c016ae0e1",
+          "versionId": "bffd3458-bbb6-5087-b3ed-582c344b5f94",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503070533137632",
+          "cardSet": "【프로모션】 스탠다드 배틀 팩 Vol.4",
+          "source": "bandai",
+          "twinOf": "ST02-008_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST02-008_c1772~zh-cn",
+          "uuid": "fdf4e24f-b0d9-5f13-804f-8e209e4bff00",
+          "versionId": "b309e179-0f71-52c6-9b8d-20d73e3b6a7a",
+          "language": "zh-cn",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722342413ST02-008.png",
+          "cardSet": "基本卡组 超亿的新星们【STC-02】",
+          "source": "bandai",
+          "twinOf": "ST02-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-008_c2413~zh-cn",
+          "uuid": "51d4d124-b99d-5946-b14d-0ea7edbf6d2d",
+          "versionId": "cd55022a-c929-5854-af7c-c70511f1b5d8",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1694420979625ST02-008P.png",
+          "cardSet": "标准对战包Vol.4",
+          "source": "bandai"
         }
       ]
     },
@@ -1699,7 +2301,9 @@
       "name": "Trafalgar Law",
       "names": {
         "en": "Trafalgar Law",
-        "ja": "トラファルガー・ロー"
+        "ja": "トラファルガー・ロー",
+        "ko": "트라팔가 로",
+        "zh-cn": "特拉法尔加·罗"
       },
       "category": "Character",
       "cost": 5,
@@ -1721,6 +2325,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のレストのコスト5以下の特徴《超新星》か《ハートの海賊団》を持つキャラ1枚までを、アクティブにする。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 레스트 상태인 코스트 5이하의 《초신성》 또는 《하트 해적단》 특징을 가진 캐릭터를 1장까지 액티브로 한다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】将我方最多1张处于休息状态的费用不高于5且拥有《超新星》或《心脏海盗团》特征的角色转为活跃状态。"
         }
       },
       "keywords": [
@@ -1831,6 +2441,38 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST02-009_r1.png",
           "cardSet": "ファミリーデッキセット",
           "source": "bandai"
+        },
+        {
+          "id": "ST02-009~ko",
+          "uuid": "e915026c-a11e-59bb-a062-b41fc2deceff",
+          "versionId": "de8a794f-dbba-539b-971a-d18c6e4a7240",
+          "language": "ko",
+          "set": "ST02",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211053549517",
+          "cardSet": "[STK-02] 스타트 덱 최악의 세대",
+          "source": "bandai",
+          "twinOf": "ST02-009",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST02-009_c1773~zh-cn",
+          "uuid": "7ebe869e-c531-5c5d-ab2d-b5b0d1c40c25",
+          "versionId": "de8a794f-dbba-539b-971a-d18c6e4a7240",
+          "language": "zh-cn",
+          "set": "ST02",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722342413ST02-009.png",
+          "cardSet": "基本卡组 超亿的新星们【STC-02】",
+          "source": "bandai",
+          "twinOf": "ST02-009",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -1841,7 +2483,9 @@
       "name": "Basil Hawkins",
       "names": {
         "en": "Basil Hawkins",
-        "ja": "バジル・ホーキンス"
+        "ja": "バジル・ホーキンス",
+        "ko": "바질 호킨스",
+        "zh-cn": "巴基尔·霍金斯"
       },
       "category": "Character",
       "cost": 5,
@@ -1862,6 +2506,12 @@
         },
         "ja": {
           "effect": "【ドン!!×1】【ターン1回】【自分のターン中】このキャラが相手のキャラとバトルした場合、このキャラをアクティブにする。"
+        },
+        "ko": {
+          "effect": "【두웅!!x1】【턴 1회】【자신의 턴 동안】이 캐릭터가 상대 캐릭터와 배틀했을 경우, 이 캐릭터를 액티브로 한다."
+        },
+        "zh-cn": {
+          "effect": "【咚‼×1】【我方的回合中】【每回合1次】此角色与对方的角色进行战斗的场合，将此角色转为活跃状态。"
         }
       },
       "keywords": [
@@ -2055,6 +2705,74 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST02-010~ko",
+          "uuid": "d269e9c6-169f-55f6-9ed9-ead1f0e5acf3",
+          "versionId": "db7a54f5-0fdf-5001-9686-3811d0722fd5",
+          "language": "ko",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211054039698",
+          "cardSet": "[STK-02] 스타트 덱 최악의 세대",
+          "source": "bandai",
+          "twinOf": "ST02-010",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-010_p1~ko",
+          "uuid": "d0fc6ce4-3661-5ec2-8149-6323210db061",
+          "versionId": "160a9c00-eca3-53d8-a921-d9917c0457bf",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20251209_122244_500838e5cd",
+          "cardSet": "【프로모션】 프로모션 팩 EX",
+          "source": "bandai"
+        },
+        {
+          "id": "ST02-010_c1774~zh-cn",
+          "uuid": "65139bf3-ef6f-5d79-a3a7-f056431fc633",
+          "versionId": "db7a54f5-0fdf-5001-9686-3811d0722fd5",
+          "language": "zh-cn",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722342414ST02-010.png",
+          "cardSet": "基本卡组 超亿的新星们【STC-02】",
+          "source": "bandai",
+          "twinOf": "ST02-010",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-010_c3378~zh-cn",
+          "uuid": "7a548e89-0588-5b37-9f2c-6ad2ac473376",
+          "versionId": "a86d3255-249b-5652-b628-361c9b4fd2ba",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1722421229500ST02-010_02.png",
+          "cardSet": "中国内地公开赛",
+          "source": "bandai"
+        },
+        {
+          "id": "ST02-010_c3735~zh-cn",
+          "uuid": "f3748079-e8ab-5a7a-afce-accb1dbb18e7",
+          "versionId": "fbb42f57-1046-5e5b-861d-a4ec39f58b7a",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1727243295861ST02-010.png",
+          "cardSet": "锦标赛2024 地区预选赛入场包",
+          "source": "bandai"
         }
       ]
     },
@@ -2065,7 +2783,9 @@
       "name": "Heat",
       "names": {
         "en": "Heat",
-        "ja": "ヒート"
+        "ja": "ヒート",
+        "ko": "히트",
+        "zh-cn": "火特"
       },
       "category": "Character",
       "cost": 2,
@@ -2164,6 +2884,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST02-011~ko",
+          "uuid": "e648875f-61cc-50c4-8fae-9ebf31097226",
+          "versionId": "14a1c203-c792-5688-8ff8-31e7a4801552",
+          "language": "ko",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211054202970",
+          "cardSet": "[STK-02] 스타트 덱 최악의 세대",
+          "source": "bandai",
+          "twinOf": "ST02-011",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-011_c1775~zh-cn",
+          "uuid": "b3deb72e-6af7-5eab-8e92-47a08bc3c01d",
+          "versionId": "14a1c203-c792-5688-8ff8-31e7a4801552",
+          "language": "zh-cn",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722342414ST02-011.png",
+          "cardSet": "基本卡组 超亿的新星们【STC-02】",
+          "source": "bandai",
+          "twinOf": "ST02-011",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -2174,7 +2926,9 @@
       "name": "Bepo",
       "names": {
         "en": "Bepo",
-        "ja": "ベポ"
+        "ja": "ベポ",
+        "ko": "베포",
+        "zh-cn": "贝宝"
       },
       "category": "Character",
       "cost": 1,
@@ -2274,6 +3028,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST02-012~ko",
+          "uuid": "7e613bf4-66d3-53a4-a528-157df9957d42",
+          "versionId": "cb82a797-973d-5271-89e5-0587b1acf98f",
+          "language": "ko",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211054277697",
+          "cardSet": "[STK-02] 스타트 덱 최악의 세대",
+          "source": "bandai",
+          "twinOf": "ST02-012",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-012_c1776~zh-cn",
+          "uuid": "dba41c76-1e5b-5f3f-971c-ea2514a00b32",
+          "versionId": "cb82a797-973d-5271-89e5-0587b1acf98f",
+          "language": "zh-cn",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722342414ST02-012.png",
+          "cardSet": "基本卡组 超亿的新星们【STC-02】",
+          "source": "bandai",
+          "twinOf": "ST02-012",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -2284,7 +3070,9 @@
       "name": "Eustass\"Captain\"Kid",
       "names": {
         "en": "Eustass\"Captain\"Kid",
-        "ja": "ユースタス・キッド"
+        "ja": "ユースタス・キッド",
+        "ko": "유스타스 키드",
+        "zh-cn": "尤斯塔斯·基德"
       },
       "category": "Character",
       "cost": 7,
@@ -2305,6 +3093,12 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【ドン!!×1】【自分のターン終了時】このキャラをアクティブにする。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트하고 어택 대상을 이 카드로 할 수 있다)\n【두웅!!x1】【자신의 턴 종료 시】이 캐릭터를 액티브로 한다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【咚‼×1】【我方的回合结束时】将此角色转为活跃状态。"
         }
       },
       "keywords": [
@@ -2497,6 +3291,66 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST02-013_r1.png",
           "cardSet": "ファミリーデッキセット",
           "source": "bandai"
+        },
+        {
+          "id": "ST02-013~ko",
+          "uuid": "7dddeae4-6813-50e8-a490-67f8e6982edb",
+          "versionId": "1b718807-70b8-573c-a7b7-21e2a16b2c04",
+          "language": "ko",
+          "set": "ST02",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211054359671",
+          "cardSet": "[STK-02] 스타트 덱 최악의 세대",
+          "source": "bandai",
+          "twinOf": "ST02-013",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST02-013_p1~ko",
+          "uuid": "f81b47aa-f70e-54a9-900c-4069c0f56e6d",
+          "versionId": "b7cd71b6-5fb0-5620-9846-faa6881e806c",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202504101138052109",
+          "cardSet": "【프로모션】 스탠다드 배틀 팩 Vol.5&6",
+          "source": "bandai",
+          "twinOf": "ST02-013_p1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-013_c1777~zh-cn",
+          "uuid": "057ced47-b1bd-5db8-886f-cabf028fc569",
+          "versionId": "1b718807-70b8-573c-a7b7-21e2a16b2c04",
+          "language": "zh-cn",
+          "set": "ST02",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722342414ST02-013.png",
+          "cardSet": "基本卡组 超亿的新星们【STC-02】",
+          "source": "bandai",
+          "twinOf": "ST02-013",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST02-013_c2675~zh-cn",
+          "uuid": "15c1493b-4877-54dc-b7e7-e7bc06b594e1",
+          "versionId": "14e1bb98-2fa0-5fff-978b-14b099cbc5e9",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1701311234549ST02-013OP.png",
+          "cardSet": "标准对战包Vol.5",
+          "source": "bandai"
         }
       ]
     },
@@ -2507,7 +3361,9 @@
       "name": "X.Drake",
       "names": {
         "en": "X.Drake",
-        "ja": "X・ドレーク"
+        "ja": "X・ドレーク",
+        "ko": "X 드레이크",
+        "zh-cn": "X・德雷克"
       },
       "category": "Character",
       "cost": 4,
@@ -2530,6 +3386,12 @@
         },
         "ja": {
           "effect": "【ドン!!×1】【自分のターン中】このキャラがレストの場合、自分の特徴《超新星》か《海軍》を持つリーダーとキャラのパワー+1000。"
+        },
+        "ko": {
+          "effect": "【두웅!!x1】【자신의 턴 동안】이 캐릭터가 레스트 상태일 경우, 자신의 《초신성》 또는 《해군》 특징을 가진 리더와 캐릭터 파워 +1000."
+        },
+        "zh-cn": {
+          "effect": "【咚‼×1】【我方的回合中】此角色处于休息状态的场合，我方拥有《超新星》或《海军》特征的领袖和角色力量+1000。"
         }
       },
       "keywords": [
@@ -2648,6 +3510,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST02-014~ko",
+          "uuid": "9e3e1c67-fbe8-52c5-b506-c0db546d35db",
+          "versionId": "4ef584f0-a705-56d8-97fe-f55c22244bf0",
+          "language": "ko",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211054539517",
+          "cardSet": "[STK-02] 스타트 덱 최악의 세대",
+          "source": "bandai",
+          "twinOf": "ST02-014",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-014_c1778~zh-cn",
+          "uuid": "e3818dec-7572-5a9c-9cc1-fbf68245407f",
+          "versionId": "4ef584f0-a705-56d8-97fe-f55c22244bf0",
+          "language": "zh-cn",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722342414ST02-014.png",
+          "cardSet": "基本卡组 超亿的新星们【STC-02】",
+          "source": "bandai",
+          "twinOf": "ST02-014",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -2658,7 +3552,9 @@
       "name": "Scalpel",
       "names": {
         "en": "Scalpel",
-        "ja": "メス"
+        "ja": "メス",
+        "ko": "메스",
+        "zh-cn": "手术刀"
       },
       "category": "Event",
       "cost": 1,
@@ -2677,6 +3573,14 @@
         "ja": {
           "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+2000。その後、自分のドン!!1枚までを、アクティブにする。",
           "trigger": "【トリガー】自分のドン!!2枚までを、アクティブにする。"
+        },
+        "ko": {
+          "effect": "【카운터】이번 배틀 중, 자신의 리더 또는 캐릭터 1까지의 파워 +2000. 그 후, 자신의 두웅!!을 1장까지 액티브로 한다.",
+          "trigger": "자신의 두웅!!을 2장까지 액티브로 한다."
+        },
+        "zh-cn": {
+          "effect": "【反击】本次战斗中，我方最多1张领袖或角色力量+2000。之后，将我方最多1张咚‼转为活跃状态。",
+          "trigger": "【触发】将我方最多2张咚‼转为活跃状态。"
         }
       },
       "keywords": [
@@ -2790,6 +3694,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST02-015~ko",
+          "uuid": "36ecc9b6-52d3-5336-8151-e04a984c4150",
+          "versionId": "5b708330-7e57-53af-a00a-bb8785f75c4d",
+          "language": "ko",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211055033918",
+          "cardSet": "[STK-02] 스타트 덱 최악의 세대",
+          "source": "bandai",
+          "twinOf": "ST02-015",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-015_c1779~zh-cn",
+          "uuid": "49cbdb06-55fd-5ffd-9dc4-f1b46b70787c",
+          "versionId": "5b708330-7e57-53af-a00a-bb8785f75c4d",
+          "language": "zh-cn",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722342415ST02-015.png",
+          "cardSet": "基本卡组 超亿的新星们【STC-02】",
+          "source": "bandai",
+          "twinOf": "ST02-015",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -2800,7 +3736,9 @@
       "name": "Repel",
       "names": {
         "en": "Repel",
-        "ja": "反発"
+        "ja": "反発",
+        "ko": "리펠",
+        "zh-cn": "相斥"
       },
       "category": "Event",
       "cost": 2,
@@ -2817,6 +3755,12 @@
         },
         "ja": {
           "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。その後、自分のドン!!1枚までを、アクティブにする。"
+        },
+        "ko": {
+          "effect": "【카운터】이번 배틀 중, 자신의 리더 또는 캐릭터 1장까지의 파워 +4000. 그 후, 자신의 두웅!!을 1장까지 액티브로 한다."
+        },
+        "zh-cn": {
+          "effect": "【反击】本次战斗中，我方最多1张领袖或角色力量+4000。之后，将我方最多1张咚‼转为活跃状态。"
         }
       },
       "keywords": [
@@ -2929,6 +3873,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST02-016~ko",
+          "uuid": "927d908a-1f6b-5ba6-b769-2e4175fd59a2",
+          "versionId": "576a5291-da2a-58e0-98be-c85aabf40304",
+          "language": "ko",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211055105657",
+          "cardSet": "[STK-02] 스타트 덱 최악의 세대",
+          "source": "bandai",
+          "twinOf": "ST02-016",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-016_c1780~zh-cn",
+          "uuid": "2dcd17d2-3d5d-5d1e-ac88-57111f3f9f7a",
+          "versionId": "576a5291-da2a-58e0-98be-c85aabf40304",
+          "language": "zh-cn",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722342415ST02-016.png",
+          "cardSet": "基本卡组 超亿的新星们【STC-02】",
+          "source": "bandai",
+          "twinOf": "ST02-016",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -2939,7 +3915,9 @@
       "name": "Straw Sword",
       "names": {
         "en": "Straw Sword",
-        "ja": "藁備手刀"
+        "ja": "藁備手刀",
+        "ko": "짚꾸러미 칼",
+        "zh-cn": "稻草备手刀"
       },
       "category": "Event",
       "cost": 2,
@@ -2958,6 +3936,14 @@
         "ja": {
           "effect": "【メイン】相手のキャラ1枚までを、レストにする。",
           "trigger": "【トリガー】自分の手札のコスト2以下の特徴《超新星》を持つカード1枚までを、登場させる。"
+        },
+        "ko": {
+          "effect": "【메인】상대의 캐릭터 1장까지 레스트 한다.",
+          "trigger": "자신의 패에서 코스트 2 이하 《초신성》 특징을 가진 카드를 1장까지 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【主要】将对方最多1张角色转为休息状态。",
+          "trigger": "【触发】我方手牌中最多1张费用不高于2且拥有《超新星》特征的卡牌登场。"
         }
       },
       "keywords": [
@@ -3068,6 +4054,38 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST02-017_r1.png",
           "cardSet": "ファミリーデッキセット",
           "source": "bandai",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-017~ko",
+          "uuid": "3b51add9-37ac-5830-8a4e-bfce49a301ed",
+          "versionId": "813e964a-3ee8-5b28-a9f9-2af1171a6782",
+          "language": "ko",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202403211055177503",
+          "cardSet": "[STK-02] 스타트 덱 최악의 세대",
+          "source": "bandai",
+          "twinOf": "ST02-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST02-017_c1781~zh-cn",
+          "uuid": "4a3cef20-d0aa-5de1-8ac3-91d27742738e",
+          "versionId": "813e964a-3ee8-5b28-a9f9-2af1171a6782",
+          "language": "zh-cn",
+          "set": "ST02",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1669722342415ST02-017.png",
+          "cardSet": "基本卡组 超亿的新星们【STC-02】",
+          "source": "bandai",
+          "twinOf": "ST02-017",
           "finishes": [
             "nonfoil"
           ]

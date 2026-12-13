@@ -7,7 +7,10 @@
       "name": "Uta",
       "names": {
         "en": "Uta",
-        "ja": "ウタ"
+        "ja": "ウタ",
+        "fr": "Uta",
+        "ko": "우타",
+        "zh-cn": "乌塔"
       },
       "category": "Character",
       "cost": 6,
@@ -28,6 +31,15 @@
         },
         "ja": {
           "effect": "手札のこのカードは、自分のパワー10000以上のキャラがいる場合、コスト-4。\n【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        },
+        "fr": {
+          "effect": "Si vous avez un Personnage ayant 10000 de puissance ou plus, réduisez de -4 le coût de cette carte de votre main.\n[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)"
+        },
+        "ko": {
+          "effect": "패의 이 카드는 자신의 파워 10000 이상인 캐릭터가 있을 경우, 코스트 -4.\n【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)"
+        },
+        "zh-cn": {
+          "effect": "我方场上存在力量为10000或更高的角色的场合，手牌中的此卡牌费用-4。\n【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）"
         }
       },
       "keywords": [
@@ -86,6 +98,62 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST23-001_p1.png",
           "cardSet": "プロモーションパックEX Vol.4",
           "source": "bandai"
+        },
+        {
+          "id": "ST23-001~fr",
+          "uuid": "ba824cf4-e5ca-5ad4-8af7-e271536de4d9",
+          "versionId": "7a518c8d-a595-59b1-bf60-e111148b631e",
+          "language": "fr",
+          "set": "ST23",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST23-001.webp",
+          "cardSet": "-ROUGE Shanks- [ST-23]",
+          "source": "bandai",
+          "twinOf": "ST23-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST23-001~ko",
+          "uuid": "abb46331-101a-5769-bd07-35870a827683",
+          "versionId": "7a518c8d-a595-59b1-bf60-e111148b631e",
+          "language": "ko",
+          "set": "ST23",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_191455_0028262d034f4fa581c3acdd6c0b989d",
+          "cardSet": "[STK-23] 스타트 덱 적 샹크스",
+          "source": "bandai",
+          "twinOf": "ST23-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST23-001_c4919~zh-cn",
+          "uuid": "ede2a8e4-5ee3-50a3-bd75-1a50f439f38f",
+          "versionId": "507438ac-2a46-53aa-969c-4d6a9b23fa3b",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797252ST23-001.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
+        },
+        {
+          "id": "ST23-001_c6621~zh-cn",
+          "uuid": "e31ad13c-21ee-5d07-9d1c-9baebcd7858c",
+          "versionId": "3e1cdda7-9c06-531c-9322-7744f53a421e",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1780380979350ST23-001_01.png",
+          "cardSet": "发售纪念赛特典包 Vol.2",
+          "source": "bandai"
         }
       ]
     },
@@ -96,7 +164,10 @@
       "name": "Shanks",
       "names": {
         "en": "Shanks",
-        "ja": "シャンクス"
+        "ja": "シャンクス",
+        "fr": "Shanks",
+        "ko": "샹크스",
+        "zh-cn": "杰克斯"
       },
       "category": "Character",
       "cost": 9,
@@ -117,6 +188,15 @@
         },
         "ja": {
           "effect": "手札のこのカードは、相手の元々のパワー8000以上のキャラがいる場合、コスト-3。\n【登場時】自分のリーダーが特徴《赤髪海賊団》を持つか「ウタ」の場合、自分のリーダーを、次の相手のエンドフェイズ終了時まで、パワー+2000。"
+        },
+        "fr": {
+          "effect": "Si votre adversaire a un Personnage ayant 8000 de puissance de base ou plus, réduisez de -3 le coût de cette carte de votre main.\n[Jouée] Si votre Leader est de type {Équipage du Roux} ou est [Uta], votre Leader gagne +2000 de puissance jusqu'à la fin de la prochaine phase de Fin de votre adversaire."
+        },
+        "ko": {
+          "effect": "패의 이 카드는 상대의 원래 파워가 8000 이상인 캐릭터가 있을 경우, 코스트 -3.\n【등장 시】자신의 리더가 《빨간 머리 해적단》 특징을 가지거나 「우타」인 경우, 다음 상대의 엔드 페이즈 종료 시까지, 자신의 리더의 파워 +2000."
+        },
+        "zh-cn": {
+          "effect": "对方场上存在原本的力量为8000或更高的角色的场合，手牌中的此卡牌费用-3。\n【登场时】我方领袖拥有《红发海盗团》特征或为“乌塔”的场合，直到下个对方的结束阶段结束时为止，我方领袖力量+2000。"
         }
       },
       "keywords": [
@@ -163,6 +243,50 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST23-002~fr",
+          "uuid": "07fc1b12-8349-5d55-9616-5082913173aa",
+          "versionId": "4f086201-8712-506e-a169-a95ada580460",
+          "language": "fr",
+          "set": "ST23",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST23-002.webp",
+          "cardSet": "-ROUGE Shanks- [ST-23]",
+          "source": "bandai",
+          "twinOf": "ST23-002",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST23-002~ko",
+          "uuid": "cc0575c5-88f6-50ea-9449-3f5e09bfb7c6",
+          "versionId": "4f086201-8712-506e-a169-a95ada580460",
+          "language": "ko",
+          "set": "ST23",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_191502_3d733474d5474c8d9a21ab7ff2ad3190",
+          "cardSet": "[STK-23] 스타트 덱 적 샹크스",
+          "source": "bandai",
+          "twinOf": "ST23-002",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST23-002_c4920~zh-cn",
+          "uuid": "9052c7db-1425-55bd-8692-e7f1444540b7",
+          "versionId": "ff071faf-9bd2-5acd-98b7-4350274b8af0",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797253ST23-002.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
         }
       ]
     },
@@ -173,7 +297,10 @@
       "name": "Benn.Beckman",
       "names": {
         "en": "Benn.Beckman",
-        "ja": "ベン・ベックマン"
+        "ja": "ベン・ベックマン",
+        "fr": "Ben Beckmann",
+        "ko": "벤 베크맨",
+        "zh-cn": "本·贝克曼"
       },
       "category": "Character",
       "cost": 4,
@@ -194,6 +321,15 @@
         },
         "ja": {
           "effect": "【登場時】自分の手札1枚を捨てることができる：自分のリーダーが特徴《赤髪海賊団》を持つ場合、相手の元々のパワー4000以下のキャラ1枚までを、KOする。"
+        },
+        "fr": {
+          "effect": "[Jouée] Vous pouvez défausser 1 carte de votre main : Si votre Leader est de type {Équipage du Roux}, mettez KO jusqu'à 1 Personnage adverse ayant 4000 de puissance de base ou moins."
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 패 1장을 버릴 수 있다: 자신의 리더가 《빨간 머리 해적단》 특징을 가진 경우, 상대의 원래 파워가 4000 이하인 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】可以丢弃我方的1张手牌：我方领袖拥有《红发海盗团》特征的场合，将对方最多1张原本的力量不高于4000的角色KO。"
         }
       },
       "keywords": [
@@ -240,6 +376,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST23-003~fr",
+          "uuid": "6c05bf02-9946-5175-9bf4-33786dec4f0f",
+          "versionId": "ef7ab36a-2bf7-5751-963c-dff660045450",
+          "language": "fr",
+          "set": "ST23",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST23-003.webp",
+          "cardSet": "-ROUGE Shanks- [ST-23]",
+          "source": "bandai",
+          "twinOf": "ST23-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST23-003~ko",
+          "uuid": "b0fc5879-1ab8-5d4f-afd8-0884ef059440",
+          "versionId": "ef7ab36a-2bf7-5751-963c-dff660045450",
+          "language": "ko",
+          "set": "ST23",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_191511_e86db952e08b459ab55c9ac676ebfcdb",
+          "cardSet": "[STK-23] 스타트 덱 적 샹크스",
+          "source": "bandai",
+          "twinOf": "ST23-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST23-003_c4921~zh-cn",
+          "uuid": "fe2fa5b4-c6fe-5760-8394-9d4ab64cb753",
+          "versionId": "d3c3b90c-cafe-5c83-8ce7-0bbb03bbba9f",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797254ST23-003.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
         }
       ]
     },
@@ -250,7 +430,10 @@
       "name": "Monkey.D.Luffy",
       "names": {
         "en": "Monkey.D.Luffy",
-        "ja": "モンキー・Ｄ・ルフィ"
+        "ja": "モンキー・Ｄ・ルフィ",
+        "fr": "Monkey D. Luffy",
+        "ko": "몽키 D. 루피",
+        "zh-cn": "蒙奇·D·路飞"
       },
       "category": "Character",
       "cost": 1,
@@ -273,6 +456,15 @@
         },
         "ja": {
           "effect": "【起動メイン】自分のドン‼1枚とこのキャラをレストにできる：相手のキャラ1枚までを、このターン中、パワー-1000。"
+        },
+        "fr": {
+          "effect": "[Activation : Principale] Vous pouvez épuiser 1 de vos cartes DON!! et ce Personnage : Jusqu'à 1 Personnage adverse perd -1000 de puissance pour tout le tour."
+        },
+        "ko": {
+          "effect": "【기동: 메인】자신의 두웅!! 1장과 이 캐릭터를 레스트할 수 있다: 이번 턴 동안, 상대의 캐릭터 1장까지의 파워 -1000."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以将我方的1张咚!!和此角色转为休息状态：本回合中，对方最多1张角色力量-1000。"
         }
       },
       "keywords": [
@@ -351,6 +543,78 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST23-004~fr",
+          "uuid": "cef3ea38-bed6-5617-9b21-0b3b9a7d54ea",
+          "versionId": "b667ae43-d156-5507-9478-9559daba43b0",
+          "language": "fr",
+          "set": "ST23",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST23-004.webp",
+          "cardSet": "-ROUGE Shanks- [ST-23]",
+          "source": "bandai",
+          "twinOf": "ST23-004",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST23-004_r1~fr",
+          "uuid": "47fac7ff-86c4-5bd9-823c-d6a068eedf49",
+          "versionId": "61635f82-e2e4-5ded-b7e3-eb222d7abd94",
+          "language": "fr",
+          "set": "ST31",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST23-004_r1.webp",
+          "cardSet": "DECK POUR DÉBUTANT -ROUGE Monkey D. Luffy- [ST-31]",
+          "source": "bandai",
+          "twinOf": "ST23-004_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST23-004~ko",
+          "uuid": "0e8ba4e4-96c9-52c6-a576-6771de02869e",
+          "versionId": "b667ae43-d156-5507-9478-9559daba43b0",
+          "language": "ko",
+          "set": "ST23",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_193416_24a1971d07ad412d95c086b74ea69a68",
+          "cardSet": "[STK-23] 스타트 덱 적 샹크스",
+          "source": "bandai",
+          "twinOf": "ST23-004",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST23-004_c4922~zh-cn",
+          "uuid": "cb6bae72-83b2-5572-9980-42e30c7bf813",
+          "versionId": "eb9fa664-9fd2-59e0-86e1-576924900b20",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797255ST23-004.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
+        },
+        {
+          "id": "ST23-004_c6724~zh-cn",
+          "uuid": "defe4c1e-7cb6-5a00-8a59-973b38426365",
+          "versionId": "a4b5efd6-f9e3-571a-b2b9-157ccce6effe",
+          "language": "zh-cn",
+          "set": "ST31-ST34",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250856736ST23-004_01.png",
+          "cardSet": "基本卡组 红色蒙奇·D·路飞&紫色夏洛特·卡塔库栗【STC31&34】",
+          "source": "bandai"
         }
       ]
     },
@@ -361,7 +625,10 @@
       "name": "Yasopp",
       "names": {
         "en": "Yasopp",
-        "ja": "ヤソップ"
+        "ja": "ヤソップ",
+        "fr": "Yasopp",
+        "ko": "야솝",
+        "zh-cn": "耶稣布"
       },
       "category": "Character",
       "cost": 1,
@@ -382,6 +649,15 @@
         },
         "ja": {
           "effect": "【起動メイン】【ターン1回】自分のリーダーかキャラ1枚にレストのドン!!1枚までを、付与する。"
+        },
+        "fr": {
+          "effect": "[Activation : Principale] [Une fois par tour] Donnez jusqu'à 1 carte DON!! épuisée à votre Leader ou à 1 de vos Personnages."
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】자신의 리더 또는 캐릭터 1장에게 레스트 상태인 두웅!!을 1장까지 부여한다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】【每回合1次】赋予我方1张领袖或角色最多1张休息状态的咚!!。"
         }
       },
       "keywords": [
@@ -429,6 +705,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST23-005~fr",
+          "uuid": "270273f7-56ab-56cb-bb63-980edcf525a1",
+          "versionId": "968ad90b-1193-52bc-9ef2-21e9f13a030c",
+          "language": "fr",
+          "set": "ST23",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST23-005.webp",
+          "cardSet": "-ROUGE Shanks- [ST-23]",
+          "source": "bandai",
+          "twinOf": "ST23-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST23-005~ko",
+          "uuid": "bb01de8e-f532-59c1-ad3e-cf40d2082306",
+          "versionId": "968ad90b-1193-52bc-9ef2-21e9f13a030c",
+          "language": "ko",
+          "set": "ST23",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_191526_78d94bbca19d44ad9c4382aab03cafdf",
+          "cardSet": "[STK-23] 스타트 덱 적 샹크스",
+          "source": "bandai",
+          "twinOf": "ST23-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST23-005_c4923~zh-cn",
+          "uuid": "ffb21fa8-7514-54c7-b48d-f06bce66f84b",
+          "versionId": "e7e5d96b-c11d-581b-9333-6e80d75151a4",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797255ST23-005.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
         }
       ]
     }

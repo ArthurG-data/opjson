@@ -7,7 +7,10 @@
       "name": "Uta",
       "names": {
         "en": "Uta",
-        "ja": "ウタ"
+        "ja": "ウタ",
+        "fr": "Uta",
+        "ko": "우타",
+        "zh-cn": "乌塔"
       },
       "category": "Leader",
       "power": 5000,
@@ -27,6 +30,15 @@
         },
         "ja": {
           "effect": "【ドン!!×1】【アタック時】【ターン1回】自分のデッキの上から1枚を公開し、特徴《FILM》を持つカード1枚までを、手札に加える。その後、残りをデッキの下に置く。"
+        },
+        "fr": {
+          "effect": "[DON!! x1] [En attaquant] [Une fois par tour] Révélez 1 carte du dessus de votre deck, ajoutez à votre main jusqu'à 1 carte de type {FILM}. Puis, placez les cartes restantes au-dessous de votre deck."
+        },
+        "ko": {
+          "effect": "【두웅!!×1】【어택 시】【턴 1회】자신의 덱 위에서 1장을 공개하고 《FILM》 특징을 가진 카드를 1장까지 패에 더한다. 그 후, 남은 카드를 덱 맨 아래로 되돌린다."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×1】【攻击时】【每回合1次】公开我方卡组最上方的1张卡牌，并将最多1张拥有《FILM》特征的卡牌加入手牌。之后，将剩余的卡牌放回卡组最下方。"
         }
       },
       "keywords": [
@@ -115,6 +127,61 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST11-001_p1~fr",
+          "uuid": "19cf65ff-a32d-5a4d-8698-c3377c53b700",
+          "versionId": "18f7f286-8dc0-521c-95f0-fb40a87e4716",
+          "language": "fr",
+          "set": "ST16",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST11-001_p1.webp",
+          "cardSet": "-VERT Uta- [ST-16]",
+          "source": "bandai",
+          "twinOf": "ST11-001_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST11-001~ko",
+          "uuid": "2702d164-6df9-5197-b934-713329f313c1",
+          "versionId": "191d5ef9-4528-56b1-b99d-9b269150df10",
+          "language": "ko",
+          "set": "ST11",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200612133700",
+          "cardSet": "[STK-11] 스타트 덱 Side 우타",
+          "source": "bandai",
+          "twinOf": "ST11-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST11-001_p1~ko",
+          "uuid": "d3491ded-0284-5ff7-a0cb-35d2c29531db",
+          "versionId": "89b7cac7-a2e8-5d2f-b9b4-e6bf559b4dce",
+          "language": "ko",
+          "set": "P",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_101632_983ddfbdfb",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
+          "source": "bandai"
+        },
+        {
+          "id": "ST11-001_c2681~zh-cn",
+          "uuid": "45a54fb3-4c8a-5be1-9b19-c9ff516b3de0",
+          "versionId": "e59327ae-7571-5120-8fe8-6327368db646",
+          "language": "zh-cn",
+          "set": "CN-TRAINING",
+          "rarity": "L",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1732686447054ST11-001_01.png",
+          "cardSet": "豪华训练套装",
+          "source": "bandai"
         }
       ]
     },
@@ -125,7 +192,9 @@
       "name": "Uta",
       "names": {
         "en": "Uta",
-        "ja": "ウタ"
+        "ja": "ウタ",
+        "ko": "우타",
+        "zh-cn": "乌塔"
       },
       "category": "Character",
       "cost": 3,
@@ -147,6 +216,12 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【自分のターン終了時】自分の手札からイベント1枚を捨てることができる：自分の特徴《FILM》を持つキャラ1枚までを、アクティブにする。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【자신의 턴 종료 시】자신의 패에서 이벤트 1장을 버릴 수 있다: 자신의 《FILM》 특징을 가진 캐릭터를 1장까지 액티브로 한다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【我方的回合结束时】可以丢弃我方手牌中的1张事件：将我方最多1张拥有《FILM》特征的角色转为活跃状态。"
         }
       },
       "keywords": [
@@ -194,6 +269,34 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST11-002~ko",
+          "uuid": "67dff083-8fd9-5738-92c1-1d83c126dfae",
+          "versionId": "b4ec66fe-2415-5353-9b2e-2caf069dd63b",
+          "language": "ko",
+          "set": "ST11",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200612257407",
+          "cardSet": "[STK-11] 스타트 덱 Side 우타",
+          "source": "bandai",
+          "twinOf": "ST11-002",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST11-002_c2682~zh-cn",
+          "uuid": "e5cef522-0928-5a9f-ba1d-b0caa7abe870",
+          "versionId": "21097eb4-0ea6-55f0-a0e3-ff3845433f5d",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855503752ST11-002.png",
+          "cardSet": "特别宣传包-乌塔",
+          "source": "bandai"
         }
       ]
     },
@@ -204,7 +307,10 @@
       "name": "Backlight",
       "names": {
         "en": "Backlight",
-        "ja": "逆光"
+        "ja": "逆光",
+        "fr": "À contre-jour",
+        "ko": "역광",
+        "zh-cn": "逆光"
       },
       "category": "Event",
       "cost": 2,
@@ -221,6 +327,15 @@
         },
         "ja": {
           "effect": "【メイン】自分のリーダーが「ウタ」の場合、以下から1つを選ぶ。\n・相手のコスト5以下のキャラ1枚までを、レストにする。\n・相手のレストのコスト5以下のキャラ1枚までを、KOする。"
+        },
+        "fr": {
+          "effect": "[Principale] Si votre Leader est [Uta], effectuez l'un des choix suivants :\n• Épuisez jusqu'à 1 Personnage adverse ayant un coût de 5 ou moins.\n• Mettez KO jusqu'à 1 Personnage adverse épuisé ayant un coût de 5 ou moins."
+        },
+        "ko": {
+          "effect": "【메인】자신의 리더가 「우타」인 경우, 아래에서 하나를 선택한다.\n・상대의 코스트 5 이하인 캐릭터를 1장까지 레스트로 한다.\n・상대의 레스트 상태이고 코스트 5 이하인 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "【主要】我方领袖为“乌塔”的场合，选择以下的1项。\n・将对方最多1张费用不高于5的角色转为休息状态。\n・将对方最多1张处于休息状态且费用不高于5的角色KO。"
         }
       },
       "keywords": [
@@ -381,6 +496,62 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST11-003_p1~fr",
+          "uuid": "15f0d118-dbcc-5a83-a4a1-9924c7cf4017",
+          "versionId": "129b4aca-6ebe-5270-b114-a0c459941dff",
+          "language": "fr",
+          "set": "ST16",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST11-003_p1.webp",
+          "cardSet": "-VERT Uta- [ST-16]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST11-003~ko",
+          "uuid": "95e941da-08dc-5298-80c0-e2e20807d67a",
+          "versionId": "3b53d618-4b7f-522e-80c8-15269370436f",
+          "language": "ko",
+          "set": "ST11",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200612501906",
+          "cardSet": "[STK-11] 스타트 덱 Side 우타",
+          "source": "bandai",
+          "twinOf": "ST11-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST11-003_p1~ko",
+          "uuid": "8b0c8ad3-e7f2-5f76-95b5-ceb775afb237",
+          "versionId": "e66b7422-9151-5f01-8459-88b812b894d3",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102037_2e6838bb70",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
+          "source": "bandai",
+          "twinOf": "ST11-003_p1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST11-003_c2683~zh-cn",
+          "uuid": "5aa8ba16-e54f-55b5-acaa-4d780ded737b",
+          "versionId": "103d8860-880a-5b95-94fb-148ed4e27d9a",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855503753ST11-003.png",
+          "cardSet": "特别宣传包-乌塔",
+          "source": "bandai"
         }
       ]
     },
@@ -391,7 +562,10 @@
       "name": "New Genesis",
       "names": {
         "en": "New Genesis",
-        "ja": "新時代"
+        "ja": "新時代",
+        "fr": "Nouvelle ère",
+        "ko": "신시대",
+        "zh-cn": "新纪元"
       },
       "category": "Event",
       "cost": 1,
@@ -408,6 +582,15 @@
         },
         "ja": {
           "effect": "【メイン】自分のリーダーが「ウタ」の場合、自分のデッキの上から3枚を見て、「新時代」以外の特徴《FILM》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置き、自分のドン!!1枚までを、アクティブにする。"
+        },
+        "fr": {
+          "effect": "[Principale] Si votre Leader est [Uta], regardez 3 cartes du dessus de votre deck, révélez jusqu'à 1 carte de type {FILM} autre que [Nouvelle ère] et ajoutez-la à votre main. Puis, placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix et redressez jusqu'à 1 de vos cartes DON!!."
+        },
+        "ko": {
+          "effect": "【메인】자신의 리더가 「우타」인 경우, 자신의 덱 위에서 3장을 보고, 「신시대」 이외의 《FILM》 특징을 가진 카드를 1장까지 공개하고 패에 더한다. 그 후, 남은 카드를 원하는 순서대로 덱 맨 아래로 되돌리고, 자신의 두웅!!을 1장까지 액티브로 한다."
+        },
+        "zh-cn": {
+          "effect": "【主要】我方领袖为“乌塔”的场合，确认我方卡组最上方的3张卡牌，公开其中最多1张“新纪元”以外的拥有《FILM》特征的卡牌并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方，并将我方最多1张咚!!转为活跃状态。"
         }
       },
       "keywords": [
@@ -540,6 +723,62 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST11-004_p1~fr",
+          "uuid": "ec18fb1c-70d4-571a-8fdb-1c19e2c6484b",
+          "versionId": "2833bfbf-bac9-5e8a-b0b4-9569894252fe",
+          "language": "fr",
+          "set": "ST16",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST11-004_p1.webp",
+          "cardSet": "-VERT Uta- [ST-16]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST11-004~ko",
+          "uuid": "14cade2c-e6da-5a13-8c41-c5aaaec22657",
+          "versionId": "4aeb0f7e-10d8-52e0-b06a-bd61d3bbef5e",
+          "language": "ko",
+          "set": "ST11",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200613053718",
+          "cardSet": "[STK-11] 스타트 덱 Side 우타",
+          "source": "bandai",
+          "twinOf": "ST11-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST11-004_p1~ko",
+          "uuid": "c1f195c9-b9a0-5962-907d-d99140fec4c8",
+          "versionId": "737d23f7-acd0-517d-9f90-476e48d0081f",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102058_dae11c198a",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
+          "source": "bandai",
+          "twinOf": "ST11-004_p1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST11-004_c2684~zh-cn",
+          "uuid": "828dcfb2-1106-5fc7-83bc-f4609d7558cf",
+          "versionId": "f9551387-06e6-54bc-a8dc-803e900a5d42",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855503754ST11-004.png",
+          "cardSet": "特别宣传包-乌塔",
+          "source": "bandai"
         }
       ]
     },
@@ -550,7 +789,10 @@
       "name": "I'm invincible",
       "names": {
         "en": "I'm invincible",
-        "ja": "私は最強"
+        "ja": "私は最強",
+        "fr": "Je suis la plus forte",
+        "ko": "나는 최강",
+        "zh-cn": "我是最强"
       },
       "category": "Event",
       "cost": 3,
@@ -569,6 +811,18 @@
         "ja": {
           "effect": "【メイン】自分のリーダーの「ウタ」1枚までを、アクティブにする。",
           "trigger": "【トリガー】自分のリーダーかキャラ1枚までを、このターン中、パワー+1000。"
+        },
+        "fr": {
+          "effect": "[Principale] Redressez jusqu'à 1 de vos Leaders [Uta].",
+          "trigger": "[Déclenchement] Jusqu'à 1 de vos Leaders ou Personnages gagne +1000 de puissance pour tout le tour."
+        },
+        "ko": {
+          "effect": "【메인】자신의 리더 「우타」를 1장까지 액티브로 한다.",
+          "trigger": "이번 턴 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +1000."
+        },
+        "zh-cn": {
+          "effect": "【主要】将我方最多1张领袖“乌塔”转为活跃状态。",
+          "trigger": "【触发】本回合中，我方最多1张领袖或角色的力量+1000。"
         }
       },
       "keywords": [
@@ -702,6 +956,62 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST11-005_p1~fr",
+          "uuid": "81603db1-8f33-5e84-9f05-a0a6a47ae2c1",
+          "versionId": "094ad113-410d-5934-87e6-732afcba3ffa",
+          "language": "fr",
+          "set": "ST16",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST11-005_p1.webp",
+          "cardSet": "-VERT Uta- [ST-16]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST11-005~ko",
+          "uuid": "47dc38dc-3593-5973-917f-eb2e4d94c8b6",
+          "versionId": "4d4fad3c-9f14-5a49-b108-9c481ee12c55",
+          "language": "ko",
+          "set": "ST11",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200613218229",
+          "cardSet": "[STK-11] 스타트 덱 Side 우타",
+          "source": "bandai",
+          "twinOf": "ST11-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST11-005_p1~ko",
+          "uuid": "5798bdfb-72e4-5c50-babc-f0325f780eae",
+          "versionId": "d3274f45-a8e3-5780-b7a6-3b41c0ceb0f8",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102109_6458d1d56a",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
+          "source": "bandai",
+          "twinOf": "ST11-005_p1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST11-005_c2685~zh-cn",
+          "uuid": "5239eb59-adbe-5fac-8427-81fc8aa1ca38",
+          "versionId": "a98309f6-6ad6-5876-be9c-d0f96d332dbb",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855503755ST11-005.png",
+          "cardSet": "特别宣传包-乌塔",
+          "source": "bandai"
         }
       ]
     }

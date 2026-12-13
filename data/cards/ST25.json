@@ -7,7 +7,10 @@
       "name": "Alvida",
       "names": {
         "en": "Alvida",
-        "ja": "アルビダ"
+        "ja": "アルビダ",
+        "fr": "Alvida",
+        "ko": "알비다",
+        "zh-cn": "爱比达"
       },
       "category": "Character",
       "cost": 4,
@@ -28,6 +31,15 @@
         },
         "ja": {
           "effect": "自分の元々のコスト5以上のキャラが2枚以上いる場合、このキャラのコスト+1。\n【登場時】自分のリーダーが「バギー」の場合、カード3枚を引き、自分の手札2枚を捨てる。"
+        },
+        "fr": {
+          "effect": "Si vous avez 2 Personnages ou plus ayant un coût de base de 5 ou plus, augmentez de +1 le coût de ce Personnage.\n[Jouée] Si votre Leader est [Baggy], piochez 3 cartes et défaussez 2 cartes de votre main."
+        },
+        "ko": {
+          "effect": "자신의 원래 코스트가 5 이상인 캐릭터가 2장 이상인 경우, 이 캐릭터의 코스트 +1.\n【등장 시】자신의 리더가 「버기」인 경우, 카드를 3장 뽑고, 자신의 패 2장을 버린다."
+        },
+        "zh-cn": {
+          "effect": "我方场上存在2张或更多原本的费用为5或更高的角色的场合，此角色的费用+1。\n【登场时】我方领袖为“巴奇”的场合，抽取3张卡牌，丢弃我方的2张手牌。"
         }
       },
       "keywords": [
@@ -74,6 +86,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST25-001~fr",
+          "uuid": "a372dcba-32b1-5e2b-929e-f4d564525100",
+          "versionId": "e6ac7b4f-1844-5a01-aea9-6f9688ddf3df",
+          "language": "fr",
+          "set": "ST25",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST25-001.webp",
+          "cardSet": "-BLEU Baggy- [ST-25]",
+          "source": "bandai",
+          "twinOf": "ST25-001",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST25-001~ko",
+          "uuid": "cde1713b-d9bd-58fc-bb01-c6cae734ff2a",
+          "versionId": "e6ac7b4f-1844-5a01-aea9-6f9688ddf3df",
+          "language": "ko",
+          "set": "ST25",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_192134_8b5b934f90254e51af1b9ebca5a9c260",
+          "cardSet": "[STK-25] 스타트 덱 청 버기",
+          "source": "bandai",
+          "twinOf": "ST25-001",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST25-001_c4929~zh-cn",
+          "uuid": "f0e12dc7-4078-5c6a-bd64-336b2fe82e2c",
+          "versionId": "ff0f43ce-cfcf-55bd-b7c1-a76b4db8d9f4",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797258ST25-001.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
         }
       ]
     },
@@ -84,7 +140,10 @@
       "name": "Cabaji",
       "names": {
         "en": "Cabaji",
-        "ja": "カバジ"
+        "ja": "カバジ",
+        "fr": "Cabaji",
+        "ko": "캐버디",
+        "zh-cn": "卡巴奇"
       },
       "category": "Character",
       "cost": 4,
@@ -105,6 +164,15 @@
         },
         "ja": {
           "effect": "自分の元々のコスト5以上のキャラが2枚以上いる場合、このキャラは【ブロッカー】を得て、コスト+1。\n(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【相手のターン中】このキャラのパワー+5000。"
+        },
+        "fr": {
+          "effect": "Si vous avez 2 Personnages ou plus ayant un coût de base de 5 ou plus, ce Personnage gagne [Bloqueur] ; augmentez de +1 le coût de ce Personnage.\n(Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Tour adverse] Ce Personnage gagne +5000 de puissance."
+        },
+        "ko": {
+          "effect": "자신의 원래 코스트 5 이상인 캐릭터가 2장 이상인 경우, 이 캐릭터는 【블로커】를 얻고, 코스트 +1.\n(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【상대의 턴 동안】이 캐릭터의 파워 +5000."
+        },
+        "zh-cn": {
+          "effect": "我方场上存在2张或更多原本的费用为5或更高的角色的场合，此角色获得【阻挡者】效果，费用+1。\n（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【对方的回合中】此角色的力量+5000。"
         }
       },
       "keywords": [
@@ -152,6 +220,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST25-002~fr",
+          "uuid": "1aca0c4b-50ae-547c-99cd-63081b21a72f",
+          "versionId": "6084830b-a901-5035-b4bd-5ac993a2d96a",
+          "language": "fr",
+          "set": "ST25",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST25-002.webp",
+          "cardSet": "-BLEU Baggy- [ST-25]",
+          "source": "bandai",
+          "twinOf": "ST25-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST25-002~ko",
+          "uuid": "cb199eb3-bf3a-5e48-907e-c015a94dfb50",
+          "versionId": "6084830b-a901-5035-b4bd-5ac993a2d96a",
+          "language": "ko",
+          "set": "ST25",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_192141_63e9531a1e49480fb5be09a26305bac6",
+          "cardSet": "[STK-25] 스타트 덱 청 버기",
+          "source": "bandai",
+          "twinOf": "ST25-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST25-002_c4930~zh-cn",
+          "uuid": "8a117a45-25af-57f6-91f1-1ab9369c13bf",
+          "versionId": "94b4896c-0037-523c-939b-8c7c0f44bc75",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797258ST25-002.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
         }
       ]
     },
@@ -162,7 +274,10 @@
       "name": "Crocodile & Mihawk",
       "names": {
         "en": "Crocodile & Mihawk",
-        "ja": "クロコダイル＆ミホーク"
+        "ja": "クロコダイル＆ミホーク",
+        "fr": "Crocodile et Mihawk",
+        "ko": "크로커다일 & 미호크",
+        "zh-cn": "克洛克达尔&米霍克"
       },
       "category": "Character",
       "cost": 8,
@@ -184,6 +299,15 @@
         },
         "ja": {
           "effect": "【登場時】カード2枚を引き、自分の手札1枚を捨てる。その後、自分の手札からコスト4以下の特徴《クロスギルド》を持つキャラカード1枚までを、登場させる。\n【ターン1回】自分の特徴《クロスギルド》を持つキャラが相手の効果で場を離れる場合、代わりに自分の手札1枚を捨てることができる。"
+        },
+        "fr": {
+          "effect": "[Jouée] Piochez 2 cartes et défaussez 1 carte de votre main. Puis, jouez jusqu'à 1 carte Personnage de type {Cross Guild} de votre main ayant un coût de 4 ou moins.\n[Une fois par tour] Si un de vos Personnages de type {Cross Guild} quitte le terrain à cause d'un effet adverse, vous pouvez défausser 1 carte de votre main à la place."
+        },
+        "ko": {
+          "effect": "【등장 시】카드를 2장 뽑고, 자신의 패 1장을 버린다. 그 후, 자신의 패에서 코스트 4 이하인 《크로스 길드》 특징을 가진 캐릭터 카드를 1장까지 등장시킨다.\n【턴 1회】자신의 《크로스 길드》 특징을 가진 캐릭터가 상대의 효과로 필드를 벗어날 경우, 대신 자신의 패 1장을 버릴 수 있다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】抽取2张卡牌，丢弃我方的1张手牌。之后，将我方手牌中最多1张费用不高于4且拥有《十字公会》特征的角色卡牌登场。\n【每回合1次】我方拥有《十字公会》特征的角色因对方的效果将要离开场上的场合，可以改为丢弃我方的1张手牌，使该角色不离场。"
         }
       },
       "keywords": [
@@ -231,6 +355,50 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST25-003~fr",
+          "uuid": "4982e0e9-a0f1-56ba-b68a-f3f1a3d81dfa",
+          "versionId": "c32db330-be2f-5198-b711-2c61ed8059eb",
+          "language": "fr",
+          "set": "ST25",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST25-003.webp",
+          "cardSet": "-BLEU Baggy- [ST-25]",
+          "source": "bandai",
+          "twinOf": "ST25-003",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST25-003~ko",
+          "uuid": "45b1c17c-e9a6-5d6f-9199-39bf53c4c44b",
+          "versionId": "c32db330-be2f-5198-b711-2c61ed8059eb",
+          "language": "ko",
+          "set": "ST25",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_192149_17ea77a0137542a3b516ce17383e845d",
+          "cardSet": "[STK-25] 스타트 덱 청 버기",
+          "source": "bandai",
+          "twinOf": "ST25-003",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST25-003_c4931~zh-cn",
+          "uuid": "eb2a6953-c826-5d59-a2c2-c0528a83ddb3",
+          "versionId": "cc1b2e5a-593a-525a-811f-b14c5a319cf3",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797259ST25-003.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
         }
       ]
     },
@@ -241,7 +409,10 @@
       "name": "Buggy",
       "names": {
         "en": "Buggy",
-        "ja": "バギー"
+        "ja": "バギー",
+        "fr": "Baggy",
+        "ko": "버기",
+        "zh-cn": "巴奇"
       },
       "category": "Character",
       "cost": 4,
@@ -263,6 +434,15 @@
         },
         "ja": {
           "effect": "【起動メイン】自分の手札1枚を捨て、このキャラをトラッシュに置くことができる：自分のリーダーが「バギー」の場合、自分の手札からコスト6以下の特徴《クロスギルド》を持つキャラカード1枚までを、登場させる。"
+        },
+        "fr": {
+          "effect": "[Activation : Principale] Vous pouvez défausser 1 carte de votre main et placer ce Personnage dans votre Défausse : Si votre Leader est [Baggy], jouez jusqu'à 1 carte Personnage de type {Cross Guild} de votre main ayant un coût de 6 ou moins."
+        },
+        "ko": {
+          "effect": "【기동: 메인】자신의 패 1장을 버리고, 이 캐릭터를 트래시에 놓을 수 있다: 자신의 리더가 「버기」인 경우, 자신의 패에서 코스트 6 이하인 《크로스 길드》 특징을 가진 캐릭터 카드를 1장까지 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以丢弃我方的1张手牌，并将此角色放置到废弃区：我方领袖为“巴奇”的场合，将我方手牌中最多1张费用不高于6且拥有《十字公会》特征的角色卡牌登场。"
         }
       },
       "keywords": [
@@ -309,6 +489,50 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST25-004~fr",
+          "uuid": "68140205-6583-55c0-b994-4f37e929c406",
+          "versionId": "de6f7a48-d8d6-5c99-9b04-00018bd0fee6",
+          "language": "fr",
+          "set": "ST25",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST25-004.webp",
+          "cardSet": "-BLEU Baggy- [ST-25]",
+          "source": "bandai",
+          "twinOf": "ST25-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST25-004~ko",
+          "uuid": "140da41c-98a3-5b56-9d90-f9ff8a072fa0",
+          "versionId": "de6f7a48-d8d6-5c99-9b04-00018bd0fee6",
+          "language": "ko",
+          "set": "ST25",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_192158_924484b59ae54e6ab4dc90c68bb399ac",
+          "cardSet": "[STK-25] 스타트 덱 청 버기",
+          "source": "bandai",
+          "twinOf": "ST25-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST25-004_c4932~zh-cn",
+          "uuid": "f5f99fed-40c5-5d72-b522-35d5bd553436",
+          "versionId": "b3444b16-bc4f-517d-963d-b2acae0e5e17",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797260ST25-004.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
         }
       ]
     },
@@ -319,7 +543,10 @@
       "name": "Mohji",
       "names": {
         "en": "Mohji",
-        "ja": "モージ"
+        "ja": "モージ",
+        "fr": "Morge",
+        "ko": "모디",
+        "zh-cn": "毛奇"
       },
       "category": "Character",
       "cost": 4,
@@ -340,6 +567,15 @@
         },
         "ja": {
           "effect": "自分の元々のコスト5以上のキャラが2枚以上いる場合、このキャラは【ブロッカー】を得て、コスト+1。\n(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【KO時】自分のリーダーが「バギー」で、自分の手札が3枚以下の場合、カード1枚を引く。"
+        },
+        "fr": {
+          "effect": "Si vous avez 2 Personnages ou plus ayant un coût de base de 5 ou plus, ce Personnage gagne [Bloqueur] ; augmentez de +1 le coût de ce Personnage.\n(Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[En cas de KO] Si votre Leader est [Baggy] et que vous avez 3 cartes ou moins dans votre main, piochez 1 carte."
+        },
+        "ko": {
+          "effect": "자신의 원래 코스트 5 이상인 캐릭터가 2장 이상인 경우, 이 캐릭터는 【블로커】를 얻고, 코스트 +1.\n(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【KO 시】자신의 리더가 「버기」이고, 자신의 패가 3장 이하인 경우, 카드를 1장 뽑는다."
+        },
+        "zh-cn": {
+          "effect": "我方场上存在2张或更多原本的费用为5或更高的角色的场合，此角色获得【阻挡者】效果，费用+1。\n（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【KO时】我方领袖为“巴奇”，且我方手牌不多于3张的场合，抽取1张卡牌。"
         }
       },
       "keywords": [
@@ -387,6 +623,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST25-005~fr",
+          "uuid": "4c04fc4d-bb7e-5073-8b94-d8d000937fe2",
+          "versionId": "58f6219b-9b16-59bb-ac2e-a12a0e57047d",
+          "language": "fr",
+          "set": "ST25",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST25-005.webp",
+          "cardSet": "-BLEU Baggy- [ST-25]",
+          "source": "bandai",
+          "twinOf": "ST25-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST25-005~ko",
+          "uuid": "552ec09e-71e0-5fc5-bf6e-4635cb4f6d06",
+          "versionId": "58f6219b-9b16-59bb-ac2e-a12a0e57047d",
+          "language": "ko",
+          "set": "ST25",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_192208_14b63f29ca494b39bcc2657e8ca65c74",
+          "cardSet": "[STK-25] 스타트 덱 청 버기",
+          "source": "bandai",
+          "twinOf": "ST25-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST25-005_c4933~zh-cn",
+          "uuid": "7a656a83-c862-5cb2-b933-164ba43e264f",
+          "versionId": "366b2923-8fc9-5340-8209-c4d06ff90e6d",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797260ST25-005.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai"
         }
       ]
     }

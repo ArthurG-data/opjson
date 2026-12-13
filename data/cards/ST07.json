@@ -7,7 +7,9 @@
       "name": "Charlotte Linlin",
       "names": {
         "en": "Charlotte Linlin",
-        "ja": "シャーロット・リンリン"
+        "ja": "シャーロット・リンリン",
+        "ko": "샬롯 링링",
+        "zh-cn": "夏洛特·玲玲"
       },
       "category": "Leader",
       "power": 5000,
@@ -28,6 +30,12 @@
         },
         "ja": {
           "effect": "【ドン‼×2】【アタック時】自分のライフの上か下から1枚を手札に加えることができる：自分のライフが2枚以下の場合、自分の手札1枚までを、ライフの上に加える。"
+        },
+        "ko": {
+          "effect": "【두웅‼×2】【어택 시】자신의 라이프 위나 아래에서 1장을 패에 더할 수 있다: 자신의 라이프가 2장 이하인 경우, 자신의 패를 1장까지 라이프 맨 위에 더한다."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×2】【攻击时】可以将我方生命区最上方或最下方的1张卡牌加入手牌：我方生命卡牌不多于2张的场合，将我方的最多1张手牌加入生命区最上方。"
         }
       },
       "keywords": [
@@ -74,6 +82,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST07-001~ko",
+          "uuid": "712f02c1-fdde-52da-83dd-ccce780504b8",
+          "versionId": "9af2c001-c44d-5f67-9797-6c3bcef7567d",
+          "language": "ko",
+          "set": "ST07",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202408231028112461",
+          "cardSet": "[STK-07] 스타트 덱 빅 맘 해적단",
+          "source": "bandai",
+          "twinOf": "ST07-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST07-001_c2005~zh-cn",
+          "uuid": "8764e75f-d569-5785-96c4-b400160499a4",
+          "versionId": "9af2c001-c44d-5f67-9797-6c3bcef7567d",
+          "language": "zh-cn",
+          "set": "ST07",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682578157899ST07-001%282%29.png",
+          "cardSet": "基本卡组 大妈海盗团【STC-07】",
+          "source": "bandai",
+          "twinOf": "ST07-001",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -84,7 +124,9 @@
       "name": "Charlotte Anana",
       "names": {
         "en": "Charlotte Anana",
-        "ja": "シャーロット・アナナ"
+        "ja": "シャーロット・アナナ",
+        "ko": "샬롯 아나나",
+        "zh-cn": "夏洛特·亚娜娜"
       },
       "category": "Character",
       "cost": 1,
@@ -140,6 +182,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST07-002~ko",
+          "uuid": "bfd8f2ff-d14a-519e-bd95-4f6885f8b4d7",
+          "versionId": "0c283f3a-d246-5be1-8275-8a8bd6b7b5d7",
+          "language": "ko",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202408231028283013",
+          "cardSet": "[STK-07] 스타트 덱 빅 맘 해적단",
+          "source": "bandai",
+          "twinOf": "ST07-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST07-002_c2006~zh-cn",
+          "uuid": "db3fa0bb-1810-5eb4-87f5-4f17bb3ade52",
+          "versionId": "0c283f3a-d246-5be1-8275-8a8bd6b7b5d7",
+          "language": "zh-cn",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682042835794ST07-002.png",
+          "cardSet": "基本卡组 大妈海盗团【STC-07】",
+          "source": "bandai",
+          "twinOf": "ST07-002",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -150,7 +224,9 @@
       "name": "Charlotte Katakuri",
       "names": {
         "en": "Charlotte Katakuri",
-        "ja": "シャーロット・カタクリ"
+        "ja": "シャーロット・カタクリ",
+        "ko": "샬롯 카타쿠리",
+        "zh-cn": "夏洛特·卡塔库栗"
       },
       "category": "Character",
       "cost": 4,
@@ -170,6 +246,12 @@
         },
         "ja": {
           "effect": "【登場時】自分か相手のライフの上から1枚までを見て、ライフの上か下に置く。その後、自分のライフの枚数が相手より少ない場合、このキャラは、このターン中、【速攻】を得る。\n(このカードは登場したターンにアタックできる)"
+        },
+        "ko": {
+          "effect": "【등장 시】자신 또는 상대의 라이프 위에서 1장까지를 보고, 라이프 맨 위 나 아래로 되돌린다. 그 후, 자신의 라이프 수가 상대보다 적을 경우, 이번 턴 동안, 이 캐릭터는 【속공】을 얻는다.\n(이 카드는 등장한 턴에 어택할 수 있다)"
+        },
+        "zh-cn": {
+          "effect": "【登场时】确认我方或对方生命区最上方的最多1张卡牌，将其放置到生命区的最上方或最下方。之后，我方生命卡牌的张数比对方少的场合，本回合中，此角色获得【速攻】效果。\n（此卡牌在登场的回合中可以进行攻击）"
         }
       },
       "keywords": [
@@ -216,6 +298,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST07-003~ko",
+          "uuid": "16e5de65-9447-5030-a719-dfb16c97be68",
+          "versionId": "fc144588-617a-59cb-bf3d-5403ef819393",
+          "language": "ko",
+          "set": "ST07",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202408231028447836",
+          "cardSet": "[STK-07] 스타트 덱 빅 맘 해적단",
+          "source": "bandai",
+          "twinOf": "ST07-003",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST07-003_c2007~zh-cn",
+          "uuid": "02503224-2e61-5199-a2ac-6f6abf97ab8a",
+          "versionId": "fc144588-617a-59cb-bf3d-5403ef819393",
+          "language": "zh-cn",
+          "set": "ST07",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682042835800ST07-003.png",
+          "cardSet": "基本卡组 大妈海盗团【STC-07】",
+          "source": "bandai",
+          "twinOf": "ST07-003",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -226,7 +340,9 @@
       "name": "Charlotte Snack",
       "names": {
         "en": "Charlotte Snack",
-        "ja": "シャーロット・スナック"
+        "ja": "シャーロット・スナック",
+        "ko": "샬롯 스낵",
+        "zh-cn": "夏洛特·小食"
       },
       "category": "Character",
       "cost": 5,
@@ -246,6 +362,12 @@
         },
         "ja": {
           "effect": "【ドン!!×1】【アタック時】自分のライフの上か下から1枚を手札に加えることができる：このキャラは、このバトル中、【バニッシュ】を得て、パワー+1000。\n(このカードがダメージを与えた場合、トリガーは発動せずそのカードはトラッシュに置かれる)"
+        },
+        "ko": {
+          "effect": "【두웅!!×1】【어택 시】자신의 라이프 위나 아래에서 1장을 패에 더할 수 있다: 이번 배틀 동안, 이 캐릭터는 【배니시】를 얻고, 파워+1000.\n(이 카드가 대미지를 주었을 경우, 트리거는 발동하지 않으며 그 카드는 트래시로 보내진다)"
+        },
+        "zh-cn": {
+          "effect": "【咚!!×1】【攻击时】可以将我方生命区最上方或最下方的1张卡牌加入手牌：本次战斗中，此角色获得【流放】效果，力量+1000。\n（此卡牌给予伤害的场合，不发动触发效果将该卡牌放置到废弃区）"
         }
       },
       "keywords": [
@@ -294,6 +416,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST07-004~ko",
+          "uuid": "53f0c4b6-2ba2-5ea9-a8e4-68c7dd42d29c",
+          "versionId": "fd15d772-fde2-5294-8a91-2c49ba88f46d",
+          "language": "ko",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202408231028558793",
+          "cardSet": "[STK-07] 스타트 덱 빅 맘 해적단",
+          "source": "bandai",
+          "twinOf": "ST07-004",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST07-004_c2008~zh-cn",
+          "uuid": "ae3485e9-65ca-5c38-bb92-ecd56e071dde",
+          "versionId": "fd15d772-fde2-5294-8a91-2c49ba88f46d",
+          "language": "zh-cn",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682042835801ST07-004.png",
+          "cardSet": "基本卡组 大妈海盗团【STC-07】",
+          "source": "bandai",
+          "twinOf": "ST07-004",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -304,7 +458,10 @@
       "name": "Charlotte Daifuku",
       "names": {
         "en": "Charlotte Daifuku",
-        "ja": "シャーロット・ダイフク"
+        "ja": "シャーロット・ダイフク",
+        "fr": "Charlotte Daifuku",
+        "ko": "샬롯 다이후쿠",
+        "zh-cn": "夏洛特·大福"
       },
       "category": "Character",
       "cost": 4,
@@ -325,6 +482,15 @@
         },
         "ja": {
           "effect": "【ドン!!×1】【アタック時】自分のライフの上か下から1枚を手札に加えることができる：自分のデッキの上から1枚までを、ライフの上に加える。"
+        },
+        "fr": {
+          "effect": "[DON!! x1] [En attaquant] Vous pouvez ajouter à votre main 1 carte du dessus ou du dessous de votre Vie : Ajoutez au-dessus de votre Vie jusqu'à 1 carte du dessus de votre deck."
+        },
+        "ko": {
+          "effect": "【두웅!!×1】【어택 시】자신의 라이프 위나 아래에서 1장을 패에 더할 수 있다: 자신의 덱 위에서 1장까지를 라이프 맨 위에 더한다."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×1】【攻击时】可以将我方生命区最上方或最下方的1张卡牌加入手牌：将我方卡组最上方的最多1张卡牌，加入生命区最上方。"
         }
       },
       "keywords": [
@@ -414,6 +580,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST07-005_p1~fr",
+          "uuid": "2ed748f9-5b3d-5ca7-9cd0-b7da6e96ad0b",
+          "versionId": "b5b7bf1e-1163-588b-b335-93cce6bca01b",
+          "language": "fr",
+          "set": "ST20",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST07-005_p1.webp",
+          "cardSet": "-JAUNE Charlotte Katakuri- [ST-20]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST07-005~ko",
+          "uuid": "381f6681-26ce-54c1-b3f4-cd6a82fb3cd3",
+          "versionId": "ccacc1b8-8fff-5159-a48a-953009bb876e",
+          "language": "ko",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202408231029076888",
+          "cardSet": "[STK-07] 스타트 덱 빅 맘 해적단",
+          "source": "bandai",
+          "twinOf": "ST07-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST07-005_c2009~zh-cn",
+          "uuid": "617a3944-6915-5ac6-8603-5190fbfe9b79",
+          "versionId": "ccacc1b8-8fff-5159-a48a-953009bb876e",
+          "language": "zh-cn",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682042835803ST07-005.png",
+          "cardSet": "基本卡组 大妈海盗团【STC-07】",
+          "source": "bandai",
+          "twinOf": "ST07-005",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -424,7 +634,9 @@
       "name": "Charlotte Flampe",
       "names": {
         "en": "Charlotte Flampe",
-        "ja": "シャーロット・フランぺ"
+        "ja": "シャーロット・フランぺ",
+        "ko": "샬롯 플랑페",
+        "zh-cn": "夏洛特·弗朗蓓"
       },
       "category": "Character",
       "cost": 2,
@@ -480,6 +692,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST07-006~ko",
+          "uuid": "ccac0a12-cf17-56bd-bc16-565a3d16f1c8",
+          "versionId": "06551d81-8b97-57cc-a426-ab95fd3bddf1",
+          "language": "ko",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202408231029189309",
+          "cardSet": "[STK-07] 스타트 덱 빅 맘 해적단",
+          "source": "bandai",
+          "twinOf": "ST07-006",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST07-006_c2010~zh-cn",
+          "uuid": "2514e019-5b00-515d-9bbe-64b9b696c03a",
+          "versionId": "06551d81-8b97-57cc-a426-ab95fd3bddf1",
+          "language": "zh-cn",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682042835803ST07-006.png",
+          "cardSet": "基本卡组 大妈海盗团【STC-07】",
+          "source": "bandai",
+          "twinOf": "ST07-006",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -490,7 +734,10 @@
       "name": "Charlotte Brulee",
       "names": {
         "en": "Charlotte Brulee",
-        "ja": "シャーロット・ブリュレ"
+        "ja": "シャーロット・ブリュレ",
+        "fr": "Charlotte Brûlée",
+        "ko": "샬롯 브륄레",
+        "zh-cn": "夏洛特·焦糖布丁"
       },
       "category": "Character",
       "cost": 3,
@@ -513,6 +760,18 @@
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)",
           "trigger": "【トリガー】このカードを登場させる。"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)",
+          "trigger": "[Déclenchement] Jouez cette carte."
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)",
+          "trigger": "이 카드를 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）",
+          "trigger": "【触发】此卡牌登场。"
         }
       },
       "keywords": [
@@ -724,6 +983,142 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST07-007_p1~fr",
+          "uuid": "85329963-b209-5ddd-a80f-e20304159b55",
+          "versionId": "9b295dfe-21cb-5741-86d3-bcacf89b8422",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST07-007_p1.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST07-007_p2~fr",
+          "uuid": "0352f60c-f6f0-5455-b996-2de07c35b2fd",
+          "versionId": "487891d1-9b78-56a5-8808-86e27536d86f",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST07-007_p2.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST07-007_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST07-007_p3~fr",
+          "uuid": "a2e3e75e-d894-51cd-8775-2761611ea3a9",
+          "versionId": "00c234a5-f420-5efd-b3af-76325d803724",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST07-007_p3.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST07-007_p3",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST07-007~ko",
+          "uuid": "e33d8443-37bf-54c5-9fc1-7838f0210c54",
+          "versionId": "79d2b8cf-0f09-5198-9579-c59a000ee576",
+          "language": "ko",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202408231029299150",
+          "cardSet": "[STK-07] 스타트 덱 빅 맘 해적단",
+          "source": "bandai",
+          "twinOf": "ST07-007",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST07-007_p1~ko",
+          "uuid": "cfb6cb7c-0cac-5696-8f76-18166e30ec19",
+          "versionId": "47bd93a4-97cd-5b5e-af65-e060f1ce31cc",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250825_154529_a16cf92a01",
+          "cardSet": "【프로모션】 프로모션 팩 Vol.5",
+          "source": "bandai"
+        },
+        {
+          "id": "ST07-007_c2011~zh-cn",
+          "uuid": "9aea62bd-7b71-540c-b106-d978a83f535b",
+          "versionId": "79d2b8cf-0f09-5198-9579-c59a000ee576",
+          "language": "zh-cn",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682042835804ST07-007.png",
+          "cardSet": "基本卡组 大妈海盗团【STC-07】",
+          "source": "bandai",
+          "twinOf": "ST07-007",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST07-007_c2442~zh-cn",
+          "uuid": "065318a8-de95-5016-a0be-caf47fb54915",
+          "versionId": "4ff0b067-8d32-53ef-9a0a-c33e54b04569",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1695092445418ST07-007SP.png",
+          "cardSet": "锦标赛2023 店铺预选赛 参加纪念宣传包",
+          "source": "bandai"
+        },
+        {
+          "id": "ST07-007_c3717~zh-cn",
+          "uuid": "86121820-2d11-519b-8a4e-8261c0470650",
+          "versionId": "5919e514-a236-5d4b-81a8-9e2145783ed6",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190583ST07-007_05.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST07-007_c3718~zh-cn",
+          "uuid": "050e329a-e3d7-5d53-8efd-1181148d3feb",
+          "versionId": "7d20fce2-5f7f-5e26-a82a-39ee6f76096b",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190583ST07-007_06.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST07-007_c3719~zh-cn",
+          "uuid": "1340eb38-2df8-53aa-b11e-373f706111b2",
+          "versionId": "f72e129a-8a4a-5690-aba8-d9d5f171743a",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190584ST07-007_07.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
         }
       ]
     },
@@ -734,7 +1129,9 @@
       "name": "Charlotte Pudding",
       "names": {
         "en": "Charlotte Pudding",
-        "ja": "シャーロット・プリン"
+        "ja": "シャーロット・プリン",
+        "ko": "샬롯 푸딩",
+        "zh-cn": "夏洛特·布玲"
       },
       "category": "Character",
       "cost": 2,
@@ -755,6 +1152,12 @@
         },
         "ja": {
           "effect": "【登場時】自分か相手のライフの上から1枚までを見て、ライフの上か下に置く。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신 또는 상대의 라이프 위에서 1장까지를 보고, 라이프 맨 위나 아래로 되돌린다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】确认我方或对方生命区最上方的最多1张卡牌，将其放置到生命区的最上方或最下方。"
         }
       },
       "keywords": [
@@ -1017,6 +1420,66 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST07-008_p3.png",
           "cardSet": "ジャンプGIGA 2023 SPRING 応募者全員サービス",
           "source": "bandai"
+        },
+        {
+          "id": "ST07-008~ko",
+          "uuid": "cbf54da7-0c08-5fcd-af54-9d26459658df",
+          "versionId": "61b2dce3-d07e-50e0-8e82-2ad2e440a524",
+          "language": "ko",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202408231029509553",
+          "cardSet": "[STK-07] 스타트 덱 빅 맘 해적단",
+          "source": "bandai",
+          "twinOf": "ST07-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST07-008_p1~ko",
+          "uuid": "d7f454da-31f7-551b-9550-76091f479d23",
+          "versionId": "aac3c630-f88b-5019-aeb7-10a78b144582",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503070532319911",
+          "cardSet": "【프로모션】 프로모션 팩 Vol.3",
+          "source": "bandai",
+          "twinOf": "ST07-008_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST07-008_c2012~zh-cn",
+          "uuid": "28a23a8a-2c10-5372-9f48-ee6509f884ef",
+          "versionId": "61b2dce3-d07e-50e0-8e82-2ad2e440a524",
+          "language": "zh-cn",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682042835804ST07-008.png",
+          "cardSet": "基本卡组 大妈海盗团【STC-07】",
+          "source": "bandai",
+          "twinOf": "ST07-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST07-008_c2436~zh-cn",
+          "uuid": "728ee6f4-af64-50a0-8a1c-b742b1cf5a4c",
+          "versionId": "99c87028-08fd-5380-ae04-b4cbebcdc71d",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1695091936676ST07-008SP.png",
+          "cardSet": "特别宣传包 Vol.3",
+          "source": "bandai"
         }
       ]
     },
@@ -1027,7 +1490,9 @@
       "name": "Charlotte Mont-d'or",
       "names": {
         "en": "Charlotte Mont-d'or",
-        "ja": "シャーロット・モンドール"
+        "ja": "シャーロット・モンドール",
+        "ko": "샬롯 몽도르",
+        "zh-cn": "夏洛特·蒙道尔"
       },
       "category": "Character",
       "cost": 3,
@@ -1050,6 +1515,14 @@
         "ja": {
           "effect": "【起動メイン】このキャラをレストにし、自分のライフの上か下から1枚を手札に加えることができる：相手のコスト3以下のキャラ1枚までを、KOする。",
           "trigger": "【トリガー】自分の手札1枚を捨てることができる：このカードを登場させる。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】이 캐릭터를 레스트 하고, 자신의 라이프 위나 아래에서 1장을 패에 더할 수 있다: 상대의 코스트 3 이하인 캐릭터를 1장까지 KO 시킨다.",
+          "trigger": "자신의 패 1장을 버릴 수 있다: 이 카드를 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以将此角色转为休息状态，并将我方生命区最上方或最下方的1张卡牌加入手牌：将对方最多1张费用不高于3的角色KO。",
+          "trigger": "【触发】可以丢弃我方的1张手牌：此卡牌登场。"
         }
       },
       "keywords": [
@@ -1097,6 +1570,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST07-009~ko",
+          "uuid": "bec97bc7-5bcd-5a0d-879a-c0593d05828d",
+          "versionId": "982844a6-108b-54f9-b461-11b869f026ca",
+          "language": "ko",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202408231030375584",
+          "cardSet": "[STK-07] 스타트 덱 빅 맘 해적단",
+          "source": "bandai",
+          "twinOf": "ST07-009",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST07-009_c2013~zh-cn",
+          "uuid": "09049048-fefb-5164-858f-bb74926a4306",
+          "versionId": "982844a6-108b-54f9-b461-11b869f026ca",
+          "language": "zh-cn",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682042835804ST07-009.png",
+          "cardSet": "基本卡组 大妈海盗团【STC-07】",
+          "source": "bandai",
+          "twinOf": "ST07-009",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1107,7 +1612,10 @@
       "name": "Charlotte Linlin",
       "names": {
         "en": "Charlotte Linlin",
-        "ja": "シャーロット・リンリン"
+        "ja": "シャーロット・リンリン",
+        "fr": "Charlotte Linlin",
+        "ko": "샬롯 링링",
+        "zh-cn": "夏洛特·玲玲"
       },
       "category": "Character",
       "cost": 7,
@@ -1128,6 +1636,15 @@
         },
         "ja": {
           "effect": "【登場時】相手は以下から1つを選ぶ。\n・相手のライフの上から1枚をトラッシュに置く。\n・自分のデッキの上から1枚をライフの上に加える。"
+        },
+        "fr": {
+          "effect": "[Jouée] Votre adversaire effectue l'un des choix suivants :\n• Votre adversaire place dans sa Défausse 1 carte du dessus de sa Vie.\n• Ajoutez au-dessus de votre Vie 1 carte du dessus de votre deck."
+        },
+        "ko": {
+          "effect": "【등장 시】상대는 아래에서 하나를 선택한다.\n・상대의 라이프 위에서 1장을 트래시로 보낸다.\n・자신의 덱 위에서 1장을 라이프 맨 위에 더한다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】对方选择以下的1项。\n・将对方生命区最上方的1张卡牌放置到废弃区。\n・将我方卡组最上方的1张卡牌加入生命区最上方。"
         }
       },
       "keywords": [
@@ -1214,6 +1731,74 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST07-010_p2.png",
           "cardSet": "フラッグシップバトル2023 10月ベスト8記念品",
           "source": "bandai"
+        },
+        {
+          "id": "ST07-010_p1~fr",
+          "uuid": "e921e40b-fd89-5bf7-9793-be7e626406e0",
+          "versionId": "391a5389-1617-5dd7-b849-1dca76136bcf",
+          "language": "fr",
+          "set": "P",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST07-010_p1.webp",
+          "cardSet": "Dash Pack Vol.1",
+          "source": "bandai"
+        },
+        {
+          "id": "ST07-010~ko",
+          "uuid": "b8e7326a-38ef-5b35-b88d-e3f6fdb6e645",
+          "versionId": "c8272353-4b5d-5bd0-9465-77a018d5c5d8",
+          "language": "ko",
+          "set": "ST07",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202408231032096940",
+          "cardSet": "[STK-07] 스타트 덱 빅 맘 해적단",
+          "source": "bandai",
+          "twinOf": "ST07-010",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST07-010_p1~ko",
+          "uuid": "7c7e7e02-1be0-5c38-a4b9-6e2f4576f416",
+          "versionId": "2d7e9e1f-950c-590f-a175-42e7bc1f3ed4",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260406_172648_9e61fea29c",
+          "cardSet": "【프로모션】 플래그쉽 배틀 상위 입상 기념품 2025년 4~5월",
+          "source": "bandai"
+        },
+        {
+          "id": "ST07-010_c2014~zh-cn",
+          "uuid": "1a160a2d-40f7-5792-b54c-3c4b1a4c2456",
+          "versionId": "c8272353-4b5d-5bd0-9465-77a018d5c5d8",
+          "language": "zh-cn",
+          "set": "ST07",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682042835805ST07-010.png",
+          "cardSet": "基本卡组 大妈海盗团【STC-07】",
+          "source": "bandai",
+          "twinOf": "ST07-010",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST07-010_c4912~zh-cn",
+          "uuid": "12472503-7f39-5ed2-ae08-6e6ac24b8d50",
+          "versionId": "f9c370cc-3683-5503-a088-0b37ea2e69ca",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/17533510881642025%E9%94%A6%E6%A0%87%E8%B5%9B-%E5%B0%81%E9%9D%A2-%E4%B8%AD%E5%9B%BD%E5%86%85%E5%9C%B0%E5%85%AC%E5%BC%80%E8%B5%9B-%E5%8A%A03%E5%BC%A0-%E6%94%B9%E7%AB%8B%E7%BB%98-1080_1920-%E5%98%89%E5%AE%BE.png",
+          "cardSet": "旗舰战 八强",
+          "source": "bandai"
         }
       ]
     },
@@ -1224,7 +1809,9 @@
       "name": "Zeus",
       "names": {
         "en": "Zeus",
-        "ja": "ゼウス"
+        "ja": "ゼウス",
+        "ko": "제우스",
+        "zh-cn": "宙斯"
       },
       "category": "Character",
       "cost": 3,
@@ -1248,6 +1835,14 @@
         "ja": {
           "effect": "【起動メイン】このキャラをレストにできる：自分の「シャーロット・リンリン」1枚までは、このターン中、【バニッシュ】を得る。\n(このカードがダメージを与えた場合、トリガーは発動せずそのカードはトラッシュに置かれる)",
           "trigger": "【トリガー】このカードを登場させる。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】이 캐릭터를 레스트 할 수 있다: 이번 턴 동안, 자신의 「샬롯 링링」 1장까지는 【배니시】를 얻는다.\n(이 카드가 대미지를 주었을 경우, 트리거는 발동하지 않으며 그 카드는 트래시로 보내진다)",
+          "trigger": "이 카드를 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以将此角色转为休息状态：本回合中，我方最多1张“夏洛特・玲玲”获得【流放】效果。\n（此卡牌给予伤害的场合，不发动触发效果将该卡牌放置到废弃区）",
+          "trigger": "【触发】此卡牌登场。"
         }
       },
       "keywords": [
@@ -1296,6 +1891,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST07-011~ko",
+          "uuid": "bf43366d-8f98-520e-a985-6bc0f4e7d5f0",
+          "versionId": "6a39d171-f0d5-5cbc-a9da-d659eb0c3183",
+          "language": "ko",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202408231032272217",
+          "cardSet": "[STK-07] 스타트 덱 빅 맘 해적단",
+          "source": "bandai",
+          "twinOf": "ST07-011",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST07-011_c2015~zh-cn",
+          "uuid": "707783bc-c09e-5666-9db0-ddfbb2137a34",
+          "versionId": "6a39d171-f0d5-5cbc-a9da-d659eb0c3183",
+          "language": "zh-cn",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682042835805ST07-011.png",
+          "cardSet": "基本卡组 大妈海盗团【STC-07】",
+          "source": "bandai",
+          "twinOf": "ST07-011",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1306,7 +1933,9 @@
       "name": "Baron Tamago",
       "names": {
         "en": "Baron Tamago",
-        "ja": "タマゴ男爵"
+        "ja": "タマゴ男爵",
+        "ko": "타마고 남작",
+        "zh-cn": "蛋蛋男爵"
       },
       "category": "Character",
       "cost": 4,
@@ -1361,6 +1990,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST07-012~ko",
+          "uuid": "b3e4311c-fe3e-5575-a505-f037046da618",
+          "versionId": "472cc20d-66a8-542c-9225-f1259add4db3",
+          "language": "ko",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202408231032391375",
+          "cardSet": "[STK-07] 스타트 덱 빅 맘 해적단",
+          "source": "bandai",
+          "twinOf": "ST07-012",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST07-012_c2016~zh-cn",
+          "uuid": "61740f19-9187-5ff8-bd62-215c20020a61",
+          "versionId": "472cc20d-66a8-542c-9225-f1259add4db3",
+          "language": "zh-cn",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682042835805ST07-012.png",
+          "cardSet": "基本卡组 大妈海盗团【STC-07】",
+          "source": "bandai",
+          "twinOf": "ST07-012",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1371,7 +2032,9 @@
       "name": "Prometheus",
       "names": {
         "en": "Prometheus",
-        "ja": "プロメテウス"
+        "ja": "プロメテウス",
+        "ko": "프로메테우스",
+        "zh-cn": "普罗米修斯"
       },
       "category": "Character",
       "cost": 3,
@@ -1395,6 +2058,14 @@
         "ja": {
           "effect": "【起動メイン】このキャラをレストにできる：自分の「シャーロット・リンリン」1枚までは、このターン中、【ダブルアタック】を得る。\n(このカードが与えるダメージは2になる)",
           "trigger": "【トリガー】このカードを登場させる。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】이 캐릭터를 레스트 할 수 있다: 이번 턴 동안, 자신의 「샬롯 링링」1장까지는 【더블 어택】을 얻는다.\n(이 카드가 주는 대미지는 2가 된다)",
+          "trigger": "이 카드를 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以将此角色转为休息状态：本回合中，我方最多1张“夏洛特・玲玲”获得【双重攻击】效果。\n（此卡牌给予的伤害变为2）",
+          "trigger": "【触发】此卡牌登场。"
         }
       },
       "keywords": [
@@ -1443,6 +2114,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST07-013~ko",
+          "uuid": "72fec661-7f71-562f-84fa-3bec531414ae",
+          "versionId": "83b1ba00-332a-59e3-b2a0-afd461654716",
+          "language": "ko",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202408231032524450",
+          "cardSet": "[STK-07] 스타트 덱 빅 맘 해적단",
+          "source": "bandai",
+          "twinOf": "ST07-013",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST07-013_c2017~zh-cn",
+          "uuid": "5aa7fbd6-6f59-5016-9336-9b1ad0b530ce",
+          "versionId": "83b1ba00-332a-59e3-b2a0-afd461654716",
+          "language": "zh-cn",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682042835806ST07-013.png",
+          "cardSet": "基本卡组 大妈海盗团【STC-07】",
+          "source": "bandai",
+          "twinOf": "ST07-013",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1453,7 +2156,10 @@
       "name": "Pekoms",
       "names": {
         "en": "Pekoms",
-        "ja": "ぺコムズ"
+        "ja": "ぺコムズ",
+        "fr": "Pekoms",
+        "ko": "페콤즈",
+        "zh-cn": "扁姆兹"
       },
       "category": "Character",
       "cost": 3,
@@ -1540,6 +2246,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST07-014_p1~fr",
+          "uuid": "3a42ccd2-c3dc-5b60-84c0-d198397f40d5",
+          "versionId": "b0e3dbf6-2965-5a63-969c-e975e88beb87",
+          "language": "fr",
+          "set": "ST20",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST07-014_p1.webp",
+          "cardSet": "-JAUNE Charlotte Katakuri- [ST-20]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST07-014~ko",
+          "uuid": "b042f665-2e88-55f1-9533-1ae2daec4c33",
+          "versionId": "09eee8fa-7440-5703-8120-70697806154d",
+          "language": "ko",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202408231033060452",
+          "cardSet": "[STK-07] 스타트 덱 빅 맘 해적단",
+          "source": "bandai",
+          "twinOf": "ST07-014",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST07-014_c2018~zh-cn",
+          "uuid": "2fc2945e-9eb4-59de-b389-492f0d5a3bae",
+          "versionId": "09eee8fa-7440-5703-8120-70697806154d",
+          "language": "zh-cn",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682042835806ST07-014.png",
+          "cardSet": "基本卡组 大妈海盗团【STC-07】",
+          "source": "bandai",
+          "twinOf": "ST07-014",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1550,7 +2300,9 @@
       "name": "Soul Pocus",
       "names": {
         "en": "Soul Pocus",
-        "ja": "ソウル・ポーカス"
+        "ja": "ソウル・ポーカス",
+        "ko": "소울 포커스",
+        "zh-cn": "对魂低语"
       },
       "category": "Event",
       "cost": 5,
@@ -1569,6 +2321,14 @@
         "ja": {
           "effect": "【メイン】相手は以下から1つを選ぶ。\n・相手のライフの上から1枚をトラッシュに置く。\n・自分のデッキの上から1枚をライフの上に加える。",
           "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        },
+        "ko": {
+          "effect": "【메인】상대는 아래에서 하나를 선택한다.\n・상대의 라이프 위에서 1장을 트래시로 보낸다.\n・자신의 덱 위에서 1장을 라이프 맨 위에 더한다.",
+          "trigger": "이 카드의 【메인】 효과를 발동한다."
+        },
+        "zh-cn": {
+          "effect": "【主要】对方选择以下的1项。\n・将对方生命区最上方的1张卡牌放置到废弃区。\n・将我方卡组最上方的1张卡牌加入生命区最上方。",
+          "trigger": "【触发】发动此卡牌的【主要】效果。"
         }
       },
       "keywords": [
@@ -1615,6 +2375,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST07-015~ko",
+          "uuid": "246c691c-df9b-58c9-b6a4-1107dcfac4cb",
+          "versionId": "4368f26b-d478-5928-beb0-02272b2f5812",
+          "language": "ko",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202408231033282607",
+          "cardSet": "[STK-07] 스타트 덱 빅 맘 해적단",
+          "source": "bandai",
+          "twinOf": "ST07-015",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST07-015_c2019~zh-cn",
+          "uuid": "dded6094-1d3e-536a-9bdd-1b987da1ee16",
+          "versionId": "4368f26b-d478-5928-beb0-02272b2f5812",
+          "language": "zh-cn",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682044395351ST07-016.png",
+          "cardSet": "基本卡组 大妈海盗团【STC-07】",
+          "source": "bandai",
+          "twinOf": "ST07-015",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1625,7 +2417,9 @@
       "name": "Power Mochi",
       "names": {
         "en": "Power Mochi",
-        "ja": "力餅"
+        "ja": "力餅",
+        "ko": "생생떡",
+        "zh-cn": "强力麻糬"
       },
       "category": "Event",
       "cost": 1,
@@ -1643,6 +2437,14 @@
         "ja": {
           "effect": "【カウンター】自分か相手のライフの上から1枚までを見て、ライフの上か下に置く。その後、自分のリーダーかキャラ1枚までを、このバトル中、パワー+2000。",
           "trigger": "【トリガー】カード1枚を引き、自分か相手のライフの上から1枚までを見て、ライフの上か下に置く。"
+        },
+        "ko": {
+          "effect": "【카운터】자신 또는 상대의 라이프 위에서 1장까지를 보고, 라이프 맨 위나 아래로 되돌린다. 그 후, 이번 배틀 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +2000.",
+          "trigger": "카드를 1장 뽑고, 자신 또는 상대의 라이프 위에서 1장까지를 보고, 라이프 맨 위나 아래로 되돌린다."
+        },
+        "zh-cn": {
+          "effect": "【反击】确认我方或对方生命区最上方的最多1张卡牌，放置到生命区最上方或最下方。之后，本次战斗中，我方最多1张领袖或角色力量+2000。",
+          "trigger": "【触发】抽取1张卡牌，确认我方或对方生命区最上方的最多1张卡牌，放置到生命区最上方或最下方。"
         }
       },
       "keywords": [
@@ -1689,6 +2491,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST07-016~ko",
+          "uuid": "12cd2bee-64db-5eed-8cc7-cb74cda120b5",
+          "versionId": "a76d8a17-2276-5c69-bde6-ee41031df496",
+          "language": "ko",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202408231033416125",
+          "cardSet": "[STK-07] 스타트 덱 빅 맘 해적단",
+          "source": "bandai",
+          "twinOf": "ST07-016",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST07-016_c2020~zh-cn",
+          "uuid": "95e7386e-f492-5400-b88a-fc56961725ec",
+          "versionId": "a76d8a17-2276-5c69-bde6-ee41031df496",
+          "language": "zh-cn",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682044408639ST07-015.png",
+          "cardSet": "基本卡组 大妈海盗团【STC-07】",
+          "source": "bandai",
+          "twinOf": "ST07-016",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1699,7 +2533,9 @@
       "name": "Queen Mama Chanter",
       "names": {
         "en": "Queen Mama Chanter",
-        "ja": "クイーン・ママ・シャンテ号"
+        "ja": "クイーン・ママ・シャンテ号",
+        "ko": "퀸 마마 샹테 호",
+        "zh-cn": "女王妈妈圣歌号"
       },
       "category": "Stage",
       "cost": 2,
@@ -1717,6 +2553,14 @@
         "ja": {
           "effect": "【起動メイン】このステージをレストにし、自分のライフの上か下から1枚を手札に加えることができる：自分のコスト3のキャラ1枚までを、持ち主のライフの上に表向きで加える。",
           "trigger": "【トリガー】このカードを登場させる。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】 이 스테이지를 레스트 하고, 자신의 라이프 위나 아래에서 1장을 패에 더할 수 있다: 자신의 코스트 3인 캐릭터를 1장까지 주인의 라이프 맨 위에 앞면으로 더한다.",
+          "trigger": "이 카드를 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以将此舞台转为休息状态，并将我方生命区最上方或最下方的1张卡牌加入手牌：将我方最多1张费用为3的角色正面朝上加入持有者的生命区最上方。",
+          "trigger": "【触发】此卡牌登场。"
         }
       },
       "keywords": [
@@ -1757,6 +2601,38 @@
           "block": "1",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST07-017.png",
           "cardSet": "ビッグ・マム海賊団【ST-07】",
+          "source": "bandai",
+          "twinOf": "ST07-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST07-017~ko",
+          "uuid": "294dfa9c-a7af-5c3a-a4d0-ef1db93bf5a6",
+          "versionId": "0675f855-cfa8-5b84-8c6c-12771e80cc4a",
+          "language": "ko",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202408231033565596",
+          "cardSet": "[STK-07] 스타트 덱 빅 맘 해적단",
+          "source": "bandai",
+          "twinOf": "ST07-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST07-017_c2021~zh-cn",
+          "uuid": "f190a98b-ebc9-5cae-83cc-6c5a1ab8934f",
+          "versionId": "0675f855-cfa8-5b84-8c6c-12771e80cc4a",
+          "language": "zh-cn",
+          "set": "ST07",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1682042835811ST07-017.png",
+          "cardSet": "基本卡组 大妈海盗团【STC-07】",
           "source": "bandai",
           "twinOf": "ST07-017",
           "finishes": [

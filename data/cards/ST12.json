@@ -7,7 +7,9 @@
       "name": "Roronoa Zoro & Sanji",
       "names": {
         "en": "Roronoa Zoro & Sanji",
-        "ja": "ロロノア・ゾロ＆サンジ"
+        "ja": "ロロノア・ゾロ＆サンジ",
+        "ko": "롤로노아 조로 & 상디",
+        "zh-cn": "罗罗诺亚·佐罗&山智"
       },
       "category": "Leader",
       "power": 5000,
@@ -29,6 +31,12 @@
         },
         "ja": {
           "effect": "【ドン!!×1】【アタック時】【ターン1回】自分のコスト2以上のキャラ1枚を持ち主の手札に戻すことができる：自分のパワー7000以下のキャラ1枚までを、アクティブにする。"
+        },
+        "ko": {
+          "effect": "【두웅!!×1】【어택 시】【턴 1회】자신의 코스트 2 이상인 캐릭터 1장을 주인의 패로 되돌릴 수 있다: 자신의 파워 7000 이하인 캐릭터를 1장까지 액티브로 한다."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×1】【攻击时】【每回合1次】可以将我方1张费用为2或更高的角色放回其持有者的手牌：将我方最多1张力量不高于7000的角色转为活跃状态。"
         }
       },
       "keywords": [
@@ -77,6 +85,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST12-001~ko",
+          "uuid": "05144062-b521-5410-9f48-bf2c6b54e046",
+          "versionId": "6e84d620-973d-594b-b713-9d0f396925cc",
+          "language": "ko",
+          "set": "ST12",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200619373580",
+          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
+          "source": "bandai",
+          "twinOf": "ST12-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST12-001_c2686~zh-cn",
+          "uuid": "5c2e4e6f-828b-51ff-bb4d-a864547b732f",
+          "versionId": "6e84d620-973d-594b-b713-9d0f396925cc",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448874ST12-001.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-001",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -87,7 +127,9 @@
       "name": "Kuina",
       "names": {
         "en": "Kuina",
-        "ja": "くいな"
+        "ja": "くいな",
+        "ko": "쿠이나",
+        "zh-cn": "古伊娜"
       },
       "category": "Character",
       "cost": 3,
@@ -110,6 +152,13 @@
         "ja": {
           "effect": "【起動メイン】このキャラをレストにできる：相手のコスト4以下のキャラ1枚までを、レストにする。",
           "trigger": "【トリガー】このカードを登場させる。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】이 캐릭터를 레스트할 수 있다: 상대의 코스트 4 이하인 캐릭터를 1장까지 레스트로 한다.",
+          "trigger": "이 카드를 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以将此角色转为休息状态：将对方最多1张费用不高于4的角色转为休息状态。"
         }
       },
       "keywords": [
@@ -157,6 +206,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST12-002~ko",
+          "uuid": "5e8a9e21-4191-501b-a478-67ff19d02d4b",
+          "versionId": "fc966643-72e6-5bac-9f3a-c3e7ef18afd5",
+          "language": "ko",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200620449610",
+          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
+          "source": "bandai",
+          "twinOf": "ST12-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-002_c2687~zh-cn",
+          "uuid": "c708c550-361f-5e61-9648-ca4ae234ecb1",
+          "versionId": "fc966643-72e6-5bac-9f3a-c3e7ef18afd5",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448878ST12-002.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-002",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -167,7 +248,9 @@
       "name": "Dracule Mihawk",
       "names": {
         "en": "Dracule Mihawk",
-        "ja": "ジュラキュール・ミホーク"
+        "ja": "ジュラキュール・ミホーク",
+        "ko": "쥬라큘 미호크",
+        "zh-cn": "杰拉基尔·米霍克"
       },
       "category": "Character",
       "cost": 3,
@@ -189,6 +272,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のキャラが2枚以下の場合、自分の手札から「ジュラキュール・ミホーク」以外で、コスト4以下の、特徴《シッケアール王国》か属性(斬)を持つキャラカード1枚までを、レストで登場させる。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 캐릭터가 2장 이하인 경우, 자신의 패에서 「쥬라큘 미호크」 이외의 코스트 4 이하인 《스파다우 왕국》 특징이나 <참격> 속성을 가진 캐릭터 카드를 1장까지 레스트 상태로 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】我方场上的角色不多于2张的场合，将我方手牌中最多1张“杰拉基尔·米霍克”以外的费用不高于4且拥有《阴森王国》特征或拥有属性（斩）的角色卡牌以休息状态登场。"
         }
       },
       "keywords": [
@@ -368,6 +457,50 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-003_p1.png",
           "cardSet": "Vジャンプ10月特大号 応募者全員サービス",
           "source": "bandai"
+        },
+        {
+          "id": "ST12-003~ko",
+          "uuid": "497ab12f-48ba-53a3-8f12-99ddc6965cb7",
+          "versionId": "1fed2963-6a1f-5990-bb8d-2d3f5bc36aa9",
+          "language": "ko",
+          "set": "ST12",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200620550638",
+          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
+          "source": "bandai",
+          "twinOf": "ST12-003",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST12-003_c2688~zh-cn",
+          "uuid": "0c0c459e-4881-56e4-9e8a-127a1b1b7b27",
+          "versionId": "1fed2963-6a1f-5990-bb8d-2d3f5bc36aa9",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448879ST12-003.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-003",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST12-003_c5932~zh-cn",
+          "uuid": "cfa18a0b-35d9-579a-afb1-d05f9c2551e9",
+          "versionId": "881ee0cb-4538-547a-b372-294aac5a11f8",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1766390943029ST12-003_01.png",
+          "cardSet": "航海王卡牌对战 Special Card Set vol.1",
+          "source": "bandai"
         }
       ]
     },
@@ -378,7 +511,9 @@
       "name": "Humandrill",
       "names": {
         "en": "Humandrill",
-        "ja": "ヒューマンドリル"
+        "ja": "ヒューマンドリル",
+        "ko": "휴먼드릴",
+        "zh-cn": "人类金刚钻"
       },
       "category": "Character",
       "cost": 3,
@@ -435,6 +570,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST12-004~ko",
+          "uuid": "38ee58a7-771a-5a75-954a-fd65c735c5bb",
+          "versionId": "c8f92fcb-f180-59bf-a9c0-b2a5ffba5536",
+          "language": "ko",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200621061692",
+          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
+          "source": "bandai",
+          "twinOf": "ST12-004",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-004_c2689~zh-cn",
+          "uuid": "454c193f-7bcf-5ea6-86e8-b14365d16525",
+          "versionId": "c8f92fcb-f180-59bf-a9c0-b2a5ffba5536",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448880ST12-004.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-004",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -445,7 +612,10 @@
       "name": "Perona",
       "names": {
         "en": "Perona",
-        "ja": "ペローナ"
+        "ja": "ペローナ",
+        "fr": "Perona",
+        "ko": "페로나",
+        "zh-cn": "佩罗娜"
       },
       "category": "Character",
       "cost": 4,
@@ -594,6 +764,94 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST12-005_p1~fr",
+          "uuid": "4e9b1b8b-4c6b-5a18-aa45-c70317372780",
+          "versionId": "0a04248f-e27d-5265-9f2b-6007993fb238",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-005_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST12-005_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST12-005_r1~fr",
+          "uuid": "01cccf8e-7b36-5928-9fd2-6abf581a204e",
+          "versionId": "bf800da8-f455-5935-857b-514627922f84",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-005_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST12-005_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-005~ko",
+          "uuid": "9e4f0592-aef6-5171-9c57-defd58544147",
+          "versionId": "2a194554-190d-5e22-8834-8df5bba26428",
+          "language": "ko",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200621208294",
+          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
+          "source": "bandai",
+          "twinOf": "ST12-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-005_c2690~zh-cn",
+          "uuid": "a49996fb-1c83-54d2-abc8-b3c631961582",
+          "versionId": "2a194554-190d-5e22-8834-8df5bba26428",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448881ST12-005.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-005",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-005_c5178~zh-cn",
+          "uuid": "fa1d3306-6333-551d-ab8c-237900d66194",
+          "versionId": "1b3fe572-f687-5199-939f-316ca754d79e",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895746ST12-005_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST12-005_c5179~zh-cn",
+          "uuid": "e087f63a-031b-52cd-b865-b9e4f02207cb",
+          "versionId": "5f571eee-7c21-543e-921d-f7be35ce9e39",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895747ST12-005_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -604,7 +862,9 @@
       "name": "Yosaku & Johnny",
       "names": {
         "en": "Yosaku & Johnny",
-        "ja": "ヨサク＆ジョニー"
+        "ja": "ヨサク＆ジョニー",
+        "ko": "요삭 & 조니",
+        "zh-cn": "约撒&强尼"
       },
       "category": "Character",
       "cost": 2,
@@ -625,6 +885,12 @@
         },
         "ja": {
           "effect": "【ドン!!×1】【アタック時】以下から1つを選ぶ。\n・相手のコスト2以下のキャラ1枚までを、レストにする。\n・相手のレストのコスト2以下のキャラ1枚までを、KOする。"
+        },
+        "ko": {
+          "effect": "【두웅!!×1】【어택 시】아래에서 하나를 선택한다.\n・상대의 코스트 2 이하인 캐릭터를 1장까지 레스트로 한다.\n・상대의 레스트 상태이고 코스트 2 이하인 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×1】【攻击时】选择以下的1项。\n・将对方最多1张费用不高于2的角色转为休息状态。\n・将对方最多1张处于休息状态且费用不高于2的角色KO。"
         }
       },
       "keywords": [
@@ -672,6 +938,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST12-006~ko",
+          "uuid": "12339f25-e5fb-53f7-b7d1-5194d280aeb5",
+          "versionId": "9d4e7efb-f62a-571a-8d1a-2b1c609d2293",
+          "language": "ko",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200621352636",
+          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
+          "source": "bandai",
+          "twinOf": "ST12-006",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-006_c2691~zh-cn",
+          "uuid": "8fdde10f-3830-5cbf-aef3-96f4854acd23",
+          "versionId": "9d4e7efb-f62a-571a-8d1a-2b1c609d2293",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448881ST12-006.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-006",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -682,7 +980,9 @@
       "name": "Rika",
       "names": {
         "en": "Rika",
-        "ja": "リカ"
+        "ja": "リカ",
+        "ko": "리카",
+        "zh-cn": "莉香"
       },
       "category": "Character",
       "cost": 2,
@@ -702,6 +1002,12 @@
         },
         "ja": {
           "effect": "【登場時】➁(コストエリアのドン!!を指定の数レストにできる)：相手のライフが3枚以上の場合、自分のコスト4以下の属性(斬)を持つキャラ1枚までを、アクティブにする。"
+        },
+        "ko": {
+          "effect": "【등장 시】②(코스트 에리어의 두웅!!을 지정된 수만큼 레스트할 수 있다): 상대의 라이프가 3장 이상인 경우, 자신의 코스트 4 이하인 <참격> 속성을 가진 캐릭터를 1장까지 액티브로 한다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】②（可以将费用区中指定数量的咚‼转为休息状态）：对方生命卡牌为3张或更多的场合，将我方最多1张费用不高于4且拥有属性（斩）的角色转为活跃状态。"
         }
       },
       "keywords": [
@@ -748,6 +1054,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST12-007~ko",
+          "uuid": "f7524cd1-615e-5159-b6e9-d39ae77399ea",
+          "versionId": "ce258dd1-3910-59e9-9110-de8de1f2aad0",
+          "language": "ko",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200622011912",
+          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
+          "source": "bandai",
+          "twinOf": "ST12-007",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-007_c2692~zh-cn",
+          "uuid": "8c842661-0ab6-503f-8db8-4bc430c2d182",
+          "versionId": "ce258dd1-3910-59e9-9110-de8de1f2aad0",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448881ST12-007.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-007",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -758,7 +1096,9 @@
       "name": "Roronoa Zoro",
       "names": {
         "en": "Roronoa Zoro",
-        "ja": "ロロノア・ゾロ"
+        "ja": "ロロノア・ゾロ",
+        "ko": "롤로노아 조로",
+        "zh-cn": "罗罗诺亚·佐罗"
       },
       "category": "Character",
       "cost": 4,
@@ -778,6 +1118,12 @@
         },
         "ja": {
           "effect": "【ドン!!×1】【アタック時】相手のコスト6以下のキャラ1枚までを、レストにする。"
+        },
+        "ko": {
+          "effect": "【두웅!!×1】【어택 시】상대의 코스트 6 이하인 캐릭터를 1장까지 레스트로 한다."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×1】【攻击时】将对方最多1张费用不高于6的角色转为休息状态。"
         }
       },
       "keywords": [
@@ -875,6 +1221,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST12-008~ko",
+          "uuid": "d2e6762b-30b1-5939-a6aa-0dd1f3b1a50f",
+          "versionId": "cea63ac3-535c-5beb-9d6b-c477e263942f",
+          "language": "ko",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200622219323",
+          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
+          "source": "bandai",
+          "twinOf": "ST12-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-008_c2693~zh-cn",
+          "uuid": "34b88874-67c4-56e2-afa1-4d6b6c0499f3",
+          "versionId": "cea63ac3-535c-5beb-9d6b-c477e263942f",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448882ST12-008.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-008",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -885,7 +1263,9 @@
       "name": "Elephant True Bluefin",
       "names": {
         "en": "Elephant True Bluefin",
-        "ja": "エレファント・ホンマグロ"
+        "ja": "エレファント・ホンマグロ",
+        "ko": "엘리펀트 참다랑어",
+        "zh-cn": "象鼻金枪鱼"
       },
       "category": "Character",
       "cost": 1,
@@ -941,6 +1321,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST12-009~ko",
+          "uuid": "c16f5c84-cc40-5e47-a52e-ec9fb93eac76",
+          "versionId": "bfc9467d-8926-509f-a18c-3e14a0d5f1ee",
+          "language": "ko",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200622343417",
+          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
+          "source": "bandai",
+          "twinOf": "ST12-009",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-009_c2694~zh-cn",
+          "uuid": "532ce274-7e5f-5fc7-933d-f2f68ee0ed17",
+          "versionId": "bfc9467d-8926-509f-a18c-3e14a0d5f1ee",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448882ST12-009.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-009",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -951,7 +1363,9 @@
       "name": "Emporio.Ivankov",
       "names": {
         "en": "Emporio.Ivankov",
-        "ja": "エンポリオ・イワンコフ"
+        "ja": "エンポリオ・イワンコフ",
+        "ko": "엠포리오 이반코프",
+        "zh-cn": "安普里奥·伊万科夫"
       },
       "category": "Character",
       "cost": 3,
@@ -973,6 +1387,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のデッキの上から1枚を公開し、コスト2のキャラカード1枚までを、登場させる。その後、残りをデッキの上か下に置く。\n【アタック時】【ターン1回】自分の手札が6枚以下の場合、カード1枚を引く。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 덱 위에서 1장을 공개하고, 코스트 2인 캐릭터 카드를 1장까지 등장시킨다. 그 후, 남은 카드를 덱 맨 위나 아래로 되돌린다.\n【어택 시】【턴 1회】자신의 패가 6장 이하인 경우, 카드를 1장 뽑는다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】公开我方卡组最上方的1张卡牌，并将最多1张费用为2的角色卡牌登场。之后，将剩余的卡牌放回卡组最上方或最下方。\n【攻击时】【每回合1次】我方手牌不多于6张的场合，抽取1张卡牌。"
         }
       },
       "keywords": [
@@ -1021,6 +1441,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST12-010~ko",
+          "uuid": "692f005a-7004-5721-a7f8-20034ee2688e",
+          "versionId": "7d2aaa92-3eea-51e5-896f-6bb663d72159",
+          "language": "ko",
+          "set": "ST12",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200622479359",
+          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
+          "source": "bandai",
+          "twinOf": "ST12-010",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST12-010_c2695~zh-cn",
+          "uuid": "d460797d-9707-5751-b4be-e2a5f9c23e20",
+          "versionId": "7d2aaa92-3eea-51e5-896f-6bb663d72159",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448882ST12-010.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-010",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -1031,7 +1483,9 @@
       "name": "Sanji",
       "names": {
         "en": "Sanji",
-        "ja": "サンジ"
+        "ja": "サンジ",
+        "ko": "상디",
+        "zh-cn": "山智"
       },
       "category": "Character",
       "cost": 2,
@@ -1051,6 +1505,12 @@
         },
         "ja": {
           "effect": "【ドン!!×1】【アタック時】自分の手札が5枚以下の場合、このキャラは、次の自分のターン開始時まで、パワー+2000。"
+        },
+        "ko": {
+          "effect": "【두웅!!×1】【어택 시】자신의 패가 5장 이하인 경우, 다음 자신의 턴 개시 시까지 이 캐릭터의 파워 +2000."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×1】【攻击时】我方手牌不多于5张的场合，直到下个我方的回合开始时为止，此角色的力量+2000。"
         }
       },
       "keywords": [
@@ -1098,6 +1558,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST12-011~ko",
+          "uuid": "458e0286-d091-502a-8497-37d30ca6876c",
+          "versionId": "e72dc4cf-b896-5b75-ab43-1a4a97e987bb",
+          "language": "ko",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200623234243",
+          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
+          "source": "bandai",
+          "twinOf": "ST12-011",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-011_c2696~zh-cn",
+          "uuid": "d2d90eaa-2596-53ac-8fd0-93540f0bddf0",
+          "versionId": "e72dc4cf-b896-5b75-ab43-1a4a97e987bb",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448883ST12-011.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-011",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1108,7 +1600,10 @@
       "name": "Charlotte Pudding",
       "names": {
         "en": "Charlotte Pudding",
-        "ja": "シャーロット・プリン"
+        "ja": "シャーロット・プリン",
+        "fr": "Charlotte Pudding",
+        "ko": "샬롯 푸딩",
+        "zh-cn": "夏洛特·布玲"
       },
       "category": "Character",
       "cost": 2,
@@ -1129,6 +1624,15 @@
         },
         "ja": {
           "effect": "【起動メイン】このキャラを持ち主の手札に戻す。"
+        },
+        "fr": {
+          "effect": "[Activation : Principale] Renvoyez ce Personnage à la main de son propriétaire."
+        },
+        "ko": {
+          "effect": "【기동: 메인】이 캐릭터를 주인의 패로 되돌린다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】将此角色放回其持有者的手牌。"
         }
       },
       "keywords": [
@@ -1219,6 +1723,82 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST12-012_p1~fr",
+          "uuid": "7856ffba-c391-5ff6-8371-790f4c404c7b",
+          "versionId": "2b90c4df-71de-5826-bf55-00750d333752",
+          "language": "fr",
+          "set": "OP10",
+          "rarity": "SP CARD",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-012_p1.webp",
+          "cardSet": "-SANG ROYAL- [OP-10]",
+          "source": "bandai",
+          "twinOf": "ST12-012_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST12-012~ko",
+          "uuid": "66300c57-779b-5104-be15-c639095ac876",
+          "versionId": "30f96c18-3dcc-5e2d-adcf-18c0614aed49",
+          "language": "ko",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200623410033",
+          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
+          "source": "bandai",
+          "twinOf": "ST12-012",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-012_p1~ko",
+          "uuid": "ffc11ba4-126b-5a97-99d0-e27628e77061",
+          "versionId": "2b90c4df-71de-5826-bf55-00750d333752",
+          "language": "ko",
+          "set": "OP10",
+          "rarity": "SP CARD",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260122_183848_4b2aa3d6eb",
+          "cardSet": "[OPK-10] 부스터 팩 왕족의 혈통",
+          "source": "bandai",
+          "twinOf": "ST12-012_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST12-012_c2697~zh-cn",
+          "uuid": "fb0838a2-8bca-5c51-8987-9e76b4d5cf44",
+          "versionId": "30f96c18-3dcc-5e2d-adcf-18c0614aed49",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448883ST12-012.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-012",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-012_c4290~zh-cn",
+          "uuid": "cc989b2f-92c0-575e-93e0-f8788783084e",
+          "versionId": "3687410b-402f-5174-b70b-d94e4f10ac64",
+          "language": "zh-cn",
+          "set": "OP10",
+          "rarity": "SP CARD",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1735798276557ST12-012_01.png",
+          "cardSet": "补充包 王之血脉【OPC-10】",
+          "source": "bandai"
         }
       ]
     },
@@ -1229,7 +1809,9 @@
       "name": "Zeff",
       "names": {
         "en": "Zeff",
-        "ja": "ゼフ"
+        "ja": "ゼフ",
+        "ko": "제프",
+        "zh-cn": "卓夫"
       },
       "category": "Character",
       "cost": 5,
@@ -1250,6 +1832,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のデッキの上から3枚を見て、好きな順番に並び替え、デッキの上か下に置く。\n【アタック時】自分のデッキの上から1枚を公開し、コスト2のキャラカード1枚までを、レストで登場させる。その後、残りをデッキの上か下に置く。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 덱 위에서 3장을 보고, 원하는 순서대로 덱 맨 위나 아래로 되돌린다.\n【어택 시】자신의 덱 위에서 1장을 공개하고, 코스트 2인 캐릭터 카드를 1장까지 레스트 상태로 등장시킨다. 그 후, 남은 카드를 덱 맨 위나 아래로 되돌린다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】确认我方卡组最上方的3张卡牌，将其自选顺序排列并放置到卡组的最上方或最下方。\n【攻击时】公开我方卡组最上方的1张卡牌，并将最多1张费用为2的角色卡牌以休息状态登场。之后，将剩余的卡牌放回卡组最上方或最下方。"
         }
       },
       "keywords": [
@@ -1297,6 +1885,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST12-013~ko",
+          "uuid": "8a27905d-b236-5791-b14e-f545ab875f55",
+          "versionId": "fb864a0f-8dbf-502a-b170-e60f823f3fff",
+          "language": "ko",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200624108105",
+          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
+          "source": "bandai",
+          "twinOf": "ST12-013",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-013_c2698~zh-cn",
+          "uuid": "f8d09668-df13-56b0-9a1d-01ae7db946bc",
+          "versionId": "fb864a0f-8dbf-502a-b170-e60f823f3fff",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448883ST12-013.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-013",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1307,7 +1927,10 @@
       "name": "Duval",
       "names": {
         "en": "Duval",
-        "ja": "デュバル"
+        "ja": "デュバル",
+        "fr": "Duval",
+        "ko": "듀발",
+        "zh-cn": "迪巴鲁"
       },
       "category": "Character",
       "cost": 2,
@@ -1328,6 +1951,15 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】自分のデッキの上から3枚を見て、好きな順番に並び替え、デッキの上か下に置く。"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Jouée] Regardez 3 cartes du dessus de votre deck, réorganisez-les dans l'ordre de votre choix et placez-les au-dessus ou au-dessous de votre deck."
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【등장 시】자신의 덱 위에서 3장을 보고, 원하는 순서대로 덱 맨 위나 아래로 되돌린다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】确认我方卡组最上方的3张卡牌，将其自选顺序排列并放置到卡组最上方或最下方。"
         }
       },
       "keywords": [
@@ -1493,6 +2125,118 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST12-014_p1~fr",
+          "uuid": "3105ea59-574f-50eb-a9e9-b1fd15c3f3ed",
+          "versionId": "b9735eec-af55-57a3-aada-deb215b038ab",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-014_p1.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST12-014_p2~fr",
+          "uuid": "03fd7c44-12ed-51f9-af4d-64dc182fb6d4",
+          "versionId": "f342923c-751c-5fdc-977f-ffede729015c",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-014_p2.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST12-014_p2",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST12-014_p3~fr",
+          "uuid": "614dea16-b445-598f-8e1a-4805952c81e6",
+          "versionId": "31fe076e-555c-5d92-8a5b-17fbc741e006",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-014_p3.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST12-014_p3",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST12-014~ko",
+          "uuid": "cd596c8e-48c7-5788-8d09-8910ed419abe",
+          "versionId": "723ea3d3-22d8-55a1-b7be-b2ee7c3cd315",
+          "language": "ko",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200624236156",
+          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
+          "source": "bandai",
+          "twinOf": "ST12-014",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-014_c2699~zh-cn",
+          "uuid": "37bffdfa-6f2a-58e0-955a-8e04010694fe",
+          "versionId": "723ea3d3-22d8-55a1-b7be-b2ee7c3cd315",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448884ST12-014.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-014",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-014_c3725~zh-cn",
+          "uuid": "9c96be43-7964-5852-be87-84d694fc0f1f",
+          "versionId": "433c3a3e-efd0-53d5-bf89-b5b1ee9e5012",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190586ST12-014_05.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST12-014_c3726~zh-cn",
+          "uuid": "a6c37780-7986-5770-8a2b-3e74722f2443",
+          "versionId": "7ad55107-1533-5255-92a3-b9ce42914e93",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190587ST12-014_06.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST12-014_c3727~zh-cn",
+          "uuid": "2db82710-2f67-5bb1-8efe-47c0b24e8211",
+          "versionId": "a294c8fa-df12-5a35-aa9a-f723f16c82f4",
+          "language": "zh-cn",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190587ST12-014_07.png",
+          "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
+          "source": "bandai"
         }
       ]
     },
@@ -1503,7 +2247,9 @@
       "name": "Patty & Carne",
       "names": {
         "en": "Patty & Carne",
-        "ja": "パティ＆カルネ"
+        "ja": "パティ＆カルネ",
+        "ko": "파티 & 카르네",
+        "zh-cn": "帕迪&加尔根"
       },
       "category": "Character",
       "cost": 2,
@@ -1559,6 +2305,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST12-015~ko",
+          "uuid": "2ccfa639-bfc7-5bed-8ff6-e4c76fcafe10",
+          "versionId": "6978bf88-ad04-5fba-b69f-5fce4d2cce8d",
+          "language": "ko",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200624366829",
+          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
+          "source": "bandai",
+          "twinOf": "ST12-015",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-015_c2700~zh-cn",
+          "uuid": "d875e67f-695b-5d19-851f-47e1d4fed393",
+          "versionId": "6978bf88-ad04-5fba-b69f-5fce4d2cce8d",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448884ST12-015.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-015",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1569,7 +2347,9 @@
       "name": "Lion Strike",
       "names": {
         "en": "Lion Strike",
-        "ja": "獅子歌歌"
+        "ja": "獅子歌歌",
+        "ko": "사자의 노래",
+        "zh-cn": "狮子挽歌"
       },
       "category": "Event",
       "cost": 2,
@@ -1587,6 +2367,13 @@
         "ja": {
           "effect": "【メイン】/【カウンター】相手のリーダーかコスト4以下のキャラ1枚までを、レストにする。",
           "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        },
+        "ko": {
+          "effect": "【메인】/【카운터】상대의 리더 또는 코스트 4 이하인 캐릭터를 1장까지 레스트로 한다.",
+          "trigger": "이 카드의 【메인】효과를 발동한다."
+        },
+        "zh-cn": {
+          "effect": "【主要】/【反击】将对方最多1张领袖或费用不高于4的角色转为休息状态。"
         }
       },
       "keywords": [
@@ -1635,6 +2422,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST12-016~ko",
+          "uuid": "f887c79a-7ce2-538c-b471-823c875b58f5",
+          "versionId": "8a9c0ce6-8b9d-5b05-8700-9451ee631287",
+          "language": "ko",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200624476991",
+          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
+          "source": "bandai",
+          "twinOf": "ST12-016",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-016_c2701~zh-cn",
+          "uuid": "311b7725-5380-5b13-b2d6-e6cd7ae8399e",
+          "versionId": "8a9c0ce6-8b9d-5b05-8700-9451ee631287",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448884ST12-016.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-016",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1645,7 +2464,10 @@
       "name": "Plastic Surgery Shot",
       "names": {
         "en": "Plastic Surgery Shot",
-        "ja": "整形ショット"
+        "ja": "整形ショット",
+        "fr": "Parage Shoot",
+        "ko": "정형 쇼트",
+        "zh-cn": "整形暴踹"
       },
       "category": "Event",
       "cost": 1,
@@ -1661,6 +2483,15 @@
         },
         "ja": {
           "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+2000。その後、自分のデッキの上から1枚を公開し、コスト2のキャラカード1枚までを、登場させる。その後、残りをデッキの上か下に置く。"
+        },
+        "fr": {
+          "effect": "[Contre] Jusqu'à 1 de vos Leaders ou Personnages gagne +2000 de puissance pour tout le combat. Puis, révélez 1 carte du dessus de votre deck et jouez jusqu'à 1 carte Personnage ayant un coût de 2. Puis, placez les cartes restantes au-dessus ou au-dessous de votre deck."
+        },
+        "ko": {
+          "effect": "【카운터】이번 배틀 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +2000. 그 후, 자신의 덱 위에서 1장을 공개하고, 코스트 2인 캐릭터 카드를 1장까지 등장시킨다. 그 후, 남은 카드를 덱 맨 위나 아래로 되돌린다."
+        },
+        "zh-cn": {
+          "trigger": "【反击】本次战斗中，我方最多1张领袖或角色力量+2000。之后，公开我方卡组最上方的1张卡牌，并将最多1张费用为2的角色卡牌登场。之后，将剩余的卡牌放回卡组最上方或最下方。"
         }
       },
       "keywords": [
@@ -1799,6 +2630,94 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST12-017_p1~fr",
+          "uuid": "e56af4d9-13db-5309-b188-5cb485daf84d",
+          "versionId": "33616601-6983-5fbe-b0e2-68c348e64221",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-017_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST12-017_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST12-017_r1~fr",
+          "uuid": "94b1d31d-edfd-57f0-aa69-355f7d7ac60d",
+          "versionId": "295de28d-2be9-545b-a1f8-96cc5a19d458",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-017_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST12-017_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-017~ko",
+          "uuid": "9eb862f0-a970-5f5e-862f-b79dd75b1f44",
+          "versionId": "1e6e570f-af2e-58e7-9e87-b179dfa60d1d",
+          "language": "ko",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200624593436",
+          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
+          "source": "bandai",
+          "twinOf": "ST12-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-017_c2702~zh-cn",
+          "uuid": "11c4ee1c-d076-5d93-84ed-7b075ed49712",
+          "versionId": "1e6e570f-af2e-58e7-9e87-b179dfa60d1d",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448884ST12-017.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-017_c5180~zh-cn",
+          "uuid": "9e38c70d-126b-559e-b08d-7d1a8a0fe876",
+          "versionId": "09fb52f1-c79c-5635-9bf8-8a3c75b597ed",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895749ST12-017_01.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST12-017_c5181~zh-cn",
+          "uuid": "25cd20a8-e99f-574f-960f-c0ac5a925cb6",
+          "versionId": "d7868762-5bed-5090-a6e2-f7eb18140acb",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895750ST12-017_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     }

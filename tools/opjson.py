@@ -15,7 +15,9 @@ SETS = ROOT / "sets" / "sets.json"
 CARDS = ROOT / "data" / "cards"
 SEALED = ROOT / "data" / "sealed"
 RULES_DIR = ROOT / "rules"
+TRANSLATIONS = ROOT / "data" / "translations.json"
 SCHEMAS = ROOT / "schema"
+LANGUAGES = ("en", "ja", "fr", "zh-cn", "ko")
 VERSION = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]["version"]
 # Sent with every request to Bandai, TCGCSV, TCGplayer's CDN and Limitless.
 USER_AGENT = f"opjson/{VERSION} (+https://github.com/ArthurG-data/opjson)"
@@ -41,8 +43,13 @@ def _schema(name: str) -> Draft202012Validator:
 
 
 def language(p: dict) -> str:
-    """A printing's language: "ja" for one from Bandai's Japanese card list, else "en"."""
+    """A printing's or product's language: one of LANGUAGES, defaulting to "en"."""
     return p.get("language", "en")
+
+
+def canonical_name(names: dict[str, str]) -> str | None:
+    """Canonical display name from a card's names map: en, then ja, then remaining LANGUAGES."""
+    return next((names[lang] for lang in LANGUAGES if lang in names), None)
 
 
 def has_release(s: dict, lang: str) -> bool:
@@ -54,40 +61,61 @@ def english_set_ids(sets: list[dict]) -> set[str]:
     return {s["id"] for s in sets if has_release(s, "en")}
 
 
-def set_aside_japanese(files: dict[str, dict]) -> dict[str, list]:
-    """Take the Japanese printings, and the cards that have no other, out of files in place, so that a tool that
-    rebuilds the English printings never sees them. restore_japanese puts them back."""
+def set_aside_non_english(files: dict[str, dict]) -> dict[str, list]:
+    """Take all non-English printings (ja, fr, zh-cn, ko), and cards that have no English printing, out of files in
+    place so that English-only rebuild tools never see them. restore_non_english puts them back."""
     aside: dict[str, list] = {}
     for stem, body in files.items():
         kept = []
         for card in body["cards"]:
-            ja = [p for p in card["printings"] if language(p) == "ja"]
-            if ja:
-                card["printings"] = [p for p in card["printings"] if language(p) != "ja"]
-                aside.setdefault(stem, []).append((card if not card["printings"] else None, card["number"], ja))
+            other = [p for p in card["printings"] if language(p) != "en"]
+            if other:
+                extra_names = {k: v for k, v in card.get("names", {}).items() if k != "en"}
+                extra_texts = {k: v for k, v in card.get("texts", {}).items() if k != "en"}
+                card["printings"] = [p for p in card["printings"] if language(p) == "en"]
+                aside.setdefault(stem, []).append(
+                    (card if not card["printings"] else None, card["number"], other, extra_names, extra_texts)
+                )
             if card["printings"]:
                 kept.append(card)
         body["cards"] = kept
     return aside
 
 
-def restore_japanese(files: dict[str, dict], aside: dict[str, list]) -> None:
-    """Put back what set_aside_japanese took. A Japanese-only card that has since gained English printings
-    (TCGplayer minted one) is merged into that card. Each file's cards stay in number order."""
+def restore_non_english(files: dict[str, dict], aside: dict[str, list]) -> None:
+    """Put back what set_aside_non_english took, merging non-English printings, names, and texts into any card that
+    now has English printings too."""
     for stem, entries in aside.items():
         body = files.setdefault(stem, {"cards": []})
         by_number = {c["number"]: c for c in body["cards"]}
-        for whole, number, ja in entries:
+        for entry in entries:
+            if len(entry) == 3:
+                whole, number, other = entry
+                extra_names = {k: v for k, v in (whole.get("names", {}) if whole else {}).items() if k != "en"}
+                extra_texts = {k: v for k, v in (whole.get("texts", {}) if whole else {}).items() if k != "en"}
+            else:
+                whole, number, other, extra_names, extra_texts = entry
             card = by_number.get(number)
             if card is None:
                 card = whole
                 card["printings"] = []
                 body["cards"].append(card)
                 by_number[number] = card
-            elif whole is not None and "ja" in whole.get("names", {}):
-                card.setdefault("names", {"en": card["name"]})["ja"] = whole["names"]["ja"]
-            card["printings"] += ja
+            else:
+                if extra_names:
+                    names = card.setdefault("names", {"en": card["name"]})
+                    for k, v in extra_names.items():
+                        names.setdefault(k, v)
+                if extra_texts:
+                    texts = card.setdefault("texts", {})
+                    for k, v in extra_texts.items():
+                        texts.setdefault(k, v)
+            card["printings"] += other
         body["cards"].sort(key=lambda c: c["number"])
+
+
+set_aside_japanese = set_aside_non_english
+restore_japanese = restore_non_english
 
 
 def load_sets(path: Path = SETS) -> list[dict]:
@@ -110,6 +138,19 @@ def load_rules(rules_dir: Path = RULES_DIR) -> dict[str, dict] | None:
     if not all(p.exists() for p in paths.values()):
         return None
     return {k: json.loads(p.read_text(encoding="utf-8")) for k, p in paths.items()}
+
+
+def load_translations(path: Path = TRANSLATIONS) -> dict[str, dict[str, dict[str, str]]] | None:
+    """Load data/translations.json, or None when absent."""
+    if not path.exists():
+        return None
+    return json.loads(path.read_text(encoding="utf-8"))
+
+
+def validate_translations(translations: dict) -> list[str]:
+    """Validate data/translations.json against schema/translations.schema.json."""
+    return [f"data/translations.json: {e.json_path}: {e.message}"
+            for e in _schema("translations.schema.json").iter_errors(translations)]
 
 
 def validate_rules(rules: dict[str, dict], card_numbers: set[str] | None = None) -> list[str]:
@@ -184,8 +225,8 @@ def validate(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] |
         for card in body["cards"]:
             number = card["number"]
             numbers[number] += 1
-            if card["name"] != card["names"].get("en", card["names"].get("ja")):
-                errors.append(f"card {number}: name must be its English name, else its Japanese one")
+            if card["name"] != canonical_name(card["names"]):
+                errors.append(f"card {number}: name must match canonical language priority ({', '.join(LANGUAGES)})")
             if number.split("-", 1)[0] != stem:
                 errors.append(f"cards/{stem}.json: card {number} belongs in cards/{number.split('-', 1)[0]}.json")
             for p in card["printings"]:
@@ -200,14 +241,17 @@ def validate(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] |
                 if (p["source"] == "bandai") == ("~tcg" in pid):
                     errors.append(f"printing {pid}: a minted id (with ~tcg) must have source tcgplayer, and only it")
                 lang = language(p)
-                if pid.endswith("~ja") != (lang == "ja"):
-                    errors.append(f"printing {pid}: a ~ja id must have language ja, and only it")
+                if lang == "en":
+                    if any(pid.endswith(f"~{other}") for other in LANGUAGES if other != "en"):
+                        errors.append(f"printing {pid}: an English printing must not carry a non-English language suffix")
+                elif not pid.endswith(f"~{lang}"):
+                    errors.append(f"printing {pid}: a {lang} printing id must end with ~{lang}")
                 if lang not in card["names"]:
                     errors.append(f"card {number}: has a {lang} printing ({pid}) but no {lang} name")
                 if p["set"] in releases and lang not in releases[p["set"]]:
                     errors.append(f"printing {pid}: set {p['set']} has no {lang} release")
-                if lang == "ja" and p.get("identifiers", {}).get("tcgplayerProductIds"):
-                    errors.append(f"printing {pid}: a Japanese printing has no TCGplayer product")
+                if lang != "en" and p.get("identifiers", {}).get("tcgplayerProductIds"):
+                    errors.append(f"printing {pid}: a {lang} printing has no TCGplayer product")
                 for product_id in p.get("identifiers", {}).get("tcgplayerProductIds", []):
                     if product_id in product_owner:
                         errors.append(f"TCGplayer product {product_id} is on {product_owner[product_id]} and {pid}")
@@ -270,25 +314,26 @@ def validate(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] |
 
 
 def twin_errors(files: dict[str, dict]) -> list[str]:
-    """A message for each twinOf that is not on a Japanese printing, does not name an English printing of the same
-    card, or names an English printing another Japanese printing already names."""
+    """A message for each twinOf that is on an English printing, does not name an English printing of the same
+    card, or names an English printing another printing of the same language already names."""
     errors = []
-    claims: dict[str, list[str]] = collections.defaultdict(list)
+    claims: dict[tuple[str, str], list[str]] = collections.defaultdict(list)
     for body in files.values():
         for card in body["cards"]:
             english = {p["id"] for p in card["printings"] if language(p) == "en"}
             for p in card["printings"]:
                 if "twinOf" not in p:
                     continue
-                if language(p) != "ja":
-                    errors.append(f"printing {p['id']}: only a Japanese printing has a twinOf")
+                lang = language(p)
+                if lang == "en":
+                    errors.append(f"printing {p['id']}: only a non-English printing has a twinOf")
                 elif p["twinOf"] not in english:
                     errors.append(f"printing {p['id']}: twinOf {p['twinOf']} is not an English printing of "
                                   f"{card['number']}")
                 else:
-                    claims[p["twinOf"]].append(p["id"])
-    errors += [f"printing {en}: {en} is the twin of {' and '.join(sorted(ja))}"
-               for en, ja in sorted(claims.items()) if len(ja) > 1]
+                    claims[(p["twinOf"], lang)].append(p["id"])
+    errors += [f"printing {en}: {en} is the {lang} twin of {' and '.join(sorted(who))}"
+               for (en, lang), who in sorted(claims.items()) if len(who) > 1]
     return errors
 
 

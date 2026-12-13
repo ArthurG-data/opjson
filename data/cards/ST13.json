@@ -7,7 +7,10 @@
       "name": "Sabo",
       "names": {
         "en": "Sabo",
-        "ja": "サボ"
+        "ja": "サボ",
+        "fr": "Sabo",
+        "ko": "사보",
+        "zh-cn": "萨波"
       },
       "category": "Leader",
       "power": 5000,
@@ -29,6 +32,15 @@
         },
         "ja": {
           "effect": "【ドン!!×1】【起動メイン】【ターン1回】自分のコスト3以上でパワー7000以上のキャラ1枚を自分のライフの上に表向きで加えることができる：自分のキャラ1枚までは、次の自分のターン開始時まで、パワー+2000。"
+        },
+        "fr": {
+          "effect": "[DON!! x1] [Activation : Principale] [Une fois par tour] Vous pouvez ajouter face visible au-dessus de votre Vie 1 de vos Personnages ayant un coût de 3 ou plus et 7000 de puissance ou plus : Jusqu'à 1 de vos Personnages gagne +2000 de puissance jusqu'au début de votre prochain tour."
+        },
+        "ko": {
+          "effect": "【두웅!!×1】【기동: 메인】【턴 1회】자신의 코스트 3 이상이고 파워 7000 이상인 캐릭터 1장을 자신의 라이프 맨 위에 앞면으로 더할 수 있다: 다음 자신의 턴 개시 시까지, 자신의 캐릭터 1장까지의 파워 +2000."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×1】【启动主要】【每回合1次】可以将我方1张费用为3或更高且力量为7000或更高的角色正面朝上加入生命区最上方：直到下个我方的回合开始时为止，我方最多1张角色力量+2000。"
         }
       },
       "keywords": [
@@ -177,6 +189,86 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST13-001_p1~fr",
+          "uuid": "dee096e7-7f43-5f67-8f3e-4fac40afe2b0",
+          "versionId": "ac4d28b6-e791-5573-b146-1474c51d3e75",
+          "language": "fr",
+          "set": "P",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST13-001_p1.webp",
+          "cardSet": "Événement de sortie spécial OP-09",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-001~ko",
+          "uuid": "1ff36cf4-2d1e-51d3-b7b4-b543638d1330",
+          "versionId": "d50ab967-0dc2-533a-a71c-26ea87a732f0",
+          "language": "ko",
+          "set": "ST13",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250522_160525_baa8334d2b",
+          "cardSet": "[STK-13] 스타트 덱 3형제의 유대",
+          "source": "bandai",
+          "twinOf": "ST13-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-001_c2893~zh-cn",
+          "uuid": "d12050d7-7cb9-5344-9c40-e033c851f85a",
+          "versionId": "d50ab967-0dc2-533a-a71c-26ea87a732f0",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935703ST13-001.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai",
+          "twinOf": "ST13-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-001_c2894~zh-cn",
+          "uuid": "393fd2e3-81f1-5af9-b803-1b338ca6e1c1",
+          "versionId": "68580e51-eae9-51c7-aa7d-43246ffe5768",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935706ST13-001LP.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-001_c4141~zh-cn",
+          "uuid": "a86078fd-d338-5e86-9e87-929715c058f3",
+          "versionId": "9e0941a8-7c49-5378-9dbf-be0c4bd6f7cc",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1734597483758ST13-001.jpg",
+          "cardSet": "航海王卡牌对战 2024万代卡牌节限定卡册",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-001_c4485~zh-cn",
+          "uuid": "9e5a1700-81e4-5c1a-abae-b613574c57d1",
+          "versionId": "f09565f5-8726-5684-a4bf-a5b1992e96e5",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1743132482756ST13-001_03.png",
+          "cardSet": "航海王卡牌对战 迷你收藏套装",
+          "source": "bandai"
         }
       ]
     },
@@ -187,7 +279,10 @@
       "name": "Portgas.D.Ace",
       "names": {
         "en": "Portgas.D.Ace",
-        "ja": "ポートガス・D・エース"
+        "ja": "ポートガス・D・エース",
+        "fr": "Portgas D. Ace",
+        "ko": "포트거스 D. 에이스",
+        "zh-cn": "波特夹斯·D·艾斯"
       },
       "category": "Leader",
       "power": 5000,
@@ -208,6 +303,15 @@
         },
         "ja": {
           "effect": "【ドン!!×2】【起動メイン】【ターン1回】自分のデッキの上から5枚を見て、コスト5のキャラカード1枚までを、ライフの上に表向きで加える。その後、残りを好きな順番でデッキの下に置く。\n【自分のターン終了時】自分のライフの表向きのカードすべてをトラッシュに置く。"
+        },
+        "fr": {
+          "effect": "[DON!! x2] [Activation : Principale] [Une fois par tour] Regardez 5 cartes du dessus de votre deck et ajoutez face visible au-dessus de votre Vie jusqu'à 1 carte Personnage ayant un coût de 5. Puis, placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix.\n[Fin de votre tour] Placez dans votre Défausse toutes les cartes face visible de votre Vie."
+        },
+        "ko": {
+          "effect": "【두웅!!×2】【기동: 메인】【턴 1회】자신의 덱 위에서 5장을 보고, 코스트 5인 캐릭터 카드 1장까지를 라이프 맨 위에 앞면으로 더한다. 그 후, 남은 카드를 원하는 순서대로 덱 맨 아래로 되돌린다.\n【자신의 턴 종료 시】자신의 라이프의 앞면인 모든 카드를 트래시에 놓는다."
+        },
+        "zh-cn": {
+          "effect": "【咚!!×2】【启动主要】【每回合1次】确认我方卡组最上方的5张卡牌，并将其中最多1张费用为5的角色卡牌正面朝上加入生命区最上方。之后，将剩余的卡牌自选顺序放回卡组最下方。\n【我方的回合结束时】将我方生命区中所有正面朝上的卡牌放置到废弃区。"
         }
       },
       "keywords": [
@@ -357,6 +461,86 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST13-002_p1~fr",
+          "uuid": "5d2f0662-7962-5d26-9400-79c0bf120ede",
+          "versionId": "f5d8a529-ec8e-520b-962d-aafd2b1cff96",
+          "language": "fr",
+          "set": "P",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST13-002_p1.webp",
+          "cardSet": "Événement de sortie spécial OP-09",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-002~ko",
+          "uuid": "acaf8ac1-da30-5d46-befc-e69785f584a1",
+          "versionId": "afea9cbb-6422-509e-98f9-2d8ff04d3645",
+          "language": "ko",
+          "set": "ST13",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250522_160551_f47bdf2fe9",
+          "cardSet": "[STK-13] 스타트 덱 3형제의 유대",
+          "source": "bandai",
+          "twinOf": "ST13-002",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-002_c2895~zh-cn",
+          "uuid": "bc114b28-0b66-5c10-8150-bd3c9826a60f",
+          "versionId": "afea9cbb-6422-509e-98f9-2d8ff04d3645",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935707ST13-002.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai",
+          "twinOf": "ST13-002",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-002_c2896~zh-cn",
+          "uuid": "e8524422-08cb-5d92-8f46-b9fb5b7a0539",
+          "versionId": "6296dd4b-bb82-5208-b3ac-3af59adbc315",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935708ST13-002LP.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-002_c4142~zh-cn",
+          "uuid": "c911ad4d-4509-5598-92a8-b35687ed3c6e",
+          "versionId": "2fed591b-c754-5737-b2cf-66c14c01bae6",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1734597469329ST13-002.jpg",
+          "cardSet": "航海王卡牌对战 2024万代卡牌节限定卡册",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-002_c4486~zh-cn",
+          "uuid": "2262a1bc-2c30-5bf2-ba34-5f51689f9b18",
+          "versionId": "dbfa56be-623c-59ba-8781-64dc138cbf71",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1743132552645ST13-002_03.png",
+          "cardSet": "航海王卡牌对战 迷你收藏套装",
+          "source": "bandai"
         }
       ]
     },
@@ -367,7 +551,10 @@
       "name": "Monkey.D.Luffy",
       "names": {
         "en": "Monkey.D.Luffy",
-        "ja": "モンキー・D・ルフィ"
+        "ja": "モンキー・D・ルフィ",
+        "fr": "Monkey D. Luffy",
+        "ko": "몽키 D. 루피",
+        "zh-cn": "蒙奇·D·路飞"
       },
       "category": "Leader",
       "power": 5000,
@@ -389,6 +576,15 @@
         },
         "ja": {
           "effect": "ルール上、自分の表向きのライフは手札に加わる代わりにデッキの下に置かれる。\n【ドン!!×2】【起動メイン】【ターン1回】自分の手札1枚を捨てることができる：自分のライフが0枚の場合、自分の手札かトラッシュのコスト5のキャラカード2枚までを、自分のライフの上に表向きで加える。"
+        },
+        "fr": {
+          "effect": "Les cartes face visible de votre Vie sont placées au-dessous de votre deck au lieu d'être ajoutées à votre main selon les règles.\n[DON!! x2] [Activation : Principale] [Une fois par tour] Vous pouvez défausser 1 carte de votre main : Si vous avez 0 carte dans votre Vie, ajoutez face visible au-dessus de votre Vie jusqu'à 2 cartes Personnage de votre main ou votre Défausse ayant un coût de 5."
+        },
+        "ko": {
+          "effect": "룰상, 자신의 앞면인 라이프는 패에 추가되는 대신 덱 맨 아래로 되돌린다.\n【두웅!!×2】【기동: 메인】【턴 1회】자신의 패 1장을 버릴 수 있다: 자신의 라이프가 0장인 경우, 자신의 패 또는 트래시에서 코스트 5인 캐릭터 카드 2장까지를 라이프 맨 위에 앞면으로 더한다."
+        },
+        "zh-cn": {
+          "effect": "规则上，我方正面朝上的生命卡牌加入手牌改为放回卡组最下方。\n【咚!!×2】【启动主要】【每回合1次】可以丢弃我方的1张手牌：我方生命卡牌为0张的场合，将我方手牌或废弃区中最多2张费用为5的角色卡牌正面朝上加入我方生命区最上方。"
         }
       },
       "keywords": [
@@ -568,6 +764,82 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST13-003_p1~fr",
+          "uuid": "8c547fd5-78b4-5569-824b-f2057de9701b",
+          "versionId": "239b5d4b-4761-54a8-82c6-b1a420021001",
+          "language": "fr",
+          "set": "P",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST13-003_p1.webp",
+          "cardSet": "Événement de sortie spécial OP-09",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-003~ko",
+          "uuid": "b2840bf3-7d9f-56b9-a1f6-be55cdbfd9dc",
+          "versionId": "74dfc4d8-9349-5e75-a9d4-7a1db8bd5619",
+          "language": "ko",
+          "set": "ST13",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250522_160621_d9d8872e7a",
+          "cardSet": "[STK-13] 스타트 덱 3형제의 유대",
+          "source": "bandai",
+          "twinOf": "ST13-003",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-003_c2897~zh-cn",
+          "uuid": "24ae661c-97cb-5741-8c19-3953d6e6af53",
+          "versionId": "5348b41d-bc3b-5442-acf3-344d89b6ec82",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935709ST13-003.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-003_c2898~zh-cn",
+          "uuid": "a7139fd2-cb4c-5fb2-a738-35f18bb9c115",
+          "versionId": "f20aa997-9c44-5eff-9179-5bc00b393524",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935709ST13-003LP.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-003_c4143~zh-cn",
+          "uuid": "8ef1ffb4-f476-5ebe-83ee-cc2b84fb6068",
+          "versionId": "a2346400-ac4f-5e8c-a355-15cc08c389fb",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1734597547757ST13-003.jpg",
+          "cardSet": "航海王卡牌对战 2024万代卡牌节限定卡册",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-003_c4487~zh-cn",
+          "uuid": "d29f9561-5506-5b99-aa65-af7ba5b8a9c5",
+          "versionId": "ecd1abb5-8a9f-5f37-ae36-12692a032526",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1743132607512ST13-003_03.png",
+          "cardSet": "航海王卡牌对战 迷你收藏套装",
+          "source": "bandai"
         }
       ]
     },
@@ -578,7 +850,10 @@
       "name": "Edward.Newgate",
       "names": {
         "en": "Edward.Newgate",
-        "ja": "エドワード・ニューゲート"
+        "ja": "エドワード・ニューゲート",
+        "fr": "Edward Newgate",
+        "ko": "에드워드 뉴게이트",
+        "zh-cn": "爱德华·纽哥特"
       },
       "category": "Character",
       "cost": 6,
@@ -600,6 +875,15 @@
         },
         "ja": {
           "effect": "【登場時】自分のデッキの上から1枚をライフの上に加える。その後、自分のライフすべてを見て、1枚を自分のデッキの上に置き、ライフを好きな順番で置く。"
+        },
+        "fr": {
+          "effect": "[Jouée] Ajoutez au-dessus de votre Vie 1 carte du dessus de votre deck. Puis, regardez toutes les cartes de votre Vie, placez-en 1 au-dessus de votre deck et replacez les cartes restantes de votre Vie dans l'ordre de votre choix."
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 덱 위에서 1장을 라이프 맨 위에 더한다. 그 후, 자신의 모든 라이프를 보고 1장을 자신의 덱 맨 위로 되돌리고, 라이프를 원하는 순서대로 놓는다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】将我方卡组最上方的1张卡牌加入生命区最上方。之后，确认我方所有的生命卡牌，将其中的1张卡牌放置到我方卡组最上方，并将生命卡牌自选顺序放回生命区。"
         }
       },
       "keywords": [
@@ -781,6 +1065,102 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST13-004_p1~fr",
+          "uuid": "32b5df7b-970d-5e54-a31a-7e5cb0151504",
+          "versionId": "413fe1cc-4b41-58ad-97b8-53fd7498b7e1",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST13-004_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-004_r1~fr",
+          "uuid": "56ac3641-0f77-5112-bdc6-2587abb3c0f1",
+          "versionId": "b76ded3a-8ddb-583a-b2e2-8a75cf093cca",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST13-004_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST13-004_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST13-004~ko",
+          "uuid": "847a51d7-3f52-573e-841d-b00f3a4aff2c",
+          "versionId": "8aa842b2-db63-503c-9863-b0efb1f863cc",
+          "language": "ko",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250522_160637_c8de10e3bc",
+          "cardSet": "[STK-13] 스타트 덱 3형제의 유대",
+          "source": "bandai",
+          "twinOf": "ST13-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-004_c2899~zh-cn",
+          "uuid": "bbfb908a-74f6-5b3c-a224-47e1695866b4",
+          "versionId": "8aa842b2-db63-503c-9863-b0efb1f863cc",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935709ST13-004.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai",
+          "twinOf": "ST13-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-004_c2900~zh-cn",
+          "uuid": "7567d82a-d08a-5d16-a6cf-b38866c6a809",
+          "versionId": "a791d38a-ee44-54e3-a260-0582bf9cf82e",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935710ST13-004CP.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-004_c5182~zh-cn",
+          "uuid": "0b6668f3-309b-588c-93a6-8425760054f0",
+          "versionId": "66989d2d-3254-5f80-b13e-e2d6074d7aa9",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895750ST13-004_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-004_c5183~zh-cn",
+          "uuid": "00414cf2-960d-5242-a328-d4b780892249",
+          "versionId": "cefe5283-bde8-5b63-898c-0f583a1bb785",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895751ST13-004_03.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -791,7 +1171,9 @@
       "name": "Emporio.Ivankov",
       "names": {
         "en": "Emporio.Ivankov",
-        "ja": "エンポリオ・イワンコフ"
+        "ja": "エンポリオ・イワンコフ",
+        "ko": "엠포리오 이반코프",
+        "zh-cn": "安普里奥·伊万科夫"
       },
       "category": "Character",
       "cost": 3,
@@ -812,6 +1194,12 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】自分のライフの上か下から1枚をトラッシュに置くことができる：自分の手札のコスト5のキャラカード1枚までを公開し、ライフの上に裏向きで加える。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【등장 시】자신의 라이프 위나 아래에서 1장을 트래시에 놓을 수 있다: 자신의 패에서 코스트 5인 캐릭터 카드 1장를 공개하고 라이프 맨 위에 뒷면으로 더한다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】可以将我方生命区最上方或最下方的1张卡牌放置到废弃区：公开我方手牌中最多1张费用为5的角色卡牌，并将其正面朝下加入生命区最上方。"
         }
       },
       "keywords": [
@@ -903,6 +1291,50 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST13-005~ko",
+          "uuid": "7132deeb-c746-512c-b634-db6e84192978",
+          "versionId": "7a030b07-d25f-5533-aebc-4c37618a8eee",
+          "language": "ko",
+          "set": "ST13",
+          "rarity": "R",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250522_160737_15ce19a339",
+          "cardSet": "[STK-13] 스타트 덱 3형제의 유대",
+          "source": "bandai",
+          "twinOf": "ST13-005",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-005_c2901~zh-cn",
+          "uuid": "0ce50de5-f235-52ee-af45-6222d082e765",
+          "versionId": "7a030b07-d25f-5533-aebc-4c37618a8eee",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "R",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935710ST13-005.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai",
+          "twinOf": "ST13-005",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-005_c2902~zh-cn",
+          "uuid": "3c4978e2-7c1f-5d53-9cfc-86796387d066",
+          "versionId": "5957309e-85c4-5894-bbdb-9f398a895b96",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "R",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935710ST13-005CP.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai"
         }
       ]
     },
@@ -913,7 +1345,9 @@
       "name": "Curly.Dadan",
       "names": {
         "en": "Curly.Dadan",
-        "ja": "カーリー・ダダン"
+        "ja": "カーリー・ダダン",
+        "ko": "컬리 다단",
+        "zh-cn": "加利·达丹"
       },
       "category": "Character",
       "cost": 5,
@@ -934,6 +1368,12 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】自分の手札からコスト2の、「サボ」と「ポートガス・D・エース」と「モンキー・D・ルフィ」それぞれ1枚ずつまでを、登場させる。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【등장 시】자신의 패에서 코스트 2인 「사보」와 「포트거스 D. 에이스」와 「몽키 D. 루피」를 각각 1장까지 등장시킨다."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】将我方手牌中各最多1张费用为2的“萨波”和费用为2的“波特夹斯·D·艾斯”和费用为2的“蒙奇·D·路飞”登场。"
         }
       },
       "keywords": [
@@ -1025,6 +1465,50 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST13-006~ko",
+          "uuid": "06535075-641c-50bd-8947-9cc511b1874e",
+          "versionId": "a7804c2f-0d6f-5881-b22b-a63871698a03",
+          "language": "ko",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250522_160758_5274174695",
+          "cardSet": "[STK-13] 스타트 덱 3형제의 유대",
+          "source": "bandai",
+          "twinOf": "ST13-006",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-006_c2903~zh-cn",
+          "uuid": "704ab85f-f9cb-534b-8c01-4d11b38d42c6",
+          "versionId": "a7804c2f-0d6f-5881-b22b-a63871698a03",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935711ST13-006.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai",
+          "twinOf": "ST13-006",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-006_c2904~zh-cn",
+          "uuid": "d55fb7f8-2db9-5f9a-86e4-f103406850b9",
+          "versionId": "5812bab0-cd70-55d1-b5b6-82219b937c66",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935711ST13-006CP.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai"
         }
       ]
     },
@@ -1035,7 +1519,10 @@
       "name": "Sabo",
       "names": {
         "en": "Sabo",
-        "ja": "サボ"
+        "ja": "サボ",
+        "fr": "Sabo",
+        "ko": "사보",
+        "zh-cn": "萨波"
       },
       "category": "Character",
       "cost": 2,
@@ -1056,6 +1543,15 @@
         },
         "ja": {
           "effect": "【起動メイン】このキャラをトラッシュに置くことができる：自分のライフの上から1枚を公開し、そのカードがコスト5の「サボ」の場合、登場させてもよい。登場させた場合、自分のリーダー1枚までを、次の相手のターン終了時まで、パワー+2000。"
+        },
+        "fr": {
+          "effect": "[Activation : Principale] Vous pouvez placer ce Personnage dans votre Défausse : Révélez 1 carte du dessus de votre Vie ; si c'est un [Sabo] ayant un coût de 5, vous pouvez le jouer. Si vous l'avez joué, jusqu'à 1 de vos Leaders gagne +2000 de puissance jusqu'à la fin du prochain tour adverse."
+        },
+        "ko": {
+          "effect": "【기동: 메인】이 캐릭터를 트래시에 놓을 수 있다: 자신의 라이프 맨 위에서 1장을 공개하고, 그 카드가 코스트 5인 「사보」인 경우, 등장시킬 수 있다. 등장시킨 경우, 다음 상대의 턴 종료 시까지, 자신의 리더 1장까지의 파워 +2000."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以将此角色放置到废弃区：公开我方生命区最上方的1张卡牌，且该卡牌为费用为5的“萨波”的场合，可以将其登场。将其登场的场合，直到下个对方的回合结束时为止，我方最多1张领袖力量+2000。"
         }
       },
       "keywords": [
@@ -1239,6 +1735,102 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST13-007_p1~fr",
+          "uuid": "3d64c469-444b-545b-b771-cead7a610390",
+          "versionId": "44283407-37b9-5fbb-a104-3eb6d1cc56d3",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST13-007_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-007_r1~fr",
+          "uuid": "014d959d-cc4f-57f5-ad93-e7a40ab15f1e",
+          "versionId": "5ae50d07-7001-52a4-8087-6b3654f723a9",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST13-007_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST13-007_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST13-007~ko",
+          "uuid": "1f0603af-e8df-57a7-ba4a-e32e35aa1cb9",
+          "versionId": "e18046c2-d52a-5818-b93c-35c8567d5420",
+          "language": "ko",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250522_160812_d7ff315fd1",
+          "cardSet": "[STK-13] 스타트 덱 3형제의 유대",
+          "source": "bandai",
+          "twinOf": "ST13-007",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-007_c2905~zh-cn",
+          "uuid": "91dce15e-29b3-563c-818d-c6042c51c10f",
+          "versionId": "e18046c2-d52a-5818-b93c-35c8567d5420",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935711ST13-007.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai",
+          "twinOf": "ST13-007",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-007_c2906~zh-cn",
+          "uuid": "56950263-03dc-53d7-9f42-7ed97088ddb4",
+          "versionId": "6558743e-8f46-52f1-9932-52031f84c823",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935712ST13-007CP.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-007_c5184~zh-cn",
+          "uuid": "46c73fd2-96d0-5918-884e-68bd08c7ade3",
+          "versionId": "a13a2f3b-ce3c-5659-9d9c-7d1c4c7780c0",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895752ST13-007_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-007_c5185~zh-cn",
+          "uuid": "0f54cd51-1468-5eb8-ae5f-ff084fd5e330",
+          "versionId": "a4fe26b2-2400-54eb-a88b-f0200ea6afa6",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895753ST13-007_03.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -1249,7 +1841,9 @@
       "name": "Sabo",
       "names": {
         "en": "Sabo",
-        "ja": "サボ"
+        "ja": "サボ",
+        "ko": "사보",
+        "zh-cn": "萨波"
       },
       "category": "Character",
       "cost": 5,
@@ -1271,6 +1865,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のライフの上か下から1枚をトラッシュに置くことができる：相手のコスト5以下のキャラ1枚までを、KOする。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 라이프 위 또는 아래에서 1장을 트래시에 놓을 수 있다: 상대의 코스트 5 이하인 캐릭터를 1장까지 KO 시킨다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】可以将我方生命区最上方或最下方的1张卡牌放置到废弃区：将对方最多1张费用不高于5的角色KO。"
         }
       },
       "keywords": [
@@ -1361,6 +1961,50 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST13-008~ko",
+          "uuid": "73e6840e-b5dc-528e-a41d-08fc7c59978e",
+          "versionId": "1fc09ad7-9a2b-5484-aa7b-55851e42a11c",
+          "language": "ko",
+          "set": "ST13",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250522_160825_7a9c1c8a30",
+          "cardSet": "[STK-13] 스타트 덱 3형제의 유대",
+          "source": "bandai",
+          "twinOf": "ST13-008",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-008_c2907~zh-cn",
+          "uuid": "e60e87fe-b590-5bd9-a4ba-9b24eadbf9db",
+          "versionId": "1fc09ad7-9a2b-5484-aa7b-55851e42a11c",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935713ST13-008.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai",
+          "twinOf": "ST13-008",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-008_c2908~zh-cn",
+          "uuid": "57e88d28-20b4-595b-b922-f1b2d8253e63",
+          "versionId": "14d132a5-f801-5471-86bd-67773e396a02",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935713ST13-008CP.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai"
         }
       ]
     },
@@ -1371,7 +2015,9 @@
       "name": "Shanks",
       "names": {
         "en": "Shanks",
-        "ja": "シャンクス"
+        "ja": "シャンクス",
+        "ko": "샹크스",
+        "zh-cn": "杰克斯"
       },
       "category": "Character",
       "cost": 7,
@@ -1392,6 +2038,12 @@
         },
         "ja": {
           "effect": "【登場時】自分の表向きのライフ1枚を裏向きにできる：相手の手札が7枚以上ある場合、相手のライフの上から1枚までをトラッシュに置く。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 앞면인 라이프 1장을 뒷면으로 할 수 있다: 상대의 패가 7장 이상인 경우, 상대의 라이프 위에서 1장까지를 트래시에 놓는다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】可以将我方1张正面朝上的生命卡牌翻面：对方持有7张或更多手牌的场合，将对方生命区最上方的最多1张卡牌放置到废弃区。"
         }
       },
       "keywords": [
@@ -1482,6 +2134,50 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST13-009~ko",
+          "uuid": "973ac6df-7534-5a28-bc4c-1850c3ec5059",
+          "versionId": "0a46dbbb-6176-52af-85b6-9d826a71d271",
+          "language": "ko",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250522_160838_391f88a995",
+          "cardSet": "[STK-13] 스타트 덱 3형제의 유대",
+          "source": "bandai",
+          "twinOf": "ST13-009",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-009_c2909~zh-cn",
+          "uuid": "854163d7-1a97-54dd-8782-926efb88f812",
+          "versionId": "0a46dbbb-6176-52af-85b6-9d826a71d271",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935713ST13-009.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai",
+          "twinOf": "ST13-009",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-009_c2910~zh-cn",
+          "uuid": "c77aeadb-143a-5419-854e-fa4bb784ab0a",
+          "versionId": "ba413a6c-9d06-5717-a4fc-34d63fd2336e",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935714ST13-009CP.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai"
         }
       ]
     },
@@ -1492,7 +2188,10 @@
       "name": "Portgas.D.Ace",
       "names": {
         "en": "Portgas.D.Ace",
-        "ja": "ポートガス・D・エース"
+        "ja": "ポートガス・D・エース",
+        "fr": "Portgas D. Ace",
+        "ko": "포트거스 D. 에이스",
+        "zh-cn": "波特夹斯·D·艾斯"
       },
       "category": "Character",
       "cost": 2,
@@ -1513,6 +2212,15 @@
         },
         "ja": {
           "effect": "【起動メイン】このキャラをトラッシュに置くことができる：自分のライフの上から1枚を公開し、そのカードがコスト5の「ポートガス・D・エース」の場合、登場させてもよい。登場させた場合、自分のリーダー1枚までを、次の相手のターン終了時まで、パワー+2000。"
+        },
+        "fr": {
+          "effect": "[Activation : Principale] Vous pouvez placer ce Personnage dans votre Défausse : Révélez 1 carte du dessus de votre Vie ; si c'est un [Portgas D. Ace] ayant un coût de 5, vous pouvez le jouer. Si vous l'avez joué, jusqu'à 1 de vos Leaders gagne +2000 de puissance jusqu'à la fin du prochain tour adverse."
+        },
+        "ko": {
+          "effect": "【기동: 메인】이 캐릭터를 트래시에 놓을 수 있다: 자신의 라이프 위에서 1장을 공개하고 그 카드가 코스트 5인 「포트거스 D. 에이스」인 경우, 등장시킬 수 있다. 등장시킨 경우, 다음 상대의 턴 종료 시까지, 자신의 리더 1장까지의 파워 +2000."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以将此角色放置到废弃区：公开我方生命区最上方的1张卡牌，且该卡牌为费用为5的“波特夹斯·D·艾斯”的场合，可以将其登场。将其登场的场合，直到下个对方的回合结束时为止，我方最多1张领袖力量+2000。"
         }
       },
       "keywords": [
@@ -1694,6 +2402,102 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST13-010_p1~fr",
+          "uuid": "f2b1a378-83ef-51eb-96f2-ff7a2826bf4f",
+          "versionId": "bf7819fd-f64a-54fc-bfe8-de2d202d2f51",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST13-010_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-010_r1~fr",
+          "uuid": "4ea02715-f3a8-5749-ad56-a68f03264576",
+          "versionId": "bdd964d5-cddf-5224-9134-2f08ed2f7c70",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST13-010_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST13-010_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST13-010~ko",
+          "uuid": "610c77ab-dbaf-553d-943d-cad0451e63e9",
+          "versionId": "cc012a1f-a669-5d28-962a-4db1b560a0ef",
+          "language": "ko",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250522_160915_f9031ec710",
+          "cardSet": "[STK-13] 스타트 덱 3형제의 유대",
+          "source": "bandai",
+          "twinOf": "ST13-010",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-010_c2911~zh-cn",
+          "uuid": "2fbdf76e-78b5-5652-bf7b-ba1a83b6abbe",
+          "versionId": "cc012a1f-a669-5d28-962a-4db1b560a0ef",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935714ST13-010.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai",
+          "twinOf": "ST13-010",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-010_c2912~zh-cn",
+          "uuid": "3a6fbc5e-5254-532a-bda9-be464698f10b",
+          "versionId": "5474690d-da1b-53e9-9a27-09533c35599d",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935714ST13-010CP.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-010_c5186~zh-cn",
+          "uuid": "9ddee3d7-7485-53e6-a137-cc37735a1823",
+          "versionId": "533071be-92a7-5040-89c8-5e84826f23ad",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895754ST13-010_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-010_c5187~zh-cn",
+          "uuid": "10f4f55f-0be2-51d1-b913-8755d3dd1193",
+          "versionId": "e4b686d4-45ca-5d8b-92fd-3c9ab5fc6fa9",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895754ST13-010_03.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -1704,7 +2508,10 @@
       "name": "Portgas.D.Ace",
       "names": {
         "en": "Portgas.D.Ace",
-        "ja": "ポートガス・D・エース"
+        "ja": "ポートガス・D・エース",
+        "fr": "Portgas D. Ace",
+        "ko": "포트거스 D. 에이스",
+        "zh-cn": "波特夹斯·D·艾斯"
       },
       "category": "Character",
       "cost": 5,
@@ -1724,6 +2531,15 @@
         },
         "ja": {
           "effect": "【登場時】自分のライフが2枚以下の場合、このキャラは【速攻】を得る。\n(このカードは登場したターンにアタックできる)"
+        },
+        "fr": {
+          "effect": "[Jouée] Si vous avez 2 cartes ou moins dans votre Vie, ce Personnage gagne [Initiative].\n(Cette carte peut attaquer durant le tour où elle est jouée.)"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 라이프가 2장 이하인 경우, 이 캐릭터는 【속공】을 얻는다.\n(이 카드는 등장한 턴에 어택할 수 있다)"
+        },
+        "zh-cn": {
+          "effect": "【登场时】我方生命卡牌不多于2张的场合，此角色获得【速攻】效果。\n（此卡牌在登场的回合中可以进行攻击）"
         }
       },
       "keywords": [
@@ -1859,6 +2675,86 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST13-011_p1~fr",
+          "uuid": "89f48fd2-a1e3-58e3-8932-029b249ddb5a",
+          "versionId": "98b7d2e5-9c93-5620-9712-b0eb46f24680",
+          "language": "fr",
+          "set": "OP12",
+          "rarity": "SP CARD",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST13-011_p1.webp",
+          "cardSet": "-L'HÉRITAGE DU MAÎTRE- [OP-12]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-011~ko",
+          "uuid": "ec63e628-2021-530b-9c1f-450df8f3e341",
+          "versionId": "f71e61fb-5dc3-5c38-bdfc-fafa08f229e8",
+          "language": "ko",
+          "set": "ST13",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250522_160932_622930b249",
+          "cardSet": "[STK-13] 스타트 덱 3형제의 유대",
+          "source": "bandai",
+          "twinOf": "ST13-011",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-011_p1~ko",
+          "uuid": "18a356d2-318b-5c18-bc16-6e46621cae8f",
+          "versionId": "b6098788-667e-5f0c-affe-e1041cbdbffb",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "SP CARD",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_165941_ff2032d0b8",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-011_c2913~zh-cn",
+          "uuid": "793370c9-8199-5be7-92d5-171861137e89",
+          "versionId": "f71e61fb-5dc3-5c38-bdfc-fafa08f229e8",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935715ST13-011.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai",
+          "twinOf": "ST13-011",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-011_c2914~zh-cn",
+          "uuid": "b4bbb2d2-5e55-5364-a03e-6c06bd0b3953",
+          "versionId": "9ee25cd1-fc04-5beb-a593-a26498b5fe0c",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935715ST13-011CP.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-011_c4881~zh-cn",
+          "uuid": "14b692d4-bc8e-5b22-894f-1e9f7d3dad4a",
+          "versionId": "b486f869-ee73-55dd-894b-745c6f50b3d2",
+          "language": "zh-cn",
+          "set": "OP12",
+          "rarity": "SP CARD",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1752456502780ST13-011_02.png",
+          "cardSet": "补充包 师徒之绊【OPC-12】",
+          "source": "bandai"
         }
       ]
     },
@@ -1869,7 +2765,9 @@
       "name": "Makino",
       "names": {
         "en": "Makino",
-        "ja": "マキノ"
+        "ja": "マキノ",
+        "ko": "마키노",
+        "zh-cn": "卷乃"
       },
       "category": "Character",
       "cost": 1,
@@ -1889,6 +2787,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のライフの上か下から1枚を手札に加えることができる：自分のライフすべてを見て、好きな順番で置く。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 라이프 위나 아래에서 1장을 패에 더할 수 있다: 자신의 모든 라이프를 보고, 원하는 순서대로 놓는다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】可以将我方生命区最上方或最下方的1张卡牌加入手牌：确认我方所有的生命卡牌，自选顺序放置到生命区。"
         }
       },
       "keywords": [
@@ -2054,6 +2958,62 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST13-012~ko",
+          "uuid": "8b278a19-44e4-5398-9b68-681d1ae3eb72",
+          "versionId": "a2f57308-31ae-599e-87da-6152b8823d38",
+          "language": "ko",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250522_160945_b0d10976c1",
+          "cardSet": "[STK-13] 스타트 덱 3형제의 유대",
+          "source": "bandai",
+          "twinOf": "ST13-012",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-012_c2915~zh-cn",
+          "uuid": "fb6d390f-22df-59bd-80f0-93fe989692f4",
+          "versionId": "a2f57308-31ae-599e-87da-6152b8823d38",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935716ST13-012.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai",
+          "twinOf": "ST13-012",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-012_c2916~zh-cn",
+          "uuid": "5ff2d812-2a6d-5fd9-9e0f-92f5d7ad774b",
+          "versionId": "39d908fc-8662-5c09-b813-7412f65b9030",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935716ST13-012CP.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-012_c4080~zh-cn",
+          "uuid": "e812d2a3-9736-5e57-8cfd-3ba53e142d03",
+          "versionId": "505ff932-7167-516c-b055-6d05c084a892",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1730712486934ST13-012_02.png",
+          "cardSet": "豪华卡牌收藏 精选套装 Vol.3",
+          "source": "bandai"
         }
       ]
     },
@@ -2064,7 +3024,9 @@
       "name": "Monkey.D.Garp",
       "names": {
         "en": "Monkey.D.Garp",
-        "ja": "モンキー・D・ガープ"
+        "ja": "モンキー・D・ガープ",
+        "ko": "몽키 D. 가프",
+        "zh-cn": "蒙奇·D·戈普"
       },
       "category": "Character",
       "cost": 1,
@@ -2085,6 +3047,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のデッキの上から5枚を見て、コスト5以下の、「サボ」か「ポートガス・D・エース」か「モンキー・D・ルフィ」1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 덱 위에서 5장을 보고, 코스트 5 이하인 「사보」 또는 「포트거스 D. 에이스」 또는 「몽키 D. 루피」를 1장까지 공개하고 패에 더한다. 그 후, 남은 카드를 원하는 순서대로 덱 맨 아래로 되돌린다."
+        },
+        "zh-cn": {
+          "effect": "【登场时】确认我方卡组最上方的5张卡牌，公开其中最多1张费用不高于5的“萨波”或费用不高于5的“波特夹斯·D·艾斯”或费用不高于5的“蒙奇·D·路飞”，并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方。"
         }
       },
       "keywords": [
@@ -2175,6 +3143,50 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST13-013~ko",
+          "uuid": "5ed24867-7a1a-5ef4-9478-fb4a32aed066",
+          "versionId": "1354625f-ed70-5e57-8658-9fef8a7a80a9",
+          "language": "ko",
+          "set": "ST13",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250522_160957_8e56bce866",
+          "cardSet": "[STK-13] 스타트 덱 3형제의 유대",
+          "source": "bandai",
+          "twinOf": "ST13-013",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-013_c2917~zh-cn",
+          "uuid": "fea90d69-a063-5a07-91bc-13bb2df3aaf9",
+          "versionId": "1354625f-ed70-5e57-8658-9fef8a7a80a9",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935717ST13-013.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai",
+          "twinOf": "ST13-013",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-013_c2918~zh-cn",
+          "uuid": "22df4aa8-ae96-5339-a568-50b9280c9c16",
+          "versionId": "1111a675-4167-5f03-a491-b9bd4d627a8b",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935717ST13-013CP.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai"
         }
       ]
     },
@@ -2185,7 +3197,10 @@
       "name": "Monkey.D.Luffy",
       "names": {
         "en": "Monkey.D.Luffy",
-        "ja": "モンキー・D・ルフィ"
+        "ja": "モンキー・D・ルフィ",
+        "fr": "Monkey D. Luffy",
+        "ko": "몽키 D. 루피",
+        "zh-cn": "蒙奇·D·路飞"
       },
       "category": "Character",
       "cost": 2,
@@ -2206,6 +3221,15 @@
         },
         "ja": {
           "effect": "【起動メイン】このキャラをトラッシュに置くことができる：自分のライフの上から1枚を公開し、そのカードがコスト5の「モンキー・D・ルフィ」の場合、登場させてもよい。登場させた場合、自分のリーダー1枚までを、次の相手のターン終了時まで、パワー+2000。"
+        },
+        "fr": {
+          "effect": "[Activation : Principale] Vous pouvez placer ce Personnage dans votre Défausse : Révélez 1 carte du dessus de votre Vie ; si c'est un [Monkey D. Luffy] ayant un coût de 5, vous pouvez le jouer. Si vous l'avez joué, jusqu'à 1 de vos Leaders gagne +2000 de puissance jusqu'à la fin du prochain tour adverse."
+        },
+        "ko": {
+          "effect": "【기동: 메인】이 캐릭터를 트래시에 놓을 수 있다: 자신의 라이프 위에서 1장을 공개하고, 그 카드가 코스트 5인 「몽키 D. 루피」인 경우, 등장시킬 수 있다. 등장시킨 경우, 다음 상대의 턴 종료 시까지, 자신의 리더 1장까지의 파워 +2000."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以将此角色放置到废弃区：公开我方生命区最上方的1张卡牌，且该卡牌为费用为5的“蒙奇·D·路飞”的场合，可以将其登场。将其登场的场合，直到下个对方的回合结束时为止，我方最多1张领袖力量+2000。"
         }
       },
       "keywords": [
@@ -2389,6 +3413,98 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST13-014_p1~fr",
+          "uuid": "bd74aed1-a5fe-54d1-aae4-db329a29af58",
+          "versionId": "32102f41-623e-5e86-8582-7ea8ec91a318",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST13-014_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-014_r1~fr",
+          "uuid": "2f80fd36-590d-5d81-b71f-5503297ad33f",
+          "versionId": "e7bd1e8c-3c09-5f90-918a-db29a7d6d7d8",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST13-014_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST13-014_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST13-014~ko",
+          "uuid": "6566ed5c-7ae8-5e33-add0-2bfeb5a0f9ac",
+          "versionId": "c9ba4046-99c8-5d04-b4de-1bdb567bd6ff",
+          "language": "ko",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250522_161010_2b3a9728a6",
+          "cardSet": "[STK-13] 스타트 덱 3형제의 유대",
+          "source": "bandai",
+          "twinOf": "ST13-014",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-014_c2919~zh-cn",
+          "uuid": "638663bd-3cee-52fd-b7fc-db082b0812c3",
+          "versionId": "592315d9-bd37-5443-b801-b39c40532e7b",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935717ST13-014.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-014_c2920~zh-cn",
+          "uuid": "978cd0ac-0f35-533c-80c2-5f79372dd0f7",
+          "versionId": "a4ca1e51-adac-5c3e-bb56-86d860fed833",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935718ST13-014CP.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-014_c5188~zh-cn",
+          "uuid": "4f2b982b-399e-5838-9584-f7141e311009",
+          "versionId": "23a2af2b-6b74-51a0-8b2b-3c851c1bdd04",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895756ST13-014_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-014_c5189~zh-cn",
+          "uuid": "8e77c367-86af-53d4-bab4-656ef031448a",
+          "versionId": "b4d481bb-ccf4-5a6e-821c-2b449a52a56a",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895757ST13-014_03.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     },
@@ -2399,7 +3515,9 @@
       "name": "Monkey.D.Luffy",
       "names": {
         "en": "Monkey.D.Luffy",
-        "ja": "モンキー・D・ルフィ"
+        "ja": "モンキー・D・ルフィ",
+        "ko": "몽키 D. 루피",
+        "zh-cn": "蒙奇·D·路飞"
       },
       "category": "Character",
       "cost": 5,
@@ -2421,6 +3539,12 @@
         },
         "ja": {
           "effect": "【起動メイン】【ターン1回】このキャラは、次の自分のターン開始時まで、パワー+2000。その後、自分のライフが1枚以上ある場合、カード1枚を引き、自分のライフの上から1枚をトラッシュに置く。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】다음 자신의 턴 개시 시까지, 이 캐릭터의 파워 +2000. 그 후, 자신의 라이프가 1장 이상인 경우, 카드를 1장 뽑고 자신의 라이프 위에서 1장을 트래시에 놓는다."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】【每回合1次】直到下个我方的回合开始时为止，此角色的力量+2000。之后，我方生命卡牌为1张或更多的场合，抽取1张卡牌，并将我方生命区最上方的1张卡牌放置到废弃区。"
         }
       },
       "keywords": [
@@ -2569,6 +3693,58 @@
           "cardSet": "2nd ANNIVERSARY SET",
           "source": "bandai",
           "twinOf": "ST13-015_p2"
+        },
+        {
+          "id": "ST13-015~ko",
+          "uuid": "a1bf6e63-a32b-55f7-bdf1-379991f9f86a",
+          "versionId": "7ade00e6-6a4c-5d90-9089-b943cb46085c",
+          "language": "ko",
+          "set": "ST13",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250522_161022_6cf45487cd",
+          "cardSet": "[STK-13] 스타트 덱 3형제의 유대",
+          "source": "bandai",
+          "twinOf": "ST13-015",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-015_c2921~zh-cn",
+          "uuid": "bd21b3fc-7609-514c-8ca8-b2d21b7501a5",
+          "versionId": "c6911eb4-f49a-5c5b-9942-9128b8855135",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935718ST13-015.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-015_c2922~zh-cn",
+          "uuid": "0a80ddc7-5e2f-56f9-ab87-10e11f4367ef",
+          "versionId": "df04d097-5156-58bd-87e7-6d6a2801df26",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935718ST13-015CP.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-015_c4481~zh-cn",
+          "uuid": "a7146fd7-369f-5ce6-98c7-fb5472419559",
+          "versionId": "0996884c-d183-531d-ae5c-f22e61657210",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1742888924869ST13-015_02.png",
+          "cardSet": "豪华卡牌收藏 日版两周年特别纪念（简体中文版）",
+          "source": "bandai"
         }
       ]
     },
@@ -2579,7 +3755,10 @@
       "name": "Yamato",
       "names": {
         "en": "Yamato",
-        "ja": "ヤマト"
+        "ja": "ヤマト",
+        "fr": "Yamato",
+        "ko": "야마토",
+        "zh-cn": "大和"
       },
       "category": "Character",
       "cost": 5,
@@ -2600,6 +3779,15 @@
         },
         "ja": {
           "effect": "【速攻】(このカードは登場したターンにアタックできる)\n【登場時】自分のライフすべてを見て、1枚を自分のデッキの上に置き、ライフを好きな順番で置く。"
+        },
+        "fr": {
+          "effect": "[Initiative] (Cette carte peut attaquer durant le tour où elle est jouée.)\n[Jouée] Regardez toutes les cartes de votre Vie, placez-en 1 au-dessus de votre deck et replacez les cartes restantes de votre Vie dans l'ordre de votre choix."
+        },
+        "ko": {
+          "effect": "【속공】(이 카드는 등장한 턴에 어택할 수 있다)\n【등장 시】자신의 모든 라이프를 보고, 1장을 자신의 덱 맨 위로 되돌리고 라이프를 원하는 순서대로 놓는다."
+        },
+        "zh-cn": {
+          "effect": "【速攻】（此卡牌在登场的回合中可以进行攻击）\n【登场时】确认我方所有的生命卡牌，将其中的1张卡牌放置到我方卡组最上方，并将生命卡牌自选顺序放回生命区。"
         }
       },
       "keywords": [
@@ -2794,6 +3982,86 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST13-016_p1~fr",
+          "uuid": "f040d58a-a6db-5527-adb8-0326e3ca2dc2",
+          "versionId": "f22dcd03-c6c5-5dea-86ec-41b83bacfc44",
+          "language": "fr",
+          "set": "ST28",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST13-016_p1.webp",
+          "cardSet": "-VERT/JAUNE Yamato- [ST-28]",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-016~ko",
+          "uuid": "a027cb97-d43f-562f-842b-7bddebe5e90b",
+          "versionId": "89a8bb6e-d84f-53e1-9b89-eb61c39d6d1e",
+          "language": "ko",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250522_161036_6933e250a3",
+          "cardSet": "[STK-13] 스타트 덱 3형제의 유대",
+          "source": "bandai",
+          "twinOf": "ST13-016",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-016_p1~ko",
+          "uuid": "e683e3e0-3cd7-5d09-89e6-ea3c0e4eabdb",
+          "versionId": "94e561b6-1350-59d8-a6e8-2d19743de6dd",
+          "language": "ko",
+          "set": "ST28",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_193150_87ca7895f4dd435f820037b77ef4ef9a",
+          "cardSet": "[STK-28] 스타트 덱 녹황 야마토",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-016_c2923~zh-cn",
+          "uuid": "3286a49f-be75-5e88-8b19-15fc6e950e8e",
+          "versionId": "89a8bb6e-d84f-53e1-9b89-eb61c39d6d1e",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935719ST13-016.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai",
+          "twinOf": "ST13-016",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-016_c2924~zh-cn",
+          "uuid": "77f9237d-5f9c-545c-abef-63483e274d47",
+          "versionId": "2c09b030-46ab-5383-a9e9-6f9ffd54d436",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935719ST13-016CP.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-016_c4728~zh-cn",
+          "uuid": "7dbd7c1a-300f-5463-ad9e-a3dda97f866e",
+          "versionId": "ca6d8979-178b-5024-8f05-ab0289d66394",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1750756100420ST13-016_02.png",
+          "cardSet": "旗舰战 参加纪念宣传包 Vol.6",
+          "source": "bandai"
         }
       ]
     },
@@ -2804,7 +4072,9 @@
       "name": "Flame Dragon King",
       "names": {
         "en": "Flame Dragon King",
-        "ja": "「火炎」竜王"
+        "ja": "「火炎」竜王",
+        "ko": "화염 용왕",
+        "zh-cn": "火焰龙王"
       },
       "category": "Event",
       "cost": 2,
@@ -2823,6 +4093,14 @@
         "ja": {
           "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。その後、自分のライフすべてを見て、好きな順番で置く。",
           "trigger": "【トリガー】自分のライフの上か下から1枚を手札に加えることができる：自分の手札1枚までを、ライフの上に加える。"
+        },
+        "ko": {
+          "effect": "【카운터】이번 배틀 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +4000. 그 후, 자신의 모든 라이프를 보고, 원하는 순서대로 놓는다.",
+          "trigger": "【트리거】자신의 라이프 위나 아래에서 1장을 패에 더할 수 있다: 자신의 패를 1장까지 라이프 맨 위에 더한다."
+        },
+        "zh-cn": {
+          "effect": "【反击】本次战斗中，我方最多1张领袖或角色力量+4000。之后，确认我方所有的生命卡牌，自选顺序放回生命区。",
+          "trigger": "【触发】可以将我方生命区最上方或最下方的1张卡牌加入手牌：将我方的最多1张手牌加入生命区最上方。"
         }
       },
       "keywords": [
@@ -2869,6 +4147,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST13-017~ko",
+          "uuid": "2b1df104-0014-5af9-a30b-fe2d7c14223c",
+          "versionId": "6b117901-2791-5c29-af35-62d34c5d447b",
+          "language": "ko",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250522_161047_b08591093a",
+          "cardSet": "[STK-13] 스타트 덱 3형제의 유대",
+          "source": "bandai",
+          "twinOf": "ST13-017",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-017_c2925~zh-cn",
+          "uuid": "f930901f-a9f2-5da5-9aab-e8aac3bad8b3",
+          "versionId": "6b117901-2791-5c29-af35-62d34c5d447b",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935719ST13-017.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai",
+          "twinOf": "ST13-017",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -2879,7 +4189,9 @@
       "name": "Gum-Gum Jet Spear",
       "names": {
         "en": "Gum-Gum Jet Spear",
-        "ja": "ゴムゴムのJET槍"
+        "ja": "ゴムゴムのJET槍",
+        "ko": "고무고무 JET 창",
+        "zh-cn": "橡皮橡皮JET枪"
       },
       "category": "Event",
       "cost": 1,
@@ -2898,6 +4210,14 @@
         "ja": {
           "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+2000。その後、自分のライフが0枚の場合、カード1枚を引く。",
           "trigger": "【トリガー】自分のライフの上か下から1枚を手札に加えることができる：自分の手札1枚までを、ライフの上に加える。"
+        },
+        "ko": {
+          "effect": "【카운터】이번 배틀 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +2000. 그 후, 자신의 라이프가 0장인 경우, 카드를 1장 뽑는다.",
+          "trigger": "【트리거】자신의 라이프 위나 아래에서 1장을 패에 더할 수 있다: 자신의 패를 1장까지 라이프 맨 위에 더한다."
+        },
+        "zh-cn": {
+          "effect": "【反击】本次战斗中，我方最多1张领袖或角色力量+2000。之后，我方生命卡牌为0张的场合，抽取1张卡牌。",
+          "trigger": "【触发】可以将我方生命区最上方或最下方的1张卡牌加入手牌：将我方的最多1张手牌加入生命区最上方。"
         }
       },
       "keywords": [
@@ -2944,6 +4264,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST13-018~ko",
+          "uuid": "e802b481-8010-5d66-aed6-e1983b43794e",
+          "versionId": "c4d8099f-a4ea-5c2e-9207-823ec586a283",
+          "language": "ko",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250522_161109_58383bc42a",
+          "cardSet": "[STK-13] 스타트 덱 3형제의 유대",
+          "source": "bandai",
+          "twinOf": "ST13-018",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-018_c2926~zh-cn",
+          "uuid": "4469eaad-023c-5851-b5b9-67dc06641a60",
+          "versionId": "c4d8099f-a4ea-5c2e-9207-823ec586a283",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935719ST13-018.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai",
+          "twinOf": "ST13-018",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -2954,7 +4306,10 @@
       "name": "The Three Brothers' Bond",
       "names": {
         "en": "The Three Brothers' Bond",
-        "ja": "3兄弟の絆"
+        "ja": "3兄弟の絆",
+        "fr": "Le lien des trois frères",
+        "ko": "3형제의 유대",
+        "zh-cn": "三兄弟的羁绊"
       },
       "category": "Event",
       "cost": 1,
@@ -2972,6 +4327,18 @@
         "ja": {
           "effect": "【メイン】自分のデッキの上から5枚を見て、コスト5以下の、「サボ」か「ポートガス・D・エース」か「モンキー・D・ルフィ」1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。",
           "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        },
+        "fr": {
+          "effect": "[Principale] Regardez 5 cartes du dessus de votre deck, révélez jusqu'à 1 [Sabo], [Portgas D. Ace] ou [Monkey D. Luffy] ayant un coût de 5 ou moins et ajoutez-le à votre main. Puis, placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix.",
+          "trigger": "[Déclenchement] Activez l'effet [Principale] de cette carte."
+        },
+        "ko": {
+          "effect": "【메인】자신의 덱 위에서 5장을 보고 코스트 5 이하인 「사보」 또는 「포트거스 D. 에이스」 또는 「몽키 D. 루피」를 1장까지 공개하고 패에 더한다. 그 후, 남은 카드를 원하는 순서대로 덱 맨 아래로 되돌린다.",
+          "trigger": "【트리거】이 카드의 【메인】효과를 발동한다."
+        },
+        "zh-cn": {
+          "effect": "【主要】确认我方卡组最上方的5张卡牌，公开其中最多1张费用不高于5的“萨波”或费用不高于5的“波特夹斯·D·艾斯”或费用不高于5的“蒙奇·D·路飞”，并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方。",
+          "trigger": "【触发】发动此卡牌的【主要】效果。"
         }
       },
       "keywords": [
@@ -3108,6 +4475,94 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST13-019_p1~fr",
+          "uuid": "228d8844-2f26-5187-9019-43b4f8c0d462",
+          "versionId": "82808141-23f0-5132-a39d-1dd66f29bbce",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST13-019_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST13-019_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-019_r1~fr",
+          "uuid": "02842d26-aa88-5b04-8a25-a2c8b8b0e143",
+          "versionId": "adf1b5a8-0a82-51a6-a12b-3bacc8519660",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST13-019_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST13-019_r1",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST13-019~ko",
+          "uuid": "b67ab6c7-a888-5bd0-8ffb-7ec4cc81a8ff",
+          "versionId": "e0bf32b2-70e5-5d79-866c-53fe8b6c53dc",
+          "language": "ko",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250522_161124_211fa51943",
+          "cardSet": "[STK-13] 스타트 덱 3형제의 유대",
+          "source": "bandai",
+          "twinOf": "ST13-019",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-019_c2927~zh-cn",
+          "uuid": "e76fdc17-5984-57b1-ab4e-741fa4e967f5",
+          "versionId": "e0bf32b2-70e5-5d79-866c-53fe8b6c53dc",
+          "language": "zh-cn",
+          "set": "ST13",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1710127935720ST13-019.png",
+          "cardSet": "究极进阶卡组 奇迹的再会【STC-13】",
+          "source": "bandai",
+          "twinOf": "ST13-019",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST13-019_c5190~zh-cn",
+          "uuid": "2fd2b93a-1b57-5e0e-a48b-f98d8660537f",
+          "versionId": "7c7be865-0806-53b7-b298-fea771748526",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895758ST13-019_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST13-019_c5191~zh-cn",
+          "uuid": "578244d5-9f43-544d-9ae7-c735d2baa64c",
+          "versionId": "bda3e304-2bb6-5e36-97cc-e33ee12c51da",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895759ST13-019_03.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai"
         }
       ]
     }

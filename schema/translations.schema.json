@@ -1,0 +1,23 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ArthurG-data/opjson/schema/translations.schema.json",
+  "title": "opjson enum and trait translations",
+  "description": "data/translations.json: official localized labels for opjson's closed vocabularies (category, colors, attributes, rarity, keywords, types, finishes, treatments, setType, legalityStatus) across all 5 officially printed languages.",
+  "type": "object",
+  "propertyNames": {
+    "enum": ["en", "ja", "fr", "zh-cn", "ko"]
+  },
+  "additionalProperties": {
+    "type": "object",
+    "propertyNames": {
+      "enum": ["category", "colors", "attributes", "rarity", "keywords", "types", "finishes", "treatments", "promoTypes", "setType", "legalityStatus"]
+    },
+    "additionalProperties": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "string",
+        "minLength": 1
+      }
+    }
+  }
+}

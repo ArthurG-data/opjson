@@ -214,7 +214,7 @@ def merge(sets: list[dict], files: dict[str, dict], series: list[bandai.Series],
     for s in series:
         code = code_of[s.series_id]
         release = {"language": "ja", "name": release_name(s), "releaseDate": dates.get(s.series_id),
-                   "source": bandai.cardlist(s.series_id, "ja")}
+                   "bandaiSeriesId": s.series_id, "source": bandai.cardlist(s.series_id, "ja")}
         release = {k: v for k, v in release.items() if v is not None}
         if code in by_set:
             by_set[code]["releases"].append(release)

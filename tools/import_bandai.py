@@ -78,7 +78,7 @@ def set_entry(series: bandai.Series) -> dict:
             r"^(PREMIUM BOOSTER|EXTRA BOOSTER|BOOSTER PACK|ULTRA DECK|STARTER DECK EX|STARTER DECK)\s*",
             "", name).strip(" -"))
     return {"id": code, "type": kind, "bandaiSeriesId": series.series_id,
-            "releases": [{"language": "en", "name": name,
+            "releases": [{"language": "en", "name": name, "bandaiSeriesId": series.series_id,
                           "source": bandai.CARDLIST.format(series=series.series_id)}]}
 
 

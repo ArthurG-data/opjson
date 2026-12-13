@@ -26,9 +26,10 @@
           "additionalProperties": false,
           "required": ["language", "name", "source"],
           "properties": {
-            "language": {"enum": ["en", "ja"]},
+            "language": {"enum": ["en", "ja", "fr", "zh-cn", "ko"]},
             "name": {"type": "string", "minLength": 1},
             "releaseDate": {"type": "string", "format": "date"},
+            "bandaiSeriesId": {"type": "string", "minLength": 1, "description": "Series identifier on this language's official Bandai portal."},
             "source": {"type": "string", "format": "uri"},
             "logo": {"type": "object", "additionalProperties": false, "required": ["url", "source"],
                      "description": "The set's logo, hotlinked from the Bandai product page that shows it (source). Absent when Bandai shows none.",

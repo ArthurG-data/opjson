@@ -7,7 +7,9 @@
       "name": "Koby",
       "names": {
         "en": "Koby",
-        "ja": "コビー"
+        "ja": "コビー",
+        "fr": "Kobby",
+        "zh-cn": "可比"
       },
       "category": "Character",
       "cost": 2,
@@ -28,6 +30,12 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】自分の手札1枚を捨てることができる：カード1枚を引く。"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Jouée] Vous pouvez défausser 1 carte de votre main : Piochez 1 carte."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】可以丢弃我方的1张手牌：抽取1张卡牌。"
         }
       },
       "keywords": [
@@ -75,6 +83,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST33-001~fr",
+          "uuid": "843b48fe-64dc-545f-97e3-97909deb7f87",
+          "versionId": "994ae887-13c6-5b07-a0b4-355767602cc7",
+          "language": "fr",
+          "set": "ST33",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST33-001.webp",
+          "cardSet": "DECK POUR DÉBUTANT -BLEU Kuzan- [ST-33]",
+          "source": "bandai",
+          "twinOf": "ST33-001",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST33-001_c6800~zh-cn",
+          "uuid": "002eaee8-9359-5fc2-b50c-a528f7214b27",
+          "versionId": "994ae887-13c6-5b07-a0b4-355767602cc7",
+          "language": "zh-cn",
+          "set": "ST33-ST35",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250836526ST33-001.png",
+          "cardSet": "基本卡组 红黑萨波&蓝色库赞【STC35&33】",
+          "source": "bandai",
+          "twinOf": "ST33-001",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -85,7 +125,9 @@
       "name": "Sakazuki",
       "names": {
         "en": "Sakazuki",
-        "ja": "サカズキ"
+        "ja": "サカズキ",
+        "fr": "Sakazuki",
+        "zh-cn": "萨卡斯基"
       },
       "category": "Character",
       "cost": 4,
@@ -106,6 +148,12 @@
         },
         "ja": {
           "effect": "【アタック時】自分の手札1枚を捨てることができる：相手の手札が6枚以上ある場合、相手は自身の手札1枚を捨てる。\n【KO時】自分の手札からコスト4以下の特徴《海軍》を持つキャラカード1枚までを、登場させる。"
+        },
+        "fr": {
+          "effect": "[En attaquant] Vous pouvez défausser 1 carte de votre main : Si votre adversaire a 6 cartes ou plus dans sa main, il défausse 1 carte de sa main.\n[En cas de KO] Jouez jusqu'à 1 carte Personnage de type {Marine} de votre main ayant un coût de 4 ou moins."
+        },
+        "zh-cn": {
+          "effect": "【攻击时】可以丢弃我方的1张手牌：对方持有6张或更多手牌的场合，对方丢弃其1张手牌。\n【KO时】将我方手牌中最多1张费用不高于4且拥有《海军》特征的角色卡牌登场。"
         }
       },
       "keywords": [
@@ -153,6 +201,50 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST33-002~fr",
+          "uuid": "234710be-18f3-59f3-969c-ea97e707de0b",
+          "versionId": "45b33026-8b10-55e3-9a39-86b1ffd2ec00",
+          "language": "fr",
+          "set": "ST33",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST33-002.webp",
+          "cardSet": "DECK POUR DÉBUTANT -BLEU Kuzan- [ST-33]",
+          "source": "bandai",
+          "twinOf": "ST33-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST33-002_c6801~zh-cn",
+          "uuid": "80d84625-1446-5f32-b36c-ce89b42a140c",
+          "versionId": "45b33026-8b10-55e3-9a39-86b1ffd2ec00",
+          "language": "zh-cn",
+          "set": "ST33-ST35",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250836526ST33-002.png",
+          "cardSet": "基本卡组 红黑萨波&蓝色库赞【STC35&33】",
+          "source": "bandai",
+          "twinOf": "ST33-002",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST33-002_c6807~zh-cn",
+          "uuid": "1bfab88a-81ce-5ce2-9fc1-f7d5e19ea0ee",
+          "versionId": "5cced36b-25dc-537b-a3dd-3b80bb7427db",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783303652618ST33-002_01.png",
+          "cardSet": "宣传卡包",
+          "source": "bandai"
         }
       ]
     },
@@ -163,7 +255,9 @@
       "name": "Smoker",
       "names": {
         "en": "Smoker",
-        "ja": "スモーカー"
+        "ja": "スモーカー",
+        "fr": "Smoker",
+        "zh-cn": "斯摩格"
       },
       "category": "Character",
       "cost": 2,
@@ -184,6 +278,12 @@
         },
         "ja": {
           "effect": "【登場時】自分の手札1枚を捨てることができる：相手のコスト2以下のキャラ2枚までを、持ち主のデッキの下に置く。"
+        },
+        "fr": {
+          "effect": "[Jouée] Vous pouvez défausser 1 carte de votre main : Placez au-dessous du deck de son propriétaire jusqu'à 2 Personnages adverses ayant un coût de 2 ou moins."
+        },
+        "zh-cn": {
+          "effect": "【登场时】可以丢弃我方的1张手牌：将对方最多2张费用不高于2的角色放回其持有者的卡组最下方。"
         }
       },
       "keywords": [
@@ -230,6 +330,38 @@
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST33-003~fr",
+          "uuid": "c8ff9136-dfdf-501b-9a3d-99e923ebe514",
+          "versionId": "f6f7988b-7b23-5898-9905-1665a89ea651",
+          "language": "fr",
+          "set": "ST33",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST33-003.webp",
+          "cardSet": "DECK POUR DÉBUTANT -BLEU Kuzan- [ST-33]",
+          "source": "bandai",
+          "twinOf": "ST33-003",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST33-003_c6802~zh-cn",
+          "uuid": "7ea04ae9-d0ab-5fc7-ab46-9ac9ad44345f",
+          "versionId": "f6f7988b-7b23-5898-9905-1665a89ea651",
+          "language": "zh-cn",
+          "set": "ST33-ST35",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250836526ST33-003.png",
+          "cardSet": "基本卡组 红黑萨波&蓝色库赞【STC35&33】",
+          "source": "bandai",
+          "twinOf": "ST33-003",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -240,7 +372,9 @@
       "name": "Borsalino",
       "names": {
         "en": "Borsalino",
-        "ja": "ボルサリーノ"
+        "ja": "ボルサリーノ",
+        "fr": "Borsalino",
+        "zh-cn": "波尔萨利诺"
       },
       "category": "Character",
       "cost": 6,
@@ -261,6 +395,12 @@
         },
         "ja": {
           "effect": "手札のこのカードは、効果で自分の手札が捨てられているターン中、コスト-3。\n【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        },
+        "fr": {
+          "effect": "Pendant le tour où une ou plusieurs cartes de votre main ont été défaussées à cause d'un effet, cette carte de votre main reçoit −3 de coût.\n[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)"
+        },
+        "zh-cn": {
+          "effect": "我方的手牌因效果而被丢弃过的回合中，手牌中的此卡牌费用-3。\n【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）"
         }
       },
       "keywords": [
@@ -307,6 +447,38 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST33-004~fr",
+          "uuid": "de477200-cf74-5926-8161-eaa4c2544899",
+          "versionId": "23af34ea-2432-597a-b9d3-2a87a3ad440d",
+          "language": "fr",
+          "set": "ST33",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST33-004.webp",
+          "cardSet": "DECK POUR DÉBUTANT -BLEU Kuzan- [ST-33]",
+          "source": "bandai",
+          "twinOf": "ST33-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST33-004_c6803~zh-cn",
+          "uuid": "90f8c377-517e-5df1-b71b-ac8f1b7b9692",
+          "versionId": "23af34ea-2432-597a-b9d3-2a87a3ad440d",
+          "language": "zh-cn",
+          "set": "ST33-ST35",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250836526ST33-004.png",
+          "cardSet": "基本卡组 红黑萨波&蓝色库赞【STC35&33】",
+          "source": "bandai",
+          "twinOf": "ST33-004",
+          "finishes": [
+            "foil"
+          ]
         }
       ]
     },
@@ -317,7 +489,9 @@
       "name": "Monkey.D.Garp",
       "names": {
         "en": "Monkey.D.Garp",
-        "ja": "モンキー・Ｄ・ガープ"
+        "ja": "モンキー・Ｄ・ガープ",
+        "fr": "Monkey D. Garp",
+        "zh-cn": "蒙奇·D·戈普"
       },
       "category": "Character",
       "cost": 6,
@@ -338,6 +512,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のリーダーが特徴《海軍》を持つ場合、自分の手札から「モンキー・Ｄ・ガープ」以外のパワー8000以下の青の特徴《海軍》を持つキャラカード1枚までを、登場させる。"
+        },
+        "fr": {
+          "effect": "[Jouée] Si votre Leader est de type {Marine}, jouez jusqu'à 1 carte Personnage bleue de type {Marine} de votre main ayant 8000 de puissance ou moins autre que [Monkey D. Garp]."
+        },
+        "zh-cn": {
+          "effect": "【登场时】我方领袖拥有《海军》特征的场合，将我方手牌中最多1张“蒙奇·D·戈普”以外力量不高于8000且拥有《海军》特征的蓝色角色卡牌登场。"
         }
       },
       "keywords": [
@@ -379,6 +559,38 @@
           "block": "5",
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST33-005.png",
           "cardSet": "スタートデッキ 青 クザン【ST-33】",
+          "source": "bandai",
+          "twinOf": "ST33-005",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST33-005~fr",
+          "uuid": "7a9f2504-49a3-5e94-bf48-76195a54cd08",
+          "versionId": "aabba376-93cd-59e7-9868-86fda0f0f42b",
+          "language": "fr",
+          "set": "ST33",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST33-005.webp",
+          "cardSet": "DECK POUR DÉBUTANT -BLEU Kuzan- [ST-33]",
+          "source": "bandai",
+          "twinOf": "ST33-005",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST33-005_c6804~zh-cn",
+          "uuid": "1799b231-f568-546a-aba7-c99832763d92",
+          "versionId": "aabba376-93cd-59e7-9868-86fda0f0f42b",
+          "language": "zh-cn",
+          "set": "ST33-ST35",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1783250836527ST33-005.png",
+          "cardSet": "基本卡组 红黑萨波&蓝色库赞【STC35&33】",
           "source": "bandai",
           "twinOf": "ST33-005",
           "finishes": [

@@ -7,7 +7,9 @@
       "name": "Luffy & Ace",
       "names": {
         "en": "Luffy & Ace",
-        "ja": "ルフィ＆エース"
+        "ja": "ルフィ＆エース",
+        "fr": "Luffy et Ace",
+        "zh-cn": "路飞&艾斯"
       },
       "category": "Leader",
       "power": 6000,
@@ -31,6 +33,12 @@
         },
         "ja": {
           "effect": "自分の元々のパワー7000以上のキャラがいる場合、このリーダーのパワー-2000。\n【相手のターン中】自分の「ポートガス・Ｄ・エース」と「モンキー・Ｄ・ルフィ」すべてを、パワー+3000。"
+        },
+        "fr": {
+          "effect": "Si vous avez un Personnage ayant 7000 de puissance de base ou plus, ce Leader perd −2000 de puissance.\n[Tour adverse] Tous vos [Portgas D. Ace] et [Monkey D. Luffy] gagnent +3000 de puissance."
+        },
+        "zh-cn": {
+          "effect": "我方场上存在原本的力量为7000或更高的角色的场合，此领袖的力量-2000。\n【对方的回合中】我方的所有“波特夹斯·D·艾斯”和“蒙奇·D·路飞”力量+3000。"
         }
       },
       "keywords": [
@@ -119,6 +127,62 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST30-001~fr",
+          "uuid": "eaf84f94-73dd-577d-94af-f252037b660a",
+          "versionId": "986c29a4-aa5b-5090-99b8-129ac5d2b996",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-001.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-001_p1~fr",
+          "uuid": "d24687aa-b37b-530c-a04d-62a40cc5a623",
+          "versionId": "0eff1f4f-8a03-528e-88ee-71491b86a3b2",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-001_p1.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-001_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-001_c6391~zh-cn",
+          "uuid": "4bf76677-9081-525d-835f-716e03d39d67",
+          "versionId": "36bc65bf-99b0-59f6-8cba-da80b3df87de",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812576995ST30-001.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST30-001_c6419~zh-cn",
+          "uuid": "a2083a11-1b67-5a08-bb7f-312d58d82d87",
+          "versionId": "47343096-58b8-5168-9283-82140df35621",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812612131ST30-001_01.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
         }
       ]
     },
@@ -129,7 +193,9 @@
       "name": "Inazuma",
       "names": {
         "en": "Inazuma",
-        "ja": "イナズマ"
+        "ja": "イナズマ",
+        "fr": "Inazuma",
+        "zh-cn": "闪电"
       },
       "category": "Character",
       "cost": 1,
@@ -151,6 +217,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のデッキの上から5枚を見て、パワー6000のキャラカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        },
+        "fr": {
+          "effect": "[Jouée] Regardez 5 cartes du dessus de votre deck, révélez jusqu'à 1 carte Personnage ayant 6000 de puissance et ajoutez-la à votre main. Puis, placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix."
+        },
+        "zh-cn": {
+          "effect": "【登场时】确认我方卡组最上方的5张卡牌，公开其中最多1张力量为6000的角色卡牌并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方。"
         }
       },
       "keywords": [
@@ -241,6 +313,62 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST30-002~fr",
+          "uuid": "a17e8fdf-8649-520e-ae38-ea133de235d5",
+          "versionId": "9dcd2771-e257-599d-bbad-a922c047b1ee",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-002.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-002",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-002_p1~fr",
+          "uuid": "07bdb999-5243-5ff7-9f5f-30c4a7308423",
+          "versionId": "1e51df1e-b882-5050-a47d-74f85a3c1701",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-002_p1.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-002_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-002_c6392~zh-cn",
+          "uuid": "4af84d05-7215-54fe-a35a-f2e3b5ee982a",
+          "versionId": "98d44db9-f024-51c7-95ca-a9bb7b29db63",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812576997ST30-002.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST30-002_c6420~zh-cn",
+          "uuid": "2f53ce05-fce1-5597-a03d-816b5e036120",
+          "versionId": "9eb009e8-940e-50a5-9c19-6192a28e8ad6",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812612132ST30-002_01.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
         }
       ]
     },
@@ -251,7 +379,9 @@
       "name": "Edward.Newgate",
       "names": {
         "en": "Edward.Newgate",
-        "ja": "エドワード・ニューゲート"
+        "ja": "エドワード・ニューゲート",
+        "fr": "Edward Newgate",
+        "zh-cn": "爱德华·纽哥特"
       },
       "category": "Character",
       "cost": 8,
@@ -273,6 +403,12 @@
         },
         "ja": {
           "effect": "【自分のターン中】自分の元々のパワー6000のキャラすべてを、パワー+1000。"
+        },
+        "fr": {
+          "effect": "[Votre tour] Tous vos Personnages ayant 6000 de puissance de base gagnent +1000 de puissance."
+        },
+        "zh-cn": {
+          "effect": "【我方的回合中】我方所有原本的力量为6000的角色力量+1000。"
         }
       },
       "keywords": [
@@ -363,6 +499,62 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST30-003~fr",
+          "uuid": "b37a882a-f165-542a-92b6-06f8ce19033b",
+          "versionId": "e4b7262d-c1ce-53a2-987a-af4f0cb65b46",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-003.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-003",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-003_p1~fr",
+          "uuid": "bf9675af-2391-5641-a0d5-18587ec7044e",
+          "versionId": "99fdf674-1ddb-5cf6-8387-44e96f2b49d1",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-003_p1.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-003_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-003_c6393~zh-cn",
+          "uuid": "49aced14-b477-5a19-9cbe-9f9874a445c1",
+          "versionId": "d3c598b7-740f-52ba-843f-fb5f4d20205e",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812577000ST30-003.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST30-003_c6421~zh-cn",
+          "uuid": "0025dae2-c884-53c2-9c51-8dcfd654df6e",
+          "versionId": "f80a4f05-dff4-5930-acb3-4b1ae608a119",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812612134ST30-003_01.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
         }
       ]
     },
@@ -373,7 +565,9 @@
       "name": "Emporio.Ivankov",
       "names": {
         "en": "Emporio.Ivankov",
-        "ja": "エンポリオ・イワンコフ"
+        "ja": "エンポリオ・イワンコフ",
+        "fr": "Emporio Ivankov",
+        "zh-cn": "安普里奥·伊万科夫"
       },
       "category": "Character",
       "cost": 1,
@@ -395,6 +589,12 @@
         },
         "ja": {
           "effect": "【登場時】自分の手札からパワー6000のキャラカード2枚を公開できる：カード3枚を引き、自分の手札2枚を捨てる。"
+        },
+        "fr": {
+          "effect": "[Jouée] Vous pouvez révéler 2 cartes Personnage de votre main ayant 6000 de puissance : Piochez 3 cartes et défaussez 2 cartes de votre main."
+        },
+        "zh-cn": {
+          "effect": "【登场时】可以公开我方手牌中2张力量为6000的角色卡牌：抽取3张卡牌，丢弃我方的2张手牌。"
         }
       },
       "keywords": [
@@ -485,6 +685,62 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST30-004~fr",
+          "uuid": "d9ad9d2e-ef8d-5c53-8395-87dc62ef3b0c",
+          "versionId": "3bbdca32-7e17-59fe-bc0a-002f4f4a21aa",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-004.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-004_p1~fr",
+          "uuid": "40c54820-7f62-5868-845c-f6767acd8070",
+          "versionId": "e51885a1-f6ec-5dc2-a80b-4be2a516f8ad",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-004_p1.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-004_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-004_c6394~zh-cn",
+          "uuid": "ba8b37b9-5490-50bf-a729-1d4b135a4523",
+          "versionId": "b5b1b646-d26c-5c69-86d0-60141c073325",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812577001ST30-004.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST30-004_c6422~zh-cn",
+          "uuid": "71019dd5-8601-53a1-92e4-2a5d4bbe4ab9",
+          "versionId": "3f1aa7bf-992e-5434-9f47-9fd51ed77510",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812612137ST30-004_01.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
         }
       ]
     },
@@ -495,7 +751,9 @@
       "name": "Jozu",
       "names": {
         "en": "Jozu",
-        "ja": "ジョズ"
+        "ja": "ジョズ",
+        "fr": "Joz",
+        "zh-cn": "乔兹"
       },
       "category": "Character",
       "cost": 5,
@@ -595,6 +853,62 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST30-005~fr",
+          "uuid": "37039abb-1937-5ec1-9ef8-72c68b149b52",
+          "versionId": "e1756ac1-949f-5fab-8406-ef164814961e",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-005.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-005",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-005_p1~fr",
+          "uuid": "192bebf1-1b2a-5bdb-abaa-b98de476f52e",
+          "versionId": "2ccb9364-bd41-58e9-90fb-a8601a0796a5",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-005_p1.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-005_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-005_c6395~zh-cn",
+          "uuid": "efa4079e-6993-5230-a035-0068dd51f81b",
+          "versionId": "1f870407-82ce-518c-ab99-0734dca7db66",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812577001ST30-005.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST30-005_c6423~zh-cn",
+          "uuid": "ff9e1568-1b09-5fa4-8aa8-a72584177329",
+          "versionId": "26a7ab2e-0039-5920-a1db-b65384475fd7",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812612139ST30-005_01.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
         }
       ]
     },
@@ -605,7 +919,9 @@
       "name": "Jinbe",
       "names": {
         "en": "Jinbe",
-        "ja": "ジンベエ"
+        "ja": "ジンベエ",
+        "fr": "Jinbe",
+        "zh-cn": "甚平"
       },
       "category": "Character",
       "cost": 5,
@@ -628,6 +944,12 @@
         },
         "ja": {
           "effect": "【登場時】自分の手札からパワー6000のキャラカード1枚を捨てることができる：カード2枚を引く。"
+        },
+        "fr": {
+          "effect": "[Jouée] Vous pouvez défausser 1 carte Personnage de votre main ayant 6000 de puissance : Piochez 2 cartes."
+        },
+        "zh-cn": {
+          "effect": "【登场时】可以丢弃我方手牌中1张力量为6000的角色卡牌：抽取2张卡牌。"
         }
       },
       "keywords": [
@@ -718,6 +1040,62 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST30-006~fr",
+          "uuid": "ce5a123b-6299-58cf-8265-0d8d8625231f",
+          "versionId": "5bcf28ad-bc27-55c6-a58d-b70ffebd5fb2",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-006.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-006",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-006_p1~fr",
+          "uuid": "785b107c-8375-5067-9f98-204b322ae308",
+          "versionId": "22908620-2dd3-578a-a4ad-89f3faf5a69b",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-006_p1.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-006_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-006_c6396~zh-cn",
+          "uuid": "42b46789-5f1b-50c6-beb5-be3c45717b21",
+          "versionId": "05d474d5-52e8-5750-8f76-c0a85d7cebaf",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812577002ST30-006.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST30-006_c6424~zh-cn",
+          "uuid": "a184bc77-6165-58b7-910f-7c394527af81",
+          "versionId": "7136f96b-28c0-594d-bb21-14c339790c17",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812612140ST30-006_01.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
         }
       ]
     },
@@ -728,7 +1106,9 @@
       "name": "Portgas.D.Ace",
       "names": {
         "en": "Portgas.D.Ace",
-        "ja": "ポートガス・Ｄ・エース"
+        "ja": "ポートガス・Ｄ・エース",
+        "fr": "Portgas D. Ace",
+        "zh-cn": "波特夹斯·D·艾斯"
       },
       "category": "Character",
       "cost": 4,
@@ -748,6 +1128,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のドン!!1枚をレストにできる：このキャラは、このターン中、【速攻】を得る。\n(このカードは登場したターンにアタックできる)\n【アタック時】相手のキャラ1枚までを、このターン中、パワー-1000。"
+        },
+        "fr": {
+          "effect": "[Jouée] Vous pouvez épuiser 1 de vos cartes DON!! : Ce Personnage gagne [Initiative] pour tout le tour.\n(Cette carte peut attaquer durant le tour où elle est jouée.)\n[En attaquant] Jusqu'à 1 Personnage adverse perd −1000 de puissance pour tout le tour."
+        },
+        "zh-cn": {
+          "effect": "【登场时】可以将我方的1张咚!!转为休息状态：本回合中，此角色获得【速攻】效果。\n（此卡牌在登场的回合中可以进行攻击）\n【攻击时】本回合中，对方最多1张角色力量-1000。"
         }
       },
       "keywords": [
@@ -840,6 +1226,62 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST30-007~fr",
+          "uuid": "ca6ce4b0-c663-5191-8551-f206a0d75afe",
+          "versionId": "1405346d-6056-5499-b54d-4175fb5b98f1",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-007.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-007",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-007_p1~fr",
+          "uuid": "fd77472b-c79c-5ccf-ac70-d56c2edbc515",
+          "versionId": "97e81440-cb1e-525b-9278-15dc6c34dca9",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-007_p1.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-007_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-007_c6397~zh-cn",
+          "uuid": "faf24675-eb72-58f2-a30a-ad628fecde4c",
+          "versionId": "651b0a49-6585-5742-810f-81f40c794e92",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812577002ST30-007.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST30-007_c6425~zh-cn",
+          "uuid": "e2419648-34f8-5aff-b50a-16dd8304ba5f",
+          "versionId": "6f51fe30-d377-55bb-947b-1889b9515431",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812612141ST30-007_01.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
         }
       ]
     },
@@ -850,7 +1292,9 @@
       "name": "Marco",
       "names": {
         "en": "Marco",
-        "ja": "マルコ"
+        "ja": "マルコ",
+        "fr": "Marco",
+        "zh-cn": "马尔高"
       },
       "category": "Character",
       "cost": 5,
@@ -871,6 +1315,12 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【KO時】自分の手札からパワー6000のキャラカード1枚を捨てることができる：このキャラカードをトラッシュからレストで登場させる。"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[En cas de KO] Vous pouvez défausser 1 carte Personnage de votre main ayant 6000 de puissance : Jouez cette carte Personnage épuisée depuis votre Défausse."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【KO时】可以丢弃我方手牌中1张力量为6000的角色卡牌：从废弃区中将此角色卡牌以休息状态登场。"
         }
       },
       "keywords": [
@@ -962,6 +1412,62 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST30-008~fr",
+          "uuid": "eb3dd62d-b3f9-5184-86ed-411e8d02f540",
+          "versionId": "2c1ef016-ed94-5808-bd5b-7d30233be1aa",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-008.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-008",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-008_p1~fr",
+          "uuid": "8b107330-d226-54de-b476-c74b480b13b0",
+          "versionId": "1f8349d7-7a93-5415-96f2-74c5961e63e5",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-008_p1.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-008_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-008_c6398~zh-cn",
+          "uuid": "2c2003eb-d146-5999-905f-a0d5335dcc3c",
+          "versionId": "720ca9cd-a1a1-5e5c-896a-e00a3db1e41f",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812577002ST30-008.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST30-008_c6426~zh-cn",
+          "uuid": "467007f1-58ca-5e6b-90b3-fc0de6337ff3",
+          "versionId": "c1192ab0-d59f-55e9-ac79-ce4c3fd44ced",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812612144ST30-008_01.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
         }
       ]
     },
@@ -972,7 +1478,9 @@
       "name": "LittleOars Jr.",
       "names": {
         "en": "LittleOars Jr.",
-        "ja": "リトルオーズJr."
+        "ja": "リトルオーズJr.",
+        "fr": "Little Oz Junior",
+        "zh-cn": "小奥兹Jr."
       },
       "category": "Character",
       "cost": 1,
@@ -994,6 +1502,12 @@
         },
         "ja": {
           "effect": "自分の元々のパワー6000のキャラが相手の効果で場を離れる場合、代わりにこのキャラをトラッシュに置き、カード1枚を引くことができる。"
+        },
+        "fr": {
+          "effect": "Si un de vos Personnages ayant 6000 de puissance de base quitte le terrain à cause d'un effet adverse, vous pouvez placer ce Personnage dans votre Défausse et piocher 1 carte à la place."
+        },
+        "zh-cn": {
+          "effect": "我方原本的力量为6000的角色因对方的效果将要离开场上的场合，可以改为将此角色放置到废弃区，并抽取1张卡牌，使该角色不离场。"
         }
       },
       "printings": [
@@ -1081,6 +1595,62 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST30-009~fr",
+          "uuid": "13680d80-fa07-50cb-9f28-d4cab5c8af26",
+          "versionId": "4a517e7c-1c89-5cac-be16-ffef28f504f2",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-009.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-009",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-009_p1~fr",
+          "uuid": "a0f16a0a-3f4d-5d9d-a9e4-38e32694421e",
+          "versionId": "69728f3b-0e11-5631-b4af-bf1f5bb3eec4",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-009_p1.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-009_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-009_c6399~zh-cn",
+          "uuid": "f785e5eb-5bf2-5329-a50d-0eed7cebd990",
+          "versionId": "5545c9da-601f-5e2b-b2a0-d423a93226c3",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812577003ST30-009.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST30-009_c6427~zh-cn",
+          "uuid": "615944ce-e7a5-5b8f-9ad4-4c118e5d1e27",
+          "versionId": "afc4f21c-8d86-5069-bda3-607b72940d64",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812612144ST30-009_01.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
         }
       ]
     },
@@ -1091,7 +1661,9 @@
       "name": "Crocodile",
       "names": {
         "en": "Crocodile",
-        "ja": "クロコダイル"
+        "ja": "クロコダイル",
+        "fr": "Crocodile",
+        "zh-cn": "克洛克达尔"
       },
       "category": "Character",
       "cost": 6,
@@ -1113,6 +1685,12 @@
         },
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】相手のレストのキャラ1枚までは、次の相手のリフレッシュフェイズでアクティブにならない。"
+        },
+        "fr": {
+          "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Jouée] Jusqu'à 1 Personnage adverse épuisé ne pourra pas être redressé lors de la prochaine phase de Recharge de votre adversaire."
+        },
+        "zh-cn": {
+          "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】对方最多1张处于休息状态的角色，在下个对方的重置阶段中不会转为活跃状态。"
         }
       },
       "keywords": [
@@ -1204,6 +1782,62 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST30-010~fr",
+          "uuid": "bedeb602-cfc4-52b0-a895-dd974916dfeb",
+          "versionId": "b69be2db-d14a-5774-8350-498713bcb3b3",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-010.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-010",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-010_p1~fr",
+          "uuid": "b99686de-5a6e-51cf-b7af-15869b52cb6d",
+          "versionId": "45dca7df-0a61-58de-995b-332b823be96e",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-010_p1.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-010_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-010_c6400~zh-cn",
+          "uuid": "0cdbc3fa-7bfc-5b67-b7eb-6f6cae72a9d1",
+          "versionId": "ca8988e9-b673-507f-9ebf-090f56c9c371",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812577003ST30-010.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST30-010_c6428~zh-cn",
+          "uuid": "585479cc-66d7-55f3-b6a4-48646cb17491",
+          "versionId": "aabe69c0-377e-5b37-893f-131494a3e6ec",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812612145ST30-010_01.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
         }
       ]
     },
@@ -1214,7 +1848,9 @@
       "name": "Buggy",
       "names": {
         "en": "Buggy",
-        "ja": "バギー"
+        "ja": "バギー",
+        "fr": "Baggy",
+        "zh-cn": "巴奇"
       },
       "category": "Character",
       "cost": 2,
@@ -1236,6 +1872,12 @@
         },
         "ja": {
           "effect": "自分の元々のパワー6000のキャラが相手の効果で場を離れる場合、代わりにこのキャラをレストにできる。\n【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        },
+        "fr": {
+          "effect": "Si un de vos Personnages ayant 6000 de puissance de base quitte le terrain à cause d'un effet adverse, vous pouvez épuiser ce Personnage à la place.\n[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)"
+        },
+        "zh-cn": {
+          "effect": "我方原本的力量为6000的角色因对方的效果将要离开场上的场合，可以改为将此角色转为休息状态，使该角色不离场。\n【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）"
         }
       },
       "keywords": [
@@ -1326,6 +1968,62 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST30-011~fr",
+          "uuid": "061e981d-851a-5b64-916a-2ef4dbc11f80",
+          "versionId": "b4c7e2be-c287-516d-92fd-d7e2e61d0113",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-011.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-011",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-011_p1~fr",
+          "uuid": "92f49598-1127-58a8-b8f8-9e2f8dd10a03",
+          "versionId": "16ba1f9b-01ec-580a-9725-f76b972356ed",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-011_p1.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-011_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-011_c6401~zh-cn",
+          "uuid": "6bc21102-3cb0-5391-8a49-717e7753ea12",
+          "versionId": "3bec2e05-6d8a-5438-9843-04ccd915578a",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812577003ST30-011.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST30-011_c6429~zh-cn",
+          "uuid": "21f31e02-0eed-5a02-928d-96e0de8e2ef8",
+          "versionId": "52ea55f0-c438-5426-a278-276281c0aec4",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812612145ST30-011_01.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
         }
       ]
     },
@@ -1336,7 +2034,9 @@
       "name": "Monkey.D.Luffy",
       "names": {
         "en": "Monkey.D.Luffy",
-        "ja": "モンキー・D・ルフィ"
+        "ja": "モンキー・D・ルフィ",
+        "fr": "Monkey D. Luffy",
+        "zh-cn": "蒙奇·D·路飞"
       },
       "category": "Character",
       "cost": 4,
@@ -1357,6 +2057,12 @@
         },
         "ja": {
           "effect": "【登場時】自分のドン!!枚をレストにできる：このキャラは、このターン中、【速攻】を得る。\n(このカードは登場したターンにアタックできる)\n【アタック時】相手の【ブロッカー】を持つキャラ1枚までを、レストにする。"
+        },
+        "fr": {
+          "effect": "[Jouée] Vous pouvez épuiser 1 de vos cartes DON!! : Ce Personnage gagne [Initiative] pour tout le tour.\n(Cette carte peut attaquer durant le tour où elle est jouée.)\n[En attaquant] Épuisez jusqu'à 1 Personnage adverse ayant [Bloqueur]."
+        },
+        "zh-cn": {
+          "effect": "【登场时】可以将我方的1张咚!!转为休息状态：本回合中，此角色获得【速攻】效果。\n（此卡牌在登场的回合中可以进行攻击）\n【攻击时】将对方最多1张拥有【阻挡者】效果的角色转为休息状态。"
         }
       },
       "keywords": [
@@ -1462,6 +2168,74 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST30-012_p2.png",
           "cardSet": "エクストラグランドバトル2026 10月優勝記念品",
           "source": "bandai"
+        },
+        {
+          "id": "ST30-012~fr",
+          "uuid": "19185713-50ef-556c-b552-6775f18df42f",
+          "versionId": "b4036b41-96c4-553c-b1a7-64e5fbd9ed3b",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-012.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-012",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-012_p1~fr",
+          "uuid": "7594935a-6970-535a-af7a-05364c48c4aa",
+          "versionId": "2b4b8ef8-be56-5db0-a471-b440315c0d4c",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-012_p1.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-012_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-012_c6402~zh-cn",
+          "uuid": "dac5576b-91d3-5b58-92fe-98ef8a976fa7",
+          "versionId": "3cb369f9-155c-51cc-9f20-6ada72ebc423",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812577003ST30-012.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST30-012_c6430~zh-cn",
+          "uuid": "6b6d2540-0173-5fb3-a857-7d42b62958c1",
+          "versionId": "baa7f79b-11b7-5747-a0e4-26ac0bb730a9",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812612145ST30-012_01.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST30-012_c7049~zh-cn",
+          "uuid": "c7988810-ab8b-5f70-93d7-fb7d32ca86ef",
+          "versionId": "0349aa14-d681-5677-999b-7f238acf8843",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/55610520572846e28fea4a3b9fe8e5ae/ST30-012_02.png",
+          "cardSet": "超限激斗战 优胜奖品",
+          "source": "bandai"
         }
       ]
     },
@@ -1472,7 +2246,9 @@
       "name": "Mr.2.Bon.Kurei(Bentham)",
       "names": {
         "en": "Mr.2.Bon.Kurei(Bentham)",
-        "ja": "Mr.2・ボン・クレー(ベンサム)"
+        "ja": "Mr.2・ボン・クレー(ベンサム)",
+        "fr": "Mr 2 Bonclay(Bentham)",
+        "zh-cn": "Mr.2·盆·岁末(本萨姆)"
       },
       "category": "Character",
       "cost": 4,
@@ -1573,6 +2349,62 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST30-013~fr",
+          "uuid": "e9b0f1eb-5a0b-56a2-86ea-6512f1c036c6",
+          "versionId": "9db21cf0-b957-5fb3-9028-606927f3cf4c",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-013.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-013",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-013_p1~fr",
+          "uuid": "714dcf66-95ee-514b-92d9-33a5d33eb523",
+          "versionId": "76c83b74-a319-5c00-83ba-d36aeb524500",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-013_p1.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-013_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-013_c6403~zh-cn",
+          "uuid": "ae13a71e-017e-5908-b922-74d45d937572",
+          "versionId": "3435571f-b51f-5831-8e54-2f7c6600df5d",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812577004ST30-013.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST30-013_c6431~zh-cn",
+          "uuid": "5da68917-8140-59cf-bfca-0a4f0870c81f",
+          "versionId": "a6bda056-1483-57cf-8c45-e1a215b98af2",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812612146ST30-013_01.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
         }
       ]
     },
@@ -1583,7 +2415,9 @@
       "name": "Mr.3(Galdino)",
       "names": {
         "en": "Mr.3(Galdino)",
-        "ja": "Mr.3(ギャルディーノ)"
+        "ja": "Mr.3(ギャルディーノ)",
+        "fr": "Mr 3(Galdino)",
+        "zh-cn": "Mr.3(加尔迪诺)"
       },
       "category": "Character",
       "cost": 2,
@@ -1605,6 +2439,12 @@
         },
         "ja": {
           "effect": "【起動メイン】このキャラをレストにできる：自分の元々のパワー6000のキャラ2枚までにレストのドン!!2枚ずつまでを、付与する。"
+        },
+        "fr": {
+          "effect": "[Activation : Principale] Vous pouvez épuiser ce Personnage : Donnez à jusqu'à 2 de vos Personnages ayant 6000 de puissance de base jusqu'à 2 cartes DON!! épuisées chacun."
+        },
+        "zh-cn": {
+          "effect": "【启动主要】可以将此角色转为休息状态：赋予我方最多2张原本的力量为6000的角色各最多2张休息状态的咚!!。"
         }
       },
       "keywords": [
@@ -1695,6 +2535,62 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST30-014~fr",
+          "uuid": "c6a2efc8-9017-526f-8805-eda7b946be2a",
+          "versionId": "bbe98d7e-4b3b-5652-bf08-f56463b122c8",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-014.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-014",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-014_p1~fr",
+          "uuid": "af354a65-ba75-5835-af52-e713106133b2",
+          "versionId": "30e4b136-9028-5322-82b3-60f869822e26",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-014_p1.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-014_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-014_c6404~zh-cn",
+          "uuid": "76aba58d-d427-50c1-9133-3fd061a0c2df",
+          "versionId": "f72883b7-7208-5c5d-8eeb-750b1b34caad",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812577005ST30-014.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST30-014_c6432~zh-cn",
+          "uuid": "749555e1-bcce-56fc-b93a-ad24a08bdca5",
+          "versionId": "df24b3b9-b403-56bd-bfdd-2a085580f3a5",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812612146ST30-014_01.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
         }
       ]
     },
@@ -1705,7 +2601,9 @@
       "name": "The Name of This Era Is \"Whitebeard\"!!",
       "names": {
         "en": "The Name of This Era Is \"Whitebeard\"!!",
-        "ja": "この時代の名が!!!\"白ひげ\"だァ!!!"
+        "ja": "この時代の名が!!!\"白ひげ\"だァ!!!",
+        "fr": "Cette ère... c'est celle de Barbe Blanche !!",
+        "zh-cn": "这个时代的名字!!就是『白胡子』!!"
       },
       "category": "Event",
       "cost": 1,
@@ -1723,6 +2621,14 @@
         "ja": {
           "effect": "【カウンター】自分の元々のパワー6000のキャラが2枚以上いる場合、自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。",
           "trigger": "【トリガー】相手のパワー6000以下のキャラ1枚までを、KOする。"
+        },
+        "fr": {
+          "effect": "[Contre] Si vous avez 2 Personnages ou plus ayant 6000 de puissance de base, jusqu'à 1 de vos Leaders ou Personnages gagne +4000 de puissance pour tout le combat.",
+          "trigger": "[Déclenchement] Mettez KO jusqu'à 1 Personnage adverse ayant 6000 de puissance ou moins."
+        },
+        "zh-cn": {
+          "effect": "【反击】我方场上存在2张或更多原本的力量为6000的角色的场合，本次战斗中，我方最多1张领袖或角色力量+4000。",
+          "trigger": "【触发】将对方最多1张力量不高于6000的角色KO。"
         }
       },
       "keywords": [
@@ -1812,6 +2718,62 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST30-015~fr",
+          "uuid": "60739c92-1f26-5d40-9862-eb388a24d7dc",
+          "versionId": "021e303d-92c0-51f9-ad7d-57e05a851dd4",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-015.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-015",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-015_p1~fr",
+          "uuid": "2b26c611-455d-5b9f-ada7-8b2d0d8531b6",
+          "versionId": "e40fddcf-ae70-582f-9a8d-bfa192a7e1ab",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-015_p1.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-015_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-015_c6405~zh-cn",
+          "uuid": "7a6b57f8-40cb-593c-bb20-a7d7a1438ea6",
+          "versionId": "ccadfe6b-a5a7-539b-9ce7-ae6cf0ca91ea",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812577006ST30-015.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST30-015_c6433~zh-cn",
+          "uuid": "80d56849-0c3c-5f89-9c8e-f4270ad2db08",
+          "versionId": "921d3504-7810-5e9f-8fec-7280f1378718",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812612146ST30-015_01.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
         }
       ]
     },
@@ -1822,7 +2784,9 @@
       "name": "Can You Still Fight, Luffy?! Of Course!!",
       "names": {
         "en": "Can You Still Fight, Luffy?! Of Course!!",
-        "ja": "戦えるかルフィ!!!勿論だ!!!"
+        "ja": "戦えるかルフィ!!!勿論だ!!!",
+        "fr": "Prêt à te battre, Luffy ?! Moi ? Toujours !",
+        "zh-cn": "还能战斗吗?路飞!!当然!!"
       },
       "category": "Event",
       "cost": 1,
@@ -1839,6 +2803,12 @@
         },
         "ja": {
           "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+3000。その後、自分の元々のパワー6000のキャラの、「ポートガス・Ｄ・エース」と「モンキー・D・ルフィ」がいる場合、カード1枚を引く。"
+        },
+        "fr": {
+          "effect": "[Contre] Jusqu'à 1 de vos Leaders ou Personnages gagne +3000 de puissance pour tout le combat. Puis, si vous avez un Personnage [Portgas D. Ace] et un Personnage [Monkey D. Luffy], ayant 6000 de puissance de base, piochez 1 carte."
+        },
+        "zh-cn": {
+          "effect": "【反击】本次战斗中，我方最多1张领袖或角色力量+3000。之后，我方场上存在原本的力量为6000的角色“波特夹斯·D·艾斯”和原本的力量为6000的角色“蒙奇·D·路飞”的场合，抽取1张卡牌。"
         }
       },
       "keywords": [
@@ -1927,6 +2897,62 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST30-016~fr",
+          "uuid": "fec4b5c1-2f8d-57d4-80cc-23ea6e4063da",
+          "versionId": "056d7909-e8da-5869-a9f8-593278c48645",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-016.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-016",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-016_p1~fr",
+          "uuid": "118c27fc-e307-56a1-8461-175eea3fe9ab",
+          "versionId": "12869106-7413-525f-b6ef-e3fb01088f8a",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-016_p1.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-016_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-016_c6406~zh-cn",
+          "uuid": "0ab57a40-51d1-5c46-82a6-d8787c65e29c",
+          "versionId": "49cf321c-85e4-5f49-8054-77fca1f681dd",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812577006ST30-016.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST30-016_c6434~zh-cn",
+          "uuid": "a86c701d-4956-51d6-a26c-fa829adfd754",
+          "versionId": "5343af5d-4cb3-5825-abde-f836c12fefae",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812612147ST30-016_01.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
         }
       ]
     },
@@ -1937,7 +2963,9 @@
       "name": "And You Get Yourself in Big Trouble!!",
       "names": {
         "en": "And You Get Yourself in Big Trouble!!",
-        "ja": "無茶ばっかりしやがって!!!"
+        "ja": "無茶ばっかりしやがって!!!",
+        "fr": "Tu fonces toujours tête baissée vers le danger !!",
+        "zh-cn": "就知道乱来!!"
       },
       "category": "Event",
       "cost": 1,
@@ -1955,6 +2983,14 @@
         "ja": {
           "effect": "【メイン】自分のデッキの上から5枚を見て、パワー6000のキャラカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。",
           "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        },
+        "fr": {
+          "effect": "[Principale] Regardez 5 cartes du dessus de votre deck, révélez jusqu'à 1 carte Personnage ayant 6000 de puissance et ajoutez-la à votre main. Puis, placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix.",
+          "trigger": "[Déclenchement] Activez l'effet [Principale] de cette carte."
+        },
+        "zh-cn": {
+          "effect": "【主要】确认我方卡组最上方的5张卡牌，公开其中最多1张力量为6000的角色卡牌并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方。",
+          "trigger": "【触发】发动此卡牌的【主要】效果。"
         }
       },
       "keywords": [
@@ -2044,6 +3080,62 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST30-017~fr",
+          "uuid": "4a18f163-fbf8-556a-9f64-f0f2540cf783",
+          "versionId": "374ba6ac-274d-56e7-be71-6d9b8238daa2",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-017.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-017",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-017_p1~fr",
+          "uuid": "1bc82066-2892-524c-80bf-bf881129054d",
+          "versionId": "c4d33ac8-dbd2-57d4-bd1c-d2e59687d8e2",
+          "language": "fr",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST30-017_p1.webp",
+          "cardSet": "-LUFFY ET ACE-[ST-30]",
+          "source": "bandai",
+          "twinOf": "ST30-017_p1",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST30-017_c6407~zh-cn",
+          "uuid": "b55467a0-03bc-5130-9b38-d04cb9b27d6f",
+          "versionId": "2ba661d5-ecc0-5eeb-be86-aeb6c6767a8e",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812577009ST30-017.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST30-017_c6435~zh-cn",
+          "uuid": "55953ff7-f667-5eee-ac53-b3131a5178b9",
+          "versionId": "97b000c1-ffcf-5f07-8c5a-27d21fc3e02c",
+          "language": "zh-cn",
+          "set": "ST30",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1775812612147ST30-017_01.png",
+          "cardSet": "进阶卡组 路飞&艾斯【STC-30】",
+          "source": "bandai"
         }
       ]
     }

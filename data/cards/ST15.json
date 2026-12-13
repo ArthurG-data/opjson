@@ -58,11 +58,12 @@
           "cardSet": "-Red Edward.Newgate- [ST-15]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 799550,
             "tcgplayerProductIds": [
               580986
-            ],
-            "cardmarketProductId": 799550
+            ]
           },
+          "artist": "HISASHI HUJIWARA",
           "finishes": [
             "nonfoil"
           ],
@@ -70,7 +71,38 @@
             "name": "Atmos",
             "match": "image-only-candidate",
             "distance": 1
-          },
+          }
+        },
+        {
+          "id": "ST15-001_c4088~zh-cn",
+          "uuid": "7fde6706-f3fe-51c4-9d14-216acf4dee24",
+          "versionId": "8cdde085-bfc2-564d-a74b-01df5777893c",
+          "illustrationId": "ef755a2b-14e5-5dfd-8056-c42b2981e8c8",
+          "language": "zh-cn",
+          "set": "CN-TRAINING",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887394ST15-001.png",
+          "cardSet": "豪华训练套装",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST15-001~fr",
+          "uuid": "0f71e320-39eb-583b-8b68-de1a4b44f4a8",
+          "versionId": "24ebd8ca-426f-5d31-b8b5-25e6707b3ee4",
+          "illustrationId": "8016b4ba-4ef5-560b-9f2f-f4d3b66ff7fa",
+          "language": "fr",
+          "set": "ST15",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-001.webp",
+          "cardSet": "-ROUGE Edward Newgate- [ST-15]",
+          "source": "bandai",
+          "twinOf": "ST15-001",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "HISASHI HUJIWARA"
         },
         {
@@ -95,24 +127,6 @@
           "artist": "HISASHI HUJIWARA"
         },
         {
-          "id": "ST15-001~fr",
-          "uuid": "0f71e320-39eb-583b-8b68-de1a4b44f4a8",
-          "versionId": "24ebd8ca-426f-5d31-b8b5-25e6707b3ee4",
-          "illustrationId": "8016b4ba-4ef5-560b-9f2f-f4d3b66ff7fa",
-          "language": "fr",
-          "set": "ST15",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-001.webp",
-          "cardSet": "-ROUGE Edward Newgate- [ST-15]",
-          "source": "bandai",
-          "twinOf": "ST15-001",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "HISASHI HUJIWARA"
-        },
-        {
           "id": "ST15-001~ko",
           "uuid": "b8d18a75-ecc6-5bec-ac7c-3d7326f9922a",
           "versionId": "d2ec82c4-f969-555d-b5c9-41fddd512bac",
@@ -123,20 +137,6 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_101257_28be918b5d",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST15-001_c4088~zh-cn",
-          "uuid": "7fde6706-f3fe-51c4-9d14-216acf4dee24",
-          "versionId": "8cdde085-bfc2-564d-a74b-01df5777893c",
-          "illustrationId": "ef755a2b-14e5-5dfd-8056-c42b2981e8c8",
-          "language": "zh-cn",
-          "set": "CN-TRAINING",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887394ST15-001.png",
-          "cardSet": "豪华训练套装",
           "source": "bandai",
           "isReprint": true
         }
@@ -201,11 +201,12 @@
           "cardSet": "-Red Edward.Newgate- [ST-15]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 794630,
             "tcgplayerProductIds": [
               580987
-            ],
-            "cardmarketProductId": 794630
+            ]
           },
+          "artist": "Hokuyuu",
           "finishes": [
             "foil"
           ],
@@ -213,354 +214,7 @@
             "name": "Edward.Newgate (ST15-002)",
             "match": "image-only-candidate",
             "distance": 1
-          },
-          "artist": "Hokuyuu"
-        },
-        {
-          "id": "ST15-002_p1",
-          "uuid": "2a2e8184-8b33-5d92-aa61-4dc86c64e56b",
-          "versionId": "bab03933-b9c6-544a-91e5-626ecd372f74",
-          "illustrationId": "5b75e65e-b906-5d25-b268-8e3ec63363a4",
-          "set": "OP10",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST15-002_p1.png",
-          "cardSet": "-ROYAL BLOOD- [OP-10]",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              617176
-            ],
-            "cardmarketProductId": 817149
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Edward.Newgate (SP)",
-            "match": "image-only-candidate",
-            "distance": 0
-          },
-          "treatments": [
-            "sp"
-          ],
-          "artist": "Bashikou",
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST15-002_p2",
-          "uuid": "02b248d5-43ab-5d7a-a66f-f58f12e04d63",
-          "versionId": "e4e13f64-1e78-5c1d-9c00-063e97743443",
-          "illustrationId": "da4ab1da-c298-551a-889f-0df95a1e1612",
-          "set": "PRB02",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST15-002_p2.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              653838
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Edward.Newgate - ST15-002 (Alternate Art)",
-            "match": "image",
-            "distance": 3
-          },
-          "treatments": [
-            "alternate_art"
-          ],
-          "artist": "Hokuyuu",
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST15-002_r1",
-          "uuid": "d56035ec-86cb-5f28-ad93-ee2249a5bcfc",
-          "versionId": "e9954f93-1b7b-58cc-b615-9c50b8cd9669",
-          "illustrationId": "9e1c398e-7d7f-5fed-945c-581af72d4b7e",
-          "set": "PRB02",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST15-002_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656072
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Edward.Newgate - ST15-002 (Reprint)",
-            "match": "image",
-            "distance": 1
-          },
-          "treatments": [
-            "reprint"
-          ],
-          "artist": "Hokuyuu",
-          "artOf": "ST15-002",
-          "isReprint": true
-        },
-        {
-          "id": "ST15-002~tcg714354",
-          "uuid": "486b6c24-45c7-51b3-98ac-9010d0f84265",
-          "versionId": "2bf51de8-ddac-58d1-9153-c55f917da8b3",
-          "illustrationId": "61143deb-48bc-5607-8840-39fa953ecb79",
-          "set": "P",
-          "rarity": "SR",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/714354_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              714354
-            ]
-          },
-          "tcgplayer": {
-            "name": "Edward.Newgate (4th Anniversary Treasure Campaign Pack)",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "anniversary",
-              "category": "anniversary"
-            },
-            {
-              "type": "retail_product",
-              "category": "retail"
-            }
-          ],
-          "block": "3",
-          "stamp": "4th Anniversary",
-          "isReprint": true
-        },
-        {
-          "id": "ST15-002~ja",
-          "uuid": "ab762951-a7a8-5760-aac0-4637ea5821e7",
-          "versionId": "c2bef67c-8983-536f-9d67-569a2a2034fe",
-          "illustrationId": "9e1c398e-7d7f-5fed-945c-581af72d4b7e",
-          "language": "ja",
-          "set": "ST15",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST15-002.png",
-          "cardSet": "スタートデッキ 赤 エドワード・ニューゲート【ST-15】",
-          "source": "bandai",
-          "twinOf": "ST15-002",
-          "finishes": [
-            "foil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 802092
-          },
-          "artist": "Hokuyuu"
-        },
-        {
-          "id": "ST15-002_p1~ja",
-          "uuid": "02bc6902-a0d5-5f5d-a001-a8be929ae69d",
-          "versionId": "bab03933-b9c6-544a-91e5-626ecd372f74",
-          "illustrationId": "5b75e65e-b906-5d25-b268-8e3ec63363a4",
-          "language": "ja",
-          "set": "OP10",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST15-002_p1.png",
-          "cardSet": "ブースターパック 王族の血統【OP-10】",
-          "source": "bandai",
-          "twinOf": "ST15-002_p1",
-          "finishes": [
-            "foil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 802341
-          },
-          "artist": "Bashikou",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST15-002_p2~ja",
-          "uuid": "c780582c-40de-558e-9ed1-fd62a8612f78",
-          "versionId": "e4e13f64-1e78-5c1d-9c00-063e97743443",
-          "illustrationId": "da4ab1da-c298-551a-889f-0df95a1e1612",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST15-002_p2.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST15-002_p2",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Hokuyuu",
-          "treatments": [
-            "alternate_art"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST15-002_r1~ja",
-          "uuid": "a9653e68-35d8-5b05-af04-b1b58a631457",
-          "versionId": "e9954f93-1b7b-58cc-b615-9c50b8cd9669",
-          "illustrationId": "9e1c398e-7d7f-5fed-945c-581af72d4b7e",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST15-002_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST15-002_r1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Hokuyuu",
-          "isReprint": true
-        },
-        {
-          "id": "ST15-002~fr",
-          "uuid": "f7ce343d-99be-5895-9be8-1cb0f9b4ba4f",
-          "versionId": "c2bef67c-8983-536f-9d67-569a2a2034fe",
-          "illustrationId": "9e1c398e-7d7f-5fed-945c-581af72d4b7e",
-          "language": "fr",
-          "set": "ST15",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-002.webp",
-          "cardSet": "-ROUGE Edward Newgate- [ST-15]",
-          "source": "bandai",
-          "twinOf": "ST15-002",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Hokuyuu"
-        },
-        {
-          "id": "ST15-002_p1~fr",
-          "uuid": "afb88256-a642-5ad1-969a-0d3814fd6e81",
-          "versionId": "bab03933-b9c6-544a-91e5-626ecd372f74",
-          "illustrationId": "5b75e65e-b906-5d25-b268-8e3ec63363a4",
-          "language": "fr",
-          "set": "OP10",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-002_p1.webp",
-          "cardSet": "-SANG ROYAL- [OP-10]",
-          "source": "bandai",
-          "twinOf": "ST15-002_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Bashikou",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST15-002_p2~fr",
-          "uuid": "aaaf9027-af5c-5dd8-87eb-e037a6aa6df2",
-          "versionId": "e4e13f64-1e78-5c1d-9c00-063e97743443",
-          "illustrationId": "da4ab1da-c298-551a-889f-0df95a1e1612",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-002_p2.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST15-002_p2",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Hokuyuu",
-          "treatments": [
-            "alternate_art"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST15-002_r1~fr",
-          "uuid": "cf4f7787-4103-565f-ad77-c4440b8501d8",
-          "versionId": "e9954f93-1b7b-58cc-b615-9c50b8cd9669",
-          "illustrationId": "9e1c398e-7d7f-5fed-945c-581af72d4b7e",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-002_r1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST15-002_r1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Hokuyuu",
-          "isReprint": true
-        },
-        {
-          "id": "ST15-002~ko",
-          "uuid": "af780812-bb5f-5856-979c-356b8f4aca89",
-          "versionId": "fde23d1a-673e-58e2-9a5d-d0c6555d0af6",
-          "illustrationId": "ea2026ce-d625-5759-b084-3d4e6423976a",
-          "language": "ko",
-          "set": "P",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_101246_a8e96cce90",
-          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST15-002_p1~ko",
-          "uuid": "68723729-105b-5f31-a632-651f157f9b49",
-          "versionId": "bab03933-b9c6-544a-91e5-626ecd372f74",
-          "illustrationId": "5b75e65e-b906-5d25-b268-8e3ec63363a4",
-          "language": "ko",
-          "set": "OP10",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260122_183827_29727af891",
-          "cardSet": "[OPK-10] 부스터 팩 왕족의 혈통",
-          "source": "bandai",
-          "twinOf": "ST15-002_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Bashikou",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
+          }
         },
         {
           "id": "ST15-002_c4089~zh-cn",
@@ -645,6 +299,352 @@
           "cardSet": "宣传卡",
           "source": "bandai",
           "isReprint": true
+        },
+        {
+          "id": "ST15-002_p1",
+          "uuid": "2a2e8184-8b33-5d92-aa61-4dc86c64e56b",
+          "versionId": "bab03933-b9c6-544a-91e5-626ecd372f74",
+          "illustrationId": "5b75e65e-b906-5d25-b268-8e3ec63363a4",
+          "set": "OP10",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST15-002_p1.png",
+          "cardSet": "-ROYAL BLOOD- [OP-10]",
+          "source": "bandai",
+          "identifiers": {
+            "cardmarketProductId": 817149,
+            "tcgplayerProductIds": [
+              617176
+            ]
+          },
+          "artist": "Bashikou",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Edward.Newgate (SP)",
+            "match": "image-only-candidate",
+            "distance": 0
+          },
+          "treatments": [
+            "sp"
+          ]
+        },
+        {
+          "id": "ST15-002_p1~fr",
+          "uuid": "afb88256-a642-5ad1-969a-0d3814fd6e81",
+          "versionId": "bab03933-b9c6-544a-91e5-626ecd372f74",
+          "illustrationId": "5b75e65e-b906-5d25-b268-8e3ec63363a4",
+          "language": "fr",
+          "set": "OP10",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-002_p1.webp",
+          "cardSet": "-SANG ROYAL- [OP-10]",
+          "source": "bandai",
+          "twinOf": "ST15-002_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST15-002_p1~ja",
+          "uuid": "02bc6902-a0d5-5f5d-a001-a8be929ae69d",
+          "versionId": "bab03933-b9c6-544a-91e5-626ecd372f74",
+          "illustrationId": "5b75e65e-b906-5d25-b268-8e3ec63363a4",
+          "language": "ja",
+          "set": "OP10",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST15-002_p1.png",
+          "cardSet": "ブースターパック 王族の血統【OP-10】",
+          "source": "bandai",
+          "twinOf": "ST15-002_p1",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802341
+          },
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST15-002_p1~ko",
+          "uuid": "68723729-105b-5f31-a632-651f157f9b49",
+          "versionId": "bab03933-b9c6-544a-91e5-626ecd372f74",
+          "illustrationId": "5b75e65e-b906-5d25-b268-8e3ec63363a4",
+          "language": "ko",
+          "set": "OP10",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260122_183827_29727af891",
+          "cardSet": "[OPK-10] 부스터 팩 왕족의 혈통",
+          "source": "bandai",
+          "twinOf": "ST15-002_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST15-002_p2",
+          "uuid": "02b248d5-43ab-5d7a-a66f-f58f12e04d63",
+          "versionId": "e4e13f64-1e78-5c1d-9c00-063e97743443",
+          "illustrationId": "da4ab1da-c298-551a-889f-0df95a1e1612",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST15-002_p2.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Hokuyuu",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              653838
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Edward.Newgate - ST15-002 (Alternate Art)",
+            "match": "image",
+            "distance": 3
+          },
+          "treatments": [
+            "alternate_art"
+          ]
+        },
+        {
+          "id": "ST15-002_p2~fr",
+          "uuid": "aaaf9027-af5c-5dd8-87eb-e037a6aa6df2",
+          "versionId": "e4e13f64-1e78-5c1d-9c00-063e97743443",
+          "illustrationId": "da4ab1da-c298-551a-889f-0df95a1e1612",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-002_p2.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST15-002_p2",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Hokuyuu",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST15-002_p2~ja",
+          "uuid": "c780582c-40de-558e-9ed1-fd62a8612f78",
+          "versionId": "e4e13f64-1e78-5c1d-9c00-063e97743443",
+          "illustrationId": "da4ab1da-c298-551a-889f-0df95a1e1612",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST15-002_p2.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST15-002_p2",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Hokuyuu",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST15-002_r1",
+          "uuid": "d56035ec-86cb-5f28-ad93-ee2249a5bcfc",
+          "versionId": "e9954f93-1b7b-58cc-b615-9c50b8cd9669",
+          "illustrationId": "9e1c398e-7d7f-5fed-945c-581af72d4b7e",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST15-002_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Hokuyuu",
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656072
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Edward.Newgate - ST15-002 (Reprint)",
+            "match": "image",
+            "distance": 1
+          },
+          "treatments": [
+            "reprint"
+          ],
+          "artOf": "ST15-002"
+        },
+        {
+          "id": "ST15-002_r1~fr",
+          "uuid": "cf4f7787-4103-565f-ad77-c4440b8501d8",
+          "versionId": "e9954f93-1b7b-58cc-b615-9c50b8cd9669",
+          "illustrationId": "9e1c398e-7d7f-5fed-945c-581af72d4b7e",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-002_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST15-002_r1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Hokuyuu",
+          "isReprint": true
+        },
+        {
+          "id": "ST15-002_r1~ja",
+          "uuid": "a9653e68-35d8-5b05-af04-b1b58a631457",
+          "versionId": "e9954f93-1b7b-58cc-b615-9c50b8cd9669",
+          "illustrationId": "9e1c398e-7d7f-5fed-945c-581af72d4b7e",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST15-002_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST15-002_r1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Hokuyuu",
+          "isReprint": true
+        },
+        {
+          "id": "ST15-002~fr",
+          "uuid": "f7ce343d-99be-5895-9be8-1cb0f9b4ba4f",
+          "versionId": "c2bef67c-8983-536f-9d67-569a2a2034fe",
+          "illustrationId": "9e1c398e-7d7f-5fed-945c-581af72d4b7e",
+          "language": "fr",
+          "set": "ST15",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-002.webp",
+          "cardSet": "-ROUGE Edward Newgate- [ST-15]",
+          "source": "bandai",
+          "twinOf": "ST15-002",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Hokuyuu"
+        },
+        {
+          "id": "ST15-002~ja",
+          "uuid": "ab762951-a7a8-5760-aac0-4637ea5821e7",
+          "versionId": "c2bef67c-8983-536f-9d67-569a2a2034fe",
+          "illustrationId": "9e1c398e-7d7f-5fed-945c-581af72d4b7e",
+          "language": "ja",
+          "set": "ST15",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST15-002.png",
+          "cardSet": "スタートデッキ 赤 エドワード・ニューゲート【ST-15】",
+          "source": "bandai",
+          "twinOf": "ST15-002",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802092
+          },
+          "artist": "Hokuyuu"
+        },
+        {
+          "id": "ST15-002~ko",
+          "uuid": "af780812-bb5f-5856-979c-356b8f4aca89",
+          "versionId": "fde23d1a-673e-58e2-9a5d-d0c6555d0af6",
+          "illustrationId": "ea2026ce-d625-5759-b084-3d4e6423976a",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_101246_a8e96cce90",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST15-002~tcg714354",
+          "uuid": "486b6c24-45c7-51b3-98ac-9010d0f84265",
+          "versionId": "2bf51de8-ddac-58d1-9153-c55f917da8b3",
+          "illustrationId": "61143deb-48bc-5607-8840-39fa953ecb79",
+          "set": "P",
+          "rarity": "SR",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/714354_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              714354
+            ]
+          },
+          "tcgplayer": {
+            "name": "Edward.Newgate (4th Anniversary Treasure Campaign Pack)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "anniversary",
+              "category": "anniversary"
+            },
+            {
+              "type": "retail_product",
+              "category": "retail"
+            }
+          ],
+          "block": "3",
+          "stamp": "4th Anniversary",
+          "isReprint": true
         }
       ]
     },
@@ -707,11 +707,12 @@
           "cardSet": "-Red Edward.Newgate- [ST-15]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 794631,
             "tcgplayerProductIds": [
               580988
-            ],
-            "cardmarketProductId": 794631
+            ]
           },
+          "artist": "shosuke",
           "finishes": [
             "nonfoil"
           ],
@@ -719,8 +720,74 @@
             "name": "Kingdew",
             "match": "image-only-candidate",
             "distance": 3
+          }
+        },
+        {
+          "id": "ST15-003_c4090~zh-cn",
+          "uuid": "a9001ef4-a5fc-50a9-9bd6-1fe465cc024b",
+          "versionId": "337edadc-ae7a-536b-af8b-8e943f829175",
+          "illustrationId": "dbb08df9-1657-52d7-8182-6186fb845d0c",
+          "language": "zh-cn",
+          "set": "CN-TRAINING",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887397ST15-003.png",
+          "cardSet": "豪华训练套装",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST15-003~fr",
+          "uuid": "f6a6237d-3cf6-5f9c-a487-f67f607ba89d",
+          "versionId": "3cdcc65f-42c1-5993-8108-c0ef1c62733a",
+          "illustrationId": "8b062108-4773-5dc2-85a9-a8e9bea14dd7",
+          "language": "fr",
+          "set": "ST15",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-003.webp",
+          "cardSet": "-ROUGE Edward Newgate- [ST-15]",
+          "source": "bandai",
+          "twinOf": "ST15-003",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "shosuke"
+        },
+        {
+          "id": "ST15-003~ja",
+          "uuid": "6323b255-26e0-5b42-98bd-2802e471ed28",
+          "versionId": "3cdcc65f-42c1-5993-8108-c0ef1c62733a",
+          "illustrationId": "8b062108-4773-5dc2-85a9-a8e9bea14dd7",
+          "language": "ja",
+          "set": "ST15",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST15-003.png",
+          "cardSet": "スタートデッキ 赤 エドワード・ニューゲート【ST-15】",
+          "source": "bandai",
+          "twinOf": "ST15-003",
+          "finishes": [
+            "nonfoil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802093
           },
           "artist": "shosuke"
+        },
+        {
+          "id": "ST15-003~ko",
+          "uuid": "1f5d5971-27e5-5e7c-a8b2-e275e936d423",
+          "versionId": "1ba47097-1984-5c1a-8951-988955ea0fd4",
+          "illustrationId": "c5909149-a222-5802-ab17-1927459af09a",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_101226_1a3c87ea8b",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST15-003~tcg716518",
@@ -746,73 +813,6 @@
             "nonfoil"
           ],
           "block": "3",
-          "isReprint": true
-        },
-        {
-          "id": "ST15-003~ja",
-          "uuid": "6323b255-26e0-5b42-98bd-2802e471ed28",
-          "versionId": "3cdcc65f-42c1-5993-8108-c0ef1c62733a",
-          "illustrationId": "8b062108-4773-5dc2-85a9-a8e9bea14dd7",
-          "language": "ja",
-          "set": "ST15",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST15-003.png",
-          "cardSet": "スタートデッキ 赤 エドワード・ニューゲート【ST-15】",
-          "source": "bandai",
-          "twinOf": "ST15-003",
-          "finishes": [
-            "nonfoil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 802093
-          },
-          "artist": "shosuke"
-        },
-        {
-          "id": "ST15-003~fr",
-          "uuid": "f6a6237d-3cf6-5f9c-a487-f67f607ba89d",
-          "versionId": "3cdcc65f-42c1-5993-8108-c0ef1c62733a",
-          "illustrationId": "8b062108-4773-5dc2-85a9-a8e9bea14dd7",
-          "language": "fr",
-          "set": "ST15",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-003.webp",
-          "cardSet": "-ROUGE Edward Newgate- [ST-15]",
-          "source": "bandai",
-          "twinOf": "ST15-003",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "shosuke"
-        },
-        {
-          "id": "ST15-003~ko",
-          "uuid": "1f5d5971-27e5-5e7c-a8b2-e275e936d423",
-          "versionId": "1ba47097-1984-5c1a-8951-988955ea0fd4",
-          "illustrationId": "c5909149-a222-5802-ab17-1927459af09a",
-          "language": "ko",
-          "set": "P",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_101226_1a3c87ea8b",
-          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST15-003_c4090~zh-cn",
-          "uuid": "a9001ef4-a5fc-50a9-9bd6-1fe465cc024b",
-          "versionId": "337edadc-ae7a-536b-af8b-8e943f829175",
-          "illustrationId": "dbb08df9-1657-52d7-8182-6186fb845d0c",
-          "language": "zh-cn",
-          "set": "CN-TRAINING",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887397ST15-003.png",
-          "cardSet": "豪华训练套装",
-          "source": "bandai",
           "isReprint": true
         }
       ]
@@ -875,11 +875,12 @@
           "cardSet": "-Red Edward.Newgate- [ST-15]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 794632,
             "tcgplayerProductIds": [
               580989
-            ],
-            "cardmarketProductId": 794632
+            ]
           },
+          "artist": "HISASHI HUJIWARA",
           "finishes": [
             "nonfoil"
           ],
@@ -887,8 +888,88 @@
             "name": "Thatch",
             "match": "image-only-candidate",
             "distance": 3
+          }
+        },
+        {
+          "id": "ST15-004_c4091~zh-cn",
+          "uuid": "71b1c2cb-5990-5379-9963-d6d0724c52d2",
+          "versionId": "69aee102-4d7f-5478-ba3b-7db5fb5c2598",
+          "illustrationId": "bb47964b-cadd-57e7-8fa1-bb2dfc486af8",
+          "language": "zh-cn",
+          "set": "CN-TRAINING",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887398ST15-004.png",
+          "cardSet": "豪华训练套装",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST15-004_c6616~zh-cn",
+          "uuid": "18608b3a-63d0-55d2-ac43-6391b3f00d2e",
+          "versionId": "d8c3c640-d7f2-552c-826c-20bc701535b4",
+          "illustrationId": "2dec08eb-419b-5043-9d5a-1843cb64cbc7",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1780380979348ST15-004_01.png",
+          "cardSet": "标准对战包 Vol.16",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST15-004~fr",
+          "uuid": "cf48bf0c-f092-5bb5-9f2b-b9b4f84307f8",
+          "versionId": "bc524232-7213-5ffd-ac1e-95d8a58125a8",
+          "illustrationId": "32bb384a-f838-55d6-beac-6c71d3048815",
+          "language": "fr",
+          "set": "ST15",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-004.webp",
+          "cardSet": "-ROUGE Edward Newgate- [ST-15]",
+          "source": "bandai",
+          "twinOf": "ST15-004",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "HISASHI HUJIWARA"
+        },
+        {
+          "id": "ST15-004~ja",
+          "uuid": "8d43073f-4b3b-5c32-b3f7-0c52f98a6ec1",
+          "versionId": "bc524232-7213-5ffd-ac1e-95d8a58125a8",
+          "illustrationId": "32bb384a-f838-55d6-beac-6c71d3048815",
+          "language": "ja",
+          "set": "ST15",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST15-004.png",
+          "cardSet": "スタートデッキ 赤 エドワード・ニューゲート【ST-15】",
+          "source": "bandai",
+          "twinOf": "ST15-004",
+          "finishes": [
+            "nonfoil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802094
           },
           "artist": "HISASHI HUJIWARA"
+        },
+        {
+          "id": "ST15-004~ko",
+          "uuid": "43768097-583f-5ecc-a35d-b44165a2beda",
+          "versionId": "2c46c8a8-8248-5dea-ad35-caea5aba36b7",
+          "illustrationId": "193d9f95-8347-530a-afdf-31cb9de5a942",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_101551_a6cb904e77",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST15-004~tcg722637",
@@ -952,87 +1033,6 @@
           "block": "3",
           "stamp": "Winner",
           "isReprint": true
-        },
-        {
-          "id": "ST15-004~ja",
-          "uuid": "8d43073f-4b3b-5c32-b3f7-0c52f98a6ec1",
-          "versionId": "bc524232-7213-5ffd-ac1e-95d8a58125a8",
-          "illustrationId": "32bb384a-f838-55d6-beac-6c71d3048815",
-          "language": "ja",
-          "set": "ST15",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST15-004.png",
-          "cardSet": "スタートデッキ 赤 エドワード・ニューゲート【ST-15】",
-          "source": "bandai",
-          "twinOf": "ST15-004",
-          "finishes": [
-            "nonfoil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 802094
-          },
-          "artist": "HISASHI HUJIWARA"
-        },
-        {
-          "id": "ST15-004~fr",
-          "uuid": "cf48bf0c-f092-5bb5-9f2b-b9b4f84307f8",
-          "versionId": "bc524232-7213-5ffd-ac1e-95d8a58125a8",
-          "illustrationId": "32bb384a-f838-55d6-beac-6c71d3048815",
-          "language": "fr",
-          "set": "ST15",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-004.webp",
-          "cardSet": "-ROUGE Edward Newgate- [ST-15]",
-          "source": "bandai",
-          "twinOf": "ST15-004",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "HISASHI HUJIWARA"
-        },
-        {
-          "id": "ST15-004~ko",
-          "uuid": "43768097-583f-5ecc-a35d-b44165a2beda",
-          "versionId": "2c46c8a8-8248-5dea-ad35-caea5aba36b7",
-          "illustrationId": "193d9f95-8347-530a-afdf-31cb9de5a942",
-          "language": "ko",
-          "set": "P",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_101551_a6cb904e77",
-          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST15-004_c4091~zh-cn",
-          "uuid": "71b1c2cb-5990-5379-9963-d6d0724c52d2",
-          "versionId": "69aee102-4d7f-5478-ba3b-7db5fb5c2598",
-          "illustrationId": "bb47964b-cadd-57e7-8fa1-bb2dfc486af8",
-          "language": "zh-cn",
-          "set": "CN-TRAINING",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887398ST15-004.png",
-          "cardSet": "豪华训练套装",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST15-004_c6616~zh-cn",
-          "uuid": "18608b3a-63d0-55d2-ac43-6391b3f00d2e",
-          "versionId": "d8c3c640-d7f2-552c-826c-20bc701535b4",
-          "illustrationId": "2dec08eb-419b-5043-9d5a-1843cb64cbc7",
-          "language": "zh-cn",
-          "set": "OTHER",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1780380979348ST15-004_01.png",
-          "cardSet": "标准对战包 Vol.16",
-          "source": "bandai",
-          "isReprint": true
         }
       ]
     },
@@ -1095,11 +1095,12 @@
           "cardSet": "-Red Edward.Newgate- [ST-15]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 794633,
             "tcgplayerProductIds": [
               580990
-            ],
-            "cardmarketProductId": 794633
+            ]
           },
+          "artist": "DAI-XT.",
           "finishes": [
             "foil"
           ],
@@ -1107,328 +1108,7 @@
             "name": "Portgas.D.Ace",
             "match": "image-only-candidate",
             "distance": 2
-          },
-          "artist": "DAI-XT."
-        },
-        {
-          "id": "ST15-005_p1",
-          "uuid": "4fc58989-86ea-5558-a56b-3f83cde12138",
-          "versionId": "640ec90e-69cd-5da9-a3e0-90cb97cbcf9a",
-          "illustrationId": "6bc97cae-d572-52fd-b12b-b65663f5c881",
-          "set": "P",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST15-005_p1.png",
-          "cardSet": "CS 25-26 Top Player Pack",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              649676
-            ]
-          },
-          "tcgplayer": {
-            "name": "Portgas.D.Ace (CS 25-26 Top Player Pack)",
-            "match": "image",
-            "distance": 2
-          },
-          "promoTypes": [
-            {
-              "type": "championship",
-              "category": "championship"
-            },
-            {
-              "type": "placement",
-              "category": "placement"
-            }
-          ],
-          "artist": "Melo Kyuba",
-          "stamp": "Championship",
-          "isReprint": true
-        },
-        {
-          "id": "ST15-005_p2",
-          "uuid": "6a4eabbc-93aa-5b0a-b77e-ac80ec488f6e",
-          "versionId": "152c2a5f-29dc-5547-81e6-e05eff4db582",
-          "illustrationId": "6bc97cae-d572-52fd-b12b-b65663f5c881",
-          "set": "P",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST15-005_p2.png",
-          "cardSet": "CS 25-26 Finalist Card Set 1",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              649660
-            ]
-          },
-          "tcgplayer": {
-            "name": "Portgas.D.Ace (CS 25-26 Finalist Card Set 1)",
-            "match": "image+cardset",
-            "distance": 2
-          },
-          "promoTypes": [
-            {
-              "type": "championship",
-              "category": "championship"
-            },
-            {
-              "type": "placement",
-              "category": "placement"
-            }
-          ],
-          "artist": "Hashimoto Q",
-          "artOf": "ST15-005_p1",
-          "stamp": "Championship",
-          "isReprint": true
-        },
-        {
-          "id": "ST15-005_p3",
-          "uuid": "5eee9ab6-36c0-51ca-b152-08aefb36749f",
-          "versionId": "90834bd5-e48f-59f1-8c29-d5f6f1b6092a",
-          "illustrationId": "149dbe02-19f5-5816-a257-310f7a7ff83a",
-          "set": "OTHER",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST15-005_p3.png",
-          "cardSet": "Illustration Box Vol.5",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              671735
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Portgas.D.Ace (Illustration Box Vol.5)",
-            "match": "image",
-            "distance": 19
-          },
-          "promoTypes": [
-            {
-              "type": "retail_product",
-              "category": "retail"
-            }
-          ],
-          "artist": "Makitoshi",
-          "isReprint": true
-        },
-        {
-          "id": "ST15-005_p4",
-          "uuid": "8c538839-8295-564c-bede-32024bb3ac91",
-          "versionId": "954ddd55-e074-5af6-b345-b2edabcb96c3",
-          "illustrationId": "fd512cb3-fe27-558f-a08b-e028b942271a",
-          "set": "OTHER",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST15-005_p4.png",
-          "cardSet": "Japanese 3rd ANNIVERSARY SET",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              680490
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Portgas.D.Ace (Japanese Version 3rd Anniversary Set)",
-            "match": "image",
-            "distance": 4
-          },
-          "promoTypes": [
-            {
-              "type": "anniversary",
-              "category": "anniversary"
-            },
-            {
-              "type": "retail_product",
-              "category": "retail"
-            }
-          ],
-          "artist": "Hashimoto Q",
-          "stamp": "3rd Anniversary",
-          "isReprint": true
-        },
-        {
-          "id": "ST15-005_p5",
-          "uuid": "2435b6d1-8eea-56d7-ae6d-f9b3ba666220",
-          "versionId": "ae0a17cb-e170-5cca-9e75-edd6a440787a",
-          "illustrationId": "65712c05-25f1-5f5f-bc9f-b4b713d12394",
-          "set": "OP16",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST15-005_p5.png",
-          "cardSet": "-THE TIME OF BATTLE- [OP-16]",
-          "source": "bandai",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              695508
-            ],
-            "cardmarketProductId": 890828
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Portgas.D.Ace (SP)",
-            "match": "image-only-candidate",
-            "distance": 3
-          },
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST15-005~ja",
-          "uuid": "a29b9370-eeff-5ca5-bdd1-22745a1380c3",
-          "versionId": "f3b55612-327b-5b7f-a98f-b613887ac76a",
-          "illustrationId": "bc0de649-5dd4-5a37-ac3d-6ac12ff81efe",
-          "language": "ja",
-          "set": "ST15",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST15-005.png",
-          "cardSet": "スタートデッキ 赤 エドワード・ニューゲート【ST-15】",
-          "source": "bandai",
-          "twinOf": "ST15-005",
-          "finishes": [
-            "foil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 802095
-          },
-          "artist": "DAI-XT."
-        },
-        {
-          "id": "ST15-005_p1~ja",
-          "uuid": "82357d44-c76a-55f6-8ccc-abbbfe0dd5c6",
-          "versionId": "8c7912c0-22e5-5c6f-9c06-cb54f4567157",
-          "illustrationId": "4bcf8b51-d4ff-5cb5-b5a1-684ae483f86e",
-          "language": "ja",
-          "set": "OP16",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST15-005_p1.png",
-          "cardSet": "ブースターパック 決戦の刻【OP-16】",
-          "source": "bandai",
-          "identifiers": {
-            "cardmarketProductId": 890524
-          },
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST15-005_p2~ja",
-          "uuid": "ef36bf47-bf10-5f0a-91e8-0aef232cdf71",
-          "versionId": "790ab705-5d90-5dd0-b2f4-454da4a7dbdc",
-          "illustrationId": "18191364-25b2-5b9d-acfe-cdbd5afb1d47",
-          "language": "ja",
-          "set": "OTHER",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST15-005_p2.png",
-          "cardSet": "ONE PIECE カードゲーム 3rd ANNIVERSARY SET",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST15-005~fr",
-          "uuid": "4b08cb1a-00ca-5341-ac8e-79508a318488",
-          "versionId": "f3b55612-327b-5b7f-a98f-b613887ac76a",
-          "illustrationId": "bc0de649-5dd4-5a37-ac3d-6ac12ff81efe",
-          "language": "fr",
-          "set": "ST15",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-005.webp",
-          "cardSet": "-ROUGE Edward Newgate- [ST-15]",
-          "source": "bandai",
-          "twinOf": "ST15-005",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "DAI-XT."
-        },
-        {
-          "id": "ST15-005_p1~fr",
-          "uuid": "2687b551-77a2-54c2-9d85-0a1cfd27fc4e",
-          "versionId": "640ec90e-69cd-5da9-a3e0-90cb97cbcf9a",
-          "illustrationId": "6bc97cae-d572-52fd-b12b-b65663f5c881",
-          "language": "fr",
-          "set": "P",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-005_p1.webp",
-          "cardSet": "Promo Pack Vol.0",
-          "source": "bandai",
-          "twinOf": "ST15-005_p1",
-          "artist": "Melo Kyuba",
-          "isReprint": true
-        },
-        {
-          "id": "ST15-005_p2~fr",
-          "uuid": "08bbeb93-ea9b-57cd-bcf0-c37d167ee151",
-          "versionId": "152c2a5f-29dc-5547-81e6-e05eff4db582",
-          "illustrationId": "6bc97cae-d572-52fd-b12b-b65663f5c881",
-          "language": "fr",
-          "set": "P",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-005_p2.webp",
-          "cardSet": "Promo Pack Vol.0",
-          "source": "bandai",
-          "twinOf": "ST15-005_p2",
-          "artist": "Hashimoto Q",
-          "isReprint": true
-        },
-        {
-          "id": "ST15-005_p3~fr",
-          "uuid": "bdda2329-90ba-5dfa-8f9f-92a6d3827229",
-          "versionId": "ca151a16-3bc7-581a-b3e0-460f47b2c3df",
-          "illustrationId": "4600c041-1a5d-56c9-9c68-3ecf5a7de1ba",
-          "language": "fr",
-          "set": "OP16",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-005_p3.webp",
-          "cardSet": "-L'HEURE DE LA BATAILLE DÉCISIVE- [OP-16]",
-          "source": "bandai",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST15-005~ko",
-          "uuid": "47e2536b-2009-534c-8e7d-295dc0dfbec0",
-          "versionId": "7c48995d-6733-5509-9f02-01e07a497b35",
-          "illustrationId": "a87fe4f8-f77b-5527-bc59-7340bfad0a1b",
-          "language": "ko",
-          "set": "P",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_101603_e1f0078f8a",
-          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai",
-          "isReprint": true
+          }
         },
         {
           "id": "ST15-005_c4092~zh-cn",
@@ -1479,6 +1159,327 @@
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST15-005_p1",
+          "uuid": "4fc58989-86ea-5558-a56b-3f83cde12138",
+          "versionId": "640ec90e-69cd-5da9-a3e0-90cb97cbcf9a",
+          "illustrationId": "6bc97cae-d572-52fd-b12b-b65663f5c881",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST15-005_p1.png",
+          "cardSet": "CS 25-26 Top Player Pack",
+          "source": "bandai",
+          "artist": "Melo Kyuba",
+          "stamp": "Championship",
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              649676
+            ]
+          },
+          "tcgplayer": {
+            "name": "Portgas.D.Ace (CS 25-26 Top Player Pack)",
+            "match": "image",
+            "distance": 2
+          },
+          "promoTypes": [
+            {
+              "type": "championship",
+              "category": "championship"
+            },
+            {
+              "type": "placement",
+              "category": "placement"
+            }
+          ]
+        },
+        {
+          "id": "ST15-005_p1~fr",
+          "uuid": "2687b551-77a2-54c2-9d85-0a1cfd27fc4e",
+          "versionId": "640ec90e-69cd-5da9-a3e0-90cb97cbcf9a",
+          "illustrationId": "6bc97cae-d572-52fd-b12b-b65663f5c881",
+          "language": "fr",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-005_p1.webp",
+          "cardSet": "Promo Pack Vol.0",
+          "source": "bandai",
+          "twinOf": "ST15-005_p1",
+          "artist": "Melo Kyuba",
+          "isReprint": true
+        },
+        {
+          "id": "ST15-005_p1~ja",
+          "uuid": "82357d44-c76a-55f6-8ccc-abbbfe0dd5c6",
+          "versionId": "ae0a17cb-e170-5cca-9e75-edd6a440787a",
+          "illustrationId": "65712c05-25f1-5f5f-bc9f-b4b713d12394",
+          "language": "ja",
+          "set": "OP16",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST15-005_p1.png",
+          "cardSet": "ブースターパック 決戦の刻【OP-16】",
+          "source": "bandai",
+          "twinOf": "ST15-005_p5",
+          "identifiers": {
+            "cardmarketProductId": 890524
+          },
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST15-005_p2",
+          "uuid": "6a4eabbc-93aa-5b0a-b77e-ac80ec488f6e",
+          "versionId": "152c2a5f-29dc-5547-81e6-e05eff4db582",
+          "illustrationId": "6bc97cae-d572-52fd-b12b-b65663f5c881",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST15-005_p2.png",
+          "cardSet": "CS 25-26 Finalist Card Set 1",
+          "source": "bandai",
+          "artist": "Hashimoto Q",
+          "stamp": "Championship",
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              649660
+            ]
+          },
+          "tcgplayer": {
+            "name": "Portgas.D.Ace (CS 25-26 Finalist Card Set 1)",
+            "match": "image+cardset",
+            "distance": 2
+          },
+          "promoTypes": [
+            {
+              "type": "championship",
+              "category": "championship"
+            },
+            {
+              "type": "placement",
+              "category": "placement"
+            }
+          ],
+          "artOf": "ST15-005_p1"
+        },
+        {
+          "id": "ST15-005_p2~fr",
+          "uuid": "08bbeb93-ea9b-57cd-bcf0-c37d167ee151",
+          "versionId": "152c2a5f-29dc-5547-81e6-e05eff4db582",
+          "illustrationId": "6bc97cae-d572-52fd-b12b-b65663f5c881",
+          "language": "fr",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-005_p2.webp",
+          "cardSet": "Promo Pack Vol.0",
+          "source": "bandai",
+          "twinOf": "ST15-005_p2",
+          "artist": "Hashimoto Q",
+          "isReprint": true
+        },
+        {
+          "id": "ST15-005_p2~ja",
+          "uuid": "ef36bf47-bf10-5f0a-91e8-0aef232cdf71",
+          "versionId": "790ab705-5d90-5dd0-b2f4-454da4a7dbdc",
+          "illustrationId": "18191364-25b2-5b9d-acfe-cdbd5afb1d47",
+          "language": "ja",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST15-005_p2.png",
+          "cardSet": "ONE PIECE カードゲーム 3rd ANNIVERSARY SET",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST15-005_p3",
+          "uuid": "5eee9ab6-36c0-51ca-b152-08aefb36749f",
+          "versionId": "90834bd5-e48f-59f1-8c29-d5f6f1b6092a",
+          "illustrationId": "149dbe02-19f5-5816-a257-310f7a7ff83a",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST15-005_p3.png",
+          "cardSet": "Illustration Box Vol.5",
+          "source": "bandai",
+          "artist": "Makitoshi",
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              671735
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Portgas.D.Ace (Illustration Box Vol.5)",
+            "match": "image",
+            "distance": 19
+          },
+          "promoTypes": [
+            {
+              "type": "retail_product",
+              "category": "retail"
+            }
+          ]
+        },
+        {
+          "id": "ST15-005_p3~fr",
+          "uuid": "bdda2329-90ba-5dfa-8f9f-92a6d3827229",
+          "versionId": "ca151a16-3bc7-581a-b3e0-460f47b2c3df",
+          "illustrationId": "4600c041-1a5d-56c9-9c68-3ecf5a7de1ba",
+          "language": "fr",
+          "set": "OP16",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-005_p3.webp",
+          "cardSet": "-L'HEURE DE LA BATAILLE DÉCISIVE- [OP-16]",
+          "source": "bandai",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST15-005_p4",
+          "uuid": "8c538839-8295-564c-bede-32024bb3ac91",
+          "versionId": "954ddd55-e074-5af6-b345-b2edabcb96c3",
+          "illustrationId": "fd512cb3-fe27-558f-a08b-e028b942271a",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST15-005_p4.png",
+          "cardSet": "Japanese 3rd ANNIVERSARY SET",
+          "source": "bandai",
+          "artist": "Hashimoto Q",
+          "stamp": "3rd Anniversary",
+          "isReprint": true,
+          "identifiers": {
+            "tcgplayerProductIds": [
+              680490
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Portgas.D.Ace (Japanese Version 3rd Anniversary Set)",
+            "match": "image",
+            "distance": 4
+          },
+          "promoTypes": [
+            {
+              "type": "anniversary",
+              "category": "anniversary"
+            },
+            {
+              "type": "retail_product",
+              "category": "retail"
+            }
+          ]
+        },
+        {
+          "id": "ST15-005_p5",
+          "uuid": "2435b6d1-8eea-56d7-ae6d-f9b3ba666220",
+          "versionId": "ae0a17cb-e170-5cca-9e75-edd6a440787a",
+          "illustrationId": "65712c05-25f1-5f5f-bc9f-b4b713d12394",
+          "set": "OP16",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST15-005_p5.png",
+          "cardSet": "-THE TIME OF BATTLE- [OP-16]",
+          "source": "bandai",
+          "identifiers": {
+            "cardmarketProductId": 890828,
+            "tcgplayerProductIds": [
+              695508
+            ]
+          },
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true,
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Portgas.D.Ace (SP)",
+            "match": "image-only-candidate",
+            "distance": 3
+          },
+          "treatments": [
+            "sp"
+          ]
+        },
+        {
+          "id": "ST15-005~fr",
+          "uuid": "4b08cb1a-00ca-5341-ac8e-79508a318488",
+          "versionId": "f3b55612-327b-5b7f-a98f-b613887ac76a",
+          "illustrationId": "bc0de649-5dd4-5a37-ac3d-6ac12ff81efe",
+          "language": "fr",
+          "set": "ST15",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST15-005.webp",
+          "cardSet": "-ROUGE Edward Newgate- [ST-15]",
+          "source": "bandai",
+          "twinOf": "ST15-005",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "DAI-XT."
+        },
+        {
+          "id": "ST15-005~ja",
+          "uuid": "a29b9370-eeff-5ca5-bdd1-22745a1380c3",
+          "versionId": "f3b55612-327b-5b7f-a98f-b613887ac76a",
+          "illustrationId": "bc0de649-5dd4-5a37-ac3d-6ac12ff81efe",
+          "language": "ja",
+          "set": "ST15",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST15-005.png",
+          "cardSet": "スタートデッキ 赤 エドワード・ニューゲート【ST-15】",
+          "source": "bandai",
+          "twinOf": "ST15-005",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802095
+          },
+          "artist": "DAI-XT."
+        },
+        {
+          "id": "ST15-005~ko",
+          "uuid": "47e2536b-2009-534c-8e7d-295dc0dfbec0",
+          "versionId": "7c48995d-6733-5509-9f02-01e07a497b35",
+          "illustrationId": "a87fe4f8-f77b-5527-bc59-7340bfad0a1b",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_101603_e1f0078f8a",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     }

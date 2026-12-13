@@ -64,8 +64,11 @@ def find_logos(page: str, page_url: str) -> list[tuple[str, list[str]]]:
     for tag in _IMG.findall(page):
         attrs = {m.group("name").lower(): html.unescape(m.group("value")) for m in _ATTR.finditer(tag)}
         src = attrs.get("src", "")
-        stem = src.split("?", 1)[0].rsplit("/", 1)[-1].rsplit(".", 1)[0]
+        path_only = src.split("?", 1)[0]
+        stem = path_only.rsplit("/", 1)[-1].rsplit(".", 1)[0]
         if stem not in _LOGO_NAMES:
+            continue
+        if re.search(r"/(?:common|nav|howto|header|footer)/logo\.", path_only, re.I):
             continue
         m = _CODES.search(attrs.get("alt", "").strip())
         if m:

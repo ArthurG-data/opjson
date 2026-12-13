@@ -25,8 +25,11 @@ from __future__ import annotations
 import argparse
 import json
 
+import re
+
 import images
 import import_bandai_ja
+import link_reprint_art
 import opjson
 import twins
 
@@ -37,9 +40,17 @@ CATCH_ALL = ("P", "OTHER")
 # different art p50 120. Pairs of different printings closer than 40 bits share their art.
 TWIN_SAME = 20
 REVIEW_BELOW = 40
+SAME_ART_CORR = 0.85
+_VARIANT_KIND = re.compile(r"_([rp])\d+$")
 
 
-def match(ja: list[dict], en: list[dict], claimed: set[str], hash_of) -> tuple[dict[str, dict], list[dict]]:
+def _variant_kind(pid: str) -> str | None:
+    base = re.sub(r"~(?:ja|fr|zh-cn|ko)$", "", pid)
+    m = _VARIANT_KIND.search(base)
+    return m.group(1) if m else None
+
+
+def match(ja: list[dict], en: list[dict], claimed: set[str], hash_of, art_corr=None) -> tuple[dict[str, dict], list[dict]]:
     """({Japanese printing id: {"en": id, "distance": bits}}, review entries) for one card's Japanese printings that
     have no twin yet, against its English Bandai printings. claimed holds the English ids already a twin."""
     picks: dict[str, list[tuple[str, int]]] = {}
@@ -52,15 +63,29 @@ def match(ja: list[dict], en: list[dict], claimed: set[str], hash_of) -> tuple[d
         scored = sorted((images.distance(h, oh), e["id"]) for e in en
                         if e["id"] not in claimed and e.get("rarity") == p.get("rarity")
                         and p["set"] in (e["set"], *e["set"].split("-")) and (oh := hash_of(e)) is not None)
-        close = [(eid, d) for d, eid in scored if d <= TWIN_SAME]
+        near = [(eid, d) for d, eid in scored if d < REVIEW_BELOW]
+        close = [(eid, d) for eid, d in near if d <= TWIN_SAME]
         if p["set"] in CATCH_ALL:
-            if scored and scored[0][0] < REVIEW_BELOW:
+            if near:
                 review.append({"printing": p["id"], "reason": "catchAll", "candidates": [
-                    {"printing": eid, "distance": d} for d, eid in scored if d < REVIEW_BELOW]})
-        elif close and len([d for d, _ in scored if d < REVIEW_BELOW]) == 1:
+                    {"printing": eid, "distance": d} for eid, d in near]})
+        elif close and len(near) == 1:
             picks.setdefault(close[0][0], []).append((p["id"], close[0][1]))
-        elif scored and scored[0][0] < REVIEW_BELOW:
-            shown = [{"printing": eid, "distance": d} for d, eid in scored if d < REVIEW_BELOW]
+        elif close and (p_kind := _variant_kind(p["id"])):
+            same_kind_close = [(eid, d) for eid, d in close if _variant_kind(eid) == p_kind]
+            same_kind_near = [(eid, d) for eid, d in near if _variant_kind(eid) == p_kind]
+            if len(same_kind_close) == 1 and len(same_kind_near) == 1:
+                picks.setdefault(same_kind_close[0][0], []).append((p["id"], same_kind_close[0][1]))
+            else:
+                shown = [{"printing": eid, "distance": d} for eid, d in near]
+                review.append({"printing": p["id"], "reason": "ambiguous" if len(close) > 1 else "close",
+                               "candidates": shown})
+        elif not close and len(near) == 1 and art_corr is not None and (
+            (corr := art_corr(p["id"], near[0][0])) is not None and corr >= SAME_ART_CORR
+        ):
+            picks.setdefault(near[0][0], []).append((p["id"], near[0][1]))
+        elif near:
+            shown = [{"printing": eid, "distance": d} for eid, d in near]
             review.append({"printing": p["id"], "reason": "ambiguous" if len(close) > 1 else "close",
                            "candidates": shown})
     links = {}
@@ -178,6 +203,7 @@ def main() -> None:
         return hashes.get("bandai", p["id"], p["image"])
 
     target_langs = (args.language,) if args.language else tuple(lang for lang in opjson.LANGUAGES if lang != "en")
+    art_corr = link_reprint_art.make_art_corr()
     corrections = twins.load_corrections()
     old = twins.load_settled()
     # Keep existing matches for languages not being refreshed in this invocation.
@@ -200,7 +226,7 @@ def main() -> None:
                 open_foreign = [p for p in open_foreign if p["id"] not in kept]
                 claimed = ({p["twinOf"] for p in foreign if p.get("twinOf") and p not in open_foreign}
                            | {v["en"] for v in kept.values()})
-                links, r = match(open_foreign, en, claimed, hash_of)
+                links, r = match(open_foreign, en, claimed, hash_of, art_corr=art_corr)
                 settled.update(links)
                 review += r
                 for p in foreign:

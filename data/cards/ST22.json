@@ -58,6 +58,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-001.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "Daisuke Izuka",
           "identifiers": {
             "tcgplayerProductIds": [
               647683
@@ -70,8 +71,39 @@
             "name": "Ace & Newgate",
             "match": "image",
             "distance": 0
-          },
-          "artist": "Daisuke Izuka"
+          }
+        },
+        {
+          "id": "ST22-001_c4665~zh-cn",
+          "uuid": "ce275177-c569-5f73-92d7-f6f8f4cf0b54",
+          "versionId": "d9dad012-773e-5db7-903a-9790fbff5978",
+          "illustrationId": "32f5566a-5bdf-5098-b87d-407b634a02d7",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "L",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932393ST22-001.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST22-001_c4666~zh-cn",
+          "uuid": "b67314f6-6c5c-592f-bc1f-3031cbebb3a3",
+          "versionId": "afed9a37-314d-5f63-8e9a-6f683ae88d78",
+          "illustrationId": "e26851fd-09c2-5b3d-b09b-d911d49efb7c",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "L",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932403ST22-001_01.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST22-001_p1",
@@ -84,6 +116,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-001_p1.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "Daisuke Izuka",
+          "hasParallelStar": true,
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               647684
@@ -99,28 +134,30 @@
           },
           "treatments": [
             "parallel"
-          ],
-          "artist": "Daisuke Izuka",
-          "hasParallelStar": true,
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST22-001~ja",
-          "uuid": "90498479-4fc4-514d-9415-1100270e1c17",
-          "versionId": "65f48ef8-43e5-5833-9932-2a1b66e608b8",
-          "illustrationId": "175b106d-9ca5-5fba-9491-3d73510575f5",
-          "language": "ja",
+          "id": "ST22-001_p1~fr",
+          "uuid": "4ac3cfc4-7507-5d1f-bce3-2fc4a527536b",
+          "versionId": "93bf41e6-2842-58f8-93d4-6daf53c4e6cb",
+          "illustrationId": "65cf8346-8a83-5cd1-9b3a-bfdfda571a4b",
+          "language": "fr",
           "set": "ST22",
           "rarity": "L",
           "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-001.png",
-          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-001_p1.webp",
+          "cardSet": "-ACE ET NEWGATE- [ST-22]",
           "source": "bandai",
-          "twinOf": "ST22-001",
+          "twinOf": "ST22-001_p1",
           "finishes": [
             "foil"
           ],
-          "artist": "Daisuke Izuka"
+          "artist": "Daisuke Izuka",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST22-001_p1~ja",
@@ -164,27 +201,22 @@
           "artist": "Daisuke Izuka"
         },
         {
-          "id": "ST22-001_p1~fr",
-          "uuid": "4ac3cfc4-7507-5d1f-bce3-2fc4a527536b",
-          "versionId": "93bf41e6-2842-58f8-93d4-6daf53c4e6cb",
-          "illustrationId": "65cf8346-8a83-5cd1-9b3a-bfdfda571a4b",
-          "language": "fr",
+          "id": "ST22-001~ja",
+          "uuid": "90498479-4fc4-514d-9415-1100270e1c17",
+          "versionId": "65f48ef8-43e5-5833-9932-2a1b66e608b8",
+          "illustrationId": "175b106d-9ca5-5fba-9491-3d73510575f5",
+          "language": "ja",
           "set": "ST22",
           "rarity": "L",
           "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-001_p1.webp",
-          "cardSet": "-ACE ET NEWGATE- [ST-22]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-001.png",
+          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
           "source": "bandai",
-          "twinOf": "ST22-001_p1",
+          "twinOf": "ST22-001",
           "finishes": [
             "foil"
           ],
-          "artist": "Daisuke Izuka",
-          "treatments": [
-            "parallel"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true
+          "artist": "Daisuke Izuka"
         },
         {
           "id": "ST22-001~ko",
@@ -203,38 +235,6 @@
             "foil"
           ],
           "artist": "Daisuke Izuka"
-        },
-        {
-          "id": "ST22-001_c4665~zh-cn",
-          "uuid": "ce275177-c569-5f73-92d7-f6f8f4cf0b54",
-          "versionId": "d9dad012-773e-5db7-903a-9790fbff5978",
-          "illustrationId": "32f5566a-5bdf-5098-b87d-407b634a02d7",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "L",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932393ST22-001.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai",
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST22-001_c4666~zh-cn",
-          "uuid": "b67314f6-6c5c-592f-bc1f-3031cbebb3a3",
-          "versionId": "afed9a37-314d-5f63-8e9a-6f683ae88d78",
-          "illustrationId": "e26851fd-09c2-5b3d-b09b-d911d49efb7c",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "L",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932403ST22-001_01.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai",
-          "finishes": [
-            "foil"
-          ]
         }
       ]
     },
@@ -296,6 +296,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-002.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "Hokuyuu",
           "identifiers": {
             "tcgplayerProductIds": [
               647685
@@ -308,8 +309,39 @@
             "name": "Izo",
             "match": "image",
             "distance": 2
-          },
-          "artist": "Hokuyuu"
+          }
+        },
+        {
+          "id": "ST22-002_c4667~zh-cn",
+          "uuid": "db8aacff-0e72-57ea-97f4-b22cc5ab50cb",
+          "versionId": "4b08a4ea-ffd4-59ab-b05f-7044292a7c82",
+          "illustrationId": "2ec1fd0f-9d93-5b06-8595-1e40d97d1e27",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932407ST22-002.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST22-002_c4668~zh-cn",
+          "uuid": "877bb4ff-5192-5c34-ba8d-723530da027e",
+          "versionId": "7660105b-eef1-578a-8c6f-450fafe0c1dd",
+          "illustrationId": "cd62c062-cd92-5ad2-8a20-b12175f9307c",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932411ST22-002_01.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST22-002_p1",
@@ -322,6 +354,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-002_p1.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "Hokuyuu",
+          "hasParallelStar": true,
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               647686
@@ -337,28 +372,30 @@
           },
           "treatments": [
             "parallel"
-          ],
-          "artist": "Hokuyuu",
-          "hasParallelStar": true,
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST22-002~ja",
-          "uuid": "88ab4574-190d-5b84-8e2a-b1b4501897d2",
-          "versionId": "4831cd69-e539-5627-97d5-e33f1d4b6a56",
-          "illustrationId": "6d2a4431-591e-5542-89ad-2abd053dc0f6",
-          "language": "ja",
+          "id": "ST22-002_p1~fr",
+          "uuid": "911c987d-d82a-5c23-bf75-2f65c74e4eaa",
+          "versionId": "8ae3c0f0-df1b-5fc1-8b1f-72fb2eadc345",
+          "illustrationId": "022b1094-75ef-5eeb-8e8a-59fed5a66720",
+          "language": "fr",
           "set": "ST22",
           "rarity": "SR",
           "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-002.png",
-          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-002_p1.webp",
+          "cardSet": "-ACE ET NEWGATE- [ST-22]",
           "source": "bandai",
-          "twinOf": "ST22-002",
+          "twinOf": "ST22-002_p1",
           "finishes": [
             "foil"
           ],
-          "artist": "Hokuyuu"
+          "artist": "Hokuyuu",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST22-002_p1~ja",
@@ -402,27 +439,22 @@
           "artist": "Hokuyuu"
         },
         {
-          "id": "ST22-002_p1~fr",
-          "uuid": "911c987d-d82a-5c23-bf75-2f65c74e4eaa",
-          "versionId": "8ae3c0f0-df1b-5fc1-8b1f-72fb2eadc345",
-          "illustrationId": "022b1094-75ef-5eeb-8e8a-59fed5a66720",
-          "language": "fr",
+          "id": "ST22-002~ja",
+          "uuid": "88ab4574-190d-5b84-8e2a-b1b4501897d2",
+          "versionId": "4831cd69-e539-5627-97d5-e33f1d4b6a56",
+          "illustrationId": "6d2a4431-591e-5542-89ad-2abd053dc0f6",
+          "language": "ja",
           "set": "ST22",
           "rarity": "SR",
           "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-002_p1.webp",
-          "cardSet": "-ACE ET NEWGATE- [ST-22]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-002.png",
+          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
           "source": "bandai",
-          "twinOf": "ST22-002_p1",
+          "twinOf": "ST22-002",
           "finishes": [
             "foil"
           ],
-          "artist": "Hokuyuu",
-          "treatments": [
-            "parallel"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true
+          "artist": "Hokuyuu"
         },
         {
           "id": "ST22-002~ko",
@@ -441,38 +473,6 @@
             "foil"
           ],
           "artist": "Hokuyuu"
-        },
-        {
-          "id": "ST22-002_c4667~zh-cn",
-          "uuid": "db8aacff-0e72-57ea-97f4-b22cc5ab50cb",
-          "versionId": "4b08a4ea-ffd4-59ab-b05f-7044292a7c82",
-          "illustrationId": "2ec1fd0f-9d93-5b06-8595-1e40d97d1e27",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932407ST22-002.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai",
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST22-002_c4668~zh-cn",
-          "uuid": "877bb4ff-5192-5c34-ba8d-723530da027e",
-          "versionId": "7660105b-eef1-578a-8c6f-450fafe0c1dd",
-          "illustrationId": "cd62c062-cd92-5ad2-8a20-b12175f9307c",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932411ST22-002_01.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai",
-          "finishes": [
-            "foil"
-          ]
         }
       ]
     },
@@ -534,6 +534,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-003.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "Yosuke Adachi",
           "identifiers": {
             "tcgplayerProductIds": [
               647687
@@ -546,8 +547,47 @@
             "name": "Edward.Newgate",
             "match": "image",
             "distance": 3
-          },
-          "artist": "Yosuke Adachi"
+          }
+        },
+        {
+          "id": "ST22-003_c4669~zh-cn",
+          "uuid": "892a2a1b-c622-56f3-b76e-550575a6768a",
+          "versionId": "1d55e41b-74dd-5f5c-9370-79f2f06b9ca2",
+          "illustrationId": "84f8bbb4-6967-546d-940c-2756f84f0f86",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932412ST22-003.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST22-003_c4670~zh-cn",
+          "uuid": "fd7e9615-2291-575f-b16f-313fa03e17de",
+          "versionId": "429ee368-e73a-5854-8dde-9a6a388f14d8",
+          "illustrationId": "264128bc-4cc9-5301-a085-585b0343a84e",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932413ST22-003_01.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST22-003_c5754~zh-cn",
+          "uuid": "afbfa051-7fdf-5bae-a5ef-2ad41517f6fb",
+          "versionId": "717e6301-3a58-5154-9b3a-bcaf372b7984",
+          "illustrationId": "1aa658fe-7d31-5ad8-b154-80eb6b57c1df",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1764216566380ST22-003_02.png",
+          "cardSet": "豪华卡牌收藏 六种卡牌套装 Vol.1",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST22-003_p1",
@@ -560,6 +600,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-003_p1.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "Yosuke Adachi",
+          "hasParallelStar": true,
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               647688
@@ -575,59 +618,30 @@
           },
           "treatments": [
             "parallel"
-          ],
-          "artist": "Yosuke Adachi",
-          "hasParallelStar": true,
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST22-003~tcg649709",
-          "uuid": "67548a9e-178c-5cc8-8e82-40d237ba7958",
-          "versionId": "01be6c12-6ae4-54f3-a971-32291557c20c",
-          "illustrationId": "ab0c9152-5c4f-52d8-95c1-a474354bf4a6",
-          "set": "P",
-          "rarity": "C",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/649709_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              649709
-            ]
-          },
-          "tcgplayer": {
-            "name": "Edward.Newgate (Premium Card Collection -6 assort vol.1-)",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "retail_product",
-              "category": "retail"
-            }
-          ],
-          "block": "3",
-          "isReprint": true
-        },
-        {
-          "id": "ST22-003~ja",
-          "uuid": "3ffee7dd-0115-53c1-90ac-b2e4e5aac0c0",
-          "versionId": "f9bac738-ef5e-59b8-babb-56a4a2fbea87",
-          "illustrationId": "57e41e79-666e-5663-b9e3-5bb6a30c061c",
-          "language": "ja",
+          "id": "ST22-003_p1~fr",
+          "uuid": "42d2c196-7979-5d32-b801-d3495904bbda",
+          "versionId": "aeca3ffb-cfa1-57f2-bf49-6f98a98d8304",
+          "illustrationId": "f3456808-baa6-555f-8890-2921ac82005a",
+          "language": "fr",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-003.png",
-          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-003_p1.webp",
+          "cardSet": "-ACE ET NEWGATE- [ST-22]",
           "source": "bandai",
-          "twinOf": "ST22-003",
+          "twinOf": "ST22-003_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "Yosuke Adachi"
+          "artist": "Yosuke Adachi",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST22-003_p1~ja",
@@ -671,27 +685,22 @@
           "artist": "Yosuke Adachi"
         },
         {
-          "id": "ST22-003_p1~fr",
-          "uuid": "42d2c196-7979-5d32-b801-d3495904bbda",
-          "versionId": "aeca3ffb-cfa1-57f2-bf49-6f98a98d8304",
-          "illustrationId": "f3456808-baa6-555f-8890-2921ac82005a",
-          "language": "fr",
+          "id": "ST22-003~ja",
+          "uuid": "3ffee7dd-0115-53c1-90ac-b2e4e5aac0c0",
+          "versionId": "f9bac738-ef5e-59b8-babb-56a4a2fbea87",
+          "illustrationId": "57e41e79-666e-5663-b9e3-5bb6a30c061c",
+          "language": "ja",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-003_p1.webp",
-          "cardSet": "-ACE ET NEWGATE- [ST-22]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-003.png",
+          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
           "source": "bandai",
-          "twinOf": "ST22-003_p1",
+          "twinOf": "ST22-003",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "Yosuke Adachi",
-          "treatments": [
-            "parallel"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true
+          "artist": "Yosuke Adachi"
         },
         {
           "id": "ST22-003~ko",
@@ -712,43 +721,34 @@
           "artist": "Yosuke Adachi"
         },
         {
-          "id": "ST22-003_c4669~zh-cn",
-          "uuid": "892a2a1b-c622-56f3-b76e-550575a6768a",
-          "versionId": "1d55e41b-74dd-5f5c-9370-79f2f06b9ca2",
-          "illustrationId": "84f8bbb4-6967-546d-940c-2756f84f0f86",
-          "language": "zh-cn",
-          "set": "ST22",
+          "id": "ST22-003~tcg649709",
+          "uuid": "67548a9e-178c-5cc8-8e82-40d237ba7958",
+          "versionId": "01be6c12-6ae4-54f3-a971-32291557c20c",
+          "illustrationId": "ab0c9152-5c4f-52d8-95c1-a474354bf4a6",
+          "set": "P",
           "rarity": "C",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/649709_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              649709
+            ]
+          },
+          "tcgplayer": {
+            "name": "Edward.Newgate (Premium Card Collection -6 assort vol.1-)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "retail_product",
+              "category": "retail"
+            }
+          ],
           "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932412ST22-003.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST22-003_c4670~zh-cn",
-          "uuid": "fd7e9615-2291-575f-b16f-313fa03e17de",
-          "versionId": "429ee368-e73a-5854-8dde-9a6a388f14d8",
-          "illustrationId": "264128bc-4cc9-5301-a085-585b0343a84e",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932413ST22-003_01.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST22-003_c5754~zh-cn",
-          "uuid": "afbfa051-7fdf-5bae-a5ef-2ad41517f6fb",
-          "versionId": "717e6301-3a58-5154-9b3a-bcaf372b7984",
-          "illustrationId": "1aa658fe-7d31-5ad8-b154-80eb6b57c1df",
-          "language": "zh-cn",
-          "set": "OTHER",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1764216566380ST22-003_02.png",
-          "cardSet": "豪华卡牌收藏 六种卡牌套装 Vol.1",
-          "source": "bandai",
           "isReprint": true
         }
       ]
@@ -790,6 +790,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-004.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "Nekobayashi",
           "identifiers": {
             "tcgplayerProductIds": [
               647689
@@ -802,8 +803,33 @@
             "name": "Elmy",
             "match": "image",
             "distance": 4
-          },
-          "artist": "Nekobayashi"
+          }
+        },
+        {
+          "id": "ST22-004_c4671~zh-cn",
+          "uuid": "ebadd454-c8be-5a6c-9c37-8b3121c351b3",
+          "versionId": "265e9573-596b-576d-a6f9-e41f25523406",
+          "illustrationId": "5a89b8cd-bbae-53d6-b603-58c7b6037359",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932413ST22-004.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST22-004_c4672~zh-cn",
+          "uuid": "dd1c5c82-e06f-591a-814f-5dfeecde6254",
+          "versionId": "0a70b923-4c0a-5c80-869b-56c26d8a231f",
+          "illustrationId": "466e0289-de7b-5376-a4e0-9c412fac2546",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932414ST22-004_01.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
         },
         {
           "id": "ST22-004_p1",
@@ -816,6 +842,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-004_p1.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "Nekobayashi",
+          "hasParallelStar": true,
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               647690
@@ -831,28 +860,30 @@
           },
           "treatments": [
             "parallel"
-          ],
-          "artist": "Nekobayashi",
-          "hasParallelStar": true,
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST22-004~ja",
-          "uuid": "4e6a04ab-2679-5782-9faa-b0aec1b43605",
-          "versionId": "b3ad6e8c-f1b4-5417-8444-f28ddb0dc0f9",
-          "illustrationId": "5f14a687-258b-5952-9b04-fa62fa7cc319",
-          "language": "ja",
+          "id": "ST22-004_p1~fr",
+          "uuid": "db597065-1243-5f7f-b05d-007fe19e2429",
+          "versionId": "c423a146-33e0-5a63-9525-175c391d70f4",
+          "illustrationId": "3c602e34-f93b-5059-b153-7c7baf7bbe7c",
+          "language": "fr",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-004.png",
-          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-004_p1.webp",
+          "cardSet": "-ACE ET NEWGATE- [ST-22]",
           "source": "bandai",
-          "twinOf": "ST22-004",
+          "twinOf": "ST22-004_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "Nekobayashi"
+          "artist": "Nekobayashi",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST22-004_p1~ja",
@@ -896,27 +927,22 @@
           "artist": "Nekobayashi"
         },
         {
-          "id": "ST22-004_p1~fr",
-          "uuid": "db597065-1243-5f7f-b05d-007fe19e2429",
-          "versionId": "c423a146-33e0-5a63-9525-175c391d70f4",
-          "illustrationId": "3c602e34-f93b-5059-b153-7c7baf7bbe7c",
-          "language": "fr",
+          "id": "ST22-004~ja",
+          "uuid": "4e6a04ab-2679-5782-9faa-b0aec1b43605",
+          "versionId": "b3ad6e8c-f1b4-5417-8444-f28ddb0dc0f9",
+          "illustrationId": "5f14a687-258b-5952-9b04-fa62fa7cc319",
+          "language": "ja",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-004_p1.webp",
-          "cardSet": "-ACE ET NEWGATE- [ST-22]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-004.png",
+          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
           "source": "bandai",
-          "twinOf": "ST22-004_p1",
+          "twinOf": "ST22-004",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "Nekobayashi",
-          "treatments": [
-            "parallel"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true
+          "artist": "Nekobayashi"
         },
         {
           "id": "ST22-004~ko",
@@ -935,32 +961,6 @@
             "nonfoil"
           ],
           "artist": "Nekobayashi"
-        },
-        {
-          "id": "ST22-004_c4671~zh-cn",
-          "uuid": "ebadd454-c8be-5a6c-9c37-8b3121c351b3",
-          "versionId": "265e9573-596b-576d-a6f9-e41f25523406",
-          "illustrationId": "5a89b8cd-bbae-53d6-b603-58c7b6037359",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932413ST22-004.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST22-004_c4672~zh-cn",
-          "uuid": "dd1c5c82-e06f-591a-814f-5dfeecde6254",
-          "versionId": "0a70b923-4c0a-5c80-869b-56c26d8a231f",
-          "illustrationId": "466e0289-de7b-5376-a4e0-9c412fac2546",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932414ST22-004_01.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
         }
       ]
     },
@@ -1023,6 +1023,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-005.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "Yosuke Adachi",
           "identifiers": {
             "tcgplayerProductIds": [
               647691
@@ -1035,8 +1036,39 @@
             "name": "Kouzuki Oden",
             "match": "image",
             "distance": 1
-          },
-          "artist": "Yosuke Adachi"
+          }
+        },
+        {
+          "id": "ST22-005_c4673~zh-cn",
+          "uuid": "42686c4a-56f3-5dae-a24b-5304891eaf60",
+          "versionId": "ba2d051d-8e85-5861-a8fd-72a8c6b4a23f",
+          "illustrationId": "cfe03f09-1871-52bb-8790-a0d5fa384f57",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932415ST22-005.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST22-005_c4674~zh-cn",
+          "uuid": "0fb618dd-92df-5804-a291-d232ce8e2219",
+          "versionId": "ad1f89c2-d30f-546b-b7e2-0448509c2349",
+          "illustrationId": "58d46b6c-1314-5d23-8691-5297a8103111",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932416ST22-005_01.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST22-005_p1",
@@ -1049,6 +1081,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-005_p1.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "Yosuke Adachi",
+          "hasParallelStar": true,
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               647692
@@ -1064,28 +1099,30 @@
           },
           "treatments": [
             "parallel"
-          ],
-          "artist": "Yosuke Adachi",
-          "hasParallelStar": true,
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST22-005~ja",
-          "uuid": "281e66db-1840-589a-bd4e-c025eaf7614f",
-          "versionId": "bb5f7185-d9ef-5ff2-9834-7641a43e1064",
-          "illustrationId": "1fb4a857-e15b-578a-b7c0-1392fcb82ad0",
-          "language": "ja",
+          "id": "ST22-005_p1~fr",
+          "uuid": "ea8f066d-8e27-5482-a733-8bffbb8fe29b",
+          "versionId": "63d8837c-eff1-5f51-b70a-ecce1fdd400b",
+          "illustrationId": "fa4bab03-933d-58a6-bc16-cf655cc5f7e9",
+          "language": "fr",
           "set": "ST22",
           "rarity": "SR",
           "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-005.png",
-          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-005_p1.webp",
+          "cardSet": "-ACE ET NEWGATE- [ST-22]",
           "source": "bandai",
-          "twinOf": "ST22-005",
+          "twinOf": "ST22-005_p1",
           "finishes": [
             "foil"
           ],
-          "artist": "Yosuke Adachi"
+          "artist": "Yosuke Adachi",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST22-005_p1~ja",
@@ -1129,27 +1166,22 @@
           "artist": "Yosuke Adachi"
         },
         {
-          "id": "ST22-005_p1~fr",
-          "uuid": "ea8f066d-8e27-5482-a733-8bffbb8fe29b",
-          "versionId": "63d8837c-eff1-5f51-b70a-ecce1fdd400b",
-          "illustrationId": "fa4bab03-933d-58a6-bc16-cf655cc5f7e9",
-          "language": "fr",
+          "id": "ST22-005~ja",
+          "uuid": "281e66db-1840-589a-bd4e-c025eaf7614f",
+          "versionId": "bb5f7185-d9ef-5ff2-9834-7641a43e1064",
+          "illustrationId": "1fb4a857-e15b-578a-b7c0-1392fcb82ad0",
+          "language": "ja",
           "set": "ST22",
           "rarity": "SR",
           "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-005_p1.webp",
-          "cardSet": "-ACE ET NEWGATE- [ST-22]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-005.png",
+          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
           "source": "bandai",
-          "twinOf": "ST22-005_p1",
+          "twinOf": "ST22-005",
           "finishes": [
             "foil"
           ],
-          "artist": "Yosuke Adachi",
-          "treatments": [
-            "parallel"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true
+          "artist": "Yosuke Adachi"
         },
         {
           "id": "ST22-005~ko",
@@ -1168,38 +1200,6 @@
             "foil"
           ],
           "artist": "Yosuke Adachi"
-        },
-        {
-          "id": "ST22-005_c4673~zh-cn",
-          "uuid": "42686c4a-56f3-5dae-a24b-5304891eaf60",
-          "versionId": "ba2d051d-8e85-5861-a8fd-72a8c6b4a23f",
-          "illustrationId": "cfe03f09-1871-52bb-8790-a0d5fa384f57",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932415ST22-005.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai",
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST22-005_c4674~zh-cn",
-          "uuid": "0fb618dd-92df-5804-a291-d232ce8e2219",
-          "versionId": "ad1f89c2-d30f-546b-b7e2-0448509c2349",
-          "illustrationId": "58d46b6c-1314-5d23-8691-5297a8103111",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932416ST22-005_01.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai",
-          "finishes": [
-            "foil"
-          ]
         }
       ]
     },
@@ -1260,6 +1260,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-006.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "DAI-XT.",
           "identifiers": {
             "tcgplayerProductIds": [
               647693
@@ -1272,8 +1273,33 @@
             "name": "Jozu",
             "match": "image",
             "distance": 1
-          },
-          "artist": "DAI-XT."
+          }
+        },
+        {
+          "id": "ST22-006_c4675~zh-cn",
+          "uuid": "9d1d7a3e-f133-5478-aa40-a00b3c917275",
+          "versionId": "da877900-4151-54cd-af13-f57f28d8e850",
+          "illustrationId": "9c2ad9a2-5de4-50b5-9a58-2d53b06dacb7",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932417ST22-006.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST22-006_c4676~zh-cn",
+          "uuid": "d17a08ed-752b-5b90-a36e-57d5cb75ddbb",
+          "versionId": "bfff1310-c238-50c0-b399-e84c38163423",
+          "illustrationId": "fa3f7553-fb94-585b-851c-a5c0a4463a2c",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932417ST22-006_01.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
         },
         {
           "id": "ST22-006_p1",
@@ -1286,6 +1312,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-006_p1.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "DAI-XT.",
+          "hasParallelStar": true,
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               647694
@@ -1301,28 +1330,30 @@
           },
           "treatments": [
             "parallel"
-          ],
-          "artist": "DAI-XT.",
-          "hasParallelStar": true,
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST22-006~ja",
-          "uuid": "2b88d8f7-32d7-5d6b-b701-c080623a0cca",
-          "versionId": "bc9bb64f-8bfa-5897-a966-ed82eef4801a",
-          "illustrationId": "ddcdb265-648f-5bf9-9ded-80ded64847a9",
-          "language": "ja",
+          "id": "ST22-006_p1~fr",
+          "uuid": "e463b128-6f8c-5faa-8c39-dd2900b58900",
+          "versionId": "59b2db9a-b260-5e46-8765-a8e1c2ec5303",
+          "illustrationId": "d7cb4738-5e7a-5467-ad62-69991bda01db",
+          "language": "fr",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-006.png",
-          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-006_p1.webp",
+          "cardSet": "-ACE ET NEWGATE- [ST-22]",
           "source": "bandai",
-          "twinOf": "ST22-006",
+          "twinOf": "ST22-006_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "DAI-XT."
+          "artist": "DAI-XT.",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST22-006_p1~ja",
@@ -1366,27 +1397,22 @@
           "artist": "DAI-XT."
         },
         {
-          "id": "ST22-006_p1~fr",
-          "uuid": "e463b128-6f8c-5faa-8c39-dd2900b58900",
-          "versionId": "59b2db9a-b260-5e46-8765-a8e1c2ec5303",
-          "illustrationId": "d7cb4738-5e7a-5467-ad62-69991bda01db",
-          "language": "fr",
+          "id": "ST22-006~ja",
+          "uuid": "2b88d8f7-32d7-5d6b-b701-c080623a0cca",
+          "versionId": "bc9bb64f-8bfa-5897-a966-ed82eef4801a",
+          "illustrationId": "ddcdb265-648f-5bf9-9ded-80ded64847a9",
+          "language": "ja",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-006_p1.webp",
-          "cardSet": "-ACE ET NEWGATE- [ST-22]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-006.png",
+          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
           "source": "bandai",
-          "twinOf": "ST22-006_p1",
+          "twinOf": "ST22-006",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "DAI-XT.",
-          "treatments": [
-            "parallel"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true
+          "artist": "DAI-XT."
         },
         {
           "id": "ST22-006~ko",
@@ -1405,32 +1431,6 @@
             "nonfoil"
           ],
           "artist": "DAI-XT."
-        },
-        {
-          "id": "ST22-006_c4675~zh-cn",
-          "uuid": "9d1d7a3e-f133-5478-aa40-a00b3c917275",
-          "versionId": "da877900-4151-54cd-af13-f57f28d8e850",
-          "illustrationId": "9c2ad9a2-5de4-50b5-9a58-2d53b06dacb7",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932417ST22-006.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST22-006_c4676~zh-cn",
-          "uuid": "d17a08ed-752b-5b90-a36e-57d5cb75ddbb",
-          "versionId": "bfff1310-c238-50c0-b399-e84c38163423",
-          "illustrationId": "fa3f7553-fb94-585b-851c-a5c0a4463a2c",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932417ST22-006_01.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
         }
       ]
     },
@@ -1492,6 +1492,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-007.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "BISAI",
           "identifiers": {
             "tcgplayerProductIds": [
               647695
@@ -1504,8 +1505,33 @@
             "name": "Squard",
             "match": "image",
             "distance": 0
-          },
-          "artist": "BISAI"
+          }
+        },
+        {
+          "id": "ST22-007_c4677~zh-cn",
+          "uuid": "a75b9e7e-cb99-562d-a799-84ce6c8e2d5f",
+          "versionId": "e6e7250b-b69a-5862-865f-dfccb0fae70a",
+          "illustrationId": "5c5761c4-7412-5975-a47e-605b2b7b64cb",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932418ST22-007.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST22-007_c4678~zh-cn",
+          "uuid": "25474e40-b678-5b29-acae-7d1b51518fc2",
+          "versionId": "8b450458-e0f3-5c38-b01b-97cbff22c148",
+          "illustrationId": "6ae763ad-5bb5-5967-acfa-3418f9f1fc62",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932418ST22-007_01.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
         },
         {
           "id": "ST22-007_p1",
@@ -1518,6 +1544,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-007_p1.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "BISAI",
+          "hasParallelStar": true,
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               647696
@@ -1533,28 +1562,30 @@
           },
           "treatments": [
             "parallel"
-          ],
-          "artist": "BISAI",
-          "hasParallelStar": true,
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST22-007~ja",
-          "uuid": "225a5756-e42d-5a02-88f3-21301d3ad72e",
-          "versionId": "27c23048-8183-5220-a904-5cb0a347f2d7",
-          "illustrationId": "1c68925c-93ff-5819-b4b8-113f3ba0e37a",
-          "language": "ja",
+          "id": "ST22-007_p1~fr",
+          "uuid": "9606520d-f4dc-5821-a0b4-3c5e7fc1aa70",
+          "versionId": "9343ad8a-261c-5593-b0ad-7ac8f6e17063",
+          "illustrationId": "c16effbe-47ea-51fb-ae33-5b61e39e8877",
+          "language": "fr",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-007.png",
-          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-007_p1.webp",
+          "cardSet": "-ACE ET NEWGATE- [ST-22]",
           "source": "bandai",
-          "twinOf": "ST22-007",
+          "twinOf": "ST22-007_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "BISAI"
+          "artist": "BISAI",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST22-007_p1~ja",
@@ -1598,27 +1629,22 @@
           "artist": "BISAI"
         },
         {
-          "id": "ST22-007_p1~fr",
-          "uuid": "9606520d-f4dc-5821-a0b4-3c5e7fc1aa70",
-          "versionId": "9343ad8a-261c-5593-b0ad-7ac8f6e17063",
-          "illustrationId": "c16effbe-47ea-51fb-ae33-5b61e39e8877",
-          "language": "fr",
+          "id": "ST22-007~ja",
+          "uuid": "225a5756-e42d-5a02-88f3-21301d3ad72e",
+          "versionId": "27c23048-8183-5220-a904-5cb0a347f2d7",
+          "illustrationId": "1c68925c-93ff-5819-b4b8-113f3ba0e37a",
+          "language": "ja",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-007_p1.webp",
-          "cardSet": "-ACE ET NEWGATE- [ST-22]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-007.png",
+          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
           "source": "bandai",
-          "twinOf": "ST22-007_p1",
+          "twinOf": "ST22-007",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "BISAI",
-          "treatments": [
-            "parallel"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true
+          "artist": "BISAI"
         },
         {
           "id": "ST22-007~ko",
@@ -1637,32 +1663,6 @@
             "nonfoil"
           ],
           "artist": "BISAI"
-        },
-        {
-          "id": "ST22-007_c4677~zh-cn",
-          "uuid": "a75b9e7e-cb99-562d-a799-84ce6c8e2d5f",
-          "versionId": "e6e7250b-b69a-5862-865f-dfccb0fae70a",
-          "illustrationId": "5c5761c4-7412-5975-a47e-605b2b7b64cb",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932418ST22-007.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST22-007_c4678~zh-cn",
-          "uuid": "25474e40-b678-5b29-acae-7d1b51518fc2",
-          "versionId": "8b450458-e0f3-5c38-b01b-97cbff22c148",
-          "illustrationId": "6ae763ad-5bb5-5967-acfa-3418f9f1fc62",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932418ST22-007_01.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
         }
       ]
     },
@@ -1703,6 +1703,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-008.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "kankurou",
           "identifiers": {
             "tcgplayerProductIds": [
               647697
@@ -1715,8 +1716,33 @@
             "name": "Decalvan Brothers",
             "match": "image",
             "distance": 2
-          },
-          "artist": "kankurou"
+          }
+        },
+        {
+          "id": "ST22-008_c4679~zh-cn",
+          "uuid": "145ce387-76f7-586a-be18-f2b10cdd406e",
+          "versionId": "4c2df574-6785-55f6-91b1-56ec6d4a7446",
+          "illustrationId": "07cffc39-fc14-5fc7-b8f3-f5e3e590fc9c",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932419ST22-008.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST22-008_c4680~zh-cn",
+          "uuid": "77ad7259-3679-5503-b856-cc66a1a8ea55",
+          "versionId": "da9c100a-c34e-500a-aa93-03b00fc8ef54",
+          "illustrationId": "4caa3e70-b643-5c1a-9b2a-cbc1d1b57935",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932419ST22-008_01.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
         },
         {
           "id": "ST22-008_p1",
@@ -1729,6 +1755,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-008_p1.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "kankurou",
+          "hasParallelStar": true,
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               647698
@@ -1744,28 +1773,30 @@
           },
           "treatments": [
             "parallel"
-          ],
-          "artist": "kankurou",
-          "hasParallelStar": true,
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST22-008~ja",
-          "uuid": "1b83bd74-478c-5904-9b7e-e6688958feb8",
-          "versionId": "df052892-86ba-598b-a145-562a47a79aac",
-          "illustrationId": "c3f7f00f-8ade-5826-bdc5-a3c26bf63a74",
-          "language": "ja",
+          "id": "ST22-008_p1~fr",
+          "uuid": "7910c829-4e54-590b-ba82-ac2e826f488a",
+          "versionId": "4f67f632-3953-59dc-aa05-175cc4680a18",
+          "illustrationId": "99e667d5-7c16-50a3-8b8c-018608bb4512",
+          "language": "fr",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-008.png",
-          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-008_p1.webp",
+          "cardSet": "-ACE ET NEWGATE- [ST-22]",
           "source": "bandai",
-          "twinOf": "ST22-008",
+          "twinOf": "ST22-008_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "kankurou"
+          "artist": "kankurou",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST22-008_p1~ja",
@@ -1809,27 +1840,22 @@
           "artist": "kankurou"
         },
         {
-          "id": "ST22-008_p1~fr",
-          "uuid": "7910c829-4e54-590b-ba82-ac2e826f488a",
-          "versionId": "4f67f632-3953-59dc-aa05-175cc4680a18",
-          "illustrationId": "99e667d5-7c16-50a3-8b8c-018608bb4512",
-          "language": "fr",
+          "id": "ST22-008~ja",
+          "uuid": "1b83bd74-478c-5904-9b7e-e6688958feb8",
+          "versionId": "df052892-86ba-598b-a145-562a47a79aac",
+          "illustrationId": "c3f7f00f-8ade-5826-bdc5-a3c26bf63a74",
+          "language": "ja",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-008_p1.webp",
-          "cardSet": "-ACE ET NEWGATE- [ST-22]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-008.png",
+          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
           "source": "bandai",
-          "twinOf": "ST22-008_p1",
+          "twinOf": "ST22-008",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "kankurou",
-          "treatments": [
-            "parallel"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true
+          "artist": "kankurou"
         },
         {
           "id": "ST22-008~ko",
@@ -1848,32 +1874,6 @@
             "nonfoil"
           ],
           "artist": "kankurou"
-        },
-        {
-          "id": "ST22-008_c4679~zh-cn",
-          "uuid": "145ce387-76f7-586a-be18-f2b10cdd406e",
-          "versionId": "4c2df574-6785-55f6-91b1-56ec6d4a7446",
-          "illustrationId": "07cffc39-fc14-5fc7-b8f3-f5e3e590fc9c",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932419ST22-008.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST22-008_c4680~zh-cn",
-          "uuid": "77ad7259-3679-5503-b856-cc66a1a8ea55",
-          "versionId": "da9c100a-c34e-500a-aa93-03b00fc8ef54",
-          "illustrationId": "4caa3e70-b643-5c1a-9b2a-cbc1d1b57935",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932419ST22-008_01.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
         }
       ]
     },
@@ -1933,6 +1933,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-009.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "Koushi Rokushiro",
           "identifiers": {
             "tcgplayerProductIds": [
               647699
@@ -1945,8 +1946,33 @@
             "name": "Vista",
             "match": "image",
             "distance": 4
-          },
-          "artist": "Koushi Rokushiro"
+          }
+        },
+        {
+          "id": "ST22-009_c4681~zh-cn",
+          "uuid": "8d65c884-7dc8-545c-bbf6-f95b2527772d",
+          "versionId": "11a2bc3a-88b4-5b37-9806-d01e8929e56f",
+          "illustrationId": "6cdb9f2f-4af6-50b3-9aa5-0f04f3babe0d",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932420ST22-009.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST22-009_c4682~zh-cn",
+          "uuid": "2b6f3b17-b223-55db-baee-2bd618ad13c2",
+          "versionId": "23bc5066-57e8-5e15-9a76-a33a086fe886",
+          "illustrationId": "f98f6a66-cec7-5449-ad47-bfad40ec36e7",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932421ST22-009_01.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
         },
         {
           "id": "ST22-009_p1",
@@ -1959,6 +1985,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-009_p1.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "Koushi Rokushiro",
+          "hasParallelStar": true,
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               647700
@@ -1974,28 +2003,30 @@
           },
           "treatments": [
             "parallel"
-          ],
-          "artist": "Koushi Rokushiro",
-          "hasParallelStar": true,
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST22-009~ja",
-          "uuid": "4b9ca105-0d63-5ccc-88b9-d800aa40a51f",
-          "versionId": "7a1d166c-3134-5b16-b5de-cca78390c414",
-          "illustrationId": "344e40f6-4225-5927-8c6c-859301e713d4",
-          "language": "ja",
+          "id": "ST22-009_p1~fr",
+          "uuid": "599c0310-ced4-5620-87e5-dd6219ee9f43",
+          "versionId": "fbdc4692-53bd-5c4b-9fc2-7f3c3e20c7b4",
+          "illustrationId": "a437378a-0140-5338-a23a-d14d47327491",
+          "language": "fr",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-009.png",
-          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-009_p1.webp",
+          "cardSet": "-ACE ET NEWGATE- [ST-22]",
           "source": "bandai",
-          "twinOf": "ST22-009",
+          "twinOf": "ST22-009_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "Koushi Rokushiro"
+          "artist": "Koushi Rokushiro",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST22-009_p1~ja",
@@ -2039,27 +2070,22 @@
           "artist": "Koushi Rokushiro"
         },
         {
-          "id": "ST22-009_p1~fr",
-          "uuid": "599c0310-ced4-5620-87e5-dd6219ee9f43",
-          "versionId": "fbdc4692-53bd-5c4b-9fc2-7f3c3e20c7b4",
-          "illustrationId": "a437378a-0140-5338-a23a-d14d47327491",
-          "language": "fr",
+          "id": "ST22-009~ja",
+          "uuid": "4b9ca105-0d63-5ccc-88b9-d800aa40a51f",
+          "versionId": "7a1d166c-3134-5b16-b5de-cca78390c414",
+          "illustrationId": "344e40f6-4225-5927-8c6c-859301e713d4",
+          "language": "ja",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-009_p1.webp",
-          "cardSet": "-ACE ET NEWGATE- [ST-22]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-009.png",
+          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
           "source": "bandai",
-          "twinOf": "ST22-009_p1",
+          "twinOf": "ST22-009",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "Koushi Rokushiro",
-          "treatments": [
-            "parallel"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST22-009~ko",
@@ -2078,32 +2104,6 @@
             "nonfoil"
           ],
           "artist": "Koushi Rokushiro"
-        },
-        {
-          "id": "ST22-009_c4681~zh-cn",
-          "uuid": "8d65c884-7dc8-545c-bbf6-f95b2527772d",
-          "versionId": "11a2bc3a-88b4-5b37-9806-d01e8929e56f",
-          "illustrationId": "6cdb9f2f-4af6-50b3-9aa5-0f04f3babe0d",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932420ST22-009.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST22-009_c4682~zh-cn",
-          "uuid": "2b6f3b17-b223-55db-baee-2bd618ad13c2",
-          "versionId": "23bc5066-57e8-5e15-9a76-a33a086fe886",
-          "illustrationId": "f98f6a66-cec7-5449-ad47-bfad40ec36e7",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932421ST22-009_01.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
         }
       ]
     },
@@ -2144,6 +2144,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-010.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "Hokuyuu",
           "identifiers": {
             "tcgplayerProductIds": [
               647701
@@ -2156,8 +2157,47 @@
             "name": "Portgas.D.Ace",
             "match": "image",
             "distance": 1
-          },
-          "artist": "Hokuyuu"
+          }
+        },
+        {
+          "id": "ST22-010_c4683~zh-cn",
+          "uuid": "715a8bca-5a94-5c86-a570-efd5641e934e",
+          "versionId": "4a5476ba-cb62-5b62-8858-e233b8a83f65",
+          "illustrationId": "b3a59652-a803-5d1f-a1e9-bd30433188b4",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932422ST22-010.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST22-010_c4684~zh-cn",
+          "uuid": "1aad9524-bd01-563f-8032-e3317e5e844c",
+          "versionId": "eceee17f-eab5-5270-8e52-5a926cf174d2",
+          "illustrationId": "dba7e6bf-9e96-57cd-85d1-2cb76b7d113d",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932422ST22-010_01.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST22-010_c4899~zh-cn",
+          "uuid": "94ee3553-eca4-56da-9538-9112f0536705",
+          "versionId": "f4c8cb2a-825d-535f-92c3-d1d0ff03febe",
+          "illustrationId": "39fcb26f-89d7-577c-9948-ac93c8bf64a1",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1752456502783ST22-010_02.png",
+          "cardSet": "中国内地公开赛入场包",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST22-010_p1",
@@ -2170,6 +2210,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-010_p1.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "Hokuyuu",
+          "hasParallelStar": true,
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               647702
@@ -2185,28 +2228,30 @@
           },
           "treatments": [
             "parallel"
-          ],
-          "artist": "Hokuyuu",
-          "hasParallelStar": true,
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST22-010~ja",
-          "uuid": "826d6e80-1665-5cd4-9a1f-4ba0aec66915",
-          "versionId": "7c1e4b17-fc18-598b-ac90-5765fa6b051c",
-          "illustrationId": "969d16c7-7ed1-59b6-ab99-a6e3c9fe91ca",
-          "language": "ja",
+          "id": "ST22-010_p1~fr",
+          "uuid": "47ebc026-3557-5b45-85a7-b2c2bda887db",
+          "versionId": "6c585ecb-27ad-5093-8237-82a4e61af03e",
+          "illustrationId": "2f7d97b2-4bbd-52a6-a4eb-c18b6a1040dc",
+          "language": "fr",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-010.png",
-          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-010_p1.webp",
+          "cardSet": "-ACE ET NEWGATE- [ST-22]",
           "source": "bandai",
-          "twinOf": "ST22-010",
+          "twinOf": "ST22-010_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "Hokuyuu"
+          "artist": "Hokuyuu",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST22-010_p1~ja",
@@ -2250,27 +2295,22 @@
           "artist": "Hokuyuu"
         },
         {
-          "id": "ST22-010_p1~fr",
-          "uuid": "47ebc026-3557-5b45-85a7-b2c2bda887db",
-          "versionId": "6c585ecb-27ad-5093-8237-82a4e61af03e",
-          "illustrationId": "2f7d97b2-4bbd-52a6-a4eb-c18b6a1040dc",
-          "language": "fr",
+          "id": "ST22-010~ja",
+          "uuid": "826d6e80-1665-5cd4-9a1f-4ba0aec66915",
+          "versionId": "7c1e4b17-fc18-598b-ac90-5765fa6b051c",
+          "illustrationId": "969d16c7-7ed1-59b6-ab99-a6e3c9fe91ca",
+          "language": "ja",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-010_p1.webp",
-          "cardSet": "-ACE ET NEWGATE- [ST-22]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-010.png",
+          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
           "source": "bandai",
-          "twinOf": "ST22-010_p1",
+          "twinOf": "ST22-010",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "Hokuyuu",
-          "treatments": [
-            "parallel"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true
+          "artist": "Hokuyuu"
         },
         {
           "id": "ST22-010~ko",
@@ -2289,46 +2329,6 @@
             "nonfoil"
           ],
           "artist": "Hokuyuu"
-        },
-        {
-          "id": "ST22-010_c4683~zh-cn",
-          "uuid": "715a8bca-5a94-5c86-a570-efd5641e934e",
-          "versionId": "4a5476ba-cb62-5b62-8858-e233b8a83f65",
-          "illustrationId": "b3a59652-a803-5d1f-a1e9-bd30433188b4",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932422ST22-010.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST22-010_c4684~zh-cn",
-          "uuid": "1aad9524-bd01-563f-8032-e3317e5e844c",
-          "versionId": "eceee17f-eab5-5270-8e52-5a926cf174d2",
-          "illustrationId": "dba7e6bf-9e96-57cd-85d1-2cb76b7d113d",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932422ST22-010_01.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST22-010_c4899~zh-cn",
-          "uuid": "94ee3553-eca4-56da-9538-9112f0536705",
-          "versionId": "f4c8cb2a-825d-535f-92c3-d1d0ff03febe",
-          "illustrationId": "39fcb26f-89d7-577c-9948-ac93c8bf64a1",
-          "language": "zh-cn",
-          "set": "OTHER",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1752456502783ST22-010_02.png",
-          "cardSet": "中国内地公开赛入场包",
-          "source": "bandai",
-          "isReprint": true
         }
       ]
     },
@@ -2390,6 +2390,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-011.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "Koushi Rokushiro",
           "identifiers": {
             "tcgplayerProductIds": [
               647703
@@ -2402,8 +2403,33 @@
             "name": "Whitey Bay",
             "match": "image",
             "distance": 3
-          },
-          "artist": "Koushi Rokushiro"
+          }
+        },
+        {
+          "id": "ST22-011_c4685~zh-cn",
+          "uuid": "3027b76a-a63c-592e-9a87-389e95e3dc99",
+          "versionId": "19392c92-e22f-57b1-8a7d-fd110f50a606",
+          "illustrationId": "6983fdf0-f2c2-5794-8083-f00d4c9b82c3",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932423ST22-011.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST22-011_c4686~zh-cn",
+          "uuid": "bbc9b1db-808e-5eac-95ef-13c4b8f177ee",
+          "versionId": "0dc95c7d-c999-5a55-9069-3681479c7e51",
+          "illustrationId": "b8cba1fd-8ad3-599a-ab54-ac1eb3a54b23",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932424ST22-011_01.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
         },
         {
           "id": "ST22-011_p1",
@@ -2416,6 +2442,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-011_p1.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "Koushi Rokushiro",
+          "hasParallelStar": true,
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               647704
@@ -2431,28 +2460,30 @@
           },
           "treatments": [
             "parallel"
-          ],
-          "artist": "Koushi Rokushiro",
-          "hasParallelStar": true,
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST22-011~ja",
-          "uuid": "e03c183f-d7aa-5ab6-9b7b-a14f020c785d",
-          "versionId": "76093916-c474-5ba7-aa3f-37e196c16224",
-          "illustrationId": "d55f16aa-456d-5060-b924-b32eaf417e99",
-          "language": "ja",
+          "id": "ST22-011_p1~fr",
+          "uuid": "283893f3-2de8-596f-bf0a-b82093897815",
+          "versionId": "99cfd388-053f-573c-94dd-f368ee3eeafa",
+          "illustrationId": "231e0bed-f364-5e84-9f92-b53e2b744c5b",
+          "language": "fr",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-011.png",
-          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-011_p1.webp",
+          "cardSet": "-ACE ET NEWGATE- [ST-22]",
           "source": "bandai",
-          "twinOf": "ST22-011",
+          "twinOf": "ST22-011_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "Koushi Rokushiro"
+          "artist": "Koushi Rokushiro",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST22-011_p1~ja",
@@ -2496,27 +2527,22 @@
           "artist": "Koushi Rokushiro"
         },
         {
-          "id": "ST22-011_p1~fr",
-          "uuid": "283893f3-2de8-596f-bf0a-b82093897815",
-          "versionId": "99cfd388-053f-573c-94dd-f368ee3eeafa",
-          "illustrationId": "231e0bed-f364-5e84-9f92-b53e2b744c5b",
-          "language": "fr",
+          "id": "ST22-011~ja",
+          "uuid": "e03c183f-d7aa-5ab6-9b7b-a14f020c785d",
+          "versionId": "76093916-c474-5ba7-aa3f-37e196c16224",
+          "illustrationId": "d55f16aa-456d-5060-b924-b32eaf417e99",
+          "language": "ja",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-011_p1.webp",
-          "cardSet": "-ACE ET NEWGATE- [ST-22]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-011.png",
+          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
           "source": "bandai",
-          "twinOf": "ST22-011_p1",
+          "twinOf": "ST22-011",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "Koushi Rokushiro",
-          "treatments": [
-            "parallel"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true
+          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST22-011~ko",
@@ -2535,32 +2561,6 @@
             "nonfoil"
           ],
           "artist": "Koushi Rokushiro"
-        },
-        {
-          "id": "ST22-011_c4685~zh-cn",
-          "uuid": "3027b76a-a63c-592e-9a87-389e95e3dc99",
-          "versionId": "19392c92-e22f-57b1-8a7d-fd110f50a606",
-          "illustrationId": "6983fdf0-f2c2-5794-8083-f00d4c9b82c3",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932423ST22-011.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST22-011_c4686~zh-cn",
-          "uuid": "bbc9b1db-808e-5eac-95ef-13c4b8f177ee",
-          "versionId": "0dc95c7d-c999-5a55-9069-3681479c7e51",
-          "illustrationId": "b8cba1fd-8ad3-599a-ab54-ac1eb3a54b23",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932424ST22-011_01.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
         }
       ]
     },
@@ -2622,6 +2622,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-012.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "Hokuyuu",
           "identifiers": {
             "tcgplayerProductIds": [
               647705
@@ -2634,8 +2635,33 @@
             "name": "Marco",
             "match": "image",
             "distance": 1
-          },
-          "artist": "Hokuyuu"
+          }
+        },
+        {
+          "id": "ST22-012_c4687~zh-cn",
+          "uuid": "20d11c9f-a392-5752-8a26-cc2b5621e93d",
+          "versionId": "2bb412cb-b335-527f-8ea4-fb9e621571f6",
+          "illustrationId": "917f59bb-e9bf-5a33-b8b7-2af92639ccbb",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932424ST22-012.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST22-012_c4688~zh-cn",
+          "uuid": "cd1a8318-2bfe-552c-a41f-ca9bb20a3df3",
+          "versionId": "673acf6f-cd8b-5c14-8d1c-f758cd21bc1b",
+          "illustrationId": "d1e3082b-7e52-5ab1-8ef4-bfb8b8856e89",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932425ST22-012_01.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
         },
         {
           "id": "ST22-012_p1",
@@ -2648,6 +2674,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-012_p1.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "Hokuyuu",
+          "hasParallelStar": true,
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               647706
@@ -2663,28 +2692,30 @@
           },
           "treatments": [
             "parallel"
-          ],
-          "artist": "Hokuyuu",
-          "hasParallelStar": true,
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST22-012~ja",
-          "uuid": "97e70f32-bfbc-5454-853e-7d5f515bfe83",
-          "versionId": "f4cc825f-321f-50bf-b81d-c0559351b5cd",
-          "illustrationId": "d0ef8e4e-f75c-5657-bef2-f492028842a0",
-          "language": "ja",
+          "id": "ST22-012_p1~fr",
+          "uuid": "8046464d-2822-51ad-a8d1-4b2c58bea5aa",
+          "versionId": "c07a4de3-4050-53e1-8b62-3182e87c7dd1",
+          "illustrationId": "8b645310-3173-59f9-bdd4-ed93f9fd1224",
+          "language": "fr",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-012.png",
-          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-012_p1.webp",
+          "cardSet": "-ACE ET NEWGATE- [ST-22]",
           "source": "bandai",
-          "twinOf": "ST22-012",
+          "twinOf": "ST22-012_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "Hokuyuu"
+          "artist": "Hokuyuu",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST22-012_p1~ja",
@@ -2728,27 +2759,22 @@
           "artist": "Hokuyuu"
         },
         {
-          "id": "ST22-012_p1~fr",
-          "uuid": "8046464d-2822-51ad-a8d1-4b2c58bea5aa",
-          "versionId": "c07a4de3-4050-53e1-8b62-3182e87c7dd1",
-          "illustrationId": "8b645310-3173-59f9-bdd4-ed93f9fd1224",
-          "language": "fr",
+          "id": "ST22-012~ja",
+          "uuid": "97e70f32-bfbc-5454-853e-7d5f515bfe83",
+          "versionId": "f4cc825f-321f-50bf-b81d-c0559351b5cd",
+          "illustrationId": "d0ef8e4e-f75c-5657-bef2-f492028842a0",
+          "language": "ja",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-012_p1.webp",
-          "cardSet": "-ACE ET NEWGATE- [ST-22]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-012.png",
+          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
           "source": "bandai",
-          "twinOf": "ST22-012_p1",
+          "twinOf": "ST22-012",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "Hokuyuu",
-          "treatments": [
-            "parallel"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true
+          "artist": "Hokuyuu"
         },
         {
           "id": "ST22-012~ko",
@@ -2767,32 +2793,6 @@
             "nonfoil"
           ],
           "artist": "Hokuyuu"
-        },
-        {
-          "id": "ST22-012_c4687~zh-cn",
-          "uuid": "20d11c9f-a392-5752-8a26-cc2b5621e93d",
-          "versionId": "2bb412cb-b335-527f-8ea4-fb9e621571f6",
-          "illustrationId": "917f59bb-e9bf-5a33-b8b7-2af92639ccbb",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932424ST22-012.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST22-012_c4688~zh-cn",
-          "uuid": "cd1a8318-2bfe-552c-a41f-ca9bb20a3df3",
-          "versionId": "673acf6f-cd8b-5c14-8d1c-f758cd21bc1b",
-          "illustrationId": "d1e3082b-7e52-5ab1-8ef4-bfb8b8856e89",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932425ST22-012_01.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
         }
       ]
     },
@@ -2834,6 +2834,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-013.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "shosuke",
           "identifiers": {
             "tcgplayerProductIds": [
               647707
@@ -2846,8 +2847,33 @@
             "name": "LittleOars Jr.",
             "match": "image",
             "distance": 0
-          },
-          "artist": "shosuke"
+          }
+        },
+        {
+          "id": "ST22-013_c4689~zh-cn",
+          "uuid": "cf046928-1bbe-5f70-902b-4733eb6501ca",
+          "versionId": "4ce286de-28dc-5ae0-a3aa-c4b97d370aee",
+          "illustrationId": "2d73d612-1547-53c3-b19b-454b9324454a",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932426ST22-013.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST22-013_c4690~zh-cn",
+          "uuid": "bff8d903-b5bb-5cd5-8bf3-c04f103f9260",
+          "versionId": "39378133-51c5-5b73-92c7-948bbaf57700",
+          "illustrationId": "de981316-9aec-5d77-a6ce-2599eacf5b74",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932426ST22-013_01.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
         },
         {
           "id": "ST22-013_p1",
@@ -2860,6 +2886,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-013_p1.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "shosuke",
+          "hasParallelStar": true,
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               647708
@@ -2875,28 +2904,30 @@
           },
           "treatments": [
             "parallel"
-          ],
-          "artist": "shosuke",
-          "hasParallelStar": true,
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST22-013~ja",
-          "uuid": "eaa86342-90df-577c-9b8b-457e17bf74d4",
-          "versionId": "ac7e2f19-525e-5101-9cc0-b00973a0c897",
-          "illustrationId": "007c846d-43f6-541b-a634-6d141fbe5829",
-          "language": "ja",
+          "id": "ST22-013_p1~fr",
+          "uuid": "022654f5-2ac3-5cda-8e7c-aa1302807891",
+          "versionId": "a6380244-fd7f-55a9-bb55-d0625da8116a",
+          "illustrationId": "0417044b-86ae-5e36-b7ae-c488f1784718",
+          "language": "fr",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-013.png",
-          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-013_p1.webp",
+          "cardSet": "-ACE ET NEWGATE- [ST-22]",
           "source": "bandai",
-          "twinOf": "ST22-013",
+          "twinOf": "ST22-013_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "shosuke"
+          "artist": "shosuke",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST22-013_p1~ja",
@@ -2940,27 +2971,22 @@
           "artist": "shosuke"
         },
         {
-          "id": "ST22-013_p1~fr",
-          "uuid": "022654f5-2ac3-5cda-8e7c-aa1302807891",
-          "versionId": "a6380244-fd7f-55a9-bb55-d0625da8116a",
-          "illustrationId": "0417044b-86ae-5e36-b7ae-c488f1784718",
-          "language": "fr",
+          "id": "ST22-013~ja",
+          "uuid": "eaa86342-90df-577c-9b8b-457e17bf74d4",
+          "versionId": "ac7e2f19-525e-5101-9cc0-b00973a0c897",
+          "illustrationId": "007c846d-43f6-541b-a634-6d141fbe5829",
+          "language": "ja",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-013_p1.webp",
-          "cardSet": "-ACE ET NEWGATE- [ST-22]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-013.png",
+          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
           "source": "bandai",
-          "twinOf": "ST22-013_p1",
+          "twinOf": "ST22-013",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "shosuke",
-          "treatments": [
-            "parallel"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true
+          "artist": "shosuke"
         },
         {
           "id": "ST22-013~ko",
@@ -2979,32 +3005,6 @@
             "nonfoil"
           ],
           "artist": "shosuke"
-        },
-        {
-          "id": "ST22-013_c4689~zh-cn",
-          "uuid": "cf046928-1bbe-5f70-902b-4733eb6501ca",
-          "versionId": "4ce286de-28dc-5ae0-a3aa-c4b97d370aee",
-          "illustrationId": "2d73d612-1547-53c3-b19b-454b9324454a",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932426ST22-013.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST22-013_c4690~zh-cn",
-          "uuid": "bff8d903-b5bb-5cd5-8bf3-c04f103f9260",
-          "versionId": "39378133-51c5-5b73-92c7-948bbaf57700",
-          "illustrationId": "de981316-9aec-5d77-a6ce-2599eacf5b74",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932426ST22-013_01.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
         }
       ]
     },
@@ -3045,6 +3045,7 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-014.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "kankurou",
           "identifiers": {
             "tcgplayerProductIds": [
               647709
@@ -3057,8 +3058,33 @@
             "name": "A.O.",
             "match": "image",
             "distance": 2
-          },
-          "artist": "kankurou"
+          }
+        },
+        {
+          "id": "ST22-014_c4691~zh-cn",
+          "uuid": "f145ab42-f78c-5f91-8b6c-ce864298689a",
+          "versionId": "e0631934-bb27-517f-8ddd-b398ff86a19a",
+          "illustrationId": "5b6ea94c-ead2-549b-bb10-405a8f1c4841",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932427ST22-014.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
+        },
+        {
+          "id": "ST22-014_c4692~zh-cn",
+          "uuid": "15a1ba25-e2be-5db4-8993-c8892aea4b34",
+          "versionId": "08a534d2-f117-5a77-870b-1755d7c56fdd",
+          "illustrationId": "c4a65d5e-6f7b-571b-968b-dad038394f01",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932427ST22-014_01.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai"
         },
         {
           "id": "ST22-014_p1",
@@ -3071,6 +3097,9 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST22-014_p1.png",
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
+          "artist": "kankurou",
+          "hasParallelStar": true,
+          "isFullArt": true,
           "identifiers": {
             "tcgplayerProductIds": [
               647710
@@ -3086,28 +3115,30 @@
           },
           "treatments": [
             "parallel"
-          ],
-          "artist": "kankurou",
-          "hasParallelStar": true,
-          "isFullArt": true
+          ]
         },
         {
-          "id": "ST22-014~ja",
-          "uuid": "ce27ea2a-30c1-5a09-b870-629734c1412c",
-          "versionId": "7c4c8617-2013-53cf-88b7-4592bb7a4529",
-          "illustrationId": "babb4aa0-996e-5b1d-b946-aace4314e591",
-          "language": "ja",
+          "id": "ST22-014_p1~fr",
+          "uuid": "abde4017-0386-59f2-918e-42e20190b4da",
+          "versionId": "b4b8979d-28b0-5104-8fd2-cdceed4ed37f",
+          "illustrationId": "3843ee36-fad0-5822-87f8-40c03e0c9aae",
+          "language": "fr",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-014.png",
-          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-014_p1.webp",
+          "cardSet": "-ACE ET NEWGATE- [ST-22]",
           "source": "bandai",
-          "twinOf": "ST22-014",
+          "twinOf": "ST22-014_p1",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "artist": "kankurou"
+          "artist": "kankurou",
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST22-014_p1~ja",
@@ -3151,27 +3182,22 @@
           "artist": "kankurou"
         },
         {
-          "id": "ST22-014_p1~fr",
-          "uuid": "abde4017-0386-59f2-918e-42e20190b4da",
-          "versionId": "b4b8979d-28b0-5104-8fd2-cdceed4ed37f",
-          "illustrationId": "3843ee36-fad0-5822-87f8-40c03e0c9aae",
-          "language": "fr",
+          "id": "ST22-014~ja",
+          "uuid": "ce27ea2a-30c1-5a09-b870-629734c1412c",
+          "versionId": "7c4c8617-2013-53cf-88b7-4592bb7a4529",
+          "illustrationId": "babb4aa0-996e-5b1d-b946-aace4314e591",
+          "language": "ja",
           "set": "ST22",
           "rarity": "C",
           "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-014_p1.webp",
-          "cardSet": "-ACE ET NEWGATE- [ST-22]",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST22-014.png",
+          "cardSet": "スタートデッキ エース&ニューゲート【ST-22】",
           "source": "bandai",
-          "twinOf": "ST22-014_p1",
+          "twinOf": "ST22-014",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "artist": "kankurou",
-          "treatments": [
-            "parallel"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true
+          "artist": "kankurou"
         },
         {
           "id": "ST22-014~ko",
@@ -3190,32 +3216,6 @@
             "nonfoil"
           ],
           "artist": "kankurou"
-        },
-        {
-          "id": "ST22-014_c4691~zh-cn",
-          "uuid": "f145ab42-f78c-5f91-8b6c-ce864298689a",
-          "versionId": "e0631934-bb27-517f-8ddd-b398ff86a19a",
-          "illustrationId": "5b6ea94c-ead2-549b-bb10-405a8f1c4841",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932427ST22-014.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
-        },
-        {
-          "id": "ST22-014_c4692~zh-cn",
-          "uuid": "15a1ba25-e2be-5db4-8993-c8892aea4b34",
-          "versionId": "08a534d2-f117-5a77-870b-1755d7c56fdd",
-          "illustrationId": "c4a65d5e-6f7b-571b-968b-dad038394f01",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932427ST22-014_01.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
-          "source": "bandai"
         }
       ]
     },
@@ -3273,10 +3273,10 @@
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 846380,
             "tcgplayerProductIds": [
               647711
-            ],
-            "cardmarketProductId": 846380
+            ]
           },
           "finishes": [
             "nonfoil"
@@ -3286,6 +3286,40 @@
             "match": "image-only-candidate",
             "distance": 2
           }
+        },
+        {
+          "id": "ST22-015_c4693~zh-cn",
+          "uuid": "024f7a5b-e570-504a-965e-0a6ee6f27985",
+          "versionId": "c6265b7e-6c5d-576a-8fa5-f455c3af63c5",
+          "illustrationId": "05795963-5eb2-5b90-9f4d-20af3ad3b8f6",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932428ST22-015.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai",
+          "twinOf": "ST22-015",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST22-015~fr",
+          "uuid": "5a2f5e15-73ca-5cae-8694-b8dc191fcc6f",
+          "versionId": "c6265b7e-6c5d-576a-8fa5-f455c3af63c5",
+          "illustrationId": "05795963-5eb2-5b90-9f4d-20af3ad3b8f6",
+          "language": "fr",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-015.webp",
+          "cardSet": "-ACE ET NEWGATE- [ST-22]",
+          "source": "bandai",
+          "twinOf": "ST22-015",
+          "finishes": [
+            "nonfoil"
+          ]
         },
         {
           "id": "ST22-015~ja",
@@ -3308,23 +3342,6 @@
           }
         },
         {
-          "id": "ST22-015~fr",
-          "uuid": "5a2f5e15-73ca-5cae-8694-b8dc191fcc6f",
-          "versionId": "c6265b7e-6c5d-576a-8fa5-f455c3af63c5",
-          "illustrationId": "05795963-5eb2-5b90-9f4d-20af3ad3b8f6",
-          "language": "fr",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-015.webp",
-          "cardSet": "-ACE ET NEWGATE- [ST-22]",
-          "source": "bandai",
-          "twinOf": "ST22-015",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
           "id": "ST22-015~ko",
           "uuid": "a5cef98d-136a-57ae-959e-55a1e313ccd1",
           "versionId": "c6265b7e-6c5d-576a-8fa5-f455c3af63c5",
@@ -3335,23 +3352,6 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260424_110146_6c0274e04cfd4ca19a398a5ed838ed29",
           "cardSet": "[STK-22] 스타트 덱 에이스 & 뉴게이트",
-          "source": "bandai",
-          "twinOf": "ST22-015",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST22-015_c4693~zh-cn",
-          "uuid": "024f7a5b-e570-504a-965e-0a6ee6f27985",
-          "versionId": "c6265b7e-6c5d-576a-8fa5-f455c3af63c5",
-          "illustrationId": "05795963-5eb2-5b90-9f4d-20af3ad3b8f6",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932428ST22-015.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
           "source": "bandai",
           "twinOf": "ST22-015",
           "finishes": [
@@ -3418,10 +3418,10 @@
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 846381,
             "tcgplayerProductIds": [
               647712
-            ],
-            "cardmarketProductId": 846381
+            ]
           },
           "finishes": [
             "nonfoil"
@@ -3431,6 +3431,40 @@
             "match": "image-only-candidate",
             "distance": 5
           }
+        },
+        {
+          "id": "ST22-016_c4694~zh-cn",
+          "uuid": "05ca107a-c5f9-5828-97aa-407e00c15781",
+          "versionId": "f61dcb67-3ccf-5835-946b-99b1009d03d0",
+          "illustrationId": "1e9001cf-5df2-5fad-aa89-2955b7752431",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932428ST22-016.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai",
+          "twinOf": "ST22-016",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST22-016~fr",
+          "uuid": "842b48f6-a187-5ef9-8207-03ed9a3e7405",
+          "versionId": "f61dcb67-3ccf-5835-946b-99b1009d03d0",
+          "illustrationId": "1e9001cf-5df2-5fad-aa89-2955b7752431",
+          "language": "fr",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-016.webp",
+          "cardSet": "-ACE ET NEWGATE- [ST-22]",
+          "source": "bandai",
+          "twinOf": "ST22-016",
+          "finishes": [
+            "nonfoil"
+          ]
         },
         {
           "id": "ST22-016~ja",
@@ -3453,23 +3487,6 @@
           }
         },
         {
-          "id": "ST22-016~fr",
-          "uuid": "842b48f6-a187-5ef9-8207-03ed9a3e7405",
-          "versionId": "f61dcb67-3ccf-5835-946b-99b1009d03d0",
-          "illustrationId": "1e9001cf-5df2-5fad-aa89-2955b7752431",
-          "language": "fr",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-016.webp",
-          "cardSet": "-ACE ET NEWGATE- [ST-22]",
-          "source": "bandai",
-          "twinOf": "ST22-016",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
           "id": "ST22-016~ko",
           "uuid": "4c2c58f4-7d92-5b6e-b6f1-ba836bc712a4",
           "versionId": "f61dcb67-3ccf-5835-946b-99b1009d03d0",
@@ -3480,23 +3497,6 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260424_110158_955284c0787347bda3721f6a48d24136",
           "cardSet": "[STK-22] 스타트 덱 에이스 & 뉴게이트",
-          "source": "bandai",
-          "twinOf": "ST22-016",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST22-016_c4694~zh-cn",
-          "uuid": "05ca107a-c5f9-5828-97aa-407e00c15781",
-          "versionId": "f61dcb67-3ccf-5835-946b-99b1009d03d0",
-          "illustrationId": "1e9001cf-5df2-5fad-aa89-2955b7752431",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932428ST22-016.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
           "source": "bandai",
           "twinOf": "ST22-016",
           "finishes": [
@@ -3564,10 +3564,10 @@
           "cardSet": "-Ace & Newgate- [ST-22]",
           "source": "bandai",
           "identifiers": {
+            "cardmarketProductId": 846382,
             "tcgplayerProductIds": [
               647713
-            ],
-            "cardmarketProductId": 846382
+            ]
           },
           "finishes": [
             "nonfoil"
@@ -3577,6 +3577,40 @@
             "match": "image-only-candidate",
             "distance": 2
           }
+        },
+        {
+          "id": "ST22-017_c4695~zh-cn",
+          "uuid": "60b7217a-2d3d-5122-9500-03171c71e04b",
+          "versionId": "d6bc5e88-a666-5c9b-adff-64b9a256f55e",
+          "illustrationId": "a383de68-6cc0-5ad3-a08e-cac9312bed62",
+          "language": "zh-cn",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932429ST22-017.png",
+          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
+          "source": "bandai",
+          "twinOf": "ST22-017",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST22-017~fr",
+          "uuid": "19aad85a-0ef9-55a2-9181-b184e92b9314",
+          "versionId": "d6bc5e88-a666-5c9b-adff-64b9a256f55e",
+          "illustrationId": "a383de68-6cc0-5ad3-a08e-cac9312bed62",
+          "language": "fr",
+          "set": "ST22",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-017.webp",
+          "cardSet": "-ACE ET NEWGATE- [ST-22]",
+          "source": "bandai",
+          "twinOf": "ST22-017",
+          "finishes": [
+            "nonfoil"
+          ]
         },
         {
           "id": "ST22-017~ja",
@@ -3599,23 +3633,6 @@
           }
         },
         {
-          "id": "ST22-017~fr",
-          "uuid": "19aad85a-0ef9-55a2-9181-b184e92b9314",
-          "versionId": "d6bc5e88-a666-5c9b-adff-64b9a256f55e",
-          "illustrationId": "a383de68-6cc0-5ad3-a08e-cac9312bed62",
-          "language": "fr",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST22-017.webp",
-          "cardSet": "-ACE ET NEWGATE- [ST-22]",
-          "source": "bandai",
-          "twinOf": "ST22-017",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
           "id": "ST22-017~ko",
           "uuid": "1a01b2f9-7e05-5d91-a308-940dc5c0ac91",
           "versionId": "d6bc5e88-a666-5c9b-adff-64b9a256f55e",
@@ -3626,23 +3643,6 @@
           "block": "3",
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260424_110206_212c8809bcda4da49216a79903f7f32c",
           "cardSet": "[STK-22] 스타트 덱 에이스 & 뉴게이트",
-          "source": "bandai",
-          "twinOf": "ST22-017",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST22-017_c4695~zh-cn",
-          "uuid": "60b7217a-2d3d-5122-9500-03171c71e04b",
-          "versionId": "d6bc5e88-a666-5c9b-adff-64b9a256f55e",
-          "illustrationId": "a383de68-6cc0-5ad3-a08e-cac9312bed62",
-          "language": "zh-cn",
-          "set": "ST22",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1747886932429ST22-017.png",
-          "cardSet": "基本卡组 艾斯和纽哥特【STC-22】",
           "source": "bandai",
           "twinOf": "ST22-017",
           "finishes": [

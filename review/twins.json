@@ -1,5 +1,26 @@
 {
-  "suspect": [],
+  "suspect": [
+    {
+      "printing": "EB01-038_p1~ja",
+      "reason": "suspect",
+      "twinOf": "EB01-038_p1",
+      "distance": 70,
+      "nearest": {
+        "printing": "EB01-038_r1",
+        "distance": 60
+      }
+    },
+    {
+      "printing": "OP03-114_p2~ja",
+      "reason": "suspect",
+      "twinOf": "OP03-114_p2",
+      "distance": 44,
+      "nearest": {
+        "printing": "OP03-114",
+        "distance": 125
+      }
+    }
+  ],
   "close": [
     {
       "printing": "EB01-003_p3~ja",
@@ -18,26 +39,6 @@
         {
           "printing": "EB01-023_p1",
           "distance": 28
-        }
-      ]
-    },
-    {
-      "printing": "EB04-061_p3~ja",
-      "reason": "close",
-      "candidates": [
-        {
-          "printing": "EB04-061_p2",
-          "distance": 23
-        }
-      ]
-    },
-    {
-      "printing": "OP01-016_p2~ja",
-      "reason": "close",
-      "candidates": [
-        {
-          "printing": "OP01-016_p1",
-          "distance": 24
         }
       ]
     },
@@ -62,22 +63,12 @@
       ]
     },
     {
-      "printing": "OP03-094_p1~ja",
+      "printing": "OP03-110_p2~ja",
       "reason": "close",
       "candidates": [
         {
-          "printing": "OP03-094_p3",
-          "distance": 34
-        }
-      ]
-    },
-    {
-      "printing": "OP03-116_p3~ja",
-      "reason": "close",
-      "candidates": [
-        {
-          "printing": "OP03-116_p6",
-          "distance": 25
+          "printing": "OP03-110_r2",
+          "distance": 24
         }
       ]
     },
@@ -92,30 +83,6 @@
         {
           "printing": "OP03-121_r2",
           "distance": 35
-        }
-      ]
-    },
-    {
-      "printing": "OP03-121_r1~ja",
-      "reason": "close",
-      "candidates": [
-        {
-          "printing": "OP03-121_r2",
-          "distance": 7
-        },
-        {
-          "printing": "OP03-121_p3",
-          "distance": 24
-        }
-      ]
-    },
-    {
-      "printing": "OP04-036_p1~ja",
-      "reason": "close",
-      "candidates": [
-        {
-          "printing": "OP04-036_p3",
-          "distance": 23
         }
       ]
     },
@@ -136,16 +103,6 @@
         {
           "printing": "OP05-007_p3",
           "distance": 22
-        }
-      ]
-    },
-    {
-      "printing": "OP06-047_p3~ja",
-      "reason": "close",
-      "candidates": [
-        {
-          "printing": "OP06-047_p2",
-          "distance": 24
         }
       ]
     },
@@ -210,16 +167,6 @@
       ]
     },
     {
-      "printing": "OP11-067_p2~ja",
-      "reason": "close",
-      "candidates": [
-        {
-          "printing": "OP11-067_p3",
-          "distance": 26
-        }
-      ]
-    },
-    {
       "printing": "OP12-039_p1~ja",
       "reason": "close",
       "candidates": [
@@ -236,30 +183,6 @@
         {
           "printing": "OP17-040_p2",
           "distance": 34
-        }
-      ]
-    },
-    {
-      "printing": "P-029_p2~ja",
-      "reason": "close",
-      "candidates": [
-        {
-          "printing": "P-029_r2",
-          "distance": 35
-        },
-        {
-          "printing": "P-029_p4",
-          "distance": 39
-        }
-      ]
-    },
-    {
-      "printing": "P-029_r2~ja",
-      "reason": "close",
-      "candidates": [
-        {
-          "printing": "P-029_r1",
-          "distance": 22
         }
       ]
     },
@@ -294,30 +217,6 @@
       ]
     },
     {
-      "printing": "ST01-006_p9~ja",
-      "reason": "close",
-      "candidates": [
-        {
-          "printing": "ST01-006_p7",
-          "distance": 24
-        }
-      ]
-    },
-    {
-      "printing": "ST01-006_r2~ja",
-      "reason": "close",
-      "candidates": [
-        {
-          "printing": "ST01-006_r1",
-          "distance": 13
-        },
-        {
-          "printing": "ST01-006_p6",
-          "distance": 29
-        }
-      ]
-    },
-    {
       "printing": "ST01-011_p5~ja",
       "reason": "close",
       "candidates": [
@@ -328,20 +227,6 @@
         {
           "printing": "ST01-011_p4",
           "distance": 26
-        }
-      ]
-    },
-    {
-      "printing": "ST01-011_r2~ja",
-      "reason": "close",
-      "candidates": [
-        {
-          "printing": "ST01-011_r1",
-          "distance": 4
-        },
-        {
-          "printing": "ST01-011_p4",
-          "distance": 24
         }
       ]
     },
@@ -380,32 +265,12 @@
       ]
     },
     {
-      "printing": "ST04-016_p4~ja",
-      "reason": "close",
-      "candidates": [
-        {
-          "printing": "ST04-016_p2",
-          "distance": 21
-        }
-      ]
-    },
-    {
       "printing": "ST10-005_p1~ja",
       "reason": "close",
       "candidates": [
         {
           "printing": "ST10-005_p2",
           "distance": 24
-        }
-      ]
-    },
-    {
-      "printing": "ST15-005_p1~ja",
-      "reason": "close",
-      "candidates": [
-        {
-          "printing": "ST15-005_p5",
-          "distance": 22
         }
       ]
     },
@@ -430,64 +295,7 @@
       ]
     }
   ],
-  "ambiguous": [
-    {
-      "printing": "P-029_r1~ja",
-      "reason": "ambiguous",
-      "candidates": [
-        {
-          "printing": "P-029_r2",
-          "distance": 4
-        },
-        {
-          "printing": "P-029_p4",
-          "distance": 18
-        }
-      ]
-    },
-    {
-      "printing": "ST02-004_r2~ja",
-      "reason": "ambiguous",
-      "candidates": [
-        {
-          "printing": "ST02-004_r1",
-          "distance": 4
-        },
-        {
-          "printing": "ST02-004_p2",
-          "distance": 15
-        }
-      ]
-    },
-    {
-      "printing": "ST02-007_r2~ja",
-      "reason": "ambiguous",
-      "candidates": [
-        {
-          "printing": "ST02-007_r1",
-          "distance": 4
-        },
-        {
-          "printing": "ST02-007_p3",
-          "distance": 8
-        }
-      ]
-    },
-    {
-      "printing": "ST03-008_r1~ja",
-      "reason": "ambiguous",
-      "candidates": [
-        {
-          "printing": "ST03-008_r2",
-          "distance": 3
-        },
-        {
-          "printing": "ST03-008_p6",
-          "distance": 12
-        }
-      ]
-    }
-  ],
+  "ambiguous": [],
   "contested": [],
   "catchAll": [
     {
@@ -1219,5 +1027,14 @@
       ]
     }
   ],
-  "noImage": []
+  "noImage": [
+    {
+      "printing": "OP17-048_p2~ja",
+      "reason": "noImage"
+    },
+    {
+      "printing": "OP18-119_p3~ja",
+      "reason": "noImage"
+    }
+  ]
 }

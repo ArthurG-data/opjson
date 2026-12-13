@@ -24,7 +24,8 @@ import opjson
 
 CURATED = opjson.ROOT / "mappings" / "sealed_curated.json"
 _CATEGORIES = {"booster": "booster_pack", "extra_booster": "booster_pack", "premium_booster": "booster_pack",
-               "starter_deck": "starter_deck", "ultra_deck": "ultra_deck", "box_set": "starter_deck"}
+               "starter_deck": "starter_deck", "starter_deck_ex": "starter_deck", "ultra_deck": "ultra_deck",
+               "box_set": "starter_deck"}
 
 
 def build_products(

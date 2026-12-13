@@ -253,8 +253,9 @@ def main() -> None:
                     continue
                 block, score, margin = reading[p["id"]]
                 if score < MIN_SCORE or margin < MIN_MARGIN:
-                    unclear.append({"printing": p["id"], "listed": p.get("block"), "read": block,
-                                    "score": round(score, 3), "margin": round(margin, 3)})
+                    if p.get("block") is None or (block != p.get("block") and score >= 0.45):
+                        unclear.append({"printing": p["id"], "listed": p.get("block"), "read": block,
+                                        "score": round(score, 3), "margin": round(margin, 3)})
                 elif block != p.get("block"):
                     corrected.append({"printing": p["id"], "listed": p.get("block"), "printed": block,
                                       "score": round(score, 3), "evidence": p["image"]})

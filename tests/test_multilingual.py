@@ -398,7 +398,12 @@ def test_build_translations_and_release_output() -> None:
     sets, files = _base_dataset()
     reg = uuids.empty()
     uuids.assign(sets, files, {}, reg)
-    formats = {"formats": [{"id": "standard", "name": "Standard", "windows": []}]}
+    formats = {"formats": [{
+        "id": "standard", "name": "Standard", "region": "west",
+        "allowedLanguages": ["en", "fr"],
+        "deckRules": {"leaders": 1, "deckSize": 50, "donDeckSize": 10, "colorIdentity": True, "usesBanList": True},
+        "windows": [{"from": "2022-12-02", "blocks": "all", "source": "https://example.com/std"}],
+    }]}
     designations = {"source": "https://en.onepiece-cardgame.com/rules/blockicon-card/", "designations": []}
     bans = {"events": []}
     docs = build.outputs(sets, files, {}, formats, designations, bans, {"version": "0.6.0-dev", "date": "2026-12-13"},

@@ -1,0 +1,56 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ArthurG-data/opjson/schema/bans.schema.json",
+  "title": "opjson ban and restriction events",
+  "description": "legality/bans.json: dated changes to the Banned/Restricted card list. Events without 'formats' or 'region' apply to all constructed formats using the ban list.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["events"],
+  "properties": {
+    "_comment": {"type": "string"},
+    "events": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["status", "source"],
+        "oneOf": [{"required": ["effective"]}, {"required": ["inForceBy"]}],
+        "anyOf": [{"required": ["cards"]}, {"required": ["pairs"]}],
+        "properties": {
+          "effective": {"type": "string", "format": "date"},
+          "inForceBy": {"type": "string", "format": "date"},
+          "status": {"enum": ["banned", "restricted", "legal"]},
+          "formats": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {"type": "string", "pattern": "^[a-z][a-z0-9_]*$"},
+            "description": "Optional list of format ids this event applies to. Absent means all constructed formats that use a ban list."
+          },
+          "region": {
+            "enum": ["west", "east", "global"],
+            "description": "Optional region scope (west, east, or global). Absent means global."
+          },
+          "cards": {
+            "type": "array",
+            "minItems": 1,
+            "uniqueItems": true,
+            "items": {"type": "string", "pattern": "^[A-Z]+[0-9]*-[0-9]{3}$"}
+          },
+          "pairs": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "array",
+              "minItems": 2,
+              "maxItems": 2,
+              "items": {"type": "string", "pattern": "^[A-Z]+[0-9]*-[0-9]{3}$"}
+            }
+          },
+          "note": {"type": "string"},
+          "source": {"type": "string", "format": "uri"}
+        }
+      }
+    }
+  }
+}

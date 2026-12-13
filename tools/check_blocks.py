@@ -18,6 +18,7 @@ stamp set added later by import_tcgplayer has a parent and takes the parent's bl
 """
 from __future__ import annotations
 
+import argparse
 import collections
 import json
 import re
@@ -135,12 +136,107 @@ def merge_corrected(earlier: list[dict], corrected: list[dict], blocks: dict[str
     return [kept[pid] for pid in sorted(kept)]
 
 
+def fill_missing_blocks(files: dict[str, dict], refs: dict[str, np.ndarray] | None = None) -> tuple[collections.Counter, list[str]]:
+    """Fill missing `block` on non-DON printings using, in order:
+    1. High-confidence icon OCR on a cached TCGplayer scan (when `refs` is given),
+    2. Direct `twinOf` / `artOf` / `parent` chain to a printing that carries a block,
+    3. Unique `(card, set)` block among non-promo sets (excluding P and OTHER),
+    4. Unique `(card, language)` block across all printings of the card in that language,
+    5. Unique cross-language card block when the card only ever printed with one block.
+    Returns `(counts_by_method, still_missing_printing_ids)`.
+    """
+    by_id: dict[str, dict] = {}
+    card_of: dict[str, str] = {}
+    card_set_blocks: dict[tuple[str, str], set[str]] = collections.defaultdict(set)
+    card_lang_blocks: dict[tuple[str, str], set[str]] = collections.defaultdict(set)
+    card_blocks: dict[str, set[str]] = collections.defaultdict(set)
+    for stem, body in files.items():
+        if stem == "DON":
+            continue
+        for card in body["cards"]:
+            num = card["number"]
+            for p in card["printings"]:
+                by_id[p["id"]] = p
+                card_of[p["id"]] = num
+                blk = p.get("block")
+                if blk:
+                    if p["set"] not in ("P", "OTHER"):
+                        card_set_blocks[(num, p["set"])].add(blk)
+                    card_lang_blocks[(num, opjson.language(p))].add(blk)
+                    card_blocks[num].add(blk)
+
+    stats: collections.Counter = collections.Counter()
+    still_missing: list[str] = []
+    for stem, body in sorted(files.items()):
+        if stem == "DON":
+            continue
+        for card in body["cards"]:
+            num = card["number"]
+            for p in card["printings"]:
+                if p.get("block"):
+                    continue
+                blk = None
+                if refs:
+                    tids = p.get("identifiers", {}).get("tcgplayerProductIds", [])
+                    path = images.path_for("tcgplayer", str(tids[0])) if tids else None
+                    if path and path.exists():
+                        try:
+                            ob, score, margin = read(icon_patches(path), refs)
+                            if score >= MIN_SCORE and margin >= MIN_MARGIN:
+                                blk = ob
+                                stats["ocr"] += 1
+                        except Exception:
+                            pass
+                if not blk:
+                    cur, seen = p, set()
+                    while cur and cur["id"] not in seen:
+                        seen.add(cur["id"])
+                        if cur.get("block"):
+                            blk = cur["block"]
+                            stats["chain"] += 1
+                            break
+                        nxt = cur.get("twinOf") or cur.get("artOf") or cur.get("parent")
+                        cur = by_id.get(nxt) if nxt else None
+                if not blk:
+                    bs = card_set_blocks.get((num, p["set"]), set())
+                    if len(bs) == 1:
+                        blk = next(iter(bs))
+                        stats["card_set"] += 1
+                if not blk:
+                    bl = card_lang_blocks.get((num, opjson.language(p)), set())
+                    if len(bl) == 1:
+                        blk = next(iter(bl))
+                        stats["card_lang"] += 1
+                if not blk:
+                    bc = card_blocks.get(num, set())
+                    if len(bc) == 1:
+                        blk = next(iter(bc))
+                        stats["card_all"] += 1
+                if blk:
+                    p["block"] = blk
+                else:
+                    still_missing.append(p["id"])
+    return stats, still_missing
+
+
 def main() -> None:
-    earlier = json.loads(REVIEW.read_text(encoding="utf-8"))["corrected"] if REVIEW.exists() else []
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--fill-missing", action="store_true",
+                    help="only fill missing blocks on non-DON printings via TCGplayer OCR and propagation")
+    args = ap.parse_args()
     files = opjson.load_cards()
-    flat = opjson.flatten(opjson.load_sets(), files)
+    sets = opjson.load_sets()
+    flat = opjson.flatten(sets, files)
     bandai = [p for p in flat["printings"].values() if p["source"] == "bandai" and opjson.language(p) == "en"]
     refs = build_references(bandai)
+    if args.fill_missing:
+        stats, still = fill_missing_blocks(files, refs)
+        for stem, body in files.items():
+            (opjson.CARDS / f"{stem}.json").write_text(json.dumps(body, indent=2, ensure_ascii=False) + "\n",
+                                                       encoding="utf-8")
+        print(f"filled {sum(stats.values())} missing blocks {dict(stats)}; {len(still)} still missing")
+        return
+    earlier = json.loads(REVIEW.read_text(encoding="utf-8"))["corrected"] if REVIEW.exists() else []
     reading: dict[str, tuple[str, float, float]] = {}
     no_image = []
     for p in bandai:
@@ -163,9 +259,9 @@ def main() -> None:
                     corrected.append({"printing": p["id"], "listed": p.get("block"), "printed": block,
                                       "score": round(score, 3), "evidence": p["image"]})
                     p["block"] = block
+    fill_stats, still_missing = fill_missing_blocks(files, refs)
     corrected = merge_corrected(earlier, corrected, {p["id"]: p.get("block") for body in files.values()
                                                      for c in body["cards"] for p in c["printings"]})
-    sets = opjson.load_sets()
     no_block = set_blocks(sets, list(opjson.flatten(sets, files)["printings"].values()))
     opjson.SETS.write_text(json.dumps(sets, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
     for stem, body in files.items():
@@ -177,6 +273,7 @@ def main() -> None:
     by_set = collections.Counter(re.sub(r"-\d+.*$", "", c["printing"]) for c in corrected)
     print(f"{len(reading)} icons read: {len(corrected)} blocks corrected {dict(by_set.most_common(12))}; "
           f"{len(unclear)} unclear; {len(no_image)} printings without a downloaded image; "
+          f"{sum(fill_stats.values())} missing blocks filled ({len(still_missing)} left); "
           f"{sum('block' in s for s in sets)} sets given a block, {len(no_block)} left without")
 
 

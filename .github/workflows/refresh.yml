@@ -13,8 +13,9 @@ name: refresh
 # requests".
 
 on:
-  schedule:
-    - cron: "23 4 * * *"
+  # Paused for Epic #34 so daily refresh PRs do not conflict while Epic #34 lands on main.
+  # schedule:
+  #   - cron: "23 4 * * *"
   workflow_dispatch:
     inputs:
       weekly:

@@ -28,6 +28,8 @@
             "additionalProperties": false,
             "properties": {
               "tcgplayerProductIds": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"type": "integer"}},
+              "cardmarketProductId": {"type": "integer", "minimum": 1},
+              "cardtraderId": {"type": "integer", "minimum": 1},
               "cardkingdomId": {"type": "integer"}
             }
           },

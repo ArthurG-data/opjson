@@ -220,6 +220,8 @@ def validate(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] |
     numbers = collections.Counter()
     printing_ids: dict[str, str] = {}
     product_owner: dict[int, str] = {}
+    cm_owner: dict[int, str] = {}
+    ct_owner: dict[int, str] = {}
     art_refs = []
     for stem, body in files.items():
         for card in body["cards"]:
@@ -256,6 +258,14 @@ def validate(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] |
                     if product_id in product_owner:
                         errors.append(f"TCGplayer product {product_id} is on {product_owner[product_id]} and {pid}")
                     product_owner[product_id] = pid
+                if (cm_id := p.get("identifiers", {}).get("cardmarketProductId")) is not None:
+                    if cm_id in cm_owner:
+                        errors.append(f"Cardmarket product {cm_id} is on {cm_owner[cm_id]} and {pid}")
+                    cm_owner[cm_id] = pid
+                if (ct_id := p.get("identifiers", {}).get("cardtraderId")) is not None:
+                    if ct_id in ct_owner:
+                        errors.append(f"CardTrader blueprint {ct_id} is on {ct_owner[ct_id]} and {pid}")
+                    ct_owner[ct_id] = pid
                 if "artOf" in p:
                     art_refs.append((pid, p["artOf"]))
                 if p["source"] == "tcgplayer" and not p.get("identifiers", {}).get("tcgplayerProductIds"):
@@ -289,6 +299,14 @@ def validate(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] |
                 if product_id in product_owner:
                     errors.append(f"TCGplayer product {product_id} is on {product_owner[product_id]} and {p['id']}")
                 product_owner[product_id] = p["id"]
+            if (cm_id := p.get("identifiers", {}).get("cardmarketProductId")) is not None:
+                if cm_id in cm_owner:
+                    errors.append(f"Cardmarket product {cm_id} is on {cm_owner[cm_id]} and {p['id']}")
+                cm_owner[cm_id] = p["id"]
+            if (ct_id := p.get("identifiers", {}).get("cardtraderId")) is not None:
+                if ct_id in ct_owner:
+                    errors.append(f"CardTrader blueprint {ct_id} is on {ct_owner[ct_id]} and {p['id']}")
+                ct_owner[ct_id] = p["id"]
             contents = p["contents"]
             for item in contents.get("sealed", []):
                 if item["product"] not in products or item["product"] == p["id"]:
@@ -337,6 +355,41 @@ def twin_errors(files: dict[str, dict]) -> list[str]:
     return errors
 
 
+TCGPLAYER_IMAGE_TEMPLATE = "https://tcgplayer-cdn.tcgplayer.com/product/{product_id}_in_400x400.jpg"
+# Bandai portals whose cardlist images carry a "SAMPLE" watermark across the card.
+SAMPLE_WATERMARK_LANGUAGES = ("en", "fr")
+
+
+def image_metadata(printing: dict) -> tuple[str, dict[str, str]]:
+    """Derive Scryfall-style `(imageStatus, imageUris)` for a printing while preserving `image`.
+
+    `imageStatus` is one of: `official_sample`, `official_clean`, `highres_scan`, `placeholder`, `missing`.
+    `imageUris` carries `official` (for Bandai-sourced printings) and/or `tcgplayer` (when a TCGplayer scan is matched).
+    """
+    uris: dict[str, str] = {}
+    img = printing.get("image")
+    source = printing.get("source")
+    tcg_ids = printing.get("identifiers", {}).get("tcgplayerProductIds", [])
+    if source == "bandai":
+        if img:
+            uris["official"] = img
+        if tcg_ids:
+            uris["tcgplayer"] = TCGPLAYER_IMAGE_TEMPLATE.format(product_id=tcg_ids[0])
+        if not img:
+            status = "missing"
+        elif language(printing) in SAMPLE_WATERMARK_LANGUAGES:
+            status = "official_sample"
+        else:
+            status = "official_clean"
+    else:
+        if img:
+            uris["tcgplayer"] = img
+            status = "highres_scan"
+        else:
+            status = "missing"
+    return status, uris
+
+
 def flatten(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] | None = None) -> dict[str, dict]:
     """{"sets": {id: set}, "cards": {number: card without printings}, "printings": {id: printing + card},
     "products": {id: sealed product}}. A card's id is its number, its key. Once stamped (tools/uuids.py), a printing
@@ -349,7 +402,9 @@ def flatten(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] | 
                                             **{k: v for k, v in card.items() if k != "printings"}}
             ids = {k: card[f] for k, f in (("cardUuid", "uuid"), ("oracleId", "oracleId")) if f in card}
             for p in card["printings"]:
-                out["printings"][p["id"]] = {"card": card["number"], **ids, **p}
+                status, uris = image_metadata(p)
+                out["printings"][p["id"]] = {"card": card["number"], **ids, **p,
+                                             "imageStatus": status, "imageUris": uris}
     uuid_of = {pid: p["uuid"] for pid, p in out["printings"].items() if "uuid" in p}
     for body in (sealed or {}).values():
         for p in body["products"]:

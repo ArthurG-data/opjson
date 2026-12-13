@@ -51,6 +51,7 @@
           "id": "ST17-001",
           "uuid": "6cc68a60-1ddf-5960-9496-b1d41283e544",
           "versionId": "940093c8-8220-5d07-99f8-a40bf403075c",
+          "illustrationId": "3db015ef-9910-5c2d-9417-8e07d123f553",
           "set": "ST17",
           "rarity": "C",
           "block": "3",
@@ -60,7 +61,8 @@
           "identifiers": {
             "tcgplayerProductIds": [
               581016
-            ]
+            ],
+            "cardmarketProductId": 794652
           },
           "finishes": [
             "nonfoil"
@@ -76,6 +78,7 @@
           "id": "ST17-001~ja",
           "uuid": "fdf4d352-ea03-5062-986c-a9237aecfa9f",
           "versionId": "940093c8-8220-5d07-99f8-a40bf403075c",
+          "illustrationId": "3db015ef-9910-5c2d-9417-8e07d123f553",
           "language": "ja",
           "set": "ST17",
           "rarity": "C",
@@ -86,12 +89,16 @@
           "twinOf": "ST17-001",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802131
+          }
         },
         {
           "id": "ST17-001~fr",
           "uuid": "e34debf4-d34b-558e-8c83-359023b0c7cf",
           "versionId": "940093c8-8220-5d07-99f8-a40bf403075c",
+          "illustrationId": "3db015ef-9910-5c2d-9417-8e07d123f553",
           "language": "fr",
           "set": "ST17",
           "rarity": "C",
@@ -108,6 +115,7 @@
           "id": "ST17-001~ko",
           "uuid": "1ac11469-2dfc-534f-9550-f5b8fa0802e7",
           "versionId": "041e5b02-e021-57b4-a757-2c142c644c6a",
+          "illustrationId": "581e3885-12ff-5a84-bbdb-989d3c6f6372",
           "language": "ko",
           "set": "P",
           "rarity": "C",
@@ -120,6 +128,7 @@
           "id": "ST17-001_c4104~zh-cn",
           "uuid": "062273bc-a1b7-58e9-a437-ddf0ed4e2ee6",
           "versionId": "d5febca3-2a25-5296-8ae7-4dfab094c4c6",
+          "illustrationId": "1a3a15cb-1ba1-58b3-9ee0-1f5900e1ab37",
           "language": "zh-cn",
           "set": "CN-TRAINING",
           "rarity": "C",
@@ -181,6 +190,7 @@
           "id": "ST17-002",
           "uuid": "59d62d60-d945-514b-8b4d-67516f1d498c",
           "versionId": "b18fc7bc-f0f8-56a2-b0c4-10420c261307",
+          "illustrationId": "24c86a5c-cac2-5ef1-82aa-e9beaab911a9",
           "set": "ST17",
           "rarity": "SR",
           "block": "3",
@@ -190,7 +200,8 @@
           "identifiers": {
             "tcgplayerProductIds": [
               581017
-            ]
+            ],
+            "cardmarketProductId": 794653
           },
           "finishes": [
             "foil"
@@ -206,6 +217,7 @@
           "id": "ST17-002_p1",
           "uuid": "9782e5f7-8829-56d7-9562-d4722963197a",
           "versionId": "7fd64382-63de-58c4-b415-56c247d63745",
+          "illustrationId": "057e910c-5539-521b-9d3c-1dc5f1757eaa",
           "set": "PRB02",
           "rarity": "SR",
           "block": "3",
@@ -234,6 +246,7 @@
           "id": "ST17-002_r1",
           "uuid": "e9d77944-39cf-55b8-8d07-44e9dd9b801c",
           "versionId": "fc2820ad-6ed5-5a50-928f-585638186d74",
+          "illustrationId": "24c86a5c-cac2-5ef1-82aa-e9beaab911a9",
           "set": "PRB02",
           "rarity": "SR",
           "block": "3",
@@ -256,13 +269,14 @@
           "treatments": [
             "reprint"
           ],
-          "artOf": "ST17-002",
-          "artist": "Yuu Shimotsuki"
+          "artist": "Yuu Shimotsuki",
+          "artOf": "ST17-002"
         },
         {
           "id": "ST17-002~ja",
           "uuid": "d39afe40-b0a2-5444-b93a-063153701cd0",
           "versionId": "b18fc7bc-f0f8-56a2-b0c4-10420c261307",
+          "illustrationId": "24c86a5c-cac2-5ef1-82aa-e9beaab911a9",
           "language": "ja",
           "set": "ST17",
           "rarity": "SR",
@@ -273,12 +287,16 @@
           "twinOf": "ST17-002",
           "finishes": [
             "foil"
-          ]
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802132
+          }
         },
         {
           "id": "ST17-002_p1~ja",
           "uuid": "255e5267-ea7b-5a1c-9812-47a23c208872",
           "versionId": "7fd64382-63de-58c4-b415-56c247d63745",
+          "illustrationId": "057e910c-5539-521b-9d3c-1dc5f1757eaa",
           "language": "ja",
           "set": "PRB02",
           "rarity": "SR",
@@ -295,6 +313,7 @@
           "id": "ST17-002_r1~ja",
           "uuid": "dee82b67-d2c5-5483-a552-1ea8c885ee00",
           "versionId": "fc2820ad-6ed5-5a50-928f-585638186d74",
+          "illustrationId": "24c86a5c-cac2-5ef1-82aa-e9beaab911a9",
           "language": "ja",
           "set": "PRB02",
           "rarity": "SR",
@@ -311,6 +330,7 @@
           "id": "ST17-002~fr",
           "uuid": "c06fcf78-5baa-5cad-b93b-05dd15bf0094",
           "versionId": "b18fc7bc-f0f8-56a2-b0c4-10420c261307",
+          "illustrationId": "24c86a5c-cac2-5ef1-82aa-e9beaab911a9",
           "language": "fr",
           "set": "ST17",
           "rarity": "SR",
@@ -327,6 +347,7 @@
           "id": "ST17-002_p1~fr",
           "uuid": "4a34b9dc-710d-57db-9002-b90fca5709b4",
           "versionId": "7fd64382-63de-58c4-b415-56c247d63745",
+          "illustrationId": "057e910c-5539-521b-9d3c-1dc5f1757eaa",
           "language": "fr",
           "set": "PRB02",
           "rarity": "SR",
@@ -343,6 +364,7 @@
           "id": "ST17-002_r1~fr",
           "uuid": "f4788fd3-7949-5199-bd23-3160707133c0",
           "versionId": "fc2820ad-6ed5-5a50-928f-585638186d74",
+          "illustrationId": "24c86a5c-cac2-5ef1-82aa-e9beaab911a9",
           "language": "fr",
           "set": "PRB02",
           "rarity": "SR",
@@ -359,6 +381,7 @@
           "id": "ST17-002~ko",
           "uuid": "81783fc7-a6e8-5d33-ab45-fe8014eadc4d",
           "versionId": "2bdc9df4-54ed-578d-b1ea-280e8ad90829",
+          "illustrationId": "a0e4e8df-2482-5d48-9819-2e4cf582b057",
           "language": "ko",
           "set": "P",
           "rarity": "SR",
@@ -371,6 +394,7 @@
           "id": "ST17-002_c4105~zh-cn",
           "uuid": "d7a4aac8-d4f4-5dfa-a0b1-e62918c0e7dd",
           "versionId": "ed9c1b07-78e0-575e-a3a6-0fdf5d015ca1",
+          "illustrationId": "846de06e-21a2-529c-973a-334043299919",
           "language": "zh-cn",
           "set": "CN-TRAINING",
           "rarity": "SR",
@@ -383,6 +407,7 @@
           "id": "ST17-002_c5209~zh-cn",
           "uuid": "aa41cc02-ebd5-50bc-bb2d-76af8b45a3bf",
           "versionId": "c3513378-efe4-598a-b4c6-0638f5920f12",
+          "illustrationId": "31e6f28c-112a-5c94-bcbf-8e9c581454f9",
           "language": "zh-cn",
           "set": "PRB02",
           "rarity": "SR",
@@ -395,6 +420,7 @@
           "id": "ST17-002_c5210~zh-cn",
           "uuid": "dec66318-a8c5-55a5-9f53-016e605c42f5",
           "versionId": "c4127248-33a6-5235-993e-c1f21e407494",
+          "illustrationId": "d69f0fb6-9047-5c18-bae6-972f04ff73a9",
           "language": "zh-cn",
           "set": "PRB02",
           "rarity": "SR",
@@ -456,6 +482,7 @@
           "id": "ST17-003",
           "uuid": "75238257-cb28-58f4-ae74-c3f1db58ffc2",
           "versionId": "b061d969-6eb6-57ca-86c1-0f7937b065b3",
+          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
           "set": "ST17",
           "rarity": "C",
           "block": "3",
@@ -465,7 +492,8 @@
           "identifiers": {
             "tcgplayerProductIds": [
               581018
-            ]
+            ],
+            "cardmarketProductId": 794654
           },
           "finishes": [
             "nonfoil"
@@ -481,6 +509,7 @@
           "id": "ST17-003_p1",
           "uuid": "2c8b3bd5-965d-5d9e-85a9-4f530e66963b",
           "versionId": "780d83ee-1d01-5fae-8816-0ad289d58440",
+          "illustrationId": "44a909dd-dfd6-5bc4-a20c-051f7080ae63",
           "set": "P",
           "rarity": "C",
           "block": "3",
@@ -516,6 +545,7 @@
           "id": "ST17-003_p2",
           "uuid": "6489c03b-22f3-5eee-8038-1384a4803adb",
           "versionId": "c31321ca-2ec4-5897-8590-8e26a26e0ed8",
+          "illustrationId": "44a909dd-dfd6-5bc4-a20c-051f7080ae63",
           "set": "P",
           "rarity": "C",
           "block": "3",
@@ -542,13 +572,14 @@
               "category": "placement"
             }
           ],
-          "artOf": "ST17-003_p1",
-          "artist": "shosuke"
+          "artist": "shosuke",
+          "artOf": "ST17-003_p1"
         },
         {
           "id": "ST17-003_p3",
           "uuid": "6c99a477-ab62-5f72-94f8-b13a1fb48091",
           "versionId": "f331357c-b918-5daa-b3d7-569c4835a96a",
+          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
           "set": "PRB02",
           "rarity": "C",
           "block": "3",
@@ -574,12 +605,14 @@
               "category": "foil-pattern"
             }
           ],
-          "artist": "SHINRA AGENCY Co. Ltd."
+          "artist": "SHINRA AGENCY Co. Ltd.",
+          "artOf": "ST17-003"
         },
         {
           "id": "ST17-003_p4",
           "uuid": "f9ff4cbb-5a30-5cd2-b4b1-6c192cd74e2d",
           "versionId": "ba9f1fee-451d-5b07-b0a4-d02a2c40ebf5",
+          "illustrationId": "20973073-938b-5bce-91d4-4b7f2b99847c",
           "set": "OTHER",
           "rarity": "C",
           "block": "3",
@@ -610,6 +643,7 @@
           "id": "ST17-003_r1",
           "uuid": "7065da10-4bd8-55e5-87bb-6bfe4a3cd0ea",
           "versionId": "beb8b050-235c-5a84-876d-d379c4d7f62b",
+          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
           "set": "PRB02",
           "rarity": "C",
           "block": "3",
@@ -632,13 +666,14 @@
           "treatments": [
             "reprint"
           ],
-          "artOf": "ST17-003_p3",
-          "artist": "SHINRA AGENCY Co. Ltd."
+          "artist": "SHINRA AGENCY Co. Ltd.",
+          "artOf": "ST17-003"
         },
         {
           "id": "ST17-003~tcg619210",
           "uuid": "073cd2e7-7bb4-58ce-a0c9-111b931164cc",
           "versionId": "60c14288-e0ed-5a49-8568-d3c67deb9b68",
+          "illustrationId": "ae681d95-16e3-5665-9778-1887b07fbdc0",
           "set": "P",
           "rarity": "C",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/619210_in_400x400.jpg",
@@ -668,6 +703,7 @@
           "id": "ST17-003~ja",
           "uuid": "aafd6a6c-b348-52ef-ad6c-0d04cf603bc7",
           "versionId": "b061d969-6eb6-57ca-86c1-0f7937b065b3",
+          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
           "language": "ja",
           "set": "ST17",
           "rarity": "C",
@@ -678,12 +714,16 @@
           "twinOf": "ST17-003",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802133
+          }
         },
         {
           "id": "ST17-003_p1~ja",
           "uuid": "4c0fb1f8-a60b-52f9-b91d-a12d9d1f49cb",
           "versionId": "780d83ee-1d01-5fae-8816-0ad289d58440",
+          "illustrationId": "44a909dd-dfd6-5bc4-a20c-051f7080ae63",
           "language": "ja",
           "set": "P",
           "rarity": "C",
@@ -700,6 +740,7 @@
           "id": "ST17-003_p2~ja",
           "uuid": "f063d826-260c-5670-ba68-dbfefabed41e",
           "versionId": "f331357c-b918-5daa-b3d7-569c4835a96a",
+          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
           "language": "ja",
           "set": "PRB02",
           "rarity": "C",
@@ -713,6 +754,7 @@
           "id": "ST17-003_p3~ja",
           "uuid": "c83c07a8-83c3-5a61-a6b0-af8540c51cbd",
           "versionId": "3fc4b500-4d23-5b2c-8a6c-ed2fdfb4b5d8",
+          "illustrationId": "1ab9ab69-9ed8-5194-be8f-7c9ecfd08acd",
           "language": "ja",
           "set": "OTHER",
           "rarity": "C",
@@ -725,6 +767,7 @@
           "id": "ST17-003_r1~ja",
           "uuid": "843b561a-bc82-587e-bca6-190cccb49bdb",
           "versionId": "beb8b050-235c-5a84-876d-d379c4d7f62b",
+          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
           "language": "ja",
           "set": "PRB02",
           "rarity": "C",
@@ -741,6 +784,7 @@
           "id": "ST17-003~fr",
           "uuid": "4f8ad737-02fb-576d-9ad2-156b788faa2c",
           "versionId": "b061d969-6eb6-57ca-86c1-0f7937b065b3",
+          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
           "language": "fr",
           "set": "ST17",
           "rarity": "C",
@@ -757,6 +801,7 @@
           "id": "ST17-003_p1~fr",
           "uuid": "3a5519a1-3b44-58a5-a5b2-9acdd6a8506f",
           "versionId": "f3d81ee2-1189-5101-84d0-b29e831869f2",
+          "illustrationId": "40a51276-10f0-56f5-a63b-3fb3ca81d94c",
           "language": "fr",
           "set": "PRB02",
           "rarity": "C",
@@ -769,6 +814,7 @@
           "id": "ST17-003_r1~fr",
           "uuid": "71722bdc-7e91-5304-b42c-49ef91c989da",
           "versionId": "beb8b050-235c-5a84-876d-d379c4d7f62b",
+          "illustrationId": "bf61629d-bad7-517d-a747-7a07722b6d64",
           "language": "fr",
           "set": "PRB02",
           "rarity": "C",
@@ -785,6 +831,7 @@
           "id": "ST17-003~ko",
           "uuid": "deffe88b-ff75-5a2c-a18e-d471fad56bdb",
           "versionId": "913c1ba7-066d-55bd-ac39-1528d48f0ef0",
+          "illustrationId": "aea1cb18-54ef-5aa4-9b1f-0942803f6c87",
           "language": "ko",
           "set": "P",
           "rarity": "C",
@@ -797,6 +844,7 @@
           "id": "ST17-003_c4106~zh-cn",
           "uuid": "ba32624b-a624-5543-97aa-93a511be752d",
           "versionId": "d0ecdfdd-bb04-5527-9071-ca4c35309847",
+          "illustrationId": "0f74932e-c85d-5afc-95b8-58009fb6548c",
           "language": "zh-cn",
           "set": "CN-TRAINING",
           "rarity": "C",
@@ -809,6 +857,7 @@
           "id": "ST17-003_c4136~zh-cn",
           "uuid": "42d3927a-1c7b-540d-a949-672a3a19bfec",
           "versionId": "5a8defcb-f59b-5929-93a3-83bdcb350fb7",
+          "illustrationId": "24a35048-8009-529d-8867-1690c6fd631f",
           "language": "zh-cn",
           "set": "OTHER",
           "rarity": "C",
@@ -821,6 +870,7 @@
           "id": "ST17-003_c5211~zh-cn",
           "uuid": "47961f82-d31c-5ea4-9d2c-f895462d8da6",
           "versionId": "910d88b4-4089-5004-926f-8442a42d6865",
+          "illustrationId": "f8f16e7d-2d60-5a85-bc17-0b7fd92c2854",
           "language": "zh-cn",
           "set": "PRB02",
           "rarity": "C",
@@ -833,6 +883,7 @@
           "id": "ST17-003_c5212~zh-cn",
           "uuid": "ecc600e0-9c60-5bda-a3a5-b9f1a3e1a5ee",
           "versionId": "df15062e-485f-5d4f-ba97-91e2021d2259",
+          "illustrationId": "7af62b56-6ab8-5991-a387-459163163295",
           "language": "zh-cn",
           "set": "PRB02",
           "rarity": "C",
@@ -845,6 +896,7 @@
           "id": "ST17-003_c5933~zh-cn",
           "uuid": "b7f1e001-a9c2-5ffc-a5f0-5eeeecc4dc6a",
           "versionId": "c9c62265-a35e-5c74-b0a7-f8fc3e4f3aa2",
+          "illustrationId": "68fb7dec-bb34-5444-9033-4ec7370b87a1",
           "language": "zh-cn",
           "set": "OTHER",
           "rarity": "C",
@@ -906,6 +958,7 @@
           "id": "ST17-004",
           "uuid": "80cb731a-f288-5b8e-83d6-0304fbf6bb06",
           "versionId": "74ea9639-3a3f-5c13-ab37-e4fbdd12ff74",
+          "illustrationId": "da4dede4-99e0-5603-b9a3-df6d3b62f832",
           "set": "ST17",
           "rarity": "SR",
           "block": "3",
@@ -915,7 +968,8 @@
           "identifiers": {
             "tcgplayerProductIds": [
               581019
-            ]
+            ],
+            "cardmarketProductId": 794655
           },
           "finishes": [
             "foil"
@@ -931,6 +985,7 @@
           "id": "ST17-004_p1",
           "uuid": "b88ca1b3-7993-599c-bed2-fa75a68cabb1",
           "versionId": "7aa2f5fc-baad-55f5-9c87-19c0e5dfe9a6",
+          "illustrationId": "a56a7e08-4882-5a93-bbc7-1331acdd5a5c",
           "set": "EB05",
           "rarity": "SP CARD",
           "block": "3",
@@ -940,7 +995,8 @@
           "identifiers": {
             "tcgplayerProductIds": [
               722773
-            ]
+            ],
+            "cardmarketProductId": 920092
           },
           "finishes": [
             "foil"
@@ -959,6 +1015,7 @@
           "id": "ST17-004~tcg623069",
           "uuid": "431c87c0-dd2c-5e34-881b-8a7c7f22290b",
           "versionId": "4415cfcc-5dcd-5dd5-8267-3370553dd98c",
+          "illustrationId": "243a81ec-7812-5d94-a1a3-3de33d9ed220",
           "set": "P",
           "rarity": "SR",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/623069_in_400x400.jpg",
@@ -992,6 +1049,7 @@
           "id": "ST17-004~tcg712035",
           "uuid": "4fa28b0b-571c-59b7-8c00-290f3bf753fc",
           "versionId": "4004327a-0248-5a41-af3a-6e05555a24ae",
+          "illustrationId": "dad0e692-42e9-5811-9886-3ccffc32e52c",
           "set": "P",
           "rarity": "SR",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/712035_in_400x400.jpg",
@@ -1021,6 +1079,7 @@
           "id": "ST17-004~ja",
           "uuid": "bfb43763-c0b6-5c9f-8db6-d1080dc0e355",
           "versionId": "74ea9639-3a3f-5c13-ab37-e4fbdd12ff74",
+          "illustrationId": "da4dede4-99e0-5603-b9a3-df6d3b62f832",
           "language": "ja",
           "set": "ST17",
           "rarity": "SR",
@@ -1031,12 +1090,16 @@
           "twinOf": "ST17-004",
           "finishes": [
             "foil"
-          ]
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802134
+          }
         },
         {
           "id": "ST17-004_p1~ja",
           "uuid": "b3ea7497-bc30-5296-ae00-e69b3df9547f",
           "versionId": "e82ec36a-6449-5be4-8506-e2e6cfb9de90",
+          "illustrationId": "ae1bbabb-a14b-563b-af31-6dda8c98f1b8",
           "language": "ja",
           "set": "OTHER",
           "rarity": "SR",
@@ -1049,6 +1112,7 @@
           "id": "ST17-004_p2~ja",
           "uuid": "d1eb78d4-aabb-5fe1-86e5-9a80062d13fa",
           "versionId": "5ca42201-a2b0-55b1-8240-f40eb57dfe36",
+          "illustrationId": "874ba134-0719-52b6-8de9-ea1d5e41276e",
           "language": "ja",
           "set": "OTHER",
           "rarity": "SR",
@@ -1061,6 +1125,7 @@
           "id": "ST17-004_p3~ja",
           "uuid": "98bc2bd8-6c19-51bb-898d-b6e9b225f808",
           "versionId": "7aa2f5fc-baad-55f5-9c87-19c0e5dfe9a6",
+          "illustrationId": "a56a7e08-4882-5a93-bbc7-1331acdd5a5c",
           "language": "ja",
           "set": "EB05",
           "rarity": "SP CARD",
@@ -1068,12 +1133,16 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST17-004_p3.png",
           "cardSet": "エクストラブースター ONE PIECE Heroines Edition vol.2【EB-05】",
           "source": "bandai",
-          "twinOf": "ST17-004_p1"
+          "twinOf": "ST17-004_p1",
+          "identifiers": {
+            "cardmarketProductId": 924757
+          }
         },
         {
           "id": "ST17-004~fr",
           "uuid": "f56c80c2-5f58-5b7e-840b-27e09b829b5f",
           "versionId": "74ea9639-3a3f-5c13-ab37-e4fbdd12ff74",
+          "illustrationId": "da4dede4-99e0-5603-b9a3-df6d3b62f832",
           "language": "fr",
           "set": "ST17",
           "rarity": "SR",
@@ -1090,6 +1159,7 @@
           "id": "ST17-004_p1~fr",
           "uuid": "23aefa1f-fff1-56a4-b79c-dfe1a98f4d0f",
           "versionId": "75b4ef1a-7753-5210-9864-f1748e5aefdb",
+          "illustrationId": "f3878289-b21a-5bef-b740-c1c1232a4dce",
           "language": "fr",
           "set": "P",
           "rarity": "SR",
@@ -1102,6 +1172,7 @@
           "id": "ST17-004_p2~fr",
           "uuid": "5cd93df6-a8c8-5cbe-8a9b-df64a323ab40",
           "versionId": "a260851e-a93b-5ddf-a8d7-c4e95ab43b7e",
+          "illustrationId": "2dd2a755-a3f0-57e9-976c-0fed7cdc07b9",
           "language": "fr",
           "set": "P",
           "rarity": "SR",
@@ -1114,6 +1185,7 @@
           "id": "ST17-004_p3~fr",
           "uuid": "54de4264-0c2f-533f-8b58-43b115c9febc",
           "versionId": "dc83262f-d094-53c7-a470-7ec33d330de3",
+          "illustrationId": "0dfe48b2-414a-5f1d-b6ba-18999d8622e6",
           "language": "fr",
           "set": "EB05",
           "rarity": "SP CARD",
@@ -1126,6 +1198,7 @@
           "id": "ST17-004~ko",
           "uuid": "209bea4a-9532-5994-8a62-88df863b5aae",
           "versionId": "7b6ed2f7-937f-5c05-9104-f96debae07fd",
+          "illustrationId": "a922903c-03d6-5025-84e9-1c848b222812",
           "language": "ko",
           "set": "P",
           "rarity": "SR",
@@ -1138,6 +1211,7 @@
           "id": "ST17-004_c4107~zh-cn",
           "uuid": "c827fe9e-e19b-5e08-8dc1-ec07de816b19",
           "versionId": "99860955-2f23-5ea4-99fd-b2da3442d700",
+          "illustrationId": "0c0fee85-d91d-55a8-8517-dbcd59391c74",
           "language": "zh-cn",
           "set": "CN-TRAINING",
           "rarity": "SR",
@@ -1150,6 +1224,7 @@
           "id": "ST17-004_c4301~zh-cn",
           "uuid": "3e9dfdae-6d59-5a70-9bae-52449bdb13a0",
           "versionId": "d5ce5942-7b00-56c1-80a7-1fcaf650710f",
+          "illustrationId": "d28de648-8a85-5db8-9fc3-54c967e19b4b",
           "language": "zh-cn",
           "set": "OTHER",
           "rarity": "SR",
@@ -1162,6 +1237,7 @@
           "id": "ST17-004_c7160~zh-cn",
           "uuid": "290205e9-da79-51f1-a264-67840b055341",
           "versionId": "6e8c0f46-ea6a-5c7c-b487-69a13f48fb04",
+          "illustrationId": "e0f002ef-80f8-5574-b509-c7dd04930fb8",
           "language": "zh-cn",
           "set": "EB05",
           "rarity": "SP CARD",
@@ -1224,6 +1300,7 @@
           "id": "ST17-005",
           "uuid": "43c51dac-2512-5ed6-990e-c981a955bd47",
           "versionId": "38c1c8d8-4b15-5119-b6d4-5bf6548fe7cc",
+          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
           "set": "ST17",
           "rarity": "C",
           "block": "3",
@@ -1233,7 +1310,8 @@
           "identifiers": {
             "tcgplayerProductIds": [
               581020
-            ]
+            ],
+            "cardmarketProductId": 794656
           },
           "finishes": [
             "nonfoil"
@@ -1249,6 +1327,7 @@
           "id": "ST17-005_p1",
           "uuid": "61c1b7b6-d180-511d-929d-13bc6ac55911",
           "versionId": "e0ce0b84-5ee5-5a16-89a8-0e088fade2f9",
+          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
           "set": "PRB02",
           "rarity": "C",
           "block": "3",
@@ -1274,12 +1353,14 @@
               "category": "foil-pattern"
             }
           ],
-          "artist": "Hayaken-sarena"
+          "artist": "Hayaken-sarena",
+          "artOf": "ST17-005"
         },
         {
           "id": "ST17-005_p2",
           "uuid": "8d904167-d87d-57ac-90dc-326f00d8eeed",
           "versionId": "61df24f8-9d23-54b0-b07e-b1f564a09f94",
+          "illustrationId": "0f0a2c6a-a3e1-5aee-aa99-190da10b2855",
           "set": "OTHER",
           "rarity": "C",
           "block": "3",
@@ -1311,6 +1392,7 @@
           "id": "ST17-005_r1",
           "uuid": "66d28a8c-b351-51fe-9bcf-ebffa3b6bb53",
           "versionId": "12dd47aa-7ddf-58f5-ad2d-3caa08f30465",
+          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
           "set": "PRB02",
           "rarity": "C",
           "block": "3",
@@ -1330,13 +1412,14 @@
             "match": "image-other-set",
             "distance": 3
           },
-          "artOf": "ST17-005",
-          "artist": "Hayaken-sarena"
+          "artist": "Hayaken-sarena",
+          "artOf": "ST17-005"
         },
         {
           "id": "ST17-005~tcg668204",
           "uuid": "4d12bdd4-9f81-5d6b-9dfb-47656cf09ce2",
           "versionId": "c921b687-a81f-5f27-af0e-d94ac1212572",
+          "illustrationId": "00fae88f-0b93-57e5-8afc-249dda0ed12e",
           "set": "P",
           "rarity": "C",
           "image": "https://tcgplayer-cdn.tcgplayer.com/product/668204_in_400x400.jpg",
@@ -1366,6 +1449,7 @@
           "id": "ST17-005~ja",
           "uuid": "32afdd00-812d-5b15-9516-641a23ab4f34",
           "versionId": "38c1c8d8-4b15-5119-b6d4-5bf6548fe7cc",
+          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
           "language": "ja",
           "set": "ST17",
           "rarity": "C",
@@ -1376,12 +1460,16 @@
           "twinOf": "ST17-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802135
+          }
         },
         {
           "id": "ST17-005_p1~ja",
           "uuid": "4fb70152-3c4b-5ab2-a66f-a5dcb66e0e72",
           "versionId": "e0ce0b84-5ee5-5a16-89a8-0e088fade2f9",
+          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
           "language": "ja",
           "set": "PRB02",
           "rarity": "C",
@@ -1398,6 +1486,7 @@
           "id": "ST17-005_p2~ja",
           "uuid": "9cfbbddd-3ad0-5ec0-990c-ef05baece6ef",
           "versionId": "61df24f8-9d23-54b0-b07e-b1f564a09f94",
+          "illustrationId": "0f0a2c6a-a3e1-5aee-aa99-190da10b2855",
           "language": "ja",
           "set": "OTHER",
           "rarity": "C",
@@ -1414,6 +1503,7 @@
           "id": "ST17-005_r1~ja",
           "uuid": "e17ec483-c2eb-5179-bd48-e5b8771df8c7",
           "versionId": "12dd47aa-7ddf-58f5-ad2d-3caa08f30465",
+          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
           "language": "ja",
           "set": "PRB02",
           "rarity": "C",
@@ -1430,6 +1520,7 @@
           "id": "ST17-005~fr",
           "uuid": "2a938cf9-ec71-5765-b499-587159ab8586",
           "versionId": "38c1c8d8-4b15-5119-b6d4-5bf6548fe7cc",
+          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
           "language": "fr",
           "set": "ST17",
           "rarity": "C",
@@ -1446,6 +1537,7 @@
           "id": "ST17-005_p1~fr",
           "uuid": "85e0b9db-c833-5b26-af8b-35b20b7e3cc4",
           "versionId": "e0ce0b84-5ee5-5a16-89a8-0e088fade2f9",
+          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
           "language": "fr",
           "set": "PRB02",
           "rarity": "C",
@@ -1462,6 +1554,7 @@
           "id": "ST17-005_r1~fr",
           "uuid": "c6b674ff-c91a-56de-8015-004163fae018",
           "versionId": "12dd47aa-7ddf-58f5-ad2d-3caa08f30465",
+          "illustrationId": "55eeda6e-aa41-59ba-9eab-2a13063e1e68",
           "language": "fr",
           "set": "PRB02",
           "rarity": "C",
@@ -1478,6 +1571,7 @@
           "id": "ST17-005~ko",
           "uuid": "5c42715f-cf76-5da0-8655-46eccdef545e",
           "versionId": "3e54f786-d405-517e-b343-645757115717",
+          "illustrationId": "da56cd17-890f-5b4e-a86f-629eef5b4dd8",
           "language": "ko",
           "set": "P",
           "rarity": "C",
@@ -1490,6 +1584,7 @@
           "id": "ST17-005_c4108~zh-cn",
           "uuid": "8b2751ef-e9f5-52f3-8cb9-ff9fab48e26f",
           "versionId": "2f977e31-5c7b-5dcc-97bf-b44f0f999e18",
+          "illustrationId": "424b0434-e842-5c87-be39-189bb7163dee",
           "language": "zh-cn",
           "set": "CN-TRAINING",
           "rarity": "C",
@@ -1502,6 +1597,7 @@
           "id": "ST17-005_c4137~zh-cn",
           "uuid": "debec90e-ae1c-509d-9568-5340ad2f9e9c",
           "versionId": "acf59948-b72d-5533-ad88-58ba7548b792",
+          "illustrationId": "e8da21bb-00ec-5b7d-b675-76231947b34c",
           "language": "zh-cn",
           "set": "OTHER",
           "rarity": "C",
@@ -1514,6 +1610,7 @@
           "id": "ST17-005_c5213~zh-cn",
           "uuid": "a8a7ea11-6fd1-56b7-9cee-6c8c30666f90",
           "versionId": "293122c1-6927-59ab-bdc9-0d00ca93bf1c",
+          "illustrationId": "4a06e6ec-ef0b-518f-9206-e6cfb534a990",
           "language": "zh-cn",
           "set": "PRB02",
           "rarity": "C",
@@ -1526,6 +1623,7 @@
           "id": "ST17-005_c5214~zh-cn",
           "uuid": "cff736b3-e8f7-5016-aecd-e8e1e56677d7",
           "versionId": "bcc34f35-6e42-5cda-9d16-adfbe6715440",
+          "illustrationId": "4272df54-c2e5-5855-a5f5-d315bc22924c",
           "language": "zh-cn",
           "set": "PRB02",
           "rarity": "C",

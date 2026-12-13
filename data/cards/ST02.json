@@ -22,6 +22,18 @@
         "Supernovas",
         "Kid Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] ③ (You may rest the specified number of DON!! cards in your cost area.) You may trash 1 card from your hand: Set this Leader as active."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】③(コストエリアのドン!!を指定の数レストにできる)，自分の手札1枚を捨てることができる：このリーダーをアクティブにする。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "ST02-001",
@@ -265,6 +277,17 @@
         "Supernovas",
         "Fallen Monk Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] If you have 3 or more Characters, this card gains +2000 power."
+        },
+        "ja": {
+          "effect": "【ドン!!×1】自分のキャラが3枚以上いる場合、このキャラのパワー+2000。"
+        }
+      },
+      "keywords": [
+        "DON!! x"
+      ],
       "printings": [
         {
           "id": "ST02-003",
@@ -373,6 +396,17 @@
       "types": [
         "Supernovas",
         "Firetank Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
       ],
       "printings": [
         {
@@ -684,6 +718,20 @@
         "Supernovas",
         "Kid Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] K.O. up to 1 of your opponent's rested Characters with a cost of 3 or less.",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【登場時】相手のレストのコスト3以下のキャラ1枚までを、KOする。",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST02-005",
@@ -926,6 +974,17 @@
         "Supernovas",
         "Bonney Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] ➀ (You may rest the specified number of DON!! cards in your cost area.) You may rest this Character: Look at 5 cards from the top of your deck; reveal up to 1 {Supernovas} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+        },
+        "ja": {
+          "effect": "【起動メイン】①(コストエリアのドン!!を指定の数レストにできる)，このキャラをレストにできる：自分のデッキの上から5枚を見て、特徴《超新星》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
+      ],
       "printings": [
         {
           "id": "ST02-007",
@@ -949,7 +1008,8 @@
             "name": "Jewelry Bonney",
             "match": "name",
             "distance": null
-          }
+          },
+          "printedText": "[Activate: Main] ➀ (You may rest the specified number of DON!! cards in your cost area.) You may rest this card: Look at up to 5 cards from the top of your deck; reveal 1 {Supernovas} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order."
         },
         {
           "id": "ST02-007_p1",
@@ -1097,7 +1157,8 @@
               "type": "prerelease",
               "category": "event"
             }
-          ]
+          ],
+          "printedText": "[Activate: Main] ➀ (You may rest the specified number of DON!! cards in your cost area.) You may rest this card: Look at up to 5 cards from the top of your deck; reveal 1 {Supernovas} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order."
         },
         {
           "id": "ST02-007~tcg497002",
@@ -1308,6 +1369,18 @@
       "types": [
         "Supernovas",
         "On-Air Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] Rest up to 1 of your opponent's DON!! cards."
+        },
+        "ja": {
+          "effect": "【ドン!!×1】【アタック時】相手のドン!!1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -1642,6 +1715,17 @@
         "Supernovas",
         "Heart Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Set up to 1 of your {Supernovas} or {Heart Pirates} type rested Characters with a cost of 5 or less as active."
+        },
+        "ja": {
+          "effect": "【登場時】自分のレストのコスト5以下の特徴《超新星》か《ハートの海賊団》を持つキャラ1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST02-009",
@@ -1771,6 +1855,19 @@
       "types": [
         "Supernovas",
         "Hawkins Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [Once Per Turn] [Your Turn] If this Character battles your opponent's Character, set this card as active."
+        },
+        "ja": {
+          "effect": "【ドン!!×1】【ターン1回】【自分のターン中】このキャラが相手のキャラとバトルした場合、このキャラをアクティブにする。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "Once Per Turn",
+        "Your Turn"
       ],
       "printings": [
         {
@@ -2202,6 +2299,19 @@
         "Supernovas",
         "Kid Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[DON!! x1] [End of Your Turn] Set this Character as active."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【ドン!!×1】【自分のターン終了時】このキャラをアクティブにする。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "DON!! x",
+        "End of Your Turn"
+      ],
       "printings": [
         {
           "id": "ST02-013",
@@ -2225,7 +2335,8 @@
             "name": "Eustass\"Captain\"Kid (013)",
             "match": "image-only-candidate",
             "distance": 6
-          }
+          },
+          "printedText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[DON!! x1] [End of Your Turn] Set this card as active."
         },
         {
           "id": "ST02-013_p1",
@@ -2284,7 +2395,8 @@
               "type": "prerelease",
               "category": "event"
             }
-          ]
+          ],
+          "printedText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[DON!! x1] [End of Your Turn] Set this card as active."
         },
         {
           "id": "ST02-013~tcg519817",
@@ -2411,6 +2523,18 @@
         "Navy",
         "Supernovas",
         "Drake Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [Your Turn] If this Character is rested, your {Supernovas} or {Navy} type Leaders and Characters gain +1000 power."
+        },
+        "ja": {
+          "effect": "【ドン!!×1】【自分のターン中】このキャラがレストの場合、自分の特徴《超新星》か《海軍》を持つリーダーとキャラのパワー+1000。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "Your Turn"
       ],
       "printings": [
         {
@@ -2545,6 +2669,20 @@
         "Supernovas",
         "Heart Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your Leader or Character cards gains +2000 power during this battle. Then, set up to 1 of your DON!! cards as active.",
+          "trigger": "[Trigger] Set up to 2 of your DON!! cards as active."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+2000。その後、自分のドン!!1枚までを、アクティブにする。",
+          "trigger": "【トリガー】自分のドン!!2枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST02-015",
@@ -2673,6 +2811,17 @@
         "Supernovas",
         "Kid Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your Leader or Character cards gains +4000 power during this battle. Then, set up to 1 of your DON!! cards as active."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。その後、自分のドン!!1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "Counter"
+      ],
       "printings": [
         {
           "id": "ST02-016",
@@ -2800,6 +2949,20 @@
       "types": [
         "Supernovas",
         "Hawkins Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Rest up to 1 of your opponent's Characters.",
+          "trigger": "[Trigger] Play up to 1 {Supernovas} type card with a cost of 2 or less from your hand."
+        },
+        "ja": {
+          "effect": "【メイン】相手のキャラ1枚までを、レストにする。",
+          "trigger": "【トリガー】自分の手札のコスト2以下の特徴《超新星》を持つカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
       ],
       "printings": [
         {

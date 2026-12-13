@@ -14,6 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 SETS = ROOT / "sets" / "sets.json"
 CARDS = ROOT / "data" / "cards"
 SEALED = ROOT / "data" / "sealed"
+RULES_DIR = ROOT / "rules"
 SCHEMAS = ROOT / "schema"
 VERSION = tomllib.loads((ROOT / "pyproject.toml").read_text(encoding="utf-8"))["project"]["version"]
 # Sent with every request to Bandai, TCGCSV, TCGplayer's CDN and Limitless.
@@ -101,6 +102,41 @@ def load_cards(cards_dir: Path = CARDS) -> dict[str, dict]:
 def load_sealed(sealed_dir: Path = SEALED) -> dict[str, dict]:
     """{set id: file body}, sorted by set id."""
     return {p.stem: json.loads(p.read_text(encoding="utf-8")) for p in sorted(sealed_dir.glob("*.json"))}
+
+
+def load_rules(rules_dir: Path = RULES_DIR) -> dict[str, dict] | None:
+    """Load rules.json, errata.json, and rulings.json from rules_dir, or None when rules_dir is absent."""
+    paths = {k: rules_dir / f"{k}.json" for k in ("rules", "errata", "rulings")}
+    if not all(p.exists() for p in paths.values()):
+        return None
+    return {k: json.loads(p.read_text(encoding="utf-8")) for k, p in paths.items()}
+
+
+def validate_rules(rules: dict[str, dict], card_numbers: set[str] | None = None) -> list[str]:
+    """Validate rules, errata, and rulings against their JSON Schemas and verify every card reference exists."""
+    errors: list[str] = []
+    for key in ("rules", "errata", "rulings"):
+        if key not in rules:
+            errors.append(f"rules: missing {key}.json")
+            continue
+        errors += [f"rules/{key}.json: {e.json_path}: {e.message}"
+                   for e in _schema(f"{key}.schema.json").iter_errors(rules[key])]
+    if errors or card_numbers is None:
+        return errors
+    for entry in rules["errata"]["entries"]:
+        if entry["card"] not in card_numbers:
+            errors.append(f"rules/errata.json: card {entry['card']} is not in data/cards")
+    doc_ids = {d["id"] for d in rules["rulings"]["documents"]}
+    seen_ruling_ids: set[str] = set()
+    for r in rules["rulings"]["rulings"]:
+        if r["id"] in seen_ruling_ids:
+            errors.append(f"rules/rulings.json: duplicate ruling id {r['id']}")
+        seen_ruling_ids.add(r["id"])
+        if r["document"] not in doc_ids:
+            errors.append(f"rules/rulings.json: ruling {r['id']} references unknown document {r['document']}")
+        if "card" in r and r["card"] not in card_numbers:
+            errors.append(f"rules/rulings.json: ruling {r['id']} references unknown card {r['card']}")
+    return errors
 
 
 def validate(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] | None = None) -> list[str]:

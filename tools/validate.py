@@ -103,15 +103,20 @@ def registry_at(ref: str) -> dict:
 
 
 def offline_errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict], registry: dict,
-                   before: dict | None = None, settlements: dict | None = None) -> list[str]:
+                   before: dict | None = None, settlements: dict | None = None,
+                   rules: dict[str, dict] | None = None) -> list[str]:
     """Every problem found without the network: the data and its references, then every record's UUID against
-    registry, then the record files and Uuids.json a build would write, then, given an earlier registry, any UUID it gave that
-    registry dropped or changed, unless settlements (mappings/uuid_settlements.json) names its key."""
+    registry, then the record files and Uuids.json a build would write, then rules/errata/rulings when given,
+    then, given an earlier registry, any UUID it gave that registry dropped or changed, unless settlements
+    (mappings/uuid_settlements.json) names its key."""
     errors = opjson.validate(sets, files, sealed) or uuids.errors(sets, files, sealed, registry)
     if not errors:
         flat = opjson.flatten(sets, files, sealed)
         errors = (release_schema.errors(release_schema.documents(flat, CHECK_META))
                   or uuids_file.errors(uuids_file.document(flat, registry, CHECK_META), flat))
+        if not errors and rules is not None:
+            errors = opjson.validate_rules(rules, set(flat["cards"])) or release_schema.rules_errors(
+                {"meta": CHECK_META, "data": rules})
     if before is not None:
         errors += uuids.history_errors(before, registry, settlements)
     return errors
@@ -125,7 +130,7 @@ def main() -> None:
     args = ap.parse_args()
     sets, files, sealed = opjson.load_sets(), opjson.load_cards(), opjson.load_sealed()
     errors = offline_errors(sets, files, sealed, uuids.load(), registry_at(args.since) if args.since else None,
-                            uuids.load_settlements())
+                            uuids.load_settlements(), rules=opjson.load_rules())
     if not errors and args.online:
         errors = online_errors(sets, files, sealed, images=args.images)
     for e in errors:

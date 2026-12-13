@@ -22,6 +22,18 @@
         "Supernovas",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [Your Turn] All of your Characters gain +1000 power."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【自分のターン中】自分のキャラすべてを、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "Your Turn"
+      ],
       "printings": [
         {
           "id": "OP01-001",
@@ -201,6 +213,18 @@
         "Supernovas",
         "Heart Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] ➁ (You may rest the specified number of DON!! cards in your cost area.): If you have 5 Characters, return 1 of your Characters to the owner's hand. Then, play up to 1 Character with a cost of 5 or less from your hand that is a different color than the returned Character."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】②(コストエリアのドン‼を指定の数レストにできる)：自分のキャラが5枚いる場合、自分のキャラ1枚を、持ち主の手札に戻し、自分の手札から、戻したキャラと異なる色のコスト5以下のキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "OP01-002",
@@ -224,7 +248,8 @@
             "name": "Trafalgar Law (002)",
             "match": "image",
             "distance": 12
-          }
+          },
+          "printedText": "[Activate: Main] [Once Per Turn] ➁ (You may rest the specified number of DON!! cards in your cost area.): If you have 5 Characters, return 1 of your Characters to your hand. Then, play 1 Character with a cost of 5 or less from your hand that is a different color than the returned Character."
         },
         {
           "id": "OP01-002_p1",
@@ -251,7 +276,8 @@
           },
           "treatments": [
             "parallel"
-          ]
+          ],
+          "printedText": "[Activate: Main] [Once Per Turn] ➁ (You may rest the specified number of DON!! cards in your cost area.): If you have 5 Characters, return 1 of your Characters to your hand. Then, play 1 Character with a cost of 5 or less from your hand that is a different color than the returned Character."
         },
         {
           "id": "OP01-002~ja",
@@ -310,6 +336,18 @@
         "Supernovas",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] ➃ (You may rest the specified number of DON!! cards in your cost area.): Set up to 1 of your {Supernovas} or {Straw Hat Crew} type Character cards with a cost of 5 or less as active. It gains +1000 power during this turn."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】④(コストエリアのドン‼を指定の数レストにできる)：自分のコスト5以下の特徴《超新星》か《麦わらの一味》を持つキャラ1枚までを、アクティブにし、そのキャラを、このターン中、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "OP01-003",
@@ -333,7 +371,8 @@
             "name": "Monkey.D.Luffy (003)",
             "match": "image",
             "distance": 8
-          }
+          },
+          "printedText": "[Activate: Main] [Once Per Turn] ➃ (You may rest the specified number of DON!! cards in your cost area.): Set 1 of your {Supernovas} or {Straw Hat Crew} type Character cards with a cost of 5 or less as active. It gains +1000 power during this turn."
         },
         {
           "id": "OP01-003_p1",
@@ -360,7 +399,8 @@
           },
           "treatments": [
             "parallel"
-          ]
+          ],
+          "printedText": "[Activate: Main] [Once Per Turn] ➃ (You may rest the specified number of DON!! cards in your cost area.): Set 1 of your {Supernovas} or {Straw Hat Crew} type Character cards with a cost of 5 or less as active. It gains +1000 power during this turn."
         },
         {
           "id": "OP01-003~tcg602806",
@@ -439,6 +479,19 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [Your Turn] [Once Per Turn] Draw 1 card when your opponent activates an Event."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【自分のターン中】【ターン1回】相手がイベントを発動した時、カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "Once Per Turn",
+        "Your Turn"
       ],
       "printings": [
         {
@@ -676,6 +729,17 @@
       "types": [
         "FILM"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Add up to 1 red Character card other than [Uta] with a cost of 3 or less from your trash to your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分のトラッシュの「ウタ」以外のコスト3以下の赤のキャラカード1枚までを、手札に加える。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP01-005",
@@ -700,7 +764,8 @@
             "name": "Uta",
             "match": "image-only-candidate",
             "distance": 7
-          }
+          },
+          "printedText": "[On Play] Add 1 red Character card other than [Uta] with a cost of 3 or less from your trash to your hand."
         },
         {
           "id": "OP01-005_p1",
@@ -930,6 +995,17 @@
       "types": [
         "Land of Wano"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Give up to 1 of your opponent's Characters −2000 power during this turn."
+        },
+        "ja": {
+          "effect": "【登場時】相手のキャラ1枚までを、このターン中、パワー-2000。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP01-006",
@@ -954,7 +1030,8 @@
             "match": "image-only-candidate",
             "distance": 5
           },
-          "artist": "Hagane Tsurugi"
+          "artist": "Hagane Tsurugi",
+          "printedText": "[On Play] Give 1 of your opponent's Characters −2000 power during this turn."
         },
         {
           "id": "OP01-006_p1",
@@ -1440,6 +1517,17 @@
         "Supernovas",
         "Caribou Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On K.O.] K.O. up to 1 of your opponent's Characters with 4000 power or less."
+        },
+        "ja": {
+          "effect": "【KO時】相手のパワー4000以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "On K.O."
+      ],
       "printings": [
         {
           "id": "OP01-007",
@@ -1464,7 +1552,8 @@
             "match": "image-only-candidate",
             "distance": 5
           },
-          "artist": "kankurou"
+          "artist": "kankurou",
+          "printedText": "[On K.O.] K.O. 1 of your opponent's Characters with 4000 power or less."
         },
         {
           "id": "OP01-007~ja",
@@ -1505,6 +1594,18 @@
       "types": [
         "Supernovas",
         "Beautiful Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may add 1 card from your Life area to your hand: This Character gains [Rush] during this turn. (This card can attack on the turn in which it is played.)"
+        },
+        "ja": {
+          "effect": "【登場時】自分のライフ1枚を手札に加えることができる：このキャラは、このターン中、【速攻】を得る。\n(このカードは登場したターンにアタックできる)"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Rush"
       ],
       "printings": [
         {
@@ -1641,6 +1742,17 @@
       "types": [
         "Minks"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Trigger] Play this card."
+        },
+        "ja": {
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP01-009",
@@ -1773,6 +1885,17 @@
       ],
       "types": [
         "FILM"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may place 1 card from your hand at the bottom of your deck: Draw 1 card."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札1枚をデッキの下に置くことができる：カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -1948,6 +2071,18 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] You may add 1 card from your Life area to your hand: This Character gains +2000 power during this turn. Then, give this Character up to 2 rested DON!! cards."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】自分のライフ1枚を手札に加えることができる：このキャラは、このターン中、パワー+2000。その後、このキャラにレストのドン‼2枚までを付与する。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Once Per Turn"
       ],
       "printings": [
         {
@@ -2224,6 +2359,19 @@
         "Fish-Man",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[DON!! x1] [On Block] Play up to 1 red Character card with a cost of 2 or less from your hand."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【ドン‼×1】【ブロック時】自分の手札からコスト2以下の赤のキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "DON!! x",
+        "On Block"
+      ],
       "printings": [
         {
           "id": "OP01-014",
@@ -2247,7 +2395,8 @@
             "name": "Jinbe (014)",
             "match": "image-only-candidate",
             "distance": 9
-          }
+          },
+          "printedText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[DON!! x1] [On Block] Play 1 red Character card with a cost of 2 or less from your hand."
         },
         {
           "id": "OP01-014_p1",
@@ -2348,6 +2497,18 @@
         "Animal",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] You may trash 1 card from your hand: Add up to 1 {Straw Hat Crew} type Character card other than [Tony Tony.Chopper] with a cost of 4 or less from your trash to your hand."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【アタック時】自分の手札1枚を捨てることができる：自分のトラッシュの「トニートニー・チョッパー」以外のコスト4以下の特徴《麦わらの一味》を持つキャラカード1枚までを、手札に加える。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP01-015",
@@ -2371,7 +2532,8 @@
             "name": "Tony Tony.Chopper",
             "match": "image-only-candidate",
             "distance": 16
-          }
+          },
+          "printedText": "[DON!! x1] [When Attacking] You may trash 1 card from your hand: Add 1 {Straw Hat Crew} type Character card other than [Tony Tony.Chopper] with a cost of 4 or less from your trash to your hand."
         },
         {
           "id": "OP01-015_p1",
@@ -2629,6 +2791,17 @@
       "types": [
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at 5 cards from the top of your deck; reveal up to 1 {Straw Hat Crew} type card other than [Nami] and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から5枚を見て、「ナミ」以外の特徴《麦わらの一味》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP01-016",
@@ -2652,7 +2825,8 @@
             "name": "Nami",
             "match": "image",
             "distance": 8
-          }
+          },
+          "printedText": "[On Play] Look at 5 cards from the top of your deck; reveal 1 {Straw Hat Crew} type Character card other than [Nami] and add it to your hand. Then, place the rest at the bottom of your deck in any order."
         },
         {
           "id": "OP01-016_p1",
@@ -2680,7 +2854,8 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "Sunohara"
+          "artist": "Sunohara",
+          "printedText": "[On Play] Look at 5 cards from the top of your deck; reveal 1 {Straw Hat Crew} type Character card other than [Nami] and add it to your hand. Then, place the rest at the bottom of your deck in any order."
         },
         {
           "id": "OP01-016_p10",
@@ -3126,6 +3301,18 @@
       "types": [
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] K.O. up to 1 of your opponent's Characters with 3000 power or less."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【アタック時】相手のパワー3000以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP01-017",
@@ -3149,7 +3336,8 @@
             "name": "Nico Robin",
             "match": "image-only-candidate",
             "distance": 4
-          }
+          },
+          "printedText": "[DON!! x1] [When Attacking] K.O. 1 of your opponent's Characters with 3000 power or less."
         },
         {
           "id": "OP01-017_p1",
@@ -3400,6 +3588,19 @@
         "Supernovas",
         "Barto Club"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[DON!! x2] [Opponent's Turn] This Character gains +3000 power."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【ドン‼×2】【相手のターン中】このキャラはパワー+3000。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "DON!! x",
+        "Opponent's Turn"
+      ],
       "printings": [
         {
           "id": "OP01-019",
@@ -3488,6 +3689,17 @@
       "types": [
         "Land of Wano"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest this Character: Up to 1 of your Leader or Character cards gains +2000 power during this turn."
+        },
+        "ja": {
+          "effect": "【起動メイン】このキャラをレストにできる：自分のリーダーかキャラ1枚までを、このターン中、パワー+2000。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
+      ],
       "printings": [
         {
           "id": "OP01-020",
@@ -3512,7 +3724,8 @@
             "match": "image-only-candidate",
             "distance": 7
           },
-          "artist": "kankurou"
+          "artist": "kankurou",
+          "printedText": "[Activate: Main] You may rest this Character: Your Leader or 1 of your Characters gains +2000 power during this turn."
         },
         {
           "id": "OP01-020~ja",
@@ -3552,6 +3765,17 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] This Character can also attack your opponent's active Characters."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】このキャラは、相手のアクティブのキャラにもアタックできる。"
+        }
+      },
+      "keywords": [
+        "DON!! x"
       ],
       "printings": [
         {
@@ -3873,6 +4097,18 @@
       "types": [
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] Give up to 2 of your opponent's Characters −2000 power during this turn."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【アタック時】相手のキャラ2枚までを、このターン中、パワー-2000。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP01-022",
@@ -4047,6 +4283,19 @@
         "Supernovas",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x2] This Character cannot be K.O.'d in battle by ＜Strike＞ attribute Characters.\n[Activate: Main] [Once Per Turn] Give this Character up to 2 rested DON!! cards."
+        },
+        "ja": {
+          "effect": "【ドン‼×2】このキャラは、属性 (打)を持つキャラとのバトルではKOされない。\n【起動メイン】【ターン1回】このキャラにレストのドン‼2枚までを付与する。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "DON!! x",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "OP01-024",
@@ -4220,6 +4469,17 @@
       "types": [
         "Supernovas",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Rush] (This card can attack on the turn in which it is played.)"
+        },
+        "ja": {
+          "effect": "【速攻】(このカードは登場したターンにアタックできる)"
+        }
+      },
+      "keywords": [
+        "Rush"
       ],
       "printings": [
         {
@@ -4448,6 +4708,20 @@
         "Supernovas",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your Leader or Character cards gains +4000 power during this battle. Then, K.O. up to 1 of your opponent's Characters with 4000 power or less.",
+          "trigger": "[Trigger] Give up to 1 of your opponent's Leader or Character cards −10000 power during this turn."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。その後、相手のパワー4000以下のキャラ1枚までを、KOする。",
+          "trigger": "【トリガー】相手のリーダーかキャラ1枚までを、このターン中、パワー-10000。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP01-026",
@@ -4471,7 +4745,8 @@
             "name": "Gum-Gum Fire-Fist Pistol Red Hawk",
             "match": "image-only-candidate",
             "distance": 5
-          }
+          },
+          "printedText": "[Counter] Your Leader or 1 of your Characters gains +4000 power during this battle. Then, K.O. 1 of your opponent's Characters with 4000 power or less.\n[Trigger] Give your opponent's Leader or 1 of their Characters −10000 power during this turn."
         },
         {
           "id": "OP01-026~ja",
@@ -4509,6 +4784,17 @@
         "Supernovas",
         "Beautiful Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Give up to 1 of your opponent's Characters −10000 power during this turn."
+        },
+        "ja": {
+          "effect": "【メイン】相手のキャラ1枚までを、このターン中、パワー-10000。"
+        }
+      },
+      "keywords": [
+        "Main"
+      ],
       "printings": [
         {
           "id": "OP01-027",
@@ -4532,7 +4818,8 @@
             "name": "Round Table",
             "match": "image-only-candidate",
             "distance": 1
-          }
+          },
+          "printedText": "[Main] Give 1 of your opponent's Characters −10000 power during this turn."
         },
         {
           "id": "OP01-027~ja",
@@ -4569,6 +4856,20 @@
       "types": [
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Give up to 1 of your opponent's Leader or Character cards −2000 power during this turn.",
+          "trigger": "[Trigger] Activate this card's [Counter] effect."
+        },
+        "ja": {
+          "effect": "【カウンター】相手のリーダーかキャラ1枚までを、このターン中、パワー-2000。",
+          "trigger": "【トリガー】このカードの【カウンター】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP01-028",
@@ -4592,7 +4893,8 @@
             "name": "Green Star Rafflesia",
             "match": "image-only-candidate",
             "distance": 13
-          }
+          },
+          "printedText": "[Counter] Give your opponent's Leader or 1 of their Characters −2000 power during this turn.\n[Trigger] Activate this card's [Counter] effect."
         },
         {
           "id": "OP01-028~ja",
@@ -4629,6 +4931,20 @@
       "types": [
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your Leader or Character cards gains +2000 power during this battle. Then, if you have 2 or less Life cards, that card gains an additional +2000 power.",
+          "trigger": "[Trigger] Up to 1 of your Leader or Character cards gains +1000 power during this turn."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+2000。その後、自分のライフが2枚以下の場合、そのカードを、このバトル中、パワー+2000。",
+          "trigger": "【トリガー】自分のリーダーかキャラ1枚までを、このターン中、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP01-029",
@@ -4652,7 +4968,8 @@
             "name": "Radical Beam!!",
             "match": "image-only-candidate",
             "distance": 3
-          }
+          },
+          "printedText": "[Counter] Your Leader or 1 of your Characters gains +2000 power during this battle. Then, if you have 2 or less Life cards, that card gains an additional +2000 power.\n[Trigger] Your Leader or 1 of your Characters gains +1000 power during this turn."
         },
         {
           "id": "OP01-029_p2",
@@ -4882,6 +5199,20 @@
       "types": [
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Look at 5 cards from the top of your deck; reveal up to 1 {Straw Hat Crew} type Character card and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+          "trigger": "[Trigger] Activate this card's [Main] effect."
+        },
+        "ja": {
+          "effect": "【メイン】自分のデッキの上から5枚を見て、特徴《麦わらの一味》を持つキャラカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。",
+          "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP01-030",
@@ -4905,7 +5236,8 @@
             "name": "In Two Years!! At the Sabaody Archipelago!!",
             "match": "image-only-candidate",
             "distance": 6
-          }
+          },
+          "printedText": "[Main] Look at 5 cards from the top of your deck; reveal 1 {Straw Hat Crew} type Character card and add it to your hand. Then, place the rest at the bottom of your deck in any order.\n[Trigger] Activate this card's [Main] effect."
         },
         {
           "id": "OP01-030_p1",
@@ -4996,6 +5328,18 @@
       "types": [
         "Land of Wano",
         "Kouzuki Clan"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] You can trash 1 {Land of Wano} type card from your hand: Set up to 2 of your DON!! cards as active."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】自分の手札から特徴《ワノ国》を持つカード1枚を捨てることができる：自分のドン‼2枚までをアクティブにする。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Once Per Turn"
       ],
       "printings": [
         {
@@ -5106,6 +5450,17 @@
         "Land of Wano",
         "The Akazaya Nine"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] If your opponent has 2 or more rested Characters, this Character gains +2000 power."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】相手のレストのキャラが2枚以上いる場合、このキャラはパワー+2000。"
+        }
+      },
+      "keywords": [
+        "DON!! x"
+      ],
       "printings": [
         {
           "id": "OP01-032",
@@ -5173,6 +5528,17 @@
         "Land of Wano",
         "Former Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Rest up to 1 of your opponent's Characters with a cost of 4 or less."
+        },
+        "ja": {
+          "effect": "【登場時】相手のコスト4以下のキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP01-033",
@@ -5196,7 +5562,8 @@
             "name": "Izo",
             "match": "image-only-candidate",
             "distance": 2
-          }
+          },
+          "printedText": "[On Play] Rest 1 of your opponent's Characters with a cost of 4 or less."
         },
         {
           "id": "OP01-033_p1",
@@ -5547,6 +5914,18 @@
         "Land of Wano",
         "The Akazaya Nine"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x2] [When Attacking] Set up to 1 of your DON!! cards as active."
+        },
+        "ja": {
+          "effect": "【ドン‼×2】【アタック時】自分のドン‼1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP01-034",
@@ -5571,7 +5950,8 @@
             "match": "image",
             "distance": 10
           },
-          "artist": "TAPIOCA"
+          "artist": "TAPIOCA",
+          "printedText": "[DON!! x2] [When Attacking] Set 1 of your DON!! cards as active."
         },
         {
           "id": "OP01-034_p1",
@@ -5602,7 +5982,8 @@
               "category": "retail"
             }
           ],
-          "artist": "TAPIOCA"
+          "artist": "TAPIOCA",
+          "printedText": "[DON!! x2] [When Attacking] Set 1 of your DON!! cards as active."
         },
         {
           "id": "OP01-034~ja",
@@ -5660,6 +6041,19 @@
         "Land of Wano",
         "The Akazaya Nine"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] [Once Per Turn] Rest up to 1 of your opponent's Characters with a cost of 5 or less."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【アタック時】【ターン1回】相手のコスト5以下のキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "Once Per Turn",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP01-035",
@@ -5683,7 +6077,8 @@
             "name": "Okiku",
             "match": "image-only-candidate",
             "distance": 5
-          }
+          },
+          "printedText": "[DON!! x1] [When Attacking] [Once Per Turn] Rest 1 of your opponent's Characters with a cost of 5 or less."
         },
         {
           "id": "OP01-035_p1",
@@ -6015,6 +6410,17 @@
         "Land of Wano",
         "The Akazaya Nine"
       ],
+      "texts": {
+        "en": {
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP01-037",
@@ -6082,6 +6488,19 @@
         "Land of Wano",
         "The Akazaya Nine"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] K.O. up to 1 of your opponent's rested Characters with a cost of 2 or less.\n[On K.O.] Your opponent chooses 1 card from your hand; trash that card."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【アタック時】相手のレストのコスト2以下のキャラ1枚までを、KOする。\n【KO時】自分の手札1枚を相手が選び、捨てる。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "On K.O.",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP01-038",
@@ -6105,7 +6524,8 @@
             "name": "Kanjuro",
             "match": "image-only-candidate",
             "distance": 11
-          }
+          },
+          "printedText": "[DON!! x1] [When Attacking] K.O. 1 of your opponent's rested Characters with a cost of 2 or less.\n[On K.O.] Your opponent chooses 1 card from your hand; trash that card."
         },
         {
           "id": "OP01-038~ja",
@@ -6147,6 +6567,19 @@
       "types": [
         "Supernovas",
         "Kid Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[DON!! x1] [On Block] If you have 3 or more Characters, draw 1 card."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【ドン‼×1】【ブロック時】自分のキャラが３枚以上いる場合、カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "DON!! x",
+        "On Block"
       ],
       "printings": [
         {
@@ -6473,6 +6906,20 @@
         "Land of Wano",
         "The Akazaya Nine"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If your Leader is [Kouzuki Oden], play up to 1 {The Akazaya Nine} type Character card with a cost of 3 or less from your hand.\n[DON!! x1] [When Attacking] [Once Per Turn] Set up to 1 of your {The Akazaya Nine} type Character cards with a cost of 3 or less as active."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダーが「光月おでん」の場合、自分の手札からコスト3以下の特徴《赤鞘九人男》を持つキャラカード1枚までを、登場させる。\n【ドン‼×1】【アタック時】【ターン1回】自分のコスト3以下の特徴《赤鞘九人男》を持つキャラ1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "On Play",
+        "Once Per Turn",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP01-040",
@@ -6496,7 +6943,8 @@
             "name": "Kin'emon",
             "match": "image",
             "distance": 13
-          }
+          },
+          "printedText": "[On Play] If your Leader is [Kouzuki Oden], play 1 {The Akazaya Nine} type Character card with a cost of 3 or less from your hand.\n[DON!! x1] [When Attacking] [Once Per Turn] Set 1 of your {The Akazaya Nine} type Character cards with a cost of 3 or less as active."
         },
         {
           "id": "OP01-040_p1",
@@ -6524,7 +6972,8 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "touge369"
+          "artist": "touge369",
+          "printedText": "[On Play] If your Leader is [Kouzuki Oden], play 1 {The Akazaya Nine} type Character card with a cost of 3 or less from your hand.\n[DON!! x1] [When Attacking] [Once Per Turn] Set 1 of your {The Akazaya Nine} type Character cards with a cost of 3 or less as active."
         },
         {
           "id": "OP01-040~ja",
@@ -6582,6 +7031,17 @@
         "Land of Wano",
         "Kouzuki Clan"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] ➀ (You may rest the specified number of DON!! cards in your cost area) You may rest this Character: Look at 5 cards from the top of your deck; reveal up to 1 {Land of Wano} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+        },
+        "ja": {
+          "effect": "【起動メイン】①(コストエリアのドン‼を指定の数レストにできる)，このキャラをレストにできる：自分のデッキの上から5枚を見て、特徴《ワノ国》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
+      ],
       "printings": [
         {
           "id": "OP01-041",
@@ -6605,7 +7065,8 @@
             "name": "Kouzuki Momonosuke",
             "match": "image-only-candidate",
             "distance": 3
-          }
+          },
+          "printedText": "[Activate: Main] ➀ (You may rest the specified number of DON!! cards in your cost area) You may rest this Character: Look at 5 cards from the top of your deck; reveal 1 {Land of Wano} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order."
         },
         {
           "id": "OP01-041_p1",
@@ -6909,6 +7370,17 @@
         "Land of Wano",
         "Kouzuki Clan"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] ③ (You may rest the specified number of DON!! cards in your cost area.): If your Leader is [Kouzuki Oden], set up to 1 of your {Land of Wano} type Character cards with a cost of 3 or less as active."
+        },
+        "ja": {
+          "effect": "【登場時】③(コストエリアのドン‼を指定の数レストにできる)：自分のリーダーが「光月おでん」の場合、自分のコスト3以下の特徴《ワノ国》を持つキャラ1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP01-042",
@@ -6932,7 +7404,8 @@
             "name": "Komurasaki",
             "match": "image-only-candidate",
             "distance": 6
-          }
+          },
+          "printedText": "[On Play] ③ (You may rest the specified number of DON!! cards in your cost area.): If your Leader is [Kouzuki Oden], set 1 of your {Land of Wano} type Character cards with a cost of 3 or less as active."
         },
         {
           "id": "OP01-042~ja",
@@ -7039,6 +7512,18 @@
       "types": [
         "Heart Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] If you don't have [Penguin], play up to 1 [Penguin] from your hand."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】自分の「ペンギン」がいない場合、自分の手札から「ペンギン」1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP01-044",
@@ -7063,7 +7548,8 @@
             "match": "image-only-candidate",
             "distance": 3
           },
-          "artist": "Misa Matoki"
+          "artist": "Misa Matoki",
+          "printedText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] If you don't have [Penguin], play 1 [Penguin] from your hand."
         },
         {
           "id": "OP01-044~ja",
@@ -7171,6 +7657,18 @@
         "Land of Wano",
         "The Akazaya Nine"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] If your Leader is [Kouzuki Oden], set up to 2 of your DON!! cards as active."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【アタック時】自分のリーダーが「光月おでん」の場合、自分のドン‼2枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP01-046",
@@ -7236,6 +7734,18 @@
         "Supernovas",
         "Heart Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] You may return 1 Character to your hand: Play up to 1 Character card with a cost of 3 or less from your hand."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】自分のキャラ1枚を持ち主の手札に戻すことができる：自分の手札からコスト3以下のキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP01-047",
@@ -7259,7 +7769,8 @@
             "name": "Trafalgar Law (047)",
             "match": "image",
             "distance": 7
-          }
+          },
+          "printedText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] You may return 1 Character to your hand: Play 1 Character card with a cost of 3 or less from your hand."
         },
         {
           "id": "OP01-047_p1",
@@ -7287,7 +7798,8 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "Makitoshi"
+          "artist": "Makitoshi",
+          "printedText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] You may return 1 Character to your hand: Play 1 Character card with a cost of 3 or less from your hand."
         },
         {
           "id": "OP01-047_p2",
@@ -7456,6 +7968,17 @@
         "Land of Wano",
         "The Akazaya Nine"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Rest up to 1 of your opponent's Characters with a cost of 3 or less."
+        },
+        "ja": {
+          "effect": "【登場時】相手のコスト3以下のキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP01-048",
@@ -7480,7 +8003,8 @@
             "match": "image",
             "distance": 8
           },
-          "artist": "TAPIOCA"
+          "artist": "TAPIOCA",
+          "printedText": "[On Play] Rest 1 of your opponent's Characters with a cost of 3 or less."
         },
         {
           "id": "OP01-048_p1",
@@ -7511,7 +8035,8 @@
               "category": "retail"
             }
           ],
-          "artist": "TAPIOCA"
+          "artist": "TAPIOCA",
+          "printedText": "[On Play] Rest 1 of your opponent's Characters with a cost of 3 or less."
         },
         {
           "id": "OP01-048~ja",
@@ -7570,6 +8095,18 @@
         "Minks",
         "Heart Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] Play up to 1 {Heart Pirates} type Character card other than [Bepo] with a cost of 4 or less from your hand."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【アタック時】自分の手札からコスト4以下の「ベポ」以外の特徴《ハートの海賊団》を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP01-049",
@@ -7594,7 +8131,8 @@
             "match": "image-only-candidate",
             "distance": 5
           },
-          "artist": "TAPIOCA"
+          "artist": "TAPIOCA",
+          "printedText": "[DON!! x1] [When Attacking] Play 1 {Heart Pirates} type card other than [Bepo] with a cost of 4 or less from your hand."
         },
         {
           "id": "OP01-049~ja",
@@ -7636,6 +8174,18 @@
       "types": [
         "Heart Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] If you don't have [Shachi], play up to 1 [Shachi] from your hand."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】自分の「シャチ」がいない場合、自分の手札から「シャチ」1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP01-050",
@@ -7660,7 +8210,8 @@
             "match": "image-only-candidate",
             "distance": 7
           },
-          "artist": "Misa Matoki"
+          "artist": "Misa Matoki",
+          "printedText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] If you don't have [Shachi], play 1 [Shachi] from your hand."
         },
         {
           "id": "OP01-050~ja",
@@ -7702,6 +8253,20 @@
         "Supernovas",
         "Kid Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [Opponent's Turn] If this Character is rested, your opponent cannot attack any card other than the Character [Eustass\"Captain\"Kid].\n[Activate: Main] [Once Per Turn] You may rest this Character: Play up to 1 Character card with a cost of 3 or less from your hand."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【相手のターン中】このキャラがレストの場合、相手はキャラの「ユースタス・キッド」以外にアタックできない。\n【起動メイン】【ターン1回】このキャラをレストにできる：自分の手札からコスト3以下のキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "DON!! x",
+        "Once Per Turn",
+        "Opponent's Turn"
+      ],
       "printings": [
         {
           "id": "OP01-051",
@@ -7725,7 +8290,8 @@
             "name": "Eustass\"Captain\"Kid",
             "match": "image",
             "distance": 5
-          }
+          },
+          "printedText": "[DON!! x1] [Opponent's Turn] If this Character is rested, your opponent cannot attack any Character other than [Eustass\"Captain\"Kid].\n[Activate: Main] [Once Per Turn] You may rest this Character: Play 1 Character card with a cost of 3 or less from your hand."
         },
         {
           "id": "OP01-051_p1",
@@ -7753,7 +8319,8 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "Makitoshi"
+          "artist": "Makitoshi",
+          "printedText": "[DON!! x1] [Opponent's Turn] If this Character is rested, your opponent cannot attack any Character other than [Eustass\"Captain\"Kid].\n[Activate: Main] [Once Per Turn] You may rest this Character: Play 1 Character card with a cost of 3 or less from your hand."
         },
         {
           "id": "OP01-051_p2",
@@ -7919,6 +8486,18 @@
       "types": [
         "Land of Wano",
         "The Akazaya Nine"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[When Attacking] [Once Per Turn] If you have 2 or more rested Characters, draw 1 card."
+        },
+        "ja": {
+          "effect": "【アタック時】【ターン1回】自分のレストのキャラが2枚以上いる場合、カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "Once Per Turn",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -8281,6 +8860,17 @@
         "Navy",
         "Drake Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] K.O. up to 1 of your opponent's rested Characters with a cost of 4 or less."
+        },
+        "ja": {
+          "effect": "【登場時】相手のレストのコスト4以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP01-054",
@@ -8305,7 +8895,8 @@
             "match": "image-only-candidate",
             "distance": 5
           },
-          "artist": "BISAI"
+          "artist": "BISAI",
+          "printedText": "[On Play] K.O. 1 of your opponent's rested Characters with a cost of 4 or less."
         },
         {
           "id": "OP01-054~ja",
@@ -8342,6 +8933,17 @@
       "types": [
         "Land of Wano",
         "Kouzuki Clan"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] You may rest 2 of your Characters: Draw 2 cards."
+        },
+        "ja": {
+          "effect": "【メイン】自分のキャラ2枚をレストにできる：カード2枚を引く。"
+        }
+      },
+      "keywords": [
+        "Main"
       ],
       "printings": [
         {
@@ -8505,6 +9107,17 @@
         "Supernovas",
         "Hawkins Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] K.O. up to 2 of your opponent's rested Characters with a cost of 5 or less."
+        },
+        "ja": {
+          "effect": "【メイン】相手のレストのコスト5以下のキャラ2枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Main"
+      ],
       "printings": [
         {
           "id": "OP01-056",
@@ -8528,7 +9141,8 @@
             "name": "Demon Face",
             "match": "image-only-candidate",
             "distance": 2
-          }
+          },
+          "printedText": "[Main] K.O. 2 of your opponent's rested Characters with a cost of 5 or less."
         },
         {
           "id": "OP01-056~ja",
@@ -8566,6 +9180,20 @@
         "Land of Wano",
         "Kouzuki Clan"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your Leader or Character cards gains +2000 power during this battle. Then, set up to 1 of your Characters as active.",
+          "trigger": "[Trigger] K.O. up to 1 of your opponent's rested Characters with a cost of 4 or less."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+2000。その後、自分のキャラ1枚までを、アクティブにする。",
+          "trigger": "【トリガー】相手のレストのコスト4以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP01-057",
@@ -8589,7 +9217,8 @@
             "name": "Paradise Waterfall",
             "match": "image-only-candidate",
             "distance": 5
-          }
+          },
+          "printedText": "[Counter] Your Leader or 1 of your Characters gains +2000 power during this battle. Then, set 1 of your Characters as active.\n[Trigger] K.O. 1 of your opponent's rested Characters with a cost of 4 or less."
         },
         {
           "id": "OP01-057_p1",
@@ -8670,6 +9299,20 @@
         "Supernovas",
         "Kid Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your Leader or Character cards gains +4000 power during this battle. Then, rest up to 1 of your opponent's Characters with a cost of 4 or less.",
+          "trigger": "[Trigger] Rest up to 1 of your opponent's Characters."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。その後、相手のコスト4以下のキャラ1枚までを、レストにする。",
+          "trigger": "【トリガー】相手のキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP01-058",
@@ -8693,7 +9336,8 @@
             "name": "Punk Gibson",
             "match": "image-only-candidate",
             "distance": 6
-          }
+          },
+          "printedText": "[Counter] Your Leader or 1 of your Characters gains +4000 power during this battle. Then, rest 1 of your opponent's Characters with a cost of 4 or less.\n[Trigger] Rest 1 of your opponent's Characters."
         },
         {
           "id": "OP01-058~ja",
@@ -8730,6 +9374,17 @@
       "types": [
         "Land of Wano"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] You may trash 1 {Land of Wano} type card from your hand: Set up to 1 of your {Land of Wano} type Character cards with a cost of 3 or less as active."
+        },
+        "ja": {
+          "effect": "【メイン】自分の手札から特徴《ワノ国》を持つカード1枚を捨てることができる：自分のコスト3以下の特徴《ワノ国》を持つキャラ1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "Main"
+      ],
       "printings": [
         {
           "id": "OP01-059",
@@ -8753,7 +9408,8 @@
             "name": "BE-BENG!!",
             "match": "image-only-candidate",
             "distance": 12
-          }
+          },
+          "printedText": "[Main] You may trash 1 {Land of Wano} type card from your hand: Set 1 of your {Land of Wano} type Character cards with a cost of 3 or less as active."
         },
         {
           "id": "OP01-059~ja",
@@ -8794,6 +9450,18 @@
       "types": [
         "The Seven Warlords of the Sea",
         "Donquixote Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x2] [When Attacking] ➀ (You may rest the specified number of DON!! cards in your cost area.): Reveal 1 card from the top of your deck. If that card is a {The Seven Warlords of the Sea} type Character card with a cost of 4 or less, you may play that card rested."
+        },
+        "ja": {
+          "effect": "【ドン‼×2】【アタック時】①(コストエリアのドン‼を指定の数レストにできる)：自分のデッキの一番上を公開し、そのカードがコスト4以下の特徴《王下七武海》を持つキャラカードの場合、レストで登場させてもよい。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -8945,6 +9613,19 @@
         "The Four Emperors",
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [Your Turn] [Once Per Turn] When your opponent's Character is K.O.'d, add up to 1 DON!! card from your DON!! deck and set it as active."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【自分のターン中】【ターン1回】相手のキャラがKOされた時、ドン‼デッキからドン‼1枚までを、アクティブで追加する。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "Once Per Turn",
+        "Your Turn"
+      ],
       "printings": [
         {
           "id": "OP01-061",
@@ -8968,7 +9649,8 @@
             "name": "Kaido (061)",
             "match": "image",
             "distance": 8
-          }
+          },
+          "printedText": "[DON!! x1] [Your Turn] [Once Per Turn] When your opponent's Character is K.O.'d, add 1 card from your DON!! deck and set it as active."
         },
         {
           "id": "OP01-061_p1",
@@ -8995,7 +9677,8 @@
           },
           "treatments": [
             "parallel"
-          ]
+          ],
+          "printedText": "[DON!! x1] [Your Turn] [Once Per Turn] When your opponent's Character is K.O.'d, add 1 card from your DON!! deck and set it as active."
         },
         {
           "id": "OP01-061~ja",
@@ -9053,6 +9736,17 @@
       "types": [
         "The Seven Warlords of the Sea",
         "Baroque Works"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] When you activate an Event, you may draw 1 card if you have 4 or less cards in your hand and haven't drawn a card using this Leader's effect during this turn."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】自分がイベントを発動した時、自分の手札が4枚以下でかつ、このターン中、このリーダーの効果でカードを引いていない場合、カード1枚を引くことができる。"
+        }
+      },
+      "keywords": [
+        "DON!! x"
       ],
       "printings": [
         {
@@ -9163,6 +9857,18 @@
         "Fish-Man",
         "Arlong Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [Activate: Main] You may rest this Character: Choose 1 card from your opponent's hand; your opponent reveals that card. If the revealed card is an Event, place up to 1 card from your opponent's Life area at the bottom of the owner's deck."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【起動メイン】このキャラをレストにできる：相手の手札1枚を選び、公開する。公開したカードがイベントの場合、相手のライフ1枚までを、持ち主のデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "DON!! x"
+      ],
       "printings": [
         {
           "id": "OP01-063",
@@ -9187,7 +9893,8 @@
             "match": "image-only-candidate",
             "distance": 6
           },
-          "artist": "Anderson"
+          "artist": "Anderson",
+          "printedText": "[DON!! x1] [Activate: Main] You may rest this Character: Choose 1 card from your opponent's hand; your opponent reveals that card. If the revealed card is an Event, place 1 card from your opponent's Life area at the bottom of the owner's deck."
         },
         {
           "id": "OP01-063~ja",
@@ -9229,6 +9936,18 @@
       "types": [
         "Buggy Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] You may trash 1 card from your hand: Return up to 1 of your opponent's Characters with a cost of 3 or less to the owner's hand."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【アタック時】自分の手札1枚を捨てることができる：相手のコスト3以下のキャラ1枚までを、持ち主の手札に戻す。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP01-064",
@@ -9253,7 +9972,8 @@
             "match": "image",
             "distance": 1
           },
-          "artist": "Hashimoto Q"
+          "artist": "Hashimoto Q",
+          "printedText": "[DON!! x1] [When Attacking] You may trash 1 card from your hand: Return 1 of your opponent's Characters with a cost of 3 or less to the owner's hand."
         },
         {
           "id": "OP01-064_p1",
@@ -9284,7 +10004,8 @@
               "category": "retail"
             }
           ],
-          "artist": "Hashimoto Q"
+          "artist": "Hashimoto Q",
+          "printedText": "[DON!! x1] [When Attacking] You may trash 1 card from your hand: Return 1 of your opponent's Characters with a cost of 3 or less to the owner's hand."
         },
         {
           "id": "OP01-064~ja",
@@ -9477,6 +10198,18 @@
         "The Seven Warlords of the Sea",
         "Baroque Works"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Banish] (When this card deals damage, the target card is trashed without activating its Trigger.)\n[DON!! x1] Give blue Events in your hand −1 cost."
+        },
+        "ja": {
+          "effect": "【バニッシュ】(このカードがダメージを与えた場合、トリガーは発動せずそのカードはトラッシュに置かれる)\n【ドン‼×1】自分の手札の青のイベントを、コスト-1。"
+        }
+      },
+      "keywords": [
+        "Banish",
+        "DON!! x"
+      ],
       "printings": [
         {
           "id": "OP01-067",
@@ -9587,6 +10320,18 @@
         "The Seven Warlords of the Sea",
         "Thriller Bark Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] This Character gains [Double Attack] if you have 5 or more cards in your hand.\n(This card deals 2 damage.)"
+        },
+        "ja": {
+          "effect": "【自分のターン中】自分の手札が5枚以上の場合、このキャラは、【ダブルアタック】を得る。\n(このカードが与えるダメージは2になる)"
+        }
+      },
+      "keywords": [
+        "Double Attack",
+        "Your Turn"
+      ],
       "printings": [
         {
           "id": "OP01-068",
@@ -9656,6 +10401,17 @@
         "Scientist",
         "Punk Hazard"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On K.O.] Play up to 1 [Smiley] from your deck, then shuffle your deck."
+        },
+        "ja": {
+          "effect": "【KO時】自分のデッキから「スマイリー」1枚までを、登場させ、デッキをシャッフルする。"
+        }
+      },
+      "keywords": [
+        "On K.O."
+      ],
       "printings": [
         {
           "id": "OP01-069",
@@ -9680,7 +10436,8 @@
             "match": "image-only-candidate",
             "distance": 5
           },
-          "artist": "Moopic"
+          "artist": "Moopic",
+          "printedText": "[On K.O.] Play 1 [Smiley] from your deck, then shuffle your deck."
         },
         {
           "id": "OP01-069~ja",
@@ -9721,6 +10478,17 @@
       "types": [
         "The Seven Warlords of the Sea"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Place up to 1 Character with a cost of 7 or less at the bottom of the owner's deck."
+        },
+        "ja": {
+          "effect": "【登場時】コスト7以下のキャラ1枚までを、持ち主のデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP01-070",
@@ -9745,7 +10513,8 @@
             "match": "image",
             "distance": 4
           },
-          "artist": "Nijihayashi"
+          "artist": "Nijihayashi",
+          "printedText": "[On Play] Place 1 Character with a cost of 7 or less at the bottom of the owner's deck."
         },
         {
           "id": "OP01-070_p1",
@@ -9773,7 +10542,8 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "AKIRA EGAWA"
+          "artist": "AKIRA EGAWA",
+          "printedText": "[On Play] Place 1 Character with a cost of 7 or less at the bottom of the owner's deck."
         },
         {
           "id": "OP01-070_p2",
@@ -9957,6 +10727,20 @@
         "Fish-Man",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Place up to 1 Character with a cost of 3 or less at the bottom of the owner's deck.",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【登場時】コスト3以下のキャラ1枚までを、持ち主のデッキの下に置く。",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP01-071",
@@ -9981,7 +10765,8 @@
             "match": "image-only-candidate",
             "distance": 4
           },
-          "artist": "BISAI"
+          "artist": "BISAI",
+          "printedText": "[On Play] Place 1 Character with a cost of 3 or less at the bottom of the owner's deck.\n[Trigger] Play this card."
         },
         {
           "id": "OP01-071~ja",
@@ -10023,6 +10808,18 @@
       "types": [
         "Biological Weapon",
         "Punk Hazard"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [Your Turn] This Character gains +1000 power for every card in your hand."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【自分のターン中】自分の手札1枚につき、このキャラはパワー+1000。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "Your Turn"
       ],
       "printings": [
         {
@@ -10090,6 +10887,18 @@
       "types": [
         "The Seven Warlords of the Sea",
         "Donquixote Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] Look at 5 cards from the top of your deck and place them at the top or bottom of the deck in any order."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】自分のデッキの上から5枚を見て、好きな順番に並び変え、デッキの上か下に置く。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
       ],
       "printings": [
         {
@@ -10314,6 +11123,18 @@
         "The Seven Warlords of the Sea",
         "Revolutionary Army"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On K.O.] Play up to 1 [Pacifista] with a cost of 4 or less from your hand."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【KO時】自分の手札からコスト4以下の「パシフィスタ」1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On K.O."
+      ],
       "printings": [
         {
           "id": "OP01-074",
@@ -10338,7 +11159,8 @@
             "match": "image-only-candidate",
             "distance": 4
           },
-          "artist": "Moopic"
+          "artist": "Moopic",
+          "printedText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On K.O.] Play 1 [Pacifista] with a cost of 4 or less from your hand."
         },
         {
           "id": "OP01-074~ja",
@@ -10379,6 +11201,17 @@
       "types": [
         "Biological Weapon",
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "Under the rules of this game, you may have any number of this card in your deck.\n[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "ルール上、このカードはデッキに何枚でも入れる事ができる。\n【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
       ],
       "printings": [
         {
@@ -10539,6 +11372,17 @@
       ],
       "types": [
         "Thriller Bark Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at 5 cards from the top of your deck and place them at the top or bottom of the deck in any order."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から5枚を見て、好きな順番に並び変え、デッキの上か下に置く。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -10837,6 +11681,20 @@
         "The Seven Warlords of the Sea",
         "Kuja Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[DON!! x1] [When Attacking]/[On Block] Draw 1 card if you have 5 or less cards in your hand."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【ドン‼×1】【アタック時】/【ブロック時】自分の手札が5枚以下の場合、カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "DON!! x",
+        "On Block",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP01-078",
@@ -11076,6 +11934,18 @@
       "types": [
         "Baroque Works"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On K.O.] If your Leader has the {Baroque Works} type, add up to 1 Event from your trash to your hand."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【KO時】自分のリーダーが特徴《B・W》を持つ場合、自分のトラッシュのイベント1枚までを、手札に加える。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On K.O."
+      ],
       "printings": [
         {
           "id": "OP01-079",
@@ -11100,7 +11970,8 @@
             "match": "image-only-candidate",
             "distance": 6
           },
-          "artist": "Mutsumi Sasaki"
+          "artist": "Mutsumi Sasaki",
+          "printedText": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On K.O.] If your Leader has the {Baroque Works} type, add 1 Event from your trash to your hand."
         },
         {
           "id": "OP01-079~tcg483103",
@@ -11169,6 +12040,17 @@
       ],
       "types": [
         "Baroque Works"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On K.O.] Draw 1 card."
+        },
+        "ja": {
+          "effect": "【KO時】カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "On K.O."
       ],
       "printings": [
         {
@@ -11303,6 +12185,17 @@
         "Donquixote Pirates",
         "Punk Hazard"
       ],
+      "texts": {
+        "en": {
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP01-082",
@@ -11368,6 +12261,18 @@
       ],
       "types": [
         "Baroque Works"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [Your Turn] If your Leader has the {Baroque Works} type, this Character gains +1000 power for every 2 Events in your trash."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【自分のターン中】自分のリーダーが特徴《B・W》を持つ場合、自分のトラッシュにあるイベント2枚につき、このキャラはパワー+1000。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "Your Turn"
       ],
       "printings": [
         {
@@ -11435,6 +12340,18 @@
       "types": [
         "Baroque Works"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] Look at 5 cards from the top of your deck; reveal up to 1 {Baroque Works} type Event card and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【アタック時】自分のデッキの上から5枚を見て、特徴《B・W》を持つイベント1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP01-084",
@@ -11459,7 +12376,8 @@
             "match": "image-only-candidate",
             "distance": 9
           },
-          "artist": "BISAI"
+          "artist": "BISAI",
+          "printedText": "[DON!! x1] [When Attacking] Look at 5 cards from the top of your deck; reveal 1 {Baroque Works} type Event card and add it to your hand. Then, place the rest at the bottom of your deck in any order."
         },
         {
           "id": "OP01-084~tcg510707",
@@ -11533,6 +12451,17 @@
       "types": [
         "Baroque Works"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If your Leader has the {Baroque Works} type, select up to 1 of your opponent's Characters with a cost of 4 or less. The selected Character cannot attack until the end of your opponent's next turn."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダーが特徴《B・W》を持つ場合、相手のコスト4以下のキャラ1枚までを選ぶ。次の相手のターン終了時まで、選んだキャラはアタックできない。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP01-085",
@@ -11557,7 +12486,8 @@
             "match": "image-only-candidate",
             "distance": 4
           },
-          "artist": "Kaito Shibano"
+          "artist": "Kaito Shibano",
+          "printedText": "[On Play] If your Leader has the {Baroque Works} type, select 1 of your opponent's Characters with a cost of 4 or less. The selected Character cannot attack until the end of your opponent's next turn."
         },
         {
           "id": "OP01-085~ja",
@@ -11595,6 +12525,20 @@
         "The Seven Warlords of the Sea",
         "Donquixote Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your Leader or Character cards gains +4000 power during this battle. Then, return up to 1 active Character with a cost of 3 or less to the owner's hand.",
+          "trigger": "[Trigger] Return up to 1 Character with a cost of 4 or less to the owner's hand."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。その後、アクティブのコスト3以下のキャラ1枚までを、持ち主の手札に戻す。",
+          "trigger": "【トリガー】コスト4以下のキャラ1枚までを、持ち主の手札に戻す。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP01-086",
@@ -11619,7 +12563,8 @@
             "name": "Overheat",
             "match": "image-only-candidate",
             "distance": 4
-          }
+          },
+          "printedText": "[Counter] Your Leader or 1 of your Characters gains +4000 power during this battle. Then, return 1 active Character with a cost of 3 or less to the owner's hand.\n[Trigger] Return 1 card with a cost of 4 or less to the owner's hand."
         },
         {
           "id": "OP01-086_r1",
@@ -11681,6 +12626,20 @@
       "types": [
         "Baroque Works"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Play up to 1 {Baroque Works} type Character card with a cost of 3 or less from your hand.",
+          "trigger": "[Trigger] Activate this card's [Counter] effect."
+        },
+        "ja": {
+          "effect": "【カウンター】自分の手札からコスト3以下の特徴《B・W》を持つキャラカード1枚までを、登場させる。",
+          "trigger": "【トリガー】このカードの【カウンター】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP01-087",
@@ -11704,7 +12663,8 @@
             "name": "Officer Agents",
             "match": "image-only-candidate",
             "distance": 14
-          }
+          },
+          "printedText": "[Counter] Play 1 {Baroque Works} type card with a cost of 3 or less from your hand.\n[Trigger] Activate this card's [Counter] effect."
         },
         {
           "id": "OP01-087~ja",
@@ -11742,6 +12702,20 @@
         "The Seven Warlords of the Sea",
         "Baroque Works"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your Leader or Character cards gains +2000 power during this battle. Then, look at 3 cards from the top of your deck and place them at the top or bottom of the deck in any order.",
+          "trigger": "[Trigger] Draw 2 cards and trash 1 card from your hand."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+2000。その後、自分のデッキの上から3枚を見て、好きな順番に並び変え、デッキの上か下に置く。",
+          "trigger": "【トリガー】カード2枚を引き、自分の手札1枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP01-088",
@@ -11765,7 +12739,8 @@
             "name": "Desert Spada",
             "match": "image-only-candidate",
             "distance": 3
-          }
+          },
+          "printedText": "[Counter] Your Leader or 1 of your Characters gains +2000 power during this battle. Then, look at 3 cards from the top of your deck and place them at the top or bottom of the deck in any order.\n[Trigger] Draw 2 cards and trash 1 card from your hand."
         },
         {
           "id": "OP01-088~ja",
@@ -11803,6 +12778,17 @@
         "The Seven Warlords of the Sea",
         "Baroque Works"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] If your Leader has the {The Seven Warlords of the Sea} type, return up to 1 Character with a cost of 5 or less to the owner's hand."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のリーダーが特徴《王下七武海》を持つ場合、コスト5以下のキャラ1枚までを、持ち主の手札に戻す。"
+        }
+      },
+      "keywords": [
+        "Counter"
+      ],
       "printings": [
         {
           "id": "OP01-089",
@@ -11826,7 +12812,8 @@
             "name": "Crescent Cutlass",
             "match": "image-only-candidate",
             "distance": 5
-          }
+          },
+          "printedText": "[Counter] If your Leader has the {The Seven Warlords of the Sea} type, return 1 Character with a cost of 5 or less to the owner's hand."
         },
         {
           "id": "OP01-089~ja",
@@ -11863,6 +12850,17 @@
       "types": [
         "Baroque Works"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Look at 5 cards from the top of your deck; reveal up to 1 {Baroque Works} type card other than [Baroque Works] and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+        },
+        "ja": {
+          "effect": "【メイン】自分のデッキの上から5枚を見て、「バロックワークス」以外の特徴《B・W》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "Main"
+      ],
       "printings": [
         {
           "id": "OP01-090",
@@ -11886,7 +12884,8 @@
             "name": "Baroque Works",
             "match": "image-only-candidate",
             "distance": 0
-          }
+          },
+          "printedText": "[Main] Look at 5 cards from the top of your deck; reveal 1 {Baroque Works} type card other than [Baroque Works] and add it to your hand. Then, place the rest at the bottom of your deck in any order."
         },
         {
           "id": "OP01-090~ja",
@@ -11926,6 +12925,17 @@
       ],
       "types": [
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] If you have 10 DON!! cards on your field, give all of your opponent's Characters −1000 power."
+        },
+        "ja": {
+          "effect": "【自分のターン中】自分の場にドン‼が10枚ある場合、相手のキャラすべてを、パワー-1000。"
+        }
+      },
+      "keywords": [
+        "Your Turn"
       ],
       "printings": [
         {
@@ -12100,6 +13110,17 @@
       "types": [
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] ① (You may rest the specified number of DON!! cards in your cost area.): Add up to 1 DON!! card from your DON!! deck and rest it."
+        },
+        "ja": {
+          "effect": "【登場時】①(コストエリアのドン‼を指定の数レストにできる)：ドン‼デッキからドン‼1枚までを、レストで追加する。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP01-093",
@@ -12124,7 +13145,8 @@
             "match": "image",
             "distance": 5
           },
-          "artist": "Hagane Tsurugi"
+          "artist": "Hagane Tsurugi",
+          "printedText": "[On Play] ① (You may rest the specified number of DON!! cards in your cost area.): Add 1 card from your DON!! deck and rest it."
         },
         {
           "id": "OP01-093_p1",
@@ -12152,7 +13174,8 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "NIJIMAARC"
+          "artist": "NIJIMAARC",
+          "printedText": "[On Play] ① (You may rest the specified number of DON!! cards in your cost area.): Add 1 card from your DON!! deck and rest it."
         },
         {
           "id": "OP01-093~tcg483104",
@@ -12237,6 +13260,18 @@
       "types": [
         "The Four Emperors",
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −6 (You may return the specified number of DON!! cards from your field to your DON!! deck.): If your Leader has the {Animal Kingdom Pirates} type, K.O. all Characters other than this Character."
+        },
+        "ja": {
+          "effect": "【登場時】ドン‼-6(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：自分のリーダーが特徴《百獣海賊団》を持つ場合、このキャラ以外のキャラすべてを、KOする。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play"
       ],
       "printings": [
         {
@@ -12385,6 +13420,17 @@
       "types": [
         "Land of Wano"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Draw 1 card if you have 8 or more DON!! cards on your field."
+        },
+        "ja": {
+          "effect": "【登場時】自分の場にドン‼が8枚以上ある場合、カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP01-095",
@@ -12450,6 +13496,18 @@
       "types": [
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −2 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. up to 1 of your opponent's Characters with a cost of 3 or less and up to 1 of your opponent's Characters with a cost of 2 or less."
+        },
+        "ja": {
+          "effect": "【登場時】ドン‼-2(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手のコスト3以下のキャラ1枚までと、相手のコスト2以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP01-096",
@@ -12474,7 +13532,8 @@
             "match": "image",
             "distance": 2
           },
-          "artist": "DAI-XT."
+          "artist": "DAI-XT.",
+          "printedText": "[On Play] DON!! −2 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. 1 of your opponent's Characters with a cost of 3 or less and 1 of your opponent's Characters with a cost of 2 or less."
         },
         {
           "id": "OP01-096_p1",
@@ -12502,7 +13561,8 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "DAI-XT."
+          "artist": "DAI-XT.",
+          "printedText": "[On Play] DON!! −2 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. 1 of your opponent's Characters with a cost of 3 or less and 1 of your opponent's Characters with a cost of 2 or less."
         },
         {
           "id": "OP01-096~ja",
@@ -12560,6 +13620,19 @@
       "types": [
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): This Character gains [Rush] during this turn. Then, give up to 1 of your opponent's Characters −2000 power during this turn.\n(This card can attack on the turn in which it is played.)"
+        },
+        "ja": {
+          "effect": "【登場時】ドン‼-1(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：このキャラは、このターン中、【速攻】を得る。その後、相手のキャラ1枚までを、このターン中、パワー-2000。\n(このカードは登場したターンにアタックできる)"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play",
+        "Rush"
+      ],
       "printings": [
         {
           "id": "OP01-097",
@@ -12584,7 +13657,8 @@
             "match": "image",
             "distance": 5
           },
-          "artist": "Misa Tsutsui"
+          "artist": "Misa Tsutsui",
+          "printedText": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): This Character gains [Rush] during this turn. Give 1 of your opponent's Characters −2000 power during this turn.\n(This card can attack on the turn in which it is played.)"
         },
         {
           "id": "OP01-097_p1",
@@ -12612,7 +13686,8 @@
           "treatments": [
             "parallel"
           ],
-          "artist": "Yuu Shimotsuki"
+          "artist": "Yuu Shimotsuki",
+          "printedText": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): This Character gains [Rush] during this turn. Give 1 of your opponent's Characters −2000 power during this turn.\n(This card can attack on the turn in which it is played.)"
         },
         {
           "id": "OP01-097~ja",
@@ -12671,6 +13746,17 @@
         "Land of Wano",
         "Kurozumi Clan"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Reveal up to 1 [Artificial Devil Fruit SMILE] from your deck and add it to your hand. Then, shuffle your deck."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキから「人造悪魔の実SMILE」1枚までを公開し、手札に加え、デッキをシャッフルする。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "OP01-098",
@@ -12695,7 +13781,8 @@
             "match": "image-only-candidate",
             "distance": 5
           },
-          "artist": "HISASHI HUJIWARA"
+          "artist": "HISASHI HUJIWARA",
+          "printedText": "[On Play] Reveal 1 [Artificial Devil Fruit SMILE] from your deck and add it to your hand. Then, shuffle your deck."
         },
         {
           "id": "OP01-098~ja",
@@ -12738,6 +13825,14 @@
         "Land of Wano",
         "Kurozumi Clan"
       ],
+      "texts": {
+        "en": {
+          "effect": "{Kurozumi Clan} type Characters other than your [Kurozumi Semimaru] cannot be K.O.'d in battle."
+        },
+        "ja": {
+          "effect": "自分の「黒炭せみ丸」以外の特徴《黒炭家》を持つキャラは、バトルでKOされない。"
+        }
+      },
       "printings": [
         {
           "id": "OP01-099",
@@ -12804,6 +13899,17 @@
       "types": [
         "Land of Wano",
         "Kurozumi Clan"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
       ],
       "printings": [
         {
@@ -12899,6 +14005,18 @@
       "types": [
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] You may trash 1 card from your hand: Add up to 1 DON!! card from your DON!! deck and rest it."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【アタック時】自分の手札1枚を捨てることができる：ドン‼デッキからドン‼1枚までをレストで追加する。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "OP01-101",
@@ -12923,7 +14041,8 @@
             "match": "image-only-candidate",
             "distance": 4
           },
-          "artist": "Yamada Rokkaku."
+          "artist": "Yamada Rokkaku.",
+          "printedText": "[DON!! x1] [When Attacking] You may trash 1 card from your hand: Add 1 card from your DON!! deck and rest it."
         },
         {
           "id": "OP01-101_p1",
@@ -13060,6 +14179,18 @@
       ],
       "types": [
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[When Attacking] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Your opponent trashes 1 card from their hand."
+        },
+        "ja": {
+          "effect": "【アタック時】ドン‼-1(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手は自身の手札1枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -13239,6 +14370,17 @@
         "Animal Kingdom Pirates",
         "SMILE"
       ],
+      "texts": {
+        "en": {
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP01-104",
@@ -13305,6 +14447,17 @@
       "types": [
         "Animal Kingdom Pirates",
         "SMILE"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Choose 2 cards from your opponent's hand; your opponent reveals those cards."
+        },
+        "ja": {
+          "effect": "【登場時】相手の手札2枚を選び、公開する。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -13373,6 +14526,20 @@
         "Animal Kingdom Pirates",
         "Hawkins Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Add up to 1 DON!! card from your DON!! deck and rest it.",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【登場時】ドン‼デッキからドン‼1枚までをレストで追加する。",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP01-106",
@@ -13397,7 +14564,8 @@
             "match": "image-only-candidate",
             "distance": 4
           },
-          "artist": "Hatori Kyoka"
+          "artist": "Hatori Kyoka",
+          "printedText": "[On Play] Add 1 card from your DON!! deck and rest it.\n[Trigger] Play this card."
         },
         {
           "id": "OP01-106~ja",
@@ -13508,6 +14676,18 @@
         "Kid Pirates",
         "SMILE"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On K.O.] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. up to 1 of your opponent's Characters with a cost of 5 or less."
+        },
+        "ja": {
+          "effect": "【KO時】ドン‼-1(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手のコスト5以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On K.O."
+      ],
       "printings": [
         {
           "id": "OP01-108",
@@ -13532,7 +14712,8 @@
             "match": "image-only-candidate",
             "distance": 8
           },
-          "artist": "Koushi Rokushiro"
+          "artist": "Koushi Rokushiro",
+          "printedText": "[On K.O.] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. 1 of your opponent's Characters with a cost of 5 or less."
         },
         {
           "id": "OP01-108~tcg503019",
@@ -13617,6 +14798,18 @@
       ],
       "types": [
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [Your Turn] If you have 8 or more DON!! cards on your field, this Character gains +1000 power."
+        },
+        "ja": {
+          "effect": "【ドン‼×1】【自分のターン中】自分の場にドン‼が8枚以上ある場合、このキャラはパワー+1000。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "Your Turn"
       ],
       "printings": [
         {
@@ -13798,6 +14991,19 @@
       "types": [
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Block] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): This Character gains +1000 power during this turn."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【ブロック時】ドン‼-1(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：このターン中、このキャラはパワー+1000。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "DON!! -",
+        "On Block"
+      ],
       "printings": [
         {
           "id": "OP01-111",
@@ -13864,6 +15070,19 @@
       "types": [
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): This Character can also attack your opponent's active Characters during this turn."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】ドン‼-1(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：このキャラは、このターン中、相手のアクティブのキャラにもアタックできる。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "DON!! -",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "OP01-112",
@@ -13888,7 +15107,8 @@
             "match": "image-only-candidate",
             "distance": 2
           },
-          "artist": "Koushi Rokushiro"
+          "artist": "Koushi Rokushiro",
+          "printedText": "[On Play] [Once Per Turn] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): This Character can also attack your opponent's active Characters during this turn."
         },
         {
           "id": "OP01-112~ja",
@@ -13931,6 +15151,17 @@
         "Animal Kingdom Pirates",
         "SMILE"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On K.O.] Add up to 1 DON!! card from your DON!! deck and rest it."
+        },
+        "ja": {
+          "effect": "【KO時】ドン‼デッキからドン‼1枚までをレストで追加する。"
+        }
+      },
+      "keywords": [
+        "On K.O."
+      ],
       "printings": [
         {
           "id": "OP01-113",
@@ -13955,7 +15186,8 @@
             "match": "image-only-candidate",
             "distance": 3
           },
-          "artist": "Misa Tsutsui"
+          "artist": "Misa Tsutsui",
+          "printedText": "[On K.O.] Add 1 card from your DON!! deck and rest it."
         },
         {
           "id": "OP01-113~ja",
@@ -13998,6 +15230,18 @@
         "Navy",
         "Drake Pirates",
         "Animal Kingdom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Your opponent trashes 1 card from their hand."
+        },
+        "ja": {
+          "effect": "【登場時】ドン‼-1(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手は自身の手札1枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play"
       ],
       "printings": [
         {
@@ -14203,6 +15447,20 @@
         "Animal Kingdom Pirates",
         "SMILE"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] K.O. up to 1 of your opponent's Characters with a cost of 2 or less, then add up to 1 DON!! card from your DON!! deck and set it as active.",
+          "trigger": "[Trigger] Activate this card's [Main] effect."
+        },
+        "ja": {
+          "effect": "【メイン】相手のコスト2以下のキャラ1枚までを、KOし、ドン‼デッキからドン‼1枚までをアクティブで追加する。",
+          "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP01-115",
@@ -14226,7 +15484,8 @@
             "name": "Elephant's Marchoo",
             "match": "image-only-candidate",
             "distance": 8
-          }
+          },
+          "printedText": "[Main] K.O. one of your opponent's Characters with a cost of 2 or less, then add 1 DON!! card from your DON!! deck and set it as active.\n[Trigger] Activate this card's [Main] effect."
         },
         {
           "id": "OP01-115~ja",
@@ -14264,6 +15523,20 @@
         "Animal Kingdom Pirates",
         "SMILE"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Look at 5 cards from the top of your deck; play up to 1 {SMILE} type Character card with a cost of 3 or less. Then, place the rest at the bottom of your deck in any order.",
+          "trigger": "[Trigger] Activate this card's [Main] effect."
+        },
+        "ja": {
+          "effect": "【メイン】自分のデッキの上から5枚を見て、コスト3以下の特徴《SMILE》を持つキャラカード1枚までを、登場させる。その後、残りを好きな順番でデッキの下に置く。",
+          "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP01-116",
@@ -14287,7 +15560,8 @@
             "name": "Artificial Devil Fruit SMILE",
             "match": "image-only-candidate",
             "distance": 3
-          }
+          },
+          "printedText": "[Main] Look at 5 cards from the top of your deck; play 1 {SMILE} type Character card with a cost of 3 or less. Then, place the rest at the bottom of your deck in any order.\n[Trigger] Activate this card's [Main] effect."
         },
         {
           "id": "OP01-116~ja",
@@ -14325,6 +15599,18 @@
         "Animal Kingdom Pirates",
         "SMILE"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Rest up to 1 of your opponent's Characters with a cost of 6 or less."
+        },
+        "ja": {
+          "effect": "【メイン】ドン‼-1(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手のコスト6以下のキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "Main"
+      ],
       "printings": [
         {
           "id": "OP01-117",
@@ -14348,7 +15634,8 @@
             "name": "Sheep's Horn",
             "match": "image-only-candidate",
             "distance": 6
-          }
+          },
+          "printedText": "[Main] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Rest 1 of your opponent's Characters with a cost of 6 or less."
         },
         {
           "id": "OP01-117~ja",
@@ -14385,6 +15672,21 @@
       "types": [
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] DON!! −2 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Up to 1 of your Leader or Character cards gains +2000 power during this battle. Then, draw 1 card.",
+          "trigger": "[Trigger] Add up to 1 DON!! card from your DON!! deck and set it as active."
+        },
+        "ja": {
+          "effect": "【カウンター】ドン‼-2(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：自分のリーダーかキャラ1枚までを、このバトル中、パワー+2000。その後、カード1枚を引く。",
+          "trigger": "【トリガー】ドン‼デッキからドン‼1枚までをアクティブで追加する。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "DON!! -",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP01-118",
@@ -14408,7 +15710,8 @@
             "name": "Ulti-Mortar",
             "match": "image-only-candidate",
             "distance": 3
-          }
+          },
+          "printedText": "[Counter] DON!! −2 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Your Leader or 1 of your Characters gains +2000 power during this battle. Then, draw 1 card.\n[Trigger] Add 1 DON!! card from your DON!! deck and set it as active."
         },
         {
           "id": "OP01-118~ja",
@@ -14446,6 +15749,19 @@
         "The Four Emperors",
         "Animal Kingdom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your Leader or Character cards gains +4000 power during this battle. Then, if you have 2 or less Life cards, add up to 1 DON!! card from your DON!! deck and rest it.",
+          "trigger": "[Trigger] Add up to 1 DON!! card from your DON!! deck and set it as active."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。その後、自分のライフが2枚以下の場合、ドン‼デッキからドン‼1枚までをレストで追加する。\n【トリガー】ドン‼デッキからドン‼1枚までをアクティブで追加する。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "OP01-119",
@@ -14469,7 +15785,8 @@
             "name": "Thunder Bagua",
             "match": "image-only-candidate",
             "distance": 4
-          }
+          },
+          "printedText": "[Counter] Your Leader or 1 of your Characters gains +4000 power during this battle. Then, if you have 2 or less Life cards, add 1 DON!! card from your DON!! deck and rest it.\n[Trigger] Add 1 DON!! card from your DON!! deck and set it as active."
         },
         {
           "id": "OP01-119~ja",
@@ -14510,6 +15827,19 @@
       "types": [
         "The Four Emperors",
         "Red-Haired Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Rush] (This card can attack on the turn in which it is played.)\n[When Attacking] Your opponent cannot activate a [Blocker] Character that has 2000 or less power during this battle."
+        },
+        "ja": {
+          "effect": "【速攻】(このカードは登場したターンにアタックできる)\n【アタック時】相手は、このバトル中、パワー2000以下のキャラの【ブロッカー】を発動できない。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "Rush",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -14836,6 +16166,18 @@
       ],
       "types": [
         "Land of Wano"
+      ],
+      "texts": {
+        "en": {
+          "effect": "Also treat this card's name as [Kouzuki Oden] according to the rules.\n[Double Attack] (This card deals 2 damage.)\n[Banish] (When this card deals damage, the target card is trashed without activating its Trigger.)"
+        },
+        "ja": {
+          "effect": "ルール上、このカードはカード名を「光月おでん」としても扱う。\n【ダブルアタック】(このカードが与えるダメージは2になる)\n【バニッシュ】(このカードがダメージを与えた場合、トリガーは発動せずそのカードはトラッシュに置かれる)"
+        }
+      },
+      "keywords": [
+        "Banish",
+        "Double Attack"
       ],
       "printings": [
         {

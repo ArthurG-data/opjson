@@ -102,6 +102,17 @@
         "Dressrosa",
         "Revolutionary Army"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest this Character: Up to 1 of your {Revolutionary Army} type Characters other than [Sabo] gains +2000 power during this turn."
+        },
+        "ja": {
+          "effect": "【起動メイン】このキャラをレストにできる：自分の「サボ」以外の特徴《革命軍》を持つキャラ1枚までを、このターン中、パワー+2000。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
+      ],
       "printings": [
         {
           "id": "EB02-002",
@@ -169,6 +180,19 @@
         "Animal",
         "Drum Kingdom",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x2] [Opponent's Turn] This Character gains +2000 power.\n[On Play] If your Leader has the {Straw Hat Crew} type, give up to 1 rested DON!! card to your Leader or 1 of your Characters."
+        },
+        "ja": {
+          "effect": "【ドン‼×2】【相手のターン中】このキャラのパワー+2000。\n【登場時】自分のリーダーが特徴《麦わらの一味》を持つ場合、自分のリーダーかキャラ1枚にレストのドン!!1枚までを、付与する。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "On Play",
+        "Opponent's Turn"
       ],
       "printings": [
         {
@@ -343,6 +367,18 @@
       "types": [
         "Fake Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] This Character gains +2000 power.\n[Opponent's Turn] Give this Character −2000 power."
+        },
+        "ja": {
+          "effect": "【自分のターン中】このキャラのパワー+2000。\n【相手のターン中】このキャラのパワー-2000。"
+        }
+      },
+      "keywords": [
+        "Opponent's Turn",
+        "Your Turn"
+      ],
       "printings": [
         {
           "id": "EB02-005",
@@ -406,6 +442,19 @@
       ],
       "types": [
         "Land of Wano"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] If your Leader has the {Land of Wano} type or is [Portgas.D.Ace], give up to 1 rested DON!! card to 1 of your Leader. Then, this Character gains [Rush] during this turn."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】自分のリーダーが特徴《ワノ国》を持つか「ポートガス・D・エース」の場合、自分のリーダー1枚にレストのドン‼1枚までを、付与する。その後、このキャラは、このターン中、【速攻】を得る。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Once Per Turn",
+        "Rush"
       ],
       "printings": [
         {
@@ -584,6 +633,20 @@
         "Water Seven",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Up to a total of 3 of your Leader and Character cards gain +1000 power during this turn. Then, K.O. up to 1 of your opponent's Characters with 3000 power or less.",
+          "trigger": "[Trigger] K.O. up to 1 of your opponent's Characters with 4000 power or less."
+        },
+        "ja": {
+          "effect": "【メイン】自分のリーダーとキャラ合計3枚までを、このターン中、パワー+1000。その後、相手のパワー3000以下のキャラ1枚までを、KOする。",
+          "trigger": "【トリガー】相手のパワー4000以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "EB02-007",
@@ -644,6 +707,20 @@
       "types": [
         "Music"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Look at 4 cards from the top of your deck; reveal up to 1 card with a cost of 4 or more and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+          "trigger": "[Trigger] Activate this card's [Main] effect."
+        },
+        "ja": {
+          "effect": "【メイン】自分のデッキの上から4枚を見て、コスト4以上のカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。",
+          "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "EB02-008",
@@ -703,6 +780,17 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest this Stage: Give up to 1 of your currently given DON!! cards to 1 of your {Straw Hat Crew} type Characters."
+        },
+        "ja": {
+          "effect": "【起動メイン】このステージをレストにできる：自分の付与されているドン‼1枚までを、自分の特徴《麦わらの一味》を持つキャラ1枚に付与する。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
       ],
       "printings": [
         {
@@ -769,6 +857,19 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] DON!! −2: If the only Characters on your field are {Straw Hat Crew} type Characters, set up to 2 of your DON!! cards as active. Then, this Leader gains +1000 power until the end of your opponent's next turn."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】ドン‼-2：自分の場のキャラが特徴《麦わらの一味》を持つキャラのみの場合、自分のドン‼2枚までをアクティブにする。その後、このリーダーは、次の相手のターン終了時まで、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "DON!! -",
+        "Once Per Turn"
       ],
       "printings": [
         {
@@ -992,6 +1093,17 @@
         "East Blue",
         "Arlong Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If your Leader has the {Fish-Man} or {East Blue} type, give up to 1 rested DON!! card to 1 of your Leader. Then, up to 1 of your opponent's Characters with a cost of 5 or less cannot be rested until the end of your opponent's next turn."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダーが特徴《魚人族》か《東の海》を持つ場合、自分のリーダー1枚にレストのドン‼1枚までを、付与する。その後、相手のコスト5以下のキャラ1枚までは、次の相手のターン終了時まで、レストにできない。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "EB02-011",
@@ -1102,6 +1214,17 @@
       "types": [
         "East Blue"
       ],
+      "texts": {
+        "en": {
+          "effect": "If you have a [Sarfunkel], this Character gains [Blocker]."
+        },
+        "ja": {
+          "effect": "自分の「サーファンクル」がいる場合、このキャラは【ブロッカー】を得る。"
+        }
+      },
+      "keywords": [
+        "Blocker"
+      ],
       "printings": [
         {
           "id": "EB02-012",
@@ -1165,6 +1288,17 @@
       ],
       "types": [
         "Minks"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If you have 3 or more DON!! cards on your field, look at 7 cards from the top of your deck; reveal up to 1 [Zou] and add it to your hand. Then, place the rest at the bottom of your deck in any order and play up to 1 [Zou] from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分の場のドン‼が3枚以上ある場合、自分のデッキの上から7枚を見て、「ゾウ」1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置き、自分の手札から「ゾウ」1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -1231,6 +1365,17 @@
       "types": [
         "East Blue"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Play up to 1 [Gaimon] from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札から「ガイモン」1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "EB02-014",
@@ -1296,6 +1441,17 @@
       "types": [
         "Supernovas",
         "Bonney Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Up to 1 of your opponent's rested Characters will not become active in your opponent's next Refresh Phase. Then, set up to 1 of your DON!! cards as active at the end of this turn."
+        },
+        "ja": {
+          "effect": "【登場時】相手のレストのキャラ1枚までは、次の相手のリフレッシュフェイズでアクティブにならない。その後、このターン終了時、自分のドン‼1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -1408,6 +1564,17 @@
         "Animal",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "Also treat this card's name as [Tony Tony.Chopper] according to the rules.\n[On Play] Play up to 1 {Animal} type Character card with a cost of 3 or less from your hand."
+        },
+        "ja": {
+          "effect": "ルール上、このカードはカード名を「トニートニー・チョッパー」としても扱う。\n【登場時】自分の手札からコスト3以下の特徴《動物》を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "EB02-016",
@@ -1473,6 +1640,17 @@
       "types": [
         "East Blue",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at 5 cards from the top of your deck; reveal up to 1 {Straw Hat Crew} type card other than [Nami] and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から5枚を見て、「ナミ」以外の特徴《麦わらの一味》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -1595,6 +1773,21 @@
         "East Blue",
         "Buggy Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If you have no other [Buggy] Characters, up to 1 of your Leader gains [Double Attack] during this turn.",
+          "trigger": "[Trigger] Rest up to 1 of your opponent's Characters with a cost of 4 or less."
+        },
+        "ja": {
+          "effect": "【登場時】自分のキャラの他の「バギー」がいない場合、自分のリーダー1枚までは、このターン中、【ダブルアタック】を得る。",
+          "trigger": "【トリガー】相手のコスト4以下のキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "Double Attack",
+        "On Play",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "EB02-018",
@@ -1661,6 +1854,17 @@
       "types": [
         "East Blue",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If your opponent has 2 or more Characters, this Character can attack Characters on the turn in which it is played.\n[On Play] If your Leader has the {Straw Hat Crew} type, rest up to 1 of your opponent's Characters with a cost of 4 or less."
+        },
+        "ja": {
+          "effect": "相手のキャラが2枚以上いる場合、このキャラは登場したターンにキャラへアタックできる。\n【登場時】自分のリーダーが特徴《麦わらの一味》を持つ場合、相手のコスト4以下のキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -1839,6 +2043,20 @@
       "types": [
         "Music"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Look at 4 cards from the top of your deck; reveal up to 1 card with a cost of 4 or more and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+          "trigger": "[Trigger] Activate this card's [Main] effect."
+        },
+        "ja": {
+          "effect": "【メイン】自分のデッキの上から4枚を見て、コスト4以上のカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。",
+          "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "EB02-020",
@@ -1899,6 +2117,20 @@
       "types": [
         "Water Seven",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Up to 1 of your {Straw Hat Crew} type Characters gains +6000 power during this turn. Then, the selected Character will not become active in your next Refresh Phase.",
+          "trigger": "[Trigger] Rest up to 1 of your opponent's Characters with a cost of 4 or less."
+        },
+        "ja": {
+          "effect": "【メイン】自分の特徴《麦わらの一味》を持つキャラ1枚までを、このターン中、パワー+6000。その後、選んだキャラは、次の自分のリフレッシュフェイズでアクティブにならない。",
+          "trigger": "【トリガー】相手のコスト4以下のキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
       ],
       "printings": [
         {
@@ -1965,6 +2197,17 @@
       "types": [
         "East Blue",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If you have 2 or less Characters with 5000 power or more, play up to 1 Character card with 6000 power or less and no base effect from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分のパワー5000以上のキャラが2枚以下の場合、自分の手札からパワー6000以下の元々の効果のないキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -2098,6 +2341,18 @@
         "The Seven Warlords of the Sea",
         "Baroque Works"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] [Once Per Turn] When your opponent's Character is returned to the owner's hand by your effect, look at 3 cards from the top of your deck and place them at the top or bottom of the deck in any order."
+        },
+        "ja": {
+          "effect": "【自分のターン中】【ターン1回】相手のキャラが自分の効果で持ち主の手札に戻った時、自分のデッキの上から3枚を見て、好きな順番に並び替え、デッキの上か下に置く。"
+        }
+      },
+      "keywords": [
+        "Once Per Turn",
+        "Your Turn"
+      ],
       "printings": [
         {
           "id": "EB02-023",
@@ -2162,6 +2417,17 @@
       ],
       "types": [
         "Sniper Island"
+      ],
+      "texts": {
+        "en": {
+          "effect": "Also treat this card's name as [Usopp] according to the rules.\n[On Play] Draw 2 cards and place 2 cards from your hand at the bottom of your deck in any order. Then, return up to 1 Character with a cost of 1 or less to the owner's hand."
+        },
+        "ja": {
+          "effect": "ルール上、このカードはカード名を「ウソップ」としても扱う。\n【登場時】カード2枚を引き、自分の手札2枚を好きな順番でデッキの下に置く。その後、コスト1以下のキャラ1枚までを、持ち主の手札に戻す。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -2230,6 +2496,17 @@
         "Navy",
         "Donquixote Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest 1 of your DON!! cards and this Character: If your Leader is [Donquixote Rosinante], look at 5 cards from the top of your deck; play up to 1 Character card with a cost of 2 or less rested. Then, place the rest at the bottom of your deck in any order."
+        },
+        "ja": {
+          "effect": "【起動メイン】自分のドン‼1枚とこのキャラをレストにできる：自分のリーダーが「ドンキホーテ・ロシナンテ」の場合、自分のデッキの上から5枚を見て、コスト2以下のキャラカード1枚までを、レストで登場させる。その後、残りを好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
+      ],
       "printings": [
         {
           "id": "EB02-025",
@@ -2295,6 +2572,17 @@
       ],
       "types": [
         "Alabasta"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If your Leader is multicolored and you have 5 or less cards in your hand, draw 2 cards."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダーが多色で、自分の手札が5枚以下の場合、カード2枚を引く。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -2446,6 +2734,17 @@
       "types": [
         "Whitebeard Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Place up to 1 of your opponent's Characters with 1000 power or less at the bottom of the owner's deck."
+        },
+        "ja": {
+          "effect": "【登場時】相手のパワー1000以下のキャラ1枚までを、持ち主のデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "EB02-027",
@@ -2512,6 +2811,17 @@
       "types": [
         "Alabasta",
         "Whitebeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If your Leader's type includes \"Whitebeard Pirates\", look at 5 cards from the top of your deck; reveal up to 1 Character card with a cost of 2 and add it to your hand. Then, place the rest at the bottom of your deck in any order and play up to 1 Character card with a cost of 2 from your hand rested."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダーが『白ひげ海賊団』を含む特徴を持つ場合、自分のデッキの上から5枚を見て、コスト2のキャラカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置き、自分の手札からコスト2のキャラカード1枚までを、レストで登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -2685,6 +2995,20 @@
         "Alabasta",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] If any of your Characters would be K.O.'d in battle during this turn, you may trash 1 card from your hand instead.",
+          "trigger": "[Trigger] Draw 1 card."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のキャラすべては、このターン中、バトルでKOされる場合、代わりに自分の手札1枚を捨てることができる。",
+          "trigger": "【トリガー】カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "EB02-030",
@@ -2744,6 +3068,20 @@
       ],
       "types": [
         "Music"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Look at 4 cards from the top of your deck; reveal up to 1 card with a cost of 4 or more and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+          "trigger": "[Trigger] Activate this card's [Main] effect."
+        },
+        "ja": {
+          "effect": "【メイン】自分のデッキの上から4枚を見て、コスト4以上のカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。",
+          "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
       ],
       "printings": [
         {
@@ -2810,6 +3148,17 @@
         "Water Seven",
         "Galley-La Company"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If you have 3 or more DON!! cards on your field, look at 7 cards from the top of your deck; reveal up to 1 [Galley-La Company] and add it to your hand. Then, place the rest at the bottom of your deck in any order and play up to 1 [Galley-La Company] from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分の場のドン‼が3枚以上ある場合、自分のデッキの上から7枚を見て、「ガレーラカンパニー」1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置き、自分の手札から「ガレーラカンパニー」1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "EB02-032",
@@ -2874,6 +3223,17 @@
       ],
       "types": [
         "Sprite"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If you have [Merry Go] on your field, this Character gains [Blocker]."
+        },
+        "ja": {
+          "effect": "自分の場に「ゴーイング・メリー号」がある場合、このキャラは【ブロッカー】を得る。"
+        }
+      },
+      "keywords": [
+        "Blocker"
       ],
       "printings": [
         {
@@ -3008,6 +3368,19 @@
         "Big Mom Pirates",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] [Once Per Turn] When 2 or more DON!! cards on your field are returned to your DON!! deck, add up to 1 DON!! card from your DON!! deck and set it as active.\n[On Play] If the number of DON!! cards on your field is equal to or less than the number on your opponent's field, draw 1 card."
+        },
+        "ja": {
+          "effect": "【自分のターン中】【ターン1回】自分の場のドン‼が2枚以上ドン‼デッキに戻された時、ドン‼デッキからドン‼1枚までを、アクティブで追加する。\n【登場時】自分の場のドン‼が相手の場のドン‼の枚数以下の場合、カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Once Per Turn",
+        "Your Turn"
+      ],
       "printings": [
         {
           "id": "EB02-035",
@@ -3129,6 +3502,19 @@
       "types": [
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker]\n[On K.O.] DON!! −1: Look at 3 cards from the top of your deck; reveal up to 1 {Straw Hat Crew} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+        },
+        "ja": {
+          "effect": "【ブロッカー】\n【KO時】ドン‼-1：自分のデッキの上から3枚を見て、特徴《麦わらの一味》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "DON!! -",
+        "On K.O."
+      ],
       "printings": [
         {
           "id": "EB02-036",
@@ -3238,6 +3624,18 @@
         "Water Seven",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play]/[When Attacking] If your Leader has the {Straw Hat Crew} type and the number of DON!! cards on your field is equal to or less than the number on your opponent's field, add up to 1 DON!! card from your DON!! deck and rest it."
+        },
+        "ja": {
+          "effect": "【登場時】/【アタック時】自分のリーダーが特徴《麦わらの一味》を持ち、自分の場のドン‼が相手の場のドン‼の枚数以下の場合、ドン‼デッキからドン‼1枚までを、レストで追加する。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "EB02-037",
@@ -3304,6 +3702,17 @@
       "types": [
         "Impel Down"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Play up to 1 {Impel Down} type Character card with a cost of 2 or less from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札からコスト2以下の特徴《インペルダウン》を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "EB02-038",
@@ -3365,6 +3774,17 @@
         "The Vinsmoke Family",
         "GERMA 66"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] You may trash 1 {GERMA 66} type Character card with 4000 power or less from your hand: If the number of DON!! cards on your field is equal to or less than the number on your opponent's field, play up to 1 Character card with 5000 to 7000 power and the same card name as the trashed card from your trash."
+        },
+        "ja": {
+          "effect": "【メイン】自分の手札からパワー4000以下の特徴《ジェルマ66》を持つキャラカード1枚を捨てることができる：自分の場のドン‼が相手の場のドン‼の枚数以下の場合、自分のトラッシュのパワー5000から7000の捨てたカードと同じカード名を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Main"
+      ],
       "printings": [
         {
           "id": "EB02-039",
@@ -3425,6 +3845,20 @@
       "types": [
         "Music"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Look at 4 cards from the top of your deck; reveal up to 1 card with a cost of 4 or more and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+          "trigger": "[Trigger] Activate this card's [Main] effect."
+        },
+        "ja": {
+          "effect": "【メイン】自分のデッキの上から4枚を見て、コスト4以上のカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。",
+          "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "EB02-040",
@@ -3484,6 +3918,18 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If your Leader has the {Straw Hat Crew} type, draw 1 card.\n[Activate: Main] You may rest this Stage: If the number of DON!! cards on your field is equal to or less than the number on your opponent's field, up to 1 of your {Straw Hat Crew} type Characters gains +2 cost until the end of your opponent's next turn."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダーが特徴《麦わらの一味》を持つ場合、カード1枚を引く。\n【起動メイン】このステージをレストにできる：自分の場のドン‼が相手の場のドン‼の枚数以下の場合、自分の特徴《麦わらの一味》を持つキャラ1枚までを、次の相手のターン終了時まで、コスト+2。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "On Play"
       ],
       "printings": [
         {
@@ -3763,6 +4209,18 @@
       "types": [
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker]\n[On Play] Play up to 1 black {Navy} type Character card with a cost of 4 or less from your trash rested."
+        },
+        "ja": {
+          "effect": "【ブロッカー】\n【登場時】自分のトラッシュからコスト4以下の黒の特徴《海軍》を持つキャラカード1枚までを、レストで登場させる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "EB02-044",
@@ -3872,6 +4330,18 @@
         "Dressrosa",
         "Supernovas",
         "Heart Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker]\n[On Play] You may place 2 cards from your trash at the bottom of your deck in any order: Choose one:\n• Draw 1 card.\n• If your opponent has 5 or more cards in their hand, your opponent trashes 1 card from their hand."
+        },
+        "ja": {
+          "effect": "【ブロッカー】\n【登場時】自分のトラッシュからカード2枚を好きな順番でデッキの下に置くことができる：以下から1つを選ぶ。\n・カード1枚を引く。\n・相手の手札が5枚以上ある場合、相手は自身の手札1枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
       ],
       "printings": [
         {
@@ -3983,6 +4453,17 @@
       "types": [
         "Thriller Bark Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Trash 2 cards from the top of your deck and give up to 1 of your opponent's Characters −1 cost during this turn."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から2枚をトラッシュに置き、相手のキャラ1枚までを、このターン中、コスト-1。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "EB02-046",
@@ -4048,6 +4529,17 @@
       "types": [
         "CP9"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may trash 1 card from your hand and trash this Character: Play up to 1 Character card with a type including \"CP\" and a cost of 5 or less other than [Blueno] from your trash."
+        },
+        "ja": {
+          "effect": "【起動メイン】自分の手札1枚を捨て、このキャラをトラッシュに置くことができる：自分のトラッシュから「ブルーノ」以外のコスト5以下の『CP』を含む特徴を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
+      ],
       "printings": [
         {
           "id": "EB02-047",
@@ -4112,6 +4604,18 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Add up to 1 [Laboon] from your trash to your hand.\n[On K.O.] Play up to 1 [Laboon] with a cost of 4 or less from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分のトラッシュから「ラブーン」1枚までを、手札に加える。\n【KO時】自分の手札からコスト4以下の「ラブーン」1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "On K.O.",
+        "On Play"
       ],
       "printings": [
         {
@@ -4221,6 +4725,18 @@
       "types": [
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Give up to 2 rested DON!! cards to 1 of your Leader.\n[Activate: Main] You may rest this Character: If your Leader is [Monkey.D.Garp], K.O. up to 1 of your opponent's Characters with a cost of 1 or less."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダー1枚にレストのドン‼2枚までを、付与する。\n【起動メイン】このキャラをレストにできる：自分のリーダーが「モンキー・D・ガープ」の場合、相手のコスト1以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "EB02-049",
@@ -4281,6 +4797,20 @@
       "types": [
         "Music"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Look at 4 cards from the top of your deck; reveal up to 1 card with a cost of 4 or more and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+          "trigger": "[Trigger] Activate this card's [Main] effect."
+        },
+        "ja": {
+          "effect": "【メイン】自分のデッキの上から4枚を見て、コスト4以上のカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。",
+          "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "EB02-050",
@@ -4340,6 +4870,17 @@
       ],
       "types": [
         "Former Rumbar Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Choose one:\n• K.O. up to 1 of your opponent's Characters with a cost of 2 or less.\n• Give up to 1 of your opponent's Characters −4 cost during this turn."
+        },
+        "ja": {
+          "effect": "【メイン】以下から1つを選ぶ。\n・相手のコスト2以下のキャラ1枚までを、KOする。\n・相手のキャラ1枚までを、このターン中、コスト-4。"
+        }
+      },
+      "keywords": [
+        "Main"
       ],
       "printings": [
         {
@@ -4404,6 +4945,18 @@
       ],
       "types": [
         "Sky Island"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If your Leader has the {Sky Island} type, this Character gains [Rush].\n[When Attacking] You may trash 1 card from your hand: If you have 1 or less Life cards, add up to 1 card from the top of your deck to the top of your Life cards. Then, this Character gains +1000 power during this turn."
+        },
+        "ja": {
+          "effect": "自分のリーダーが特徴《空島》を持つ場合、このキャラは【速攻】を得る。\n【アタック時】自分の手札1枚を捨てることができる：自分のライフが1枚以下の場合、自分のデッキの上から1枚までを、ライフの上に加える。その後、このキャラは、このターン中、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "Rush",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -4559,6 +5112,18 @@
       "types": [
         "Alchemi"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play]/[On K.O.] Look at up to 1 card from the top of your or your opponent's Life cards and place it at the top or bottom of the Life cards."
+        },
+        "ja": {
+          "effect": "【登場時】/【KO時】自分か相手のライフの上から1枚までを見て、ライフの上か下に置く。"
+        }
+      },
+      "keywords": [
+        "On K.O.",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "EB02-053",
@@ -4624,6 +5189,18 @@
       "types": [
         "East Blue",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] If you have 2 or less Life cards, draw 2 cards and trash 1 card from your hand."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】自分のライフが2枚以下の場合、カード2枚を引き、自分の手札1枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
       ],
       "printings": [
         {
@@ -4747,6 +5324,17 @@
       "types": [
         "Fish-Man",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "trigger": "[Trigger] If your Leader has the {Fish-Man} or {Merfolk} type and you have 2 or less Life cards, play this card."
+        },
+        "ja": {
+          "trigger": "【トリガー】自分のリーダーが特徴《魚人族》か《人魚族》を持ち、自分のライフが2枚以下の場合、このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "Trigger"
       ],
       "printings": [
         {
@@ -4892,6 +5480,21 @@
         "Scientist",
         "Egghead"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker]\n[On Play] Look at 5 cards from the top of your deck; play up to 1 {Scientist} type Character card with a cost of 5 or less other than [Vegapunk]. Then, place the rest at the bottom of your deck in any order and if your opponent has 2 or less Characters, trash 1 card from your hand.",
+          "trigger": "[Trigger] Draw 1 card."
+        },
+        "ja": {
+          "effect": "【ブロッカー】\n【登場時】自分のデッキの上から5枚を見て、「ベガパンク」以外のコスト5以下の特徴《科学者》を持つキャラカード1枚までを、登場させる。その後、残りを好きな順番でデッキの下に置き、相手のキャラが2枚以下の場合、自分の手札1枚を捨てる。",
+          "trigger": "【トリガー】カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "EB02-056",
@@ -5001,6 +5604,17 @@
       "types": [
         "Treasure Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[When Attacking] You may add 1 card from the top or bottom of your Life cards to your hand: Add up to 1 of your opponent's Characters with a cost of 3 or less to the top or bottom of your opponent's Life cards face-up."
+        },
+        "ja": {
+          "effect": "【アタック時】自分のライフの上か下から1枚を手札に加えることができる：相手のコスト3以下のキャラ1枚までを、相手のライフの上か下に表向きで加える。"
+        }
+      },
+      "keywords": [
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "EB02-057",
@@ -5060,6 +5674,20 @@
       ],
       "types": [
         "Music"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Look at 4 cards from the top of your deck; reveal up to 1 card with a cost of 4 or more and add it to your hand. Then, place the rest at the bottom of your deck in any order.",
+          "trigger": "[Trigger] Activate this card's [Main] effect."
+        },
+        "ja": {
+          "effect": "【メイン】自分のデッキの上から4枚を見て、コスト4以上のカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。",
+          "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
       ],
       "printings": [
         {
@@ -5121,6 +5749,17 @@
       "types": [
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your Leader or Character cards gains +1000 power during this battle. Then, if you have 1 or less Life cards, play up to 1 of your yellow {Straw Hat Crew} type Character cards or [Sanji] with a cost of 5 or less from your hand."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+1000。その後、自分のライフが1枚以下の場合、自分の手札からコスト5以下の黄の、特徴《麦わらの一味》を持つキャラカードか「サンジ」1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Counter"
+      ],
       "printings": [
         {
           "id": "EB02-059",
@@ -5180,6 +5819,17 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest this Stage and turn 1 card from the top of your Life cards face-up: Up to 1 of your {Straw Hat Crew} type Characters gains +1000 power until the end of your opponent's next turn."
+        },
+        "ja": {
+          "effect": "【起動メイン】このステージをレストにし、自分のライフの上から1枚を表向きにできる：自分の特徴《麦わらの一味》を持つキャラ1枚までを、次の相手のターン終了時まで、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
       ],
       "printings": [
         {
@@ -5246,6 +5896,19 @@
       "types": [
         "Water Seven",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "If your Leader is multicolored and your opponent has 5 or more DON!! cards on their field, this Character gains [Rush].\n[When Attacking] [Once Per Turn] You may return 2 of your active DON!! cards to your DON!! deck: Set this Character as active. Then, add 1 card from the top of your Life cards to your hand."
+        },
+        "ja": {
+          "effect": "自分のリーダーが多色で、相手の場のドン‼が5枚以上ある場合、このキャラは【速攻】を得る。\n【アタック時】【ターン1回】自分のアクティブのドン‼2枚をドン‼デッキに戻すことができる：このキャラをアクティブにする。その後、自分のライフの上から1枚を手札に加える。"
+        }
+      },
+      "keywords": [
+        "Once Per Turn",
+        "Rush",
+        "When Attacking"
       ],
       "printings": [
         {

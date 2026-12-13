@@ -1,0 +1,169 @@
+{
+  "fetchedThrough": "2026-08-28",
+  "source": "https://en.onepiece-cardgame.com/rules/",
+  "coreRules": {
+    "deckConstruction": {
+      "leaders": 1,
+      "mainDeckSize": 50,
+      "donDeckSize": 10,
+      "maxCopiesPerCardNumber": 4,
+      "colorIdentityRule": "Every card in the main deck may only include colors present on the chosen Leader card."
+    },
+    "turnPhases": [
+      "Refresh Phase",
+      "Draw Phase",
+      "DON!! Phase",
+      "Main Phase",
+      "End Phase"
+    ],
+    "zones": [
+      "Deck",
+      "DON!! Deck",
+      "Hand",
+      "Leader Area",
+      "Character Area",
+      "Stage Area",
+      "Cost Area",
+      "Life",
+      "Trash"
+    ],
+    "victoryConditions": [
+      "Deal damage to the opponent's Leader while the opponent has 0 Life cards.",
+      "Opponent has 0 cards remaining in their Deck.",
+      "A card effect explicitly states that a player wins or loses the game."
+    ]
+  },
+  "documents": [
+    {
+      "id": "comprehensive_rules",
+      "title": "Comprehensive Rules",
+      "url": "https://en.onepiece-cardgame.com/pdf/rule_comprehensive.pdf?20260828",
+      "language": "en",
+      "updated": "2026-08-28"
+    },
+    {
+      "id": "official_rule_manual",
+      "title": "Official Rule Manual",
+      "url": "https://en.onepiece-cardgame.com/pdf/rule_manual.pdf?20230623",
+      "language": "en",
+      "updated": "2023-06-23"
+    },
+    {
+      "id": "tournament_rules_manual",
+      "title": "Tournament Rules Manual",
+      "url": "https://en.onepiece-cardgame.com/pdf/tournament_rules_manual.pdf?20260116",
+      "language": "en",
+      "updated": "2026-01-16"
+    },
+    {
+      "id": "playsheet",
+      "title": "Official Playsheet",
+      "url": "https://en.onepiece-cardgame.com/pdf/playsheet.pdf?20250929",
+      "language": "en",
+      "updated": "2025-09-29"
+    },
+    {
+      "id": "overview_de",
+      "title": "Rule Overview Sheet (German)",
+      "url": "https://en.onepiece-cardgame.com/pdf/rule_overview_sheet_de.pdf?20240222",
+      "language": "de",
+      "updated": "2024-02-22"
+    },
+    {
+      "id": "overview_en",
+      "title": "Rule Overview Sheet (English)",
+      "url": "https://en.onepiece-cardgame.com/pdf/rule_overview_sheet_en.pdf?20221223",
+      "language": "en",
+      "updated": "2022-12-23"
+    },
+    {
+      "id": "overview_es",
+      "title": "Rule Overview Sheet (Spanish)",
+      "url": "https://en.onepiece-cardgame.com/pdf/rule_overview_sheet_es.pdf?20240311",
+      "language": "es",
+      "updated": "2024-03-11"
+    },
+    {
+      "id": "overview_fr",
+      "title": "Rule Overview Sheet (French)",
+      "url": "https://en.onepiece-cardgame.com/pdf/rule_overview_sheet_fr.pdf?20240311",
+      "language": "fr",
+      "updated": "2024-03-11"
+    },
+    {
+      "id": "overview_it",
+      "title": "Rule Overview Sheet (Italian)",
+      "url": "https://en.onepiece-cardgame.com/pdf/rule_overview_sheet_it.pdf?20240311",
+      "language": "it",
+      "updated": "2024-03-11"
+    },
+    {
+      "id": "overview_pt",
+      "title": "Rule Overview Sheet (Portuguese)",
+      "url": "https://en.onepiece-cardgame.com/pdf/rule_overview_sheet_pt.pdf?20240222",
+      "language": "pt",
+      "updated": "2024-02-22"
+    }
+  ],
+  "languageRules": {
+    "updated": "2025-11-07",
+    "source": "https://en.onepiece-cardgame.com/rules/announcements/lang_card_rule.php",
+    "languages": {
+      "en": {
+        "territories": [
+          "North America",
+          "Latin America",
+          "Europe",
+          "Oceania",
+          "Asia (English edition events)"
+        ],
+        "mixableWith": [
+          "en"
+        ],
+        "note": "English cards are legal in all Western territories and English-edition events; cannot be mixed with other languages in the same deck except where Bandai explicitly permits French/English in France."
+      },
+      "ja": {
+        "territories": [
+          "Japan",
+          "Asia (Japanese edition events)"
+        ],
+        "mixableWith": [
+          "ja"
+        ],
+        "note": "Japanese cards are legal in Japan and Asia Japanese-edition events; not legal in Western events."
+      },
+      "fr": {
+        "territories": [
+          "France",
+          "Belgium",
+          "Switzerland",
+          "Luxembourg",
+          "Quebec (Canada)"
+        ],
+        "mixableWith": [
+          "en",
+          "fr"
+        ],
+        "note": "French cards are legal in French-speaking Western territories; French and English cards may be mixed in decks at officially designated French-region tournaments."
+      },
+      "zh-cn": {
+        "territories": [
+          "Mainland China"
+        ],
+        "mixableWith": [
+          "zh-cn"
+        ],
+        "note": "Simplified Chinese cards are legal only in Mainland China official events."
+      },
+      "ko": {
+        "territories": [
+          "South Korea"
+        ],
+        "mixableWith": [
+          "ko"
+        ],
+        "note": "Korean cards are legal only in South Korea official events."
+      }
+    }
+  }
+}

@@ -22,6 +22,18 @@
       "types": [
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] You may trash 1 card from your hand: Draw 1 card."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】自分の手札1枚を捨てることができる：カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST33-001",
@@ -87,6 +99,18 @@
       ],
       "types": [
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[When Attacking] You may trash 1 card from your hand: If your opponent has 6 or more cards in their hand, your opponent trashes 1 card from their hand.\n[On K.O.] Play up to 1 {Navy} type Character card with a cost of 4 or less from your hand."
+        },
+        "ja": {
+          "effect": "【アタック時】自分の手札1枚を捨てることができる：相手の手札が6枚以上ある場合、相手は自身の手札1枚を捨てる。\n【KO時】自分の手札からコスト4以下の特徴《海軍》を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "On K.O.",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -154,6 +178,17 @@
       "types": [
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] You may trash 1 card from your hand: Place up to 2 of your opponent's Characters with a cost of 2 or less at the bottom of the owner's deck."
+        },
+        "ja": {
+          "effect": "【登場時】自分の手札1枚を捨てることができる：相手のコスト2以下のキャラ2枚までを、持ち主のデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST33-003",
@@ -220,6 +255,17 @@
       "types": [
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "During the turn in which a card in your hand is trashed by an effect, give this card in your hand −3 cost.\n[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "手札のこのカードは、効果で自分の手札が捨てられているターン中、コスト-3。\n【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
+      ],
       "printings": [
         {
           "id": "ST33-004",
@@ -285,6 +331,17 @@
       ],
       "types": [
         "Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If your Leader has the {Navy} type, play up to 1 blue {Navy} type Character card with 8000 power or less other than [Monkey.D.Garp] from your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダーが特徴《海軍》を持つ場合、自分の手札から「モンキー・Ｄ・ガープ」以外のパワー8000以下の青の特徴《海軍》を持つキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {

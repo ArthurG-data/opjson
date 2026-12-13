@@ -22,6 +22,18 @@
         "The Four Emperors",
         "Big Mom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x2] [When Attacking] You may add 1 card from the top or bottom of your Life cards to your hand: If you have 2 or less Life cards, add up to 1 card from your hand to the top of your Life cards."
+        },
+        "ja": {
+          "effect": "【ドン‼×2】【アタック時】自分のライフの上か下から1枚を手札に加えることができる：自分のライフが2枚以下の場合、自分の手札1枚までを、ライフの上に加える。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "ST07-001",
@@ -152,6 +164,18 @@
       "types": [
         "Big Mom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at up to 1 card from the top of your or your opponent's Life cards, and place it at the top or bottom of the Life cards. Then, if you have less Life cards than your opponent, this Character gains [Rush] during this turn.\n(This card can attack on the turn in which it is played.)"
+        },
+        "ja": {
+          "effect": "【登場時】自分か相手のライフの上から1枚までを見て、ライフの上か下に置く。その後、自分のライフの枚数が相手より少ない場合、このキャラは、このターン中、【速攻】を得る。\n(このカードは登場したターンにアタックできる)"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Rush"
+      ],
       "printings": [
         {
           "id": "ST07-003",
@@ -215,6 +239,19 @@
       ],
       "types": [
         "Big Mom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] You may add 1 card from the top or bottom of your Life cards to your hand: This Character gains [Banish] and +1000 power during this battle.\n(When this card deals damage, the target card is trashed without activating its Trigger.)"
+        },
+        "ja": {
+          "effect": "【ドン!!×1】【アタック時】自分のライフの上か下から1枚を手札に加えることができる：このキャラは、このバトル中、【バニッシュ】を得て、パワー+1000。\n(このカードがダメージを与えた場合、トリガーは発動せずそのカードはトラッシュに置かれる)"
+        }
+      },
+      "keywords": [
+        "Banish",
+        "DON!! x",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -281,6 +318,18 @@
       ],
       "types": [
         "Big Mom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] You may add 1 card from the top or bottom of your Life cards to your hand: Add up to 1 card from the top of your deck to the top of your Life cards."
+        },
+        "ja": {
+          "effect": "【ドン!!×1】【アタック時】自分のライフの上か下から1枚を手札に加えることができる：自分のデッキの上から1枚までを、ライフの上に加える。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -455,6 +504,20 @@
       ],
       "types": [
         "Big Mom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "Trigger"
       ],
       "printings": [
         {
@@ -685,6 +748,17 @@
       ],
       "types": [
         "Big Mom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at up to 1 card from the top of your or your opponent's Life cards, and place it at the top or bottom of the Life cards."
+        },
+        "ja": {
+          "effect": "【登場時】自分か相手のライフの上から1枚までを見て、ライフの上か下に置く。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -968,6 +1042,20 @@
       "types": [
         "Big Mom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest this Character and add 1 card from the top or bottom of your Life cards to your hand: K.O. up to 1 of your opponent's Characters with a cost of 3 or less.",
+          "trigger": "[Trigger] You may trash 1 card from your hand: Play this card."
+        },
+        "ja": {
+          "effect": "【起動メイン】このキャラをレストにし、自分のライフの上か下から1枚を手札に加えることができる：相手のコスト3以下のキャラ1枚までを、KOする。",
+          "trigger": "【トリガー】自分の手札1枚を捨てることができる：このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST07-009",
@@ -1033,6 +1121,17 @@
       "types": [
         "The Four Emperors",
         "Big Mom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Your opponent chooses one:\n- Trash 1 card from the top of your opponent's Life cards.\n- Add 1 card from the top of your deck to the top of your Life cards."
+        },
+        "ja": {
+          "effect": "【登場時】相手は以下から1つを選ぶ。\n・相手のライフの上から1枚をトラッシュに置く。\n・自分のデッキの上から1枚をライフの上に加える。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -1140,6 +1239,21 @@
       "types": [
         "Big Mom Pirates",
         "Homies"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest this Character: Up to 1 of your [Charlotte Linlin] cards gains [Banish] during this turn.\n(When this card deals damage, the target card is trashed without activating its Trigger.)",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【起動メイン】このキャラをレストにできる：自分の「シャーロット・リンリン」1枚までは、このターン中、【バニッシュ】を得る。\n(このカードがダメージを与えた場合、トリガーは発動せずそのカードはトラッシュに置かれる)",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Banish",
+        "Trigger"
       ],
       "printings": [
         {
@@ -1272,6 +1386,21 @@
       "types": [
         "Big Mom Pirates",
         "Homies"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest this Character: Up to 1 of your [Charlotte Linlin] cards gains [Double Attack] during this turn.\n(This card deals 2 damage.)",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【起動メイン】このキャラをレストにできる：自分の「シャーロット・リンリン」1枚までは、このターン中、【ダブルアタック】を得る。\n(このカードが与えるダメージは2になる)",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Double Attack",
+        "Trigger"
       ],
       "printings": [
         {
@@ -1432,6 +1561,20 @@
         "The Four Emperors",
         "Big Mom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Your opponent chooses one:\n- Trash 1 card from the top of your opponent's Life cards.\n- Add 1 card from the top of your deck to the top of your Life cards.",
+          "trigger": "[Trigger] Activate this card's [Main] effect."
+        },
+        "ja": {
+          "effect": "【メイン】相手は以下から1つを選ぶ。\n・相手のライフの上から1枚をトラッシュに置く。\n・自分のデッキの上から1枚をライフの上に加える。",
+          "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST07-015",
@@ -1491,6 +1634,20 @@
       ],
       "types": [
         "Big Mom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Look at up to 1 card from the top of your or your opponent's Life cards, and place it at the top or bottom of the Life cards. Then, up to 1 of your Leader or Character cards gains +2000 power during this battle.",
+          "trigger": "[Trigger] Draw 1 card, look at up to 1 card from the top of your or your opponent's Life cards, and place it at the top or bottom of the Life cards."
+        },
+        "ja": {
+          "effect": "【カウンター】自分か相手のライフの上から1枚までを見て、ライフの上か下に置く。その後、自分のリーダーかキャラ1枚までを、このバトル中、パワー+2000。",
+          "trigger": "【トリガー】カード1枚を引き、自分か相手のライフの上から1枚までを見て、ライフの上か下に置く。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
       ],
       "printings": [
         {
@@ -1552,6 +1709,18 @@
       "types": [
         "Big Mom Pirates",
         "Homies"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest this Stage and add 1 card from the top or bottom of your Life cards to your hand: Add up to 1 of your Characters with a cost of 3 to the top of the owner's Life cards face-up."
+        },
+        "ja": {
+          "effect": "【起動メイン】このステージをレストにし、自分のライフの上か下から1枚を手札に加えることができる：自分のコスト3のキャラ1枚までを、持ち主のライフの上に表向きで加える。",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
       ],
       "printings": [
         {

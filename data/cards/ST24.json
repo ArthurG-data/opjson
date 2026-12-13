@@ -23,6 +23,18 @@
         "Supernovas",
         "Firetank Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] If you have 6 or more rested cards, draw 1 card and trash 1 card from your hand."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】自分のレストのカードが6枚以上ある場合、カード1枚を引き、自分の手札1枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST24-001",
@@ -91,6 +103,18 @@
         "Supernovas",
         "Kid Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at 5 cards from the top of your deck; reveal up to 1 {Supernovas} type card and add it to your hand. Then, place the rest at the bottom of your deck in any order.\n[On Your Opponent's Attack] You may trash this Character: Set up to 1 of your DON!! cards as active."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から5枚を見て、特徴《超新星》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。\n【相手のアタック時】このキャラをトラッシュに置くことができる：自分のドン!!1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "On Your Opponent's Attack"
+      ],
       "printings": [
         {
           "id": "ST24-002",
@@ -157,6 +181,17 @@
       "types": [
         "Supernovas",
         "Hawkins Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[End of Your Turn] Set up to 1 of your DON!! cards as active."
+        },
+        "ja": {
+          "effect": "【自分のターン終了時】自分のドン!!1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "End of Your Turn"
       ],
       "printings": [
         {
@@ -225,6 +260,17 @@
         "Minks",
         "Supernovas",
         "Heart Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Rest up to 1 of your opponent's Characters and that Character will not become active in your opponent's next Refresh Phase. Then, if your opponent has 2 or more rested Characters, your Leader gains +2000 power until the end of your opponent's next End Phase."
+        },
+        "ja": {
+          "effect": "【登場時】相手のキャラ1枚までを、レストにし、そのキャラは次の相手のリフレッシュフェイズでアクティブにならない。その後、相手のレストのキャラが2枚以上いる場合、自分のリーダーを、次の相手のエンドフェイズ終了時まで、パワー+2000。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -337,6 +383,17 @@
         "Supernovas",
         "Navy",
         "Drake Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If your Leader has the {Supernovas} type, rest up to 1 of your opponent's Characters with a cost of 5 or less. Then, set up to 1 of your DON!! cards as active at the end of this turn."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダーが特徴《超新星》を持つ場合、相手のコスト5以下のキャラ1枚までを、レストにする。その後、このターン終了時、自分のドン!!1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {

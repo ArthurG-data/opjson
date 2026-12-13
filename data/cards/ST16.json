@@ -21,6 +21,19 @@
       "types": [
         "FILM"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[Activate: Main] [Once Per Turn] You may trash 1 {FILM} type card from your hand: Give up to 1 rested DON!! card to your Leader or 1 of your Characters."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【起動メイン】【ターン1回】自分の手札から特徴《FILM》を持つカード1枚を捨てることができる：自分のリーダーかキャラ1枚にレストのドン‼1枚までを、付与する。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Blocker",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "ST16-001",
@@ -110,6 +123,18 @@
       "types": [
         "FILM"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Your Opponent's Attack] You may trash any number of {Music} type cards from your hand. Your Leader or 1 of your Characters gains +1000 power during this battle for every card trashed."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【相手のアタック時】自分の手札から特徴《音楽》を持つカードを任意の枚数捨ててもよい。捨てたカード1枚につき、自分のリーダーかキャラ1枚は、このバトル中、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Your Opponent's Attack"
+      ],
       "printings": [
         {
           "id": "ST16-002",
@@ -177,6 +202,14 @@
         "FILM",
         "Big Mom Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "If your Leader has the {FILM} type and you have 6 or more rested cards, this Character gains +2000 power."
+        },
+        "ja": {
+          "effect": "自分のリーダーが特徴《FILM》を持ち、自分のレストのカードが6枚以上ある場合、このキャラのパワー+2000。"
+        }
+      },
       "printings": [
         {
           "id": "ST16-003",
@@ -335,6 +368,17 @@
         "FILM",
         "The Four Emperors",
         "Red-Haired Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] K.O. up to 1 of your opponent's rested Characters."
+        },
+        "ja": {
+          "effect": "【登場時】相手のレストのキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -537,6 +581,14 @@
         "Supernovas",
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "If you have a rested [Uta], this Character gains +1000 power."
+        },
+        "ja": {
+          "effect": "自分の「ウタ」がレストの場合、このキャラのパワー+1000。"
+        }
+      },
       "printings": [
         {
           "id": "ST16-005",

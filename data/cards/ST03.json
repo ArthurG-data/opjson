@@ -22,6 +22,19 @@
         "The Seven Warlords of the Sea",
         "Baroque Works"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] DON!! −4 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Return up to 1 Character with a cost of 5 or less to the owner's hand."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】ドン!!-4(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：コスト5以下のキャラ1枚までを、持ち主の手札に戻す。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "DON!! -",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "ST03-001",
@@ -291,6 +304,19 @@
         "The Seven Warlords of the Sea",
         "Baroque Works"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[DON!! x1] [On Block] Place up to 1 Character with a cost of 2 or less at the bottom of the owner's deck."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【ドン!!×1】【ブロック時】コスト2以下のキャラ1枚までを、持ち主のデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "DON!! x",
+        "On Block"
+      ],
       "printings": [
         {
           "id": "ST03-003",
@@ -511,6 +537,17 @@
       "types": [
         "The Seven Warlords of the Sea",
         "Thriller Bark Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Add up to 1 {The Seven Warlords of the Sea} or {Thriller Bark Pirates} type Character with a cost of 4 or less other than [Gecko Moria] from your trash to your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分のトラッシュの「ゲッコー・モリア」以外のコスト4以下の特徴《王下七武海》か《スリラーバーク海賊団》を持つキャラカード1枚までを、手札に加える。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -795,6 +832,18 @@
       ],
       "types": [
         "The Seven Warlords of the Sea"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] Draw 2 cards and trash 2 cards from your hand."
+        },
+        "ja": {
+          "effect": "【ドン!!×1】【アタック時】カード2枚を引き、自分の手札2枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -1257,6 +1306,19 @@
       "types": [
         "Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [Activate: Main] [Once Per Turn] ➁ (You may rest the specified number of DON!! cards in your cost area.): Play up to 1 [Pacifista] with a cost of 4 or less from your deck, then shuffle your deck."
+        },
+        "ja": {
+          "effect": "【ドン!!×1】【起動メイン】【ターン1回】②(コストエリアのドン!!を指定の数レストにできる)：自分のデッキからコスト4以下の「パシフィスタ」1枚までを、登場させ、デッキをシャッフルする。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "DON!! x",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "ST03-007",
@@ -1519,6 +1581,17 @@
       "types": [
         "The Seven Warlords of the Sea",
         "Heart Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
       ],
       "printings": [
         {
@@ -2224,6 +2297,17 @@
         "The Seven Warlords of the Sea",
         "Donquixote Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Return up to 1 Character with a cost of 7 or less to the owner's hand."
+        },
+        "ja": {
+          "effect": "【登場時】コスト7以下のキャラ1枚までを、持ち主の手札に戻す。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST03-009",
@@ -2383,6 +2467,20 @@
       "types": [
         "The Seven Warlords of the Sea",
         "Revolutionary Army"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at 3 cards from the top of your deck and return them to the top or bottom of the deck in any order.",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から3枚を見て、好きな順番に並び変え、デッキの上か下に置く。",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Trigger"
       ],
       "printings": [
         {
@@ -2712,6 +2810,20 @@
         "The Seven Warlords of the Sea",
         "Kuja Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST03-013",
@@ -3011,6 +3123,17 @@
       "types": [
         "The Seven Warlords of the Sea",
         "Blackbeard Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Return up to 1 Character with a cost of 3 or less to the owner's hand."
+        },
+        "ja": {
+          "effect": "【登場時】コスト3以下のキャラ1枚までを、持ち主の手札に戻す。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -3358,6 +3481,20 @@
         "The Seven Warlords of the Sea",
         "Baroque Works"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Return up to 1 Character with a cost of 7 or less to the owner's hand.",
+          "trigger": "[Trigger] Activate this card's [Main] effect."
+        },
+        "ja": {
+          "effect": "【メイン】コスト7以下のキャラ1枚までを、持ち主の手札に戻す。",
+          "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST03-015",
@@ -3471,6 +3608,20 @@
         "The Seven Warlords of the Sea",
         "Revolutionary Army"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Return up to 1 Character with a cost of 3 or less to the owner's hand.",
+          "trigger": "[Trigger] Activate this card's [Counter] effect."
+        },
+        "ja": {
+          "effect": "【カウンター】コスト3以下のキャラ1枚までを、持ち主の手札に戻す。",
+          "trigger": "【トリガー】このカードの【カウンター】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST03-016",
@@ -3583,6 +3734,17 @@
       "types": [
         "The Seven Warlords of the Sea",
         "Kuja Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your Leader or Character cards gains +4000 power during this battle. Then, draw 1 card if you have 3 or less cards in your hand."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。その後、自分の手札が3枚以下の場合、カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "Counter"
       ],
       "printings": [
         {

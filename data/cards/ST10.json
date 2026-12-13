@@ -22,6 +22,19 @@
       "types": [
         "Heart Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] DON!! −3 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Place up to 1 of your opponent's Characters with 3000 power or less at the bottom of the owner's deck, and play up to 1 Character card with a cost of 4 or less from your hand."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】ドン!!-3(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：相手のパワー3000以下のキャラ1枚までを、持ち主のデッキの下に置き、自分の手札からコスト4以下のキャラカード1枚までを、登場させる。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "DON!! -",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "ST10-001",
@@ -87,6 +100,18 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] If you have 0 DON!! cards on your field or 8 or more DON!! cards on your field, add up to 1 DON!! card from your DON!! deck and set it as active."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】自分の場のドン!!が0枚、または自分の場のドン!!が8枚以上ある場合、ドン!!デッキからドン!!1枚までを、アクティブで追加する。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Once Per Turn"
       ],
       "printings": [
         {
@@ -154,6 +179,19 @@
       "types": [
         "Kid Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] If you have 4 or more Life cards, give this Leader −1000 power.\n[When Attacking] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): This Leader gains +2000 power during this turn."
+        },
+        "ja": {
+          "effect": "【自分のターン中】自分のライフが4枚以上の場合、このリーダーはパワー-1000。\n【アタック時】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：このリーダーは、このターン中、パワー+2000。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "When Attacking",
+        "Your Turn"
+      ],
       "printings": [
         {
           "id": "ST10-003",
@@ -219,6 +257,18 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If your opponent has a Character with 5000 or more power, this Character gains [Rush] during this turn.\n(This card can attack on the turn in which it is played.)"
+        },
+        "ja": {
+          "effect": "【登場時】相手のパワー5000以上のキャラがいる場合、このキャラは、このターン中、【速攻】を得る。\n(このカードは登場したターンにアタックできる)"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Rush"
       ],
       "printings": [
         {
@@ -320,6 +370,18 @@
       "types": [
         "Fish-Man",
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] Give up to 1 of your opponent's Characters −2000 power during this turn."
+        },
+        "ja": {
+          "effect": "【ドン!!×1】【アタック時】相手のキャラ1枚までを、このターン中、パワー-2000。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -507,6 +569,19 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Rush] (This card can attack on the turn in which it is played.)\n[Once Per Turn] When your opponent activates a [Blocker], K.O. up to 1 of your opponent's Characters with 8000 power or less."
+        },
+        "ja": {
+          "effect": "【速攻】(このカードは登場したターンにアタックできる)\n【ターン1回】相手が【ブロッカー】を発動した時、相手のパワー8000以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "Once Per Turn",
+        "Rush"
       ],
       "printings": [
         {
@@ -771,6 +846,18 @@
       "types": [
         "Kid Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] [Once Per Turn] When a DON!! card on your field is returned to your DON!! deck, K.O. up to 1 of your opponent's rested Characters with a cost of 3 or less."
+        },
+        "ja": {
+          "effect": "【自分のターン中】【ターン1回】自分の場のドン!!がドン!!デッキに戻された時、相手のレストのコスト3以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Once Per Turn",
+        "Your Turn"
+      ],
       "printings": [
         {
           "id": "ST10-007",
@@ -836,6 +923,17 @@
       ],
       "types": [
         "Heart Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If you have 3 or less DON!! cards on your field, add up to 2 DON!! cards from your DON!! deck and rest them."
+        },
+        "ja": {
+          "effect": "【登場時】自分の場のドン!!が3枚以下の場合、ドン!!デッキからドン!!2枚までを、レストで追加する。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -1100,6 +1198,17 @@
       "types": [
         "Heart Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] ➀ (You may rest the specified number of DON!! cards in your cost area.): Add up to 1 DON!! card from your DON!! deck and set it as active."
+        },
+        "ja": {
+          "effect": "【登場時】➀(コストエリアのドン!!を指定の数レストにできる)：ドン!!デッキからドン!!1枚までを、アクティブで追加する。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST10-009",
@@ -1165,6 +1274,19 @@
       ],
       "types": [
         "Heart Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): If your opponent has 7 or more cards in their hand, trash 2 cards from your opponent's hand."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：相手の手札が7枚以上ある場合、相手の手札2枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "DON!! -",
+        "On Play"
       ],
       "printings": [
         {
@@ -1379,6 +1501,18 @@
       "types": [
         "Kid Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Your Turn] [Once Per Turn] When a DON!! card on your field is returned to your DON!! deck, this Character gains +2000 power until the start of your next turn."
+        },
+        "ja": {
+          "effect": "【自分のターン中】【ターン1回】自分の場のドン!!がドン!!デッキに戻された時、このキャラは、次の自分のターン開始時まで、パワー+2000。"
+        }
+      },
+      "keywords": [
+        "Once Per Turn",
+        "Your Turn"
+      ],
       "printings": [
         {
           "id": "ST10-011",
@@ -1446,6 +1580,18 @@
         "Minks",
         "Heart Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play]/[When Attacking] If your opponent has more DON!! cards on their field than you, add up to 1 DON!! card from your DON!! deck and rest it."
+        },
+        "ja": {
+          "effect": "【登場時】/【アタック時】相手の場のドン!!の枚数が自分の場のドン!!の枚数より多い場合、ドン!!デッキからドン!!1枚までを、レストで追加する。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "ST10-012",
@@ -1510,6 +1656,19 @@
       ],
       "types": [
         "Kid Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play]/[When Attacking] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Up to 1 of your Leader gains +1000 power until the start of your next turn."
+        },
+        "ja": {
+          "effect": "【登場時】/【アタック時】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：自分のリーダー1枚までを、次の自分のターン開始時まで、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "On Play",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -1741,6 +1900,18 @@
       "types": [
         "Kid Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[Once Per Turn] When a DON!! card on your field is returned to your DON!! deck, draw 1 card and trash 1 card from your hand."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【ターン1回】自分の場のドン!!がドン!!デッキに戻された時、カード1枚を引き、手札1枚を捨てる。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "ST10-014",
@@ -1802,6 +1973,17 @@
       "types": [
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your Leader or Character cards gains +2000 power during this battle, and K.O. up to 1 of your opponent's Characters with 2000 power or less."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+2000し、相手のパワー2000以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Counter"
+      ],
       "printings": [
         {
           "id": "ST10-015",
@@ -1862,6 +2044,20 @@
       "types": [
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] K.O. up to 1 of your opponent's Characters with 7000 power or less.",
+          "trigger": "[Trigger] Up to 1 of your Leader gains +1000 power until the end of your next turn."
+        },
+        "ja": {
+          "effect": "【メイン】相手のパワー7000以下のキャラ1枚までを、KOする。",
+          "trigger": "【トリガー】自分のリーダー1枚までを、次の自分のターン終了時まで、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST10-016",
@@ -1921,6 +2117,20 @@
       ],
       "types": [
         "Kid Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Rest up to 1 of your opponent's Characters with a cost of 2 or less, and add up to 1 DON!! card from your DON!! deck and rest it.",
+          "trigger": "[Trigger] Add up to 1 DON!! card from your DON!! deck and set it as active."
+        },
+        "ja": {
+          "effect": "【メイン】相手のコスト2以下のキャラ1枚までを、レストにし、ドン!!デッキからドン!!1枚までを、レストで追加する。",
+          "trigger": "【トリガー】ドン‼デッキからドン‼1枚までを、アクティブで追加する。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
       ],
       "printings": [
         {

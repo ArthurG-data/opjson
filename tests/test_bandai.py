@@ -86,3 +86,23 @@ def test_display_name_title_cases_bandai_capitals_and_keeps_stylised_names():
     assert import_bandai.display_name("RED/BLACK Sabo") == "Red/Black Sabo"
     assert import_bandai.display_name("PURPLE/BLACK Monkey.D.Luffy") == "Purple/Black Monkey.D.Luffy"
     assert import_bandai.display_name("ONE PIECE HEROINES EDITION vol.2") == "One Piece Heroines Edition Vol.2"
+
+
+def test_parse_cards_and_build_emit_texts_and_keywords():
+    sample = PAGE.replace(
+        "(effect text omitted)",
+        "[DON!! x1] [Your Turn] All of your Characters gain +1000 power.<br>[Activate: Main] Draw 1 card.",
+        1,
+    ).replace(
+        '<div class="trigger"><h3>Trigger</h3>(trigger text omitted)</div>',
+        '<div class="trigger"><h3>Trigger</h3>[Trigger] Draw 1 card.</div>',
+        1,
+    )
+    series = [s for s in bandai.parse_series(sample) if s.series_id == "569101"]
+    printings = bandai.parse_cards(sample, "569101")
+    leader = next(p for p in printings if p.printing_id == "OP01-001")
+    assert leader.effect == "[DON!! x1] [Your Turn] All of your Characters gain +1000 power.\n[Activate: Main] Draw 1 card."
+    _, files = import_bandai.build(series, [leader], {})
+    card = files["OP01"]["cards"][0]
+    assert card["texts"]["en"]["effect"] == leader.effect
+    assert card["keywords"] == ["Activate: Main", "DON!! x", "Your Turn"]

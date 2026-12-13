@@ -84,13 +84,51 @@ def schemas() -> dict[str, dict]:
             "opjson AllSets.json", "Every set, keyed by set id.", _record("setRecord", sets, ["uuid"])),
         "AllCards.schema.json": _file(
             "opjson AllCards.json", "Every card, keyed by card number: the facts its printings share.", card_record,
-            {"names": defs["names"]}),
+            {"names": defs["names"], "cardText": defs["cardText"]}),
         "AllPrintings.schema.json": _file(
             "opjson AllPrintings.json", "Every printing, keyed by printing id, with its card's UUID and oracleId.",
             printing),
         "AllProducts.schema.json": _file(
             "opjson AllProducts.json", "Every sealed product, keyed by product id.",
             _record("productRecord", product, ["uuid"])),
+    }
+
+
+def _strip_meta(schema: dict) -> dict:
+    """Drop $schema and $id when embedding a source schema inside a release schema."""
+    return {k: v for k, v in schema.items() if k not in ("$schema", "$id")}
+
+
+def rules_schema() -> dict:
+    """Release schema for AllRules.json (rules, errata, and official Q&A rulings)."""
+    return {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "title": "opjson AllRules.json",
+        "description": "Official Bandai One Piece Card Game rules documents, core rules, language rules, dated errata, and Q&A rulings.",
+        "type": "object",
+        "additionalProperties": False,
+        "required": ["meta", "data"],
+        "properties": {
+            "meta": {
+                "type": "object",
+                "additionalProperties": False,
+                "required": ["version", "date"],
+                "properties": {
+                    "version": {"type": "string", "minLength": 1},
+                    "date": {"type": "string", "format": "date"},
+                },
+            },
+            "data": {
+                "type": "object",
+                "additionalProperties": False,
+                "required": ["rules", "errata", "rulings"],
+                "properties": {
+                    "rules": _strip_meta(_source("rules.schema.json")),
+                    "errata": _strip_meta(_source("errata.schema.json")),
+                    "rulings": _strip_meta(_source("rulings.schema.json")),
+                },
+            },
+        },
     }
 
 
@@ -107,6 +145,15 @@ def _validators() -> dict[str, Draft202012Validator]:
     return {name: Draft202012Validator(schemas()[name.replace(".json", ".schema.json")], registry=registry(),
                                        format_checker=FormatChecker())
             for name in RECORD_FILES}
+
+
+def rules_errors(doc: dict) -> list[str]:
+    """Schema validation errors for AllRules.json, at most MAX_ERRORS."""
+    validator = Draft202012Validator(rules_schema(), format_checker=FormatChecker())
+    found = [f"AllRules.json: {e.json_path}: {e.message}" for e in validator.iter_errors(doc)]
+    if len(found) > MAX_ERRORS:
+        return [*found[:MAX_ERRORS], f"AllRules.json: and {len(found) - MAX_ERRORS} more"]
+    return found
 
 
 def documents(flat: dict[str, dict], meta: dict) -> dict[str, dict]:

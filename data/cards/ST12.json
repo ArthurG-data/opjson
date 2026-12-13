@@ -23,6 +23,19 @@
       "types": [
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] [Once Per Turn] You may return 1 of your Characters with a cost of 2 or more to the owner's hand: Set up to 1 of your Characters with 7000 power or less as active."
+        },
+        "ja": {
+          "effect": "【ドン!!×1】【アタック時】【ターン1回】自分のコスト2以上のキャラ1枚を持ち主の手札に戻すことができる：自分のパワー7000以下のキャラ1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "Once Per Turn",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "ST12-001",
@@ -88,6 +101,20 @@
       ],
       "types": [
         "Frost Moon Village"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may rest this Character: Rest up to 1 of your opponent's Characters with a cost of 4 or less.",
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "effect": "【起動メイン】このキャラをレストにできる：相手のコスト4以下のキャラ1枚までを、レストにする。",
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Trigger"
       ],
       "printings": [
         {
@@ -155,6 +182,17 @@
       "types": [
         "The Seven Warlords of the Sea",
         "Muggy Kingdom"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] If you have 2 or less Characters, play up to 1 {Muggy Kingdom} type or <Slash> attribute Character card with a cost of 4 or less other than [Dracule Mihawk] from your hand rested."
+        },
+        "ja": {
+          "effect": "【登場時】自分のキャラが2枚以下の場合、自分の手札から「ジュラキュール・ミホーク」以外で、コスト4以下の、特徴《シッケアール王国》か属性(斬)を持つキャラカード1枚までを、レストで登場させる。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -581,6 +619,18 @@
       "types": [
         "East Blue"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] Choose one:\n• Rest up to 1 of your opponent's Characters with a cost of 2 or less.\n• K.O. up to 1 of your opponent's rested Characters with a cost of 2 or less."
+        },
+        "ja": {
+          "effect": "【ドン!!×1】【アタック時】以下から1つを選ぶ。\n・相手のコスト2以下のキャラ1枚までを、レストにする。\n・相手のレストのコスト2以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "ST12-006",
@@ -646,6 +696,17 @@
       "types": [
         "East Blue"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] ➁ (You may rest the specified number of DON!! cards in your cost area.): If your opponent has 3 or more Life cards, set up to 1 of your <Slash> attribute Characters with a cost of 4 or less as active."
+        },
+        "ja": {
+          "effect": "【登場時】➁(コストエリアのドン!!を指定の数レストにできる)：相手のライフが3枚以上の場合、自分のコスト4以下の属性(斬)を持つキャラ1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST12-007",
@@ -710,6 +771,18 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] Rest up to 1 of your opponent's Characters with a cost of 6 or less."
+        },
+        "ja": {
+          "effect": "【ドン!!×1】【アタック時】相手のコスト6以下のキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -894,6 +967,19 @@
         "Impel Down",
         "Revolutionary Army"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Reveal 1 card from the top of your deck and play up to 1 Character card with a cost of 2. Then, place the rest at the top or bottom of your deck.\n[When Attacking] [Once Per Turn] Draw 1 card if you have 6 or less cards in your hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から1枚を公開し、コスト2のキャラカード1枚までを、登場させる。その後、残りをデッキの上か下に置く。\n【アタック時】【ターン1回】自分の手札が6枚以下の場合、カード1枚を引く。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "Once Per Turn",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "ST12-010",
@@ -958,6 +1044,18 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] If you have 5 or less cards in your hand, this Character gains +2000 power until the start of your next turn."
+        },
+        "ja": {
+          "effect": "【ドン!!×1】【アタック時】自分の手札が5枚以下の場合、このキャラは、次の自分のターン開始時まで、パワー+2000。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -1024,6 +1122,17 @@
       ],
       "types": [
         "Big Mom Pirates"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] Return this Character to the owner's hand."
+        },
+        "ja": {
+          "effect": "【起動メイン】このキャラを持ち主の手札に戻す。"
+        }
+      },
+      "keywords": [
+        "Activate: Main"
       ],
       "printings": [
         {
@@ -1135,6 +1244,18 @@
       "types": [
         "East Blue"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at 3 cards from the top of your deck and place them at the top or bottom of the deck in any order.\n[When Attacking] Reveal 1 card from the top of your deck and play up to 1 Character card with a cost of 2 rested. Then, place the rest at the top or bottom of your deck."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から3枚を見て、好きな順番に並び替え、デッキの上か下に置く。\n【アタック時】自分のデッキの上から1枚を公開し、コスト2のキャラカード1枚までを、レストで登場させる。その後、残りをデッキの上か下に置く。"
+        }
+      },
+      "keywords": [
+        "On Play",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "ST12-013",
@@ -1200,6 +1321,18 @@
       ],
       "types": [
         "The Flying Fish Riders"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] Look at 3 cards from the top of your deck and place them at the top or bottom of the deck in any order."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】自分のデッキの上から3枚を見て、好きな順番に並び替え、デッキの上か下に置く。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "On Play"
       ],
       "printings": [
         {
@@ -1446,6 +1579,21 @@
       "types": [
         "Straw Hat Crew"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main]/[Counter] Rest up to 1 of your opponent's Leader or Character cards with a cost of 4 or less.",
+          "trigger": "[Trigger] Activate this card's [Main] effect."
+        },
+        "ja": {
+          "effect": "【メイン】/【カウンター】相手のリーダーかコスト4以下のキャラ1枚までを、レストにする。",
+          "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST12-016",
@@ -1506,6 +1654,17 @@
       ],
       "types": [
         "Straw Hat Crew"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your Leader or Character cards gains +2000 power during this battle. Then, reveal 1 card from the top of your deck, play up to 1 Character card with a cost of 2, and place the rest at the top or bottom of your deck."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+2000。その後、自分のデッキの上から1枚を公開し、コスト2のキャラカード1枚までを、登場させる。その後、残りをデッキの上か下に置く。"
+        }
+      },
+      "keywords": [
+        "Counter"
       ],
       "printings": [
         {

@@ -1,0 +1,32 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ArthurG-data/opjson/schema/errata.schema.json",
+  "title": "opjson official card errata",
+  "description": "rules/errata.json: dated official Bandai card text corrections (before/after errata) keyed by card number.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["updated", "source", "entries"],
+  "properties": {
+    "updated": {"type": "string", "format": "date"},
+    "source": {"type": "string", "format": "uri"},
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["card", "source"],
+        "properties": {
+          "card": {"type": "string", "pattern": "^[A-Z]+[0-9]*-[0-9]{3}$"},
+          "name": {"type": "string", "minLength": 1},
+          "set": {"type": "string", "minLength": 1},
+          "date": {"type": "string", "format": "date"},
+          "kind": {"enum": ["text", "stat", "type", "other"]},
+          "before": {"type": "string", "minLength": 1},
+          "after": {"type": "string", "minLength": 1},
+          "note": {"type": "string", "minLength": 1},
+          "source": {"type": "string", "format": "uri"}
+        }
+      }
+    }
+  }
+}

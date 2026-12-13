@@ -1,11 +1,27 @@
-opjson records facts about One Piece Card Game cards and products: card numbers, names, costs, power, colours,
-types, rarities, block icons, which set each printing comes from, and which TCGplayer product is which printing.
-No effect text, rules text, description or card art is copied into the data.
+opjson records facts about One Piece Card Game sets, cards, printings, sealed products, format legality,
+and official rules metadata: card numbers, names, costs, power, counters, life, colours, attributes, types,
+rarities, block icons, finishes, treatments, promo types, which set each printing comes from, and which
+marketplace product is which printing.
 
-The facts come from the official English card list (https://en.onepiece-cardgame.com/cardlist/), the official
-Japanese card list and product pages (https://www.onepiece-cardgame.com/cardlist/), and from TCGplayer's catalogue as mirrored by TCGCSV (https://tcgcsv.com). Card images in the data are links to those
-sites, not copies. The images, card names and the ONE PIECE marks belong to Eiichiro Oda/Shueisha, Toei
-Animation and Bandai. Anyone who displays them is responsible for having the right to.
+It also carries official card text (effect and trigger text), official errata notices, and official card
+Q&A rulings in multiple languages as published by Bandai on its official One Piece Card Game websites.
+Card text, errata, and rulings belong to Eiichiro Oda/Shueisha, Toei Animation, and Bandai and are
+reproduced with attribution for reference and rules-engine use. No product marketing copy or card art
+files are copied into the data.
 
-The import tools compare the two sites' card images by perceptual hash to tell which TCGplayer product is which
-printing. The images are downloaded to a local cache for that comparison and are never committed.
+The data comes from Bandai's official One Piece Card Game portals:
+- English (Global): https://en.onepiece-cardgame.com/
+- Japanese: https://www.onepiece-cardgame.com/
+- French (Europe): https://fr.onepiece-cardgame.com/
+- English (Asia): https://asia-en.onepiece-cardgame.com/
+- Simplified Chinese: https://www.onepiece-cardgame.cn/
+- Korean: https://onepiece-cardgame.kr/
+along with TCGplayer's catalogue as mirrored by TCGCSV (https://tcgcsv.com) and illustrator credits from
+Limitless TCG (https://onepiece.limitlesstcg.com).
+
+Card images, set logos, and key art in the data are links to official or marketplace URLs, not copies.
+The images, card names, card text, and ONE PIECE marks belong to Eiichiro Oda/Shueisha, Toei Animation,
+and Bandai. Anyone who displays them is responsible for having the right to.
+
+The import tools compare card images by perceptual hash to match marketplace products and cross-language
+twins, and read block icons from card scans. Downloaded images live in a local cache and are never committed.

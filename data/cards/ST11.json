@@ -21,6 +21,19 @@
       "types": [
         "FILM"
       ],
+      "texts": {
+        "en": {
+          "effect": "[DON!! x1] [When Attacking] [Once Per Turn] Reveal 1 card from the top of your deck and add up to 1 {FILM} type card to your hand. Then, place the rest at the bottom of your deck."
+        },
+        "ja": {
+          "effect": "【ドン!!×1】【アタック時】【ターン1回】自分のデッキの上から1枚を公開し、特徴《FILM》を持つカード1枚までを、手札に加える。その後、残りをデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "DON!! x",
+        "Once Per Turn",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "ST11-001",
@@ -128,6 +141,18 @@
         "Music",
         "FILM"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[End of Your Turn] You may trash 1 Event from your hand: Set up to 1 of your {FILM} type Characters as active."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【自分のターン終了時】自分の手札からイベント1枚を捨てることができる：自分の特徴《FILM》を持つキャラ1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "End of Your Turn"
+      ],
       "printings": [
         {
           "id": "ST11-002",
@@ -189,6 +214,17 @@
       "types": [
         "Music",
         "FILM"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] If your Leader is [Uta], choose one:\n• Rest up to 1 of your opponent's Characters with a cost of 5 or less.\n• K.O. up to 1 of your opponent's rested Characters with a cost of 5 or less."
+        },
+        "ja": {
+          "effect": "【メイン】自分のリーダーが「ウタ」の場合、以下から1つを選ぶ。\n・相手のコスト5以下のキャラ1枚までを、レストにする。\n・相手のレストのコスト5以下のキャラ1枚までを、KOする。"
+        }
+      },
+      "keywords": [
+        "Main"
       ],
       "printings": [
         {
@@ -366,6 +402,17 @@
         "Music",
         "FILM"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] If your Leader is [Uta], look at 3 cards from the top of your deck; reveal up to 1 {FILM} type card other than [New Genesis] and add it to your hand. Then, place the rest at the bottom of your deck in any order and set up to 1 of your DON!! cards as active."
+        },
+        "ja": {
+          "effect": "【メイン】自分のリーダーが「ウタ」の場合、自分のデッキの上から3枚を見て、「新時代」以外の特徴《FILM》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置き、自分のドン!!1枚までを、アクティブにする。"
+        }
+      },
+      "keywords": [
+        "Main"
+      ],
       "printings": [
         {
           "id": "ST11-004",
@@ -513,6 +560,20 @@
       "types": [
         "Music",
         "FILM"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Main] Set up to 1 of your [Uta] Leader as active.",
+          "trigger": "[Trigger] Up to 1 of your Leader or Character cards gains +1000 power during this turn."
+        },
+        "ja": {
+          "effect": "【メイン】自分のリーダーの「ウタ」1枚までを、アクティブにする。",
+          "trigger": "【トリガー】自分のリーダーかキャラ1枚までを、このターン中、パワー+1000。"
+        }
+      },
+      "keywords": [
+        "Main",
+        "Trigger"
       ],
       "printings": [
         {

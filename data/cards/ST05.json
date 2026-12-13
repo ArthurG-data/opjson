@@ -23,6 +23,19 @@
         "The Four Emperors",
         "Red-Haired Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] DON!! −3 (You may return the specified number of DON!! cards from your field to your DON!! deck.): All of your {FILM} type Characters gain +2000 power during this turn."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】ドン‼-3(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：自分の特徴《FILM》を持つキャラすべてを、このターン中、パワー+2000。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "DON!! -",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "ST05-001",
@@ -99,6 +112,17 @@
       "types": [
         "FILM",
         "Neo Navy"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Add up to 1 DON!! card from your DON!! deck and rest it."
+        },
+        "ja": {
+          "effect": "【登場時】ドン‼デッキからドン‼1枚までをレストで追加する。"
+        }
+      },
+      "keywords": [
+        "On Play"
       ],
       "printings": [
         {
@@ -251,6 +275,17 @@
         "FILM",
         "The Pirates Fest"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        }
+      },
+      "keywords": [
+        "Blocker"
+      ],
       "printings": [
         {
           "id": "ST05-003",
@@ -330,6 +365,19 @@
       ],
       "types": [
         "FILM"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Block] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Rest up to 1 of your opponent's Characters with a cost of 5 or less."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【ブロック時】ドン‼-1(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手のコスト5以下のキャラ1枚までを、レストにする。"
+        }
+      },
+      "keywords": [
+        "Blocker",
+        "DON!! -",
+        "On Block"
       ],
       "printings": [
         {
@@ -449,6 +497,18 @@
         "FILM",
         "Grantesoro"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] You may rest this Character and trash 1 {FILM} type card from your hand: If your opponent has more DON!! cards on their field than you, add 2 DON!! cards from your DON!! deck and rest them."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】このキャラをレストにする，自分の手札の特徴《FILM》を持つカード1枚をトラッシュに置くことができる：相手の場のドン‼の枚数が自分の場のドン‼の枚数より多い場合、ドン‼デッキからドン‼2枚をレストで追加する。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "ST05-005",
@@ -528,6 +588,18 @@
       "types": [
         "FILM",
         "Grantesoro"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[When Attacking] DON!! −2 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Draw 2 cards."
+        },
+        "ja": {
+          "effect": "【アタック時】ドン‼-2(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：カード2枚を引く。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "When Attacking"
       ],
       "printings": [
         {
@@ -690,6 +762,14 @@
         "FILM",
         "Golden Lion Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "If you have 8 or more DON!! cards on your field, this Character cannot be K.O.'d in battle."
+        },
+        "ja": {
+          "effect": "自分の場にドン‼が8枚以上ある場合、このキャラはバトルでKOされない。"
+        }
+      },
       "printings": [
         {
           "id": "ST05-008",
@@ -804,6 +884,17 @@
         "Animal",
         "Golden Lion Pirates"
       ],
+      "texts": {
+        "en": {
+          "trigger": "[Trigger] Play this card."
+        },
+        "ja": {
+          "trigger": "【トリガー】このカードを登場させる。"
+        }
+      },
+      "keywords": [
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST05-009",
@@ -884,6 +975,19 @@
         "FILM",
         "Neo Navy"
       ],
+      "texts": {
+        "en": {
+          "effect": "When this Character battles ＜Strike＞ attribute Characters, this Character gains +3000 power during this turn.\n[Activate: Main] [Once Per Turn] DON!! −1 (You may return the specified number of DON!! cards from your field to your DON!! deck.): This Character gains +2000 power during this turn."
+        },
+        "ja": {
+          "effect": "このキャラが属性(打)を持つキャラとバトルする時、このキャラは、このターン中、パワー+3000。\n【起動メイン】【ターン1回】ドン‼-1(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：このキャラは、このターン中、パワー+2000。"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "DON!! -",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "ST05-010",
@@ -963,6 +1067,20 @@
       "types": [
         "FILM",
         "The Pirates Fest"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] DON!! −4 (You may return the specified number of DON!! cards from your field to your DON!! deck.): Rest up to 2 of your opponent's Characters with a cost of 6 or less. Then, this Character gains [Double Attack] during this turn.\n(This card deals 2 damage.)"
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】ドン‼-4(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手のコスト6以下のキャラ2枚までを、レストにする。その後、このキャラは、このターン中、【ダブルアタック】を得る。\n(このカードが与えるダメージは2になる)"
+        }
+      },
+      "keywords": [
+        "Activate: Main",
+        "DON!! -",
+        "Double Attack",
+        "Once Per Turn"
       ],
       "printings": [
         {
@@ -1203,6 +1321,17 @@
         "FILM",
         "The Pirates Fest"
       ],
+      "texts": {
+        "en": {
+          "effect": "[On Play] Look at 5 cards from the top of your deck; reveal up to 1 {FILM} type card other than [Buena Festa] and add it to your hand. Then, place the rest at the bottom of your deck in any order."
+        },
+        "ja": {
+          "effect": "【登場時】自分のデッキの上から5枚を見て、「ブエナ・フェスタ」以外の特徴《FILM》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
+        }
+      },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST05-014",
@@ -1404,6 +1533,21 @@
         "FILM",
         "Golden Lion Pirates"
       ],
+      "texts": {
+        "en": {
+          "effect": "[Main] DON!! −2 (You may return the specified number of DON!! cards from your field to your DON!! deck.): K.O. up to 1 of your opponent's Characters with a cost of 5 or less.",
+          "trigger": "[Trigger] Add up to 1 DON!! card from your DON!! deck and set it as active."
+        },
+        "ja": {
+          "effect": "【メイン】ドン‼-2(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手のコスト5以下のキャラ1枚までを、KOする。",
+          "trigger": "【トリガー】ドン‼デッキからドン‼1枚までをアクティブで追加する。"
+        }
+      },
+      "keywords": [
+        "DON!! -",
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST05-016",
@@ -1479,6 +1623,20 @@
       "types": [
         "FILM",
         "The Pirates Fest"
+      ],
+      "texts": {
+        "en": {
+          "effect": "[Counter] Up to 1 of your {FILM} type Leader or Character cards gains +4000 power during this battle. If that card is a Character, that Character cannot be K.O.'d during this turn.",
+          "trigger": "[Trigger] Add up to 1 DON!! card from your DON!! deck and set it as active."
+        },
+        "ja": {
+          "effect": "【カウンター】自分の特徴《FILM》を持つ、リーダーかキャラ1枚までを、このバトル中、パワー+4000。そのカードがキャラの場合、そのキャラは、このターン中、KOされない。",
+          "trigger": "【トリガー】ドン‼デッキからドン‼1枚までをアクティブで追加する。"
+        }
+      },
+      "keywords": [
+        "Counter",
+        "Trigger"
       ],
       "printings": [
         {

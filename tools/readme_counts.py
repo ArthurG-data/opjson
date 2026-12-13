@@ -7,6 +7,7 @@ sets/, data/ and sealed/. It names no release version. Nothing is printed when t
 """
 from __future__ import annotations
 
+import collections
 import re
 import textwrap
 
@@ -15,29 +16,45 @@ import opjson
 README = opjson.ROOT / "README.md"
 PARAGRAPH = re.compile(r"^(?:The data holds |Release )[^\n]*(?:\n[^\n]+)*", re.MULTILINE)
 
+LANG_ORDER = ("en", "ja", "fr", "zh-cn", "ko")
+LANG_NAMES = {
+    "en": "English",
+    "ja": "Japanese",
+    "fr": "French",
+    "zh-cn": "Simplified Chinese",
+    "ko": "Korean",
+}
+
+
+def _join_list(parts: list[str]) -> str:
+    if len(parts) <= 1:
+        return "".join(parts)
+    return ", ".join(parts[:-1]) + f" and {parts[-1]}"
+
+
+def _lang_breakdown(counts: dict[str, int]) -> str:
+    order = [*LANG_ORDER, *sorted(k for k in counts if k not in LANG_ORDER)]
+    parts = [f"{counts[k]:,} {LANG_NAMES.get(k, k)}" for k in order if counts.get(k)]
+    return _join_list(parts)
+
 
 def paragraph(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict]) -> str:
     """The counts as one unwrapped line."""
     cards = [c for body in files.values() for c in body["cards"]]
     printings = [p for c in cards for p in c["printings"]]
     products = [p for body in sealed.values() for p in body["products"]]
-    langs = [{r["language"] for r in s["releases"]} for s in sets]
-    n = {
-        "sets": len(sets),
-        "cards": len(cards),
-        "printings": len(printings),
-        "sealed": len(products),
-        "ja_sets": sum("ja" in ls for ls in langs),
-        "ja_printings": sum(opjson.language(p) == "ja" for p in printings),
-        "ja_sealed": sum(p.get("language") == "ja" for p in products),
-        "ja_only_sets": sum(ls == {"ja"} for ls in langs),
-        "ja_only_cards": sum(all(opjson.language(p) == "ja" for p in c["printings"]) for c in cards),
-    }
-    f = {k: f"{v:,}" for k, v in n.items()}
-    return (f"The data holds {f['sets']} sets, {f['cards']} cards, {f['printings']} printings and {f['sealed']} "
-            f"sealed products. {f['ja_sets']} sets have a Japanese release, {f['ja_printings']} printings and "
-            f"{f['ja_sealed']} sealed products are Japanese, and {f['ja_only_sets']} sets and {f['ja_only_cards']} "
-            f"cards are only on Bandai's Japanese list.")
+
+    printing_langs = collections.Counter(opjson.language(p) for p in printings)
+    product_langs = collections.Counter(p.get("language", "en") for p in products)
+    n_langs = len(printing_langs)
+    lang_word = "language" if n_langs == 1 else "languages"
+
+    p_detail = f" ({_lang_breakdown(printing_langs)})" if printing_langs else ""
+    s_detail = f" ({_lang_breakdown(product_langs)})" if product_langs else ""
+    return (
+        f"The data holds {len(sets):,} sets, {len(cards):,} cards, {len(printings):,} printings across "
+        f"{n_langs} {lang_word}{p_detail} and {len(products):,} sealed products{s_detail}."
+    )
 
 
 def rewrite(readme: str, text: str) -> str:

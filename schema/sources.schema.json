@@ -1,0 +1,64 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://github.com/ArthurG-data/opjson/schema/sources.schema.json",
+  "title": "opjson upstream source manifest",
+  "description": "sources.json: the snapshot of each authoritative upstream source the committed data was built from. Copied into meta.sources of every release file.",
+  "type": "object",
+  "additionalProperties": false,
+  "properties": {
+    "bandai": {
+      "type": "object",
+      "minProperties": 1,
+      "description": "Official Bandai card list caches by portal code.",
+      "propertyNames": {"enum": ["en", "ja", "fr", "asia-en", "zh-cn", "ko", "asia-tc", "asia-th"]},
+      "additionalProperties": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["pages", "fetchedThrough"],
+        "properties": {
+          "pages": {"type": "integer", "minimum": 1},
+          "fetchedThrough": {"type": "string", "format": "date"}
+        }
+      }
+    },
+    "tcgcsv": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["modifiedOn"],
+      "properties": {
+        "modifiedOn": {"type": "string", "format": "date"},
+        "groups": {"type": "integer", "minimum": 1}
+      }
+    },
+    "cardmarket": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fetchedThrough"],
+      "properties": {
+        "fetchedThrough": {"type": "string", "format": "date"},
+        "singles": {"type": "integer", "minimum": 0},
+        "nonsingles": {"type": "integer", "minimum": 0}
+      }
+    },
+    "limitless": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fetchedThrough"],
+      "properties": {
+        "fetchedThrough": {"type": "string", "format": "date"},
+        "artists": {"type": "integer", "minimum": 0}
+      }
+    },
+    "rules": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["fetchedThrough"],
+      "properties": {
+        "fetchedThrough": {"type": "string", "format": "date"},
+        "comprehensiveRulesDate": {"type": "string", "format": "date"},
+        "errataDate": {"type": "string", "format": "date"},
+        "faqCount": {"type": "integer", "minimum": 0}
+      }
+    }
+  }
+}

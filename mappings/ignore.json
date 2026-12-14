@@ -1,10 +1,24 @@
 {
-  "_comment": "Intentionally ignored upstream entries (TCGplayer product IDs, non-card promos, or mislisted items) with rationale.",
+  "_comment": "Intentionally ignored upstream entries (TCGplayer product IDs, non-card promos, mislisted items, or known-dead upstream image URLs) with rationale.",
   "tcgplayer": {
     "695310": {
       "name": "Monkey.D.Luffy (Certificate of our crew) (Oversized)",
       "number": "1/1000",
       "why": "Serialized oversized collector certificate, not a playable One Piece Card Game card."
+    }
+  },
+  "brokenImages": {
+    "EB02-006_c5749~zh-cn": {
+      "image": "https://source.windoent.com/OnePiecePc/Picture/1764216566369EB02-006_03.png",
+      "why": "Bandai China webInfo/5749 serves this URL, which returns HTTP 404 on source.windoent.com."
+    },
+    "OP16-110_c7040~zh-cn": {
+      "image": "https://source.windoent.com/OnePiecePc/Picture/ac85e504b3684d7bb1cd08f02f1305be.png",
+      "why": "Bandai China webInfo/7040 serves this URL, which returns HTTP 404 on source.windoent.com."
+    },
+    "ST14-002_c3196~zh-cn": {
+      "image": "https://source.windoent.com/OnePiecePc/Picture/1718956859285ST14-002.png",
+      "why": "Bandai China webInfo/3196 serves this URL, which returns HTTP 404 on source.windoent.com."
     }
   }
 }

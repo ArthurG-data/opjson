@@ -196,3 +196,103 @@ def test_offline_errors_validates_sources_manifest():
     bad = {"unknown": {}}
     assert any("sources.json" in e for e in validate.offline_errors(sets, files, sealed, registry, sources_manifest=bad))
 
+
+def test_image_errors_skips_exact_broken_image_match_only():
+    printings = {
+        "OP01-001": {"source": "bandai", "image": "https://b/dead.png"},
+        "OP01-002": {"source": "bandai", "image": "https://b/replaced.png"},
+    }
+    seen = []
+
+    def head(url):
+        seen.append(url)
+        return 404
+
+    broken = {
+        "OP01-001": "https://b/dead.png",
+        "OP01-002": "https://b/old-dead.png",
+    }
+    assert validate.image_errors(printings, head=head, workers=2, broken_images=broken) == [
+        "printing OP01-002: Bandai image answers 404",
+    ]
+    assert seen == ["https://b/replaced.png"]
+
+
+def test_offline_errors_validates_broken_images_in_ignore():
+    sets, files, sealed, registry = copy.deepcopy(_SETS), _files(), {}, uuids.empty()
+    uuids.assign(sets, files, sealed, registry)
+    good = {"brokenImages": {"OP01-001": {"image": "https://example.com/a.png", "why": "upstream 404"}}}
+    assert validate.offline_errors(sets, files, sealed, registry, ignore=good) == []
+    bad = {"brokenImages": {"NOPE-001": {"image": "", "why": ""}}}
+    errs = validate.offline_errors(sets, files, sealed, registry, ignore=bad)
+    assert any("not a live printing" in e for e in errs)
+    assert any("image" in e for e in errs)
+    assert any("why" in e for e in errs)
+
+
+def test_keepalive_head_reuses_connection_reconnects_stale_and_follows_redirects(monkeypatch):
+    import http.client
+
+    class FakeResp:
+        def __init__(self, status, headers=None, will_close=False):
+            self.status = status
+            self._headers = {k.lower(): v for k, v in (headers or {}).items()}
+            self.will_close = will_close
+
+        def getheader(self, name, default=None):
+            return self._headers.get(name.lower(), default)
+
+        def read(self):
+            return b""
+
+    opened = []
+    scripts = [
+        # Conn 1: 200 OK, then stale RemoteDisconnected on reused socket
+        [FakeResp(200), http.client.RemoteDisconnected("closed")],
+        # Conn 2 (reopened transparently): 200 OK, then 302 redirect, then 429, then 200 OK, then 404
+        [FakeResp(200), FakeResp(302, {"Location": "/final.png"}), FakeResp(200),
+         FakeResp(429), FakeResp(200), FakeResp(404)],
+    ]
+
+    class FakeConn:
+        def __init__(self, script):
+            self.script = script
+            self.closed = False
+            self.paths = []
+
+        def request(self, method, path, headers=None):
+            assert method == "HEAD"
+            self.paths.append(path)
+
+        def getresponse(self):
+            item = self.script.pop(0)
+            if isinstance(item, Exception):
+                raise item
+            return item
+
+        def close(self):
+            self.closed = True
+
+    def factory(scheme, netloc, timeout):
+        conn = FakeConn(scripts[len(opened)])
+        opened.append(conn)
+        return conn
+
+    monkeypatch.setattr(validate.time, "sleep", lambda s: None)
+    with validate._KeepAliveHead(tries=3, conn_factory=factory) as head:
+        assert head("https://cdn.example/a.png") is None
+        # Stale keep-alive socket triggers transparent reconnect on Conn 2 without failing.
+        assert head("https://cdn.example/b.png") is None
+        # Follows 302 redirect on Conn 2.
+        assert head("https://cdn.example/redir.png") is None
+        # Retries 429 on Conn 2 and passes.
+        assert head("https://cdn.example/rate.png") is None
+        # 404 is final without retry.
+        assert head("https://cdn.example/missing.png") == 404
+
+    assert len(opened) == 2
+    assert opened[0].closed and opened[1].closed
+    assert opened[0].paths == ["/a.png", "/b.png"]
+    assert opened[1].paths == ["/b.png", "/redir.png", "/final.png", "/rate.png", "/rate.png", "/missing.png"]
+
+

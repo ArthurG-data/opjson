@@ -16,11 +16,15 @@ dropped connection is retried before it counts.
 from __future__ import annotations
 
 import argparse
+import collections
+import http.client
 import subprocess
 import sys
 import tempfile
+import threading
 import time
 import urllib.error
+import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
@@ -49,7 +53,7 @@ def online_errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, di
     flat = opjson.flatten(sets, files, sealed)
     errors = gone_products(live, flat)
     if images:
-        errors += image_errors(flat["printings"])
+        errors += image_errors(flat["printings"], broken_images=decisions.broken_images())
     return errors
 
 
@@ -85,10 +89,141 @@ def head_status(url: str, tries: int = IMAGE_TRIES) -> int | None:
     return status
 
 
-def image_errors(printings: dict[str, dict], head=head_status, workers: int = IMAGE_WORKERS) -> list[str]:
-    urls = {pid: p["image"] for pid, p in printings.items() if p["source"] == "bandai"}
-    with ThreadPoolExecutor(workers) as pool:
-        statuses = dict(zip(urls, pool.map(head, urls.values())))
+class _KeepAliveHead:
+    """Thread-safe HTTP/1.1 keep-alive HEAD checker with transparent stale-socket reconnect and retries."""
+
+    def __init__(self, tries: int = IMAGE_TRIES + 1, timeout: int = 30, conn_factory=None) -> None:
+        self.tries = tries
+        self.timeout = timeout
+        self._conn_factory = conn_factory
+        self._local = threading.local()
+        self._lock = threading.Lock()
+        self._all_conns: set[http.client.HTTPConnection] = set()
+
+    def _conns(self) -> dict[tuple[str, str], http.client.HTTPConnection]:
+        conns = getattr(self._local, "conns", None)
+        if conns is None:
+            conns = {}
+            self._local.conns = conns
+        return conns
+
+    def _open(self, scheme: str, netloc: str) -> http.client.HTTPConnection:
+        if self._conn_factory is not None:
+            conn = self._conn_factory(scheme, netloc, self.timeout)
+        elif scheme == "http":
+            conn = http.client.HTTPConnection(netloc, timeout=self.timeout)
+        else:
+            conn = http.client.HTTPSConnection(netloc, timeout=self.timeout)
+        with self._lock:
+            self._all_conns.add(conn)
+        return conn
+
+    def _drop(self, key: tuple[str, str]) -> None:
+        conn = self._conns().pop(key, None)
+        if conn is not None:
+            with self._lock:
+                self._all_conns.discard(conn)
+            try:
+                conn.close()
+            except OSError:
+                pass
+
+    def _request_once(self, url: str) -> int:
+        current = url
+        for _ in range(5):
+            parsed = urllib.parse.urlsplit(current)
+            key = (parsed.scheme or "https", parsed.netloc)
+            path = (parsed.path or "/") + (f"?{parsed.query}" if parsed.query else "")
+            conns = self._conns()
+            reused = key in conns
+            conn = conns[key] if reused else self._open(*key)
+            conns[key] = conn
+            try:
+                conn.request("HEAD", path, headers={"User-Agent": USER_AGENT, "Connection": "keep-alive"})
+                resp = conn.getresponse()
+                resp.read()
+            except (http.client.HTTPException, OSError):
+                self._drop(key)
+                if not reused:
+                    raise
+                conn = self._open(*key)
+                conns[key] = conn
+                try:
+                    conn.request("HEAD", path, headers={"User-Agent": USER_AGENT, "Connection": "keep-alive"})
+                    resp = conn.getresponse()
+                    resp.read()
+                except (http.client.HTTPException, OSError):
+                    self._drop(key)
+                    raise
+            status = resp.status
+            if getattr(resp, "will_close", False) or (resp.getheader("Connection") or "").lower() == "close":
+                self._drop(key)
+            if status in (301, 302, 303, 307, 308):
+                loc = resp.getheader("Location")
+                if loc:
+                    current = urllib.parse.urljoin(current, loc)
+                    continue
+            return status
+        return 0
+
+    def __call__(self, url: str) -> int | None:
+        status = 0
+        for attempt in range(self.tries):
+            if attempt:
+                time.sleep(2 ** attempt)
+            try:
+                code = self._request_once(url)
+            except (http.client.HTTPException, OSError, TimeoutError):
+                status = 0
+                continue
+            if 200 <= code < 400:
+                return None
+            if code < 500 and code != 429:
+                return code
+            status = code
+        return status
+
+    def close(self) -> None:
+        with self._lock:
+            conns, self._all_conns = list(self._all_conns), set()
+        for conn in conns:
+            try:
+                conn.close()
+            except OSError:
+                pass
+
+    def __enter__(self) -> _KeepAliveHead:
+        return self
+
+    def __exit__(self, *exc) -> None:
+        self.close()
+
+
+def image_errors(printings: dict[str, dict], head=None, workers: int = IMAGE_WORKERS,
+                 broken_images: dict[str, str] | None = None) -> list[str]:
+    skip = broken_images or {}
+    urls = {
+        pid: p["image"]
+        for pid, p in printings.items()
+        if p["source"] == "bandai" and skip.get(pid) != p["image"]
+    }
+    if not urls:
+        return []
+    if head is not None:
+        with ThreadPoolExecutor(workers) as pool:
+            statuses = dict(zip(urls, pool.map(head, urls.values())))
+    else:
+        by_host: dict[str, list[tuple[str, str]]] = collections.defaultdict(list)
+        for pid, url in urls.items():
+            by_host[urllib.parse.urlsplit(url).netloc].append((pid, url))
+        statuses = {}
+        with _KeepAliveHead(tries=IMAGE_TRIES + 1) as checker:
+            def _check_host(items: list[tuple[str, str]]) -> dict[str, int | None]:
+                with ThreadPoolExecutor(min(workers, len(items))) as pool:
+                    return dict(zip((pid for pid, _ in items), pool.map(checker, (u for _, u in items))))
+            with ThreadPoolExecutor(len(by_host)) as host_pool:
+                for part in host_pool.map(_check_host, by_host.values()):
+                    statuses.update(part)
     return [f"printing {pid}: Bandai image answers {status or 'nothing'}"
             for pid, status in sorted(statuses.items()) if status is not None]
 
@@ -111,11 +246,12 @@ def offline_errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, d
                    rules: dict[str, dict] | None = None, translations: dict | None = None,
                    legality_data: tuple[dict, dict, dict] | None = None,
                    blocks: dict | None = None, overrides: dict[str, dict] | None = None,
-                   sources_manifest: dict | None = None) -> list[str]:
+                   sources_manifest: dict | None = None,
+                   ignore: dict[str, dict] | None = None) -> list[str]:
     """Every problem found without the network: the data and its references, then every record's UUID against
     registry, then the record files and Uuids.json a build would write, then legality, rules, translations, blocks,
-    print overrides, and sources.json when given, then, given an earlier registry, any UUID it gave that registry
-    dropped or changed, unless settlements (mappings/uuid_settlements.json) names its key."""
+    print overrides, ignore.json brokenImages, and sources.json when given, then, given an earlier registry, any UUID
+    it gave that registry dropped or changed, unless settlements (mappings/uuid_settlements.json) names its key."""
     errors = opjson.validate(sets, files, sealed) or uuids.errors(sets, files, sealed, registry)
     if not errors:
         flat = opjson.flatten(sets, files, sealed)
@@ -151,6 +287,8 @@ def offline_errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, d
             errors = opjson.validate_blocks(blocks)
         if not errors and overrides is not None:
             errors = decisions.validate_overrides(files, overrides)
+        if not errors and ignore is not None:
+            errors = decisions.validate_broken_images(files, ignore)
         if not errors and sources_manifest is not None:
             errors = sources.problems(sources_manifest)
     if before is not None:
@@ -169,7 +307,7 @@ def main() -> None:
                             uuids.load_settlements(), rules=opjson.load_rules(),
                             translations=opjson.load_translations(), legality_data=legality.load(),
                             blocks=opjson.load_blocks(), overrides=decisions.load_print_overrides(),
-                            sources_manifest=sources.load() or None)
+                            sources_manifest=sources.load() or None, ignore=decisions.load_ignore())
     if not errors and args.online:
         errors = online_errors(sets, files, sealed, images=args.images)
     for e in errors:

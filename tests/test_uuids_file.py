@@ -174,9 +174,24 @@ def test_the_check_validates_the_document_against_the_shipped_schema():
     assert any("uuidsVersion" in e for e in found) and any("oracles" in e for e in found)
 
 
+def test_retired_illustration_names_current_live_illustration_as_successor():
+    _, files1, _, registry = run(cards(card("OP01-001", bandai("OP01-001"), bandai("OP01-001~ja", language="ja"))))
+    old_ja_illus = printing_of(files1, "OP01-001~ja")["illustrationId"]
+    en_illus = printing_of(files1, "OP01-001")["illustrationId"]
+    assert old_ja_illus != en_illus
+
+    ja_twinned = {**bandai("OP01-001~ja", language="ja"), "twinOf": "OP01-001"}
+    sets2, files2, sealed2, _ = run(cards(card("OP01-001", bandai("OP01-001"), ja_twinned)), registry)
+    doc, flat = doc_of(sets2, files2, sealed2, registry)
+    assert doc["data"]["illustrations"][old_ja_illus] == {"status": "retired", "successors": [en_illus]}
+    assert uuids_file.errors(doc, flat) == []
+
+
 def test_the_committed_registry_builds_a_document_that_passes_its_own_check():
     sets, files, sealed_ = opjson.load_sets(), opjson.load_cards(), opjson.load_sealed()
     flat = opjson.flatten(sets, files, sealed_)
     doc = uuids_file.document(flat, uuids.load(), META)
     assert uuids_file.errors(doc, flat) == []
     assert release_schema.registry()
+    retired_illus = [e for e in doc["data"]["illustrations"].values() if e.get("status") == "retired"]
+    assert all(e["successors"] for e in retired_illus)

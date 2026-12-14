@@ -5,7 +5,7 @@
 #     tools/next_version.sh            ->  v0.3.1 after v0.3.0
 #     tools/next_version.sh --latest   ->  v0.3.0
 set -euo pipefail
-latest=$(git tag -l 'v[0-9]*.[0-9]*.[0-9]*' --sort=-v:refname | head -n 1)
+latest=$(git tag -l 'v*' --sort=-v:refname | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' | head -n 1 || true)
 if [ -z "$latest" ]; then
     echo "no release tag to follow" >&2
     exit 1

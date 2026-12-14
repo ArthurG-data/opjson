@@ -28,7 +28,7 @@ import json
 import re
 
 import images
-import import_bandai_ja
+import import_bandai_lang
 import link_reprint_art
 import opjson
 import twins
@@ -122,16 +122,24 @@ def suspect(p: dict, twin_id: str, en: list[dict], hash_of) -> dict | None:
     return entry
 
 
-def _rule_twin(p: dict, card: dict) -> str | None:
+def _rule_twin(p: dict, card: dict, old: dict[str, dict] | None = None) -> str | None:
     """The twin the importer rule gives a non-English printing p of card: the English printing with its Bandai
-    id, set and rarity."""
+    id, set and rarity (or for zh-cn, whose ids use `<number>_c<cn_id>~zh-cn`, the base-card rule twin set by
+    import_bandai_cn)."""
     lang = opjson.language(p)
     if lang == "en":
         return None
     raw_id = p["id"].removesuffix(f"~{lang}")
     en = next((e for e in card["printings"] if e["id"] == raw_id), None)
-    twin = import_bandai_ja._twin(en, p["set"], p.get("rarity"))
-    return twin["id"] if twin else None
+    twin = import_bandai_lang._twin(en, p["set"], p.get("rarity"))
+    if twin:
+        return twin["id"]
+    if lang == "zh-cn" and p.get("twinOf") == card["number"] and p["id"] not in (old or {}):
+        en_base = next((e for e in card["printings"] if e["id"] == card["number"]), None)
+        base_twin = import_bandai_lang._twin(en_base, p["set"], p.get("rarity"))
+        if base_twin:
+            return base_twin["id"]
+    return None
 
 
 def _same_art(a: dict, b: dict) -> bool:
@@ -220,7 +228,7 @@ def main() -> None:
                 if not foreign:
                     continue
                 # A twin from a correction or from the rule stays; an earlier image match is decided again.
-                open_foreign = [p for p in foreign if p["id"] not in corrections and _rule_twin(p, card) is None]
+                open_foreign = [p for p in foreign if p["id"] not in corrections and _rule_twin(p, card, old) is None]
                 kept = keep_unseen(old, open_foreign, en, lambda p: images.path_for("bandai", p["id"]).exists())
                 settled.update(kept)
                 open_foreign = [p for p in open_foreign if p["id"] not in kept]
@@ -230,7 +238,7 @@ def main() -> None:
                 settled.update(links)
                 review += r
                 for p in foreign:
-                    if (rule := _rule_twin(p, card)) and p["id"] not in corrections:
+                    if (rule := _rule_twin(p, card, old)) and p["id"] not in corrections:
                         review += [e for e in [suspect(p, rule, en, hash_of)] if e]
     hashes.save()
     opjson.write_atomic(twins.SETTLED, json.dumps(dict(sorted(settled.items())), indent=2) + "\n")
@@ -238,7 +246,7 @@ def main() -> None:
         for card in body["cards"]:
             for p in card["printings"]:
                 if opjson.language(p) in target_langs:
-                    twin = twins.twin_of(p["id"], _rule_twin(p, card), settled, corrections)
+                    twin = twins.twin_of(p["id"], _rule_twin(p, card, old), settled, corrections)
                     p.pop("twinOf", None)
                     if twin:
                         _put_twin(p, twin)

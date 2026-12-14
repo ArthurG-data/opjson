@@ -66,3 +66,21 @@ def test_write_first_release_summary_when_before_is_empty(tmp_path):
     assert doc["meta"]["since"] is None
     md = (tmp_path / "CHANGES.md").read_text(encoding="utf-8")
     assert "Initial UUID changelog: 2 live UUIDs" in md
+
+
+def test_live_by_uuid_reports_retired_uuids_when_ja_printing_gains_twin():
+    from test_uuids import bandai, card, cards, run
+
+    sets1, files1, sealed1, reg = run(cards(card("OP01-001", bandai("OP01-001"), bandai("OP01-001~ja", language="ja"))))
+    live1 = changelog.live_by_uuid(sets1, files1, sealed1)
+
+    ja_twinned = {**bandai("OP01-001~ja", language="ja"), "twinOf": "OP01-001"}
+    sets2, files2, sealed2, _ = run(cards(card("OP01-001", bandai("OP01-001"), ja_twinned)), reg)
+    live2 = changelog.live_by_uuid(sets2, files2, sealed2)
+
+    diff = changelog.changes(live1, live2)
+    assert len(diff["versions"]["retired"]) == 1
+    assert len(diff["illustrations"]["retired"]) == 1
+    assert diff["versions"]["added"] == []
+    assert diff["illustrations"]["added"] == []
+    assert diff["printings"] == {"added": [], "retired": [], "rekeyed": []}

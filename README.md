@@ -277,8 +277,9 @@ a pull request targets, and against where a pushed branch was.
 ### Uuids.json
 
 `Uuids.json` lists the UUIDs of each kind in the shape the four datasets share, `{"meta": {"version", "date",
-"uuidsVersion": 1}, "data": {kind: {uuid: entry}}}`, for the kinds `printings`, `oracles`, `sets` and `products`.
-Cards and versions stay in `AllUuids.json`: they are not part of the contract, and no reader needs them.
+"uuidsVersion": 1}, "data": {kind: {uuid: entry}}}`, for the four required contract kinds (`printings`, `oracles`,
+`sets`, `products`) plus `illustrations` (`opjson`'s artwork identity kind). Cards and versions stay in `AllUuids.json`:
+they are not part of the contract, and no reader needs them.
 
 ```json
 "printings": {
@@ -294,8 +295,9 @@ its own. `aliases` are the ids the record had before: the ids `data/uuids.json` 
 record has now. A UUID no live record holds is retired, with `"status": "retired"`, the `id` and `oracleId` it had
 when they are known, and `successors`. `data/uuids.json` records no successors, so they are read from its bridges:
 when the identity key of a retired UUID (a minted printing's `tcgplayer:<product>`) now leads, by a bridge, to the UUID
-of another record of the same kind, that record took its place. A successor may be retired itself, so a reader
-follows the chain. There are no retired UUIDs yet, and a retired UUID with no bridge has no successor.
+of another record of the same kind, that record took its place; for a retired `illustrations` UUID whose root printing
+later gained a `twinOf` or `artOf` link, its successor is that printing's current live `illustrationId`. A successor may
+be retired itself, so a reader follows the chain. A retired UUID with no bridge or live printing has no successor.
 
 To resolve a UUID, look it up in its kind. To resolve an id a reader stored, find the entry whose `id` or `aliases`
 holds it. `build.py` and `validate.py` check that every live record is in the file once, live, under its kind, with

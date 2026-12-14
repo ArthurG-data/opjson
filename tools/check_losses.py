@@ -54,9 +54,14 @@ def tally(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict]) -> 
             count["cards"] += 1
             for p in card["printings"]:
                 lang = opjson.language(p)
+                ids = p.get("identifiers", {})
+                has_tcg = bool(ids.get("tcgplayerProductIds"))
+                has_cm = "cardmarketProductId" in ids
                 count[f"{lang} printings in {p['set']}"] += 1
-                count[f"{lang} printings with a TCGplayer product"] += bool(
-                    p.get("identifiers", {}).get("tcgplayerProductIds"))
+                count[f"{lang} printings with a TCGplayer product"] += has_tcg
+                count[f"{lang} printings in {p['set']} with a TCGplayer product"] += has_tcg
+                count[f"{lang} printings with a Cardmarket product"] += has_cm
+                count[f"{lang} printings in {p['set']} with a Cardmarket product"] += has_cm
                 for key in PRINTING_FIELDS:
                     count[f"{lang} printings with {key}"] += key in p
                     count[f"{lang} printings in {p['set']} with {key}"] += key in p
@@ -65,7 +70,10 @@ def tally(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict]) -> 
                     count[f"printings credited to {p['artist']}"] += 1
     for body in sealed.values():
         for product in body["products"]:
+            ids = product.get("identifiers", {})
             count[f"sealed products in {product['set']}"] += 1
+            count["sealed products with a TCGplayer product"] += bool(ids.get("tcgplayerProductIds"))
+            count["sealed products with a Cardmarket product"] += "cardmarketProductId" in ids
             # A product whose contents become known moves out of "unknown": only the known ones are counted.
             count["sealed products with contents"] += product["contentsStatus"] != "unknown"
     return count

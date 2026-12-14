@@ -81,3 +81,25 @@ def test_compare_reports_the_counts_and_the_lost_facts():
     now = promos(**{f"P-{i:03d}": {} for i in range(1)}, **{f"P-{i:03d}": {"cost": 1} for i in range(1, 90)})
     assert check_losses.compare((SETS, base, {}), (SETS, now, {})) == [
         "cards: 100 -> 90 (lost 10)", "en printings in P: 100 -> 90 (lost 10)", "P-000 lost cost"]
+
+
+def test_single_set_losing_tcgplayer_or_cardmarket_ids_is_a_loss():
+    def make_cards(st37_ids: bool, st37_cm: bool) -> dict:
+        op01 = [{"number": f"OP01-{i:03d}", "name": "N", "names": {"en": "N"},
+                 "printings": [{"id": f"OP01-{i:03d}", "set": "OP01", "image": "x", "source": "bandai",
+                                "identifiers": {"tcgplayerProductIds": [i + 1], "cardmarketProductId": i + 1}}]}
+                for i in range(200)]
+        st37 = [{"number": f"ST37-{i:03d}", "name": "N", "names": {"en": "N"},
+                 "printings": [{"id": f"ST37-{i:03d}", "set": "ST37", "image": "x", "source": "bandai",
+                                **({"identifiers": {
+                                    **({"tcgplayerProductIds": [1000 + i]} if st37_ids else {}),
+                                    **({"cardmarketProductId": 2000 + i} if st37_cm else {}),
+                                }} if (st37_ids or st37_cm) else {})}]}
+                for i in range(10)]
+        return {"OP01": {"cards": op01}, "ST37": {"cards": st37}}
+
+    base = check_losses.tally(SETS, make_cards(True, True), {})
+    lost_tcg = check_losses.tally(SETS, make_cards(False, True), {})
+    lost_cm = check_losses.tally(SETS, make_cards(True, False), {})
+    assert check_losses.losses(base, lost_tcg) == ["en printings in ST37 with a TCGplayer product: 10 -> 0 (lost 10)"]
+    assert check_losses.losses(base, lost_cm) == ["en printings in ST37 with a Cardmarket product: 10 -> 0 (lost 10)"]

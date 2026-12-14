@@ -9,8 +9,9 @@ file matches its release schema (tools/release_schema.py), and Uuids.json lists 
 dropped or changed: a UUID, once given, never changes.
 
 --online also asks TCGCSV whether every TCGplayer product id, on a printing or a sealed product, still exists in
-category 68. --images also asks Bandai whether every Bandai printing's image is still served: about 5,000
-requests, so CI runs it only for a release tag. They go IMAGE_WORKERS at a time, and a 5xx or a dropped connection is retried before it counts.
+category 68. --images also asks Bandai whether every Bandai printing's image is still served across all 5 portals
+(~22,400 requests), so CI runs it only for a release tag. They go IMAGE_WORKERS at a time, and a 429, 5xx or a
+dropped connection is retried before it counts.
 """
 from __future__ import annotations
 
@@ -65,8 +66,8 @@ def gone_products(live: set[int], flat: dict[str, dict]) -> list[str]:
 
 
 def head_status(url: str, tries: int = IMAGE_TRIES) -> int | None:
-    """None when the URL answers, else the last status (0 when no answer came). A 4xx is final; a 5xx, a timeout
-    or a dropped connection is tried again after a pause that doubles each time."""
+    """None when the URL answers, else the last status (0 when no answer came). A 4xx other than 429 is final; a
+    429, 5xx, timeout or dropped connection is tried again after a pause that doubles each time."""
     status = 0
     for attempt in range(tries):
         if attempt:
@@ -76,7 +77,7 @@ def head_status(url: str, tries: int = IMAGE_TRIES) -> int | None:
             urllib.request.urlopen(req, timeout=30).close()
             return None
         except urllib.error.HTTPError as e:
-            if e.code < 500:
+            if e.code < 500 and e.code != 429:
                 return e.code
             status = e.code
         except (urllib.error.URLError, TimeoutError):

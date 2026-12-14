@@ -16,7 +16,7 @@ TARGET=${2:-}
 VERSION=${TAG#v}
 
 uv run python tools/build.py --version "$VERSION"
-PREV=$(git tag -l 'v[0-9]*.[0-9]*.[0-9]*' --sort=-v:refname 2>/dev/null | grep -vxF "$TAG" | head -n 1 || true)
+PREV=$(git tag -l 'v*' --sort=-v:refname 2>/dev/null | grep -E '^v[0-9]+\.[0-9]+\.[0-9]+$' | grep -vxF "$TAG" | head -n 1 || true)
 DATE=$(python3 -c 'import json; print(json.load(open("dist/AllSets.json", encoding="utf-8"))["meta"]["date"])' 2>/dev/null || true)
 uv run python tools/changelog.py ${PREV:+--since "$PREV"} --version "$VERSION" ${DATE:+--date "$DATE"}
 uv run python tools/package.py
@@ -26,8 +26,12 @@ files=(dist/SHA256SUMS)
 while read -r _ name; do
     files+=("dist/$name")
 done < dist/SHA256SUMS
+extra=()
+if [[ "$TAG" == *-* ]]; then
+    extra+=(--prerelease --latest=false)
+fi
 if gh release view "$TAG" > /dev/null 2>&1; then
     gh release upload "$TAG" "${files[@]}" --clobber
 else
-    gh release create "$TAG" "${files[@]}" --generate-notes ${TARGET:+--target "$TARGET"}
+    gh release create "$TAG" "${files[@]}" --generate-notes ${extra[@]+"${extra[@]}"} ${TARGET:+--target "$TARGET"}
 fi

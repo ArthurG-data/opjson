@@ -27,17 +27,31 @@ def test_latest_is_the_highest_release_tag(tmp_path):
     assert out.stdout.strip() == "v0.10.1"
 
 
+def test_next_version_ignores_prerelease_tags(tmp_path):
+    repo = repo_with_tags(tmp_path, "v0.5.4", "v0.6.0-rc1")
+    out = subprocess.run([TOOLS / "next_version.sh", "--latest"], cwd=repo, capture_output=True, text=True, check=True)
+    assert out.stdout.strip() == "v0.5.4"
+    out = subprocess.run([TOOLS / "next_version.sh"], cwd=repo, capture_output=True, text=True, check=True)
+    assert out.stdout.strip() == "v0.5.5"
+
+    subprocess.run(["git", "-C", str(repo), "tag", "v0.6.0"], check=True)
+    out = subprocess.run([TOOLS / "next_version.sh", "--latest"], cwd=repo, capture_output=True, text=True, check=True)
+    assert out.stdout.strip() == "v0.6.0"
+    out = subprocess.run([TOOLS / "next_version.sh"], cwd=repo, capture_output=True, text=True, check=True)
+    assert out.stdout.strip() == "v0.6.1"
+
+
 def test_next_version_without_a_tag_fails(tmp_path):
     repo = repo_with_tags(tmp_path)
     out = subprocess.run([TOOLS / "next_version.sh"], cwd=repo, capture_output=True, text=True)
     assert out.returncode == 1 and "no release tag to follow" in out.stderr
 
 
-def run_release(tmp_path, release_exists):
-    """Run tools/release.sh v1.2.3 abc123 with a uv that writes assets, their SHA256SUMS and a file an older
+def run_release(tmp_path, release_exists, tag="v1.2.3", existing_tags=("v1.2.2",)):
+    """Run tools/release.sh <tag> abc123 with a uv that writes assets, their SHA256SUMS and a file an older
     build left in dist/, and a gh that records its arguments. Returns the uv and gh calls."""
     repo, bin_dir = tmp_path / "repo", tmp_path / "bin"
-    repo_with_tags(repo, "v1.2.2")
+    repo_with_tags(repo, *existing_tags)
     (repo / "tools").mkdir(parents=True)
     bin_dir.mkdir()
     shutil.copy(TOOLS / "release.sh", repo / "tools" / "release.sh")
@@ -66,7 +80,7 @@ echo "$*" >> {tmp_path}/gh.log
     for tool in ("uv", "gh"):
         (bin_dir / tool).chmod(0o755)
     env = {**os.environ, "PATH": f"{bin_dir}:{os.environ['PATH']}"}
-    subprocess.run([repo / "tools" / "release.sh", "v1.2.3", "abc123"], cwd=tmp_path, env=env, check=True)
+    subprocess.run([repo / "tools" / "release.sh", tag, "abc123"], cwd=tmp_path, env=env, check=True)
     return [(tmp_path / f"{tool}.log").read_text().splitlines() for tool in ("uv", "gh")]
 
 
@@ -81,6 +95,22 @@ def test_release_builds_the_tag_and_creates_its_release_with_every_asset_sha256s
         "release", "create", "v1.2.3", "dist/SHA256SUMS", "dist/a.json", "dist/a.json.gz", "dist/opjson.sqlite.gz",
         "--generate-notes", "--target", "abc123",
     ]
+
+
+def test_release_marks_prerelease_tags_without_advancing_latest(tmp_path):
+    uv, gh = run_release(tmp_path, release_exists=False, tag="v0.6.0-rc1", existing_tags=("v0.5.4", "v0.6.0-rc1"))
+    assert uv[1] == "run python tools/changelog.py --since v0.5.4 --version 0.6.0-rc1 --date 2026-12-13"
+    assert gh[-1].split() == [
+        "release", "create", "v0.6.0-rc1", "dist/SHA256SUMS", "dist/a.json", "dist/a.json.gz", "dist/opjson.sqlite.gz",
+        "--generate-notes", "--prerelease", "--latest=false", "--target", "abc123",
+    ]
+
+
+def test_release_final_tag_diffs_against_previous_final_tag_not_rc(tmp_path):
+    uv, gh = run_release(tmp_path, release_exists=False, tag="v0.6.0", existing_tags=("v0.5.4", "v0.6.0-rc1", "v0.6.0"))
+    assert uv[1] == "run python tools/changelog.py --since v0.5.4 --version 0.6.0 --date 2026-12-13"
+    assert "--prerelease" not in gh[-1]
+    assert "--latest=false" not in gh[-1]
 
 
 def test_release_replaces_the_assets_of_a_release_that_exists(tmp_path):

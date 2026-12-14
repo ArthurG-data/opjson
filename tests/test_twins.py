@@ -178,3 +178,18 @@ def test_check_losses_counts_twins():
     import check_losses
     files = _cards()
     assert check_losses.tally(SETS, files, {})["ja printings with twinOf"] == 2
+
+
+def test_rule_twin_preserves_zh_cn_base_rule_twin_and_rechecks_settled_matches():
+    cn_base = {"id": "ST37-001_c7392~zh-cn", "language": "zh-cn", "set": "ST37", "rarity": "L",
+               "source": "bandai", "twinOf": "ST37-001"}
+    en_base = {"id": "ST37-001", "set": "ST37", "rarity": "L", "source": "bandai"}
+    card = {"number": "ST37-001", "printings": [en_base, cn_base]}
+    assert link_twins._rule_twin(cn_base, card, old={}) == "ST37-001"
+    # Combined CN starter deck (ST31-ST34) matching single EN deck (ST31) is preserved too.
+    cn_combo = {"id": "ST31-001_c9000~zh-cn", "language": "zh-cn", "set": "ST31-ST34", "rarity": "L",
+                "source": "bandai", "twinOf": "ST31-001"}
+    en_single = {"id": "ST31-001", "set": "ST31", "rarity": "L", "source": "bandai"}
+    assert link_twins._rule_twin(cn_combo, {"number": "ST31-001", "printings": [en_single, cn_combo]}, old={}) == "ST31-001"
+    # A match recorded in data/twins.json (image-matched) is re-evaluated rather than treated as a rule twin.
+    assert link_twins._rule_twin(cn_base, card, old={"ST37-001_c7392~zh-cn": {"en": "ST37-001", "distance": 4}}) is None

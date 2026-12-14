@@ -46,6 +46,14 @@ def test_a_4xx_is_final_without_a_retry(monkeypatch):
     assert len(calls) == 1
 
 
+def test_a_429_is_retried_and_a_later_answer_passes(monkeypatch):
+    calls = []
+    monkeypatch.setattr(validate.urllib.request, "urlopen", _urlopen([_http(429), "ok"], calls))
+    monkeypatch.setattr(validate.time, "sleep", lambda s: None)
+    assert validate.head_status("https://x/a.png") is None
+    assert len(calls) == 2
+
+
 def test_a_server_that_keeps_failing_reports_its_last_status(monkeypatch):
     calls = []
     answers = [_http(502), urllib.error.URLError("reset"), _http(500)]

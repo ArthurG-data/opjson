@@ -1,7 +1,7 @@
-"""Write the release assets to dist/: AllSets.json, AllCards.json, AllPrintings.json, AllProducts.json, Uuids.json,
-AllUuids.json and Legality.json, the release schema of each of the four record files (AllSets.schema.json, ...), the
-copies of the two schemas they extend (dataset_release.schema.json, dataset_uuids.schema.json), a gzip copy of each,
-and SHA256SUMS. Refuses to build invalid data, data whose UUIDs are not the ones data/uuids.json gives (run
+"""Write the release assets to dist/: AllSets.json, AllCards.json, AllPrintings.json, AllProducts.json, AllRules.json,
+AllTranslations.json, Uuids.json, AllUuids.json and Legality.json, their release schemas (AllSets.schema.json, ...),
+the copies of the two schemas they extend (dataset_release.schema.json, dataset_uuids.schema.json), a gzip copy of
+each, and SHA256SUMS. Refuses to build invalid data, data whose UUIDs are not the ones data/uuids.json gives (run
 tools/uuids.py), a record file its release schema refuses (tools/release_schema.py), or a Uuids.json that does not
 describe the records (tools/uuids_file.py).
 
@@ -10,8 +10,8 @@ published it before Uuids.json, the raw keys and bridges, and stays as it was un
 that stored an id opjson no longer uses (a printing Bandai listed after TCGplayer sold it) finds the record's UUID in
 its bridges.
 
-meta.date is the UTC day of the last commit that changed sets/, data/ or legality/, so building one commit twice,
-on any day, gives the same bytes and the same SHA256SUMS. It needs the whole git history.
+meta.date is the UTC day of the last commit that changed sets/, data/, legality/ or rules/, so building one commit
+twice, on any day, gives the same bytes and the same SHA256SUMS. It needs the whole git history.
 
     uv run python tools/build.py --version 0.1.0
 """

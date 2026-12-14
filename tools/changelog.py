@@ -1,11 +1,11 @@
-"""Compare data/uuids.json against an earlier git revision to emit dist/Changes.json, dist/Changes.json.gz, and dist/CHANGES.md.
+"""Compare live stamped UUIDs against an earlier git revision to emit dist/Changes.json, dist/Changes.json.gz, and dist/CHANGES.md.
 
     uv run python tools/changelog.py [--since REV] [--version 0.6.0] [--date YYYY-MM-DD] [--dist dist]
 
 For each UUID kind in uuids.KINDS (sets, printings, versions, illustrations, cards, oracles, products), reports:
-  added     UUIDs present now that REV did not contain.
-  retired   UUIDs present at REV that are no longer present in the current registry.
-  rekeyed   UUIDs present in both whose identity key changed (e.g. a TCGplayer printing matched to Bandai).
+  added     UUIDs live now that were not live at REV.
+  retired   UUIDs live at REV that are no longer live now.
+  rekeyed   UUIDs live in both whose identity key changed (e.g. a TCGplayer printing matched to Bandai).
 """
 from __future__ import annotations
 
@@ -13,30 +13,60 @@ import argparse
 import datetime
 import gzip
 import json
+import tempfile
 from collections.abc import Mapping
 from pathlib import Path
 
+import check_losses
 import opjson
 import uuids
-import validate
 
 DIST = opjson.ROOT / "dist"
 SHOWN = 25
 
 
-def _by_uuid(registry: Mapping) -> dict[str, dict[str, str]]:
-    """{kind: {uuid: key}} for every kind in a data/uuids.json registry."""
+def empty_live() -> dict[str, dict[str, str]]:
+    return {kind: {} for kind in uuids.KINDS}
+
+
+def live_by_uuid(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict]) -> dict[str, dict[str, str]]:
+    """{kind: {uuid: identity_key}} for every live stamped record in sets/files/sealed."""
+    out: dict[str, dict[str, str]] = {}
+    for kind, records in uuids._live(sets, files, sealed).items():
+        by_uid: dict[str, str] = {}
+        for record in records.values():
+            held = uuids._held(kind, record)
+            if not held:
+                continue
+            uid = next(iter(sorted(held)))
+            by_uid[uid] = uuids.identity(kind, record)
+        out[kind] = by_uid
+    return out
+
+
+def live_at(rev: str) -> dict[str, dict[str, str]]:
+    """Live stamped UUID map at git revision `rev`."""
+    with tempfile.TemporaryDirectory(prefix="opjson-changelog-") as tmp:
+        sets, files, sealed = check_losses.load_at(rev, Path(tmp))
+    return live_by_uuid(sets, files, sealed)
+
+
+def _as_uuid_map(source: Mapping) -> dict[str, dict[str, str]]:
+    """Accept either a live `{kind: {uuid: key}}` map or a `data/uuids.json` registry shape."""
     out: dict[str, dict[str, str]] = {}
     for kind in uuids.KINDS:
-        keys_map = (registry.get(kind) or {}).get("keys") or {}
-        out[kind] = {uid: key for key, uid in keys_map.items()}
+        entry = source.get(kind) or {}
+        if isinstance(entry, Mapping) and "keys" in entry and isinstance(entry["keys"], Mapping):
+            out[kind] = {uid: key for key, uid in entry["keys"].items()}
+        else:
+            out[kind] = dict(entry)
     return out
 
 
 def changes(before: Mapping, after: Mapping) -> dict[str, dict]:
     """{kind: {"added": [uuid], "retired": [uuid], "rekeyed": [{"uuid", "from", "to"}]}}."""
-    old_all = _by_uuid(before)
-    new_all = _by_uuid(after)
+    old_all = _as_uuid_map(before)
+    new_all = _as_uuid_map(after)
     out: dict[str, dict] = {}
     for kind in uuids.KINDS:
         old, new = old_all.get(kind, {}), new_all.get(kind, {})
@@ -82,7 +112,7 @@ def markdown(data: Mapping[str, dict], since: str | None, first: bool) -> str:
 def write(before: Mapping, after: Mapping, *, since: str | None, version: str, date: str,
           dist: Path = DIST) -> dict[str, dict]:
     """Compute UUID diff and write Changes.json, Changes.json.gz, and CHANGES.md into `dist`."""
-    first = not any((before.get(k) or {}).get("keys") for k in uuids.KINDS)
+    first = not any(_as_uuid_map(before).values())
     data = changes(before, after)
     meta = {"version": version, "date": date, "since": None if first else since}
     payload = json.dumps({"meta": meta, "data": data}, ensure_ascii=False, sort_keys=True).encode("utf-8")
@@ -94,15 +124,16 @@ def write(before: Mapping, after: Mapping, *, since: str | None, version: str, d
 
 
 def main(argv: list[str] | None = None) -> None:
-    ap = argparse.ArgumentParser(description="Build dist/Changes.json and dist/CHANGES.md from UUID registry history.")
+    ap = argparse.ArgumentParser(description="Build dist/Changes.json and dist/CHANGES.md from live UUID history.")
     ap.add_argument("--since", metavar="REV", help="previous release tag or git ref")
     ap.add_argument("--version", default="0.0.0-dev")
     ap.add_argument("--date", default=datetime.datetime.now(datetime.UTC).date().isoformat())
     ap.add_argument("--dist", type=Path, default=DIST)
     args = ap.parse_args(argv)
 
-    before = validate.registry_at(args.since) if args.since else uuids.empty()
-    data = write(before, uuids.load(), since=args.since, version=args.version, date=args.date, dist=args.dist)
+    before = live_at(args.since) if args.since else empty_live()
+    after = live_by_uuid(opjson.load_sets(), opjson.load_cards(), opjson.load_sealed())
+    data = write(before, after, since=args.since, version=args.version, date=args.date, dist=args.dist)
     print(f"{args.dist}/Changes.json written: " + ", ".join(
         f"{k} +{len(d['added'])} -{len(d['retired'])} ~{len(d['rekeyed'])}" for k, d in data.items()))
 

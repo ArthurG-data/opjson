@@ -45,6 +45,33 @@ def load_ignore(path: Path = IGNORE) -> dict[str, dict]:
     return {k: v for k, v in raw.items() if not k.startswith("_")}
 
 
+def broken_images(ignore: dict[str, dict] | None = None) -> dict[str, str]:
+    """Known upstream broken Bandai image URLs keyed by printing id from mappings/ignore.json."""
+    raw = (load_ignore() if ignore is None else ignore).get("brokenImages", {})
+    return {pid: spec["image"] for pid, spec in raw.items()
+            if isinstance(spec, dict) and isinstance(spec.get("image"), str) and spec["image"]}
+
+
+def validate_broken_images(files: dict[str, dict], ignore: dict[str, dict]) -> list[str]:
+    """Check that every brokenImages entry names a live printing, an image URL, and a rationale."""
+    known = {p["id"] for body in files.values() for c in body["cards"] for p in c["printings"]}
+    raw = ignore.get("brokenImages", {})
+    if not isinstance(raw, dict):
+        return ["mappings/ignore.json: brokenImages must be an object"]
+    errors = []
+    for pid, spec in sorted(raw.items()):
+        if pid not in known:
+            errors.append(f"mappings/ignore.json: brokenImages.{pid} is not a live printing")
+        if not isinstance(spec, dict):
+            errors.append(f"mappings/ignore.json: brokenImages.{pid} must be an object")
+            continue
+        if not isinstance(spec.get("image"), str) or not spec["image"]:
+            errors.append(f"mappings/ignore.json: brokenImages.{pid} needs a non-empty 'image' URL")
+        if not isinstance(spec.get("why"), str) or not spec["why"]:
+            errors.append(f"mappings/ignore.json: brokenImages.{pid} needs a 'why' explanation")
+    return errors
+
+
 def apply_print_overrides(files: dict[str, dict], overrides: dict[str, dict]) -> int:
     """Apply print_overrides in place. Returns count of printings modified."""
     by_id = {p["id"]: p for body in files.values() for c in body["cards"] for p in c["printings"]}

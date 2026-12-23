@@ -10,8 +10,9 @@ dropped or changed: a UUID, once given, never changes.
 
 --online also asks TCGCSV whether every TCGplayer product id, on a printing or a sealed product, still exists in
 category 68. --images also asks Bandai whether every Bandai printing's image is still served across all 5 portals
-(~22,400 requests), so CI runs it only for a release tag. They go IMAGE_WORKERS at a time, and a 429, 5xx or a
-dropped connection is retried before it counts.
+(~22,400 requests), so CI runs it only for a release tag. They go IMAGE_WORKERS at a time to each host. An image that
+gets a 429, a 5xx or no answer is asked again after the host's other images, up to IMAGE_PASSES times. A host has
+IMAGE_BUDGET seconds in all, so one that stalls fails the check and does not hang it.
 """
 from __future__ import annotations
 
@@ -43,6 +44,13 @@ USER_AGENT = opjson.USER_AGENT
 CHECK_META = {"version": "0.0.0-dev", "date": "2000-01-01"}
 IMAGE_WORKERS = 6
 IMAGE_TRIES = 3
+IMAGE_PASSES = 4
+IMAGE_PASS_PAUSE = 30
+IMAGE_TIMEOUT = 10
+# A slow spell at Bandai CN's host needs about 40 minutes for its 5,300 images. A good day needs 6.
+IMAGE_BUDGET = 45 * 60
+# With more images than this unanswered, a host gets one message and not one for each image.
+UNANSWERED_NAMED = 20
 
 
 def online_errors(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] | None = None,
@@ -199,33 +207,66 @@ class _KeepAliveHead:
         self.close()
 
 
+def _unanswered(status: int | None) -> bool:
+    """Whether a status says nothing about the image: no answer (0), a 429 or a 5xx."""
+    return status is not None and (status == 0 or status == 429 or status >= 500)
+
+
+def host_statuses(host: str, urls: list[str], head, workers: int = IMAGE_WORKERS,
+                  budget: float = IMAGE_BUDGET) -> dict[str, int | None]:
+    """What head says of each of one host's URLs. The unanswered ones are asked again in a later pass, not on the
+    spot, so a stall does not hold a worker. No request starts once budget seconds are gone, and a URL never asked
+    keeps 0."""
+    start = time.monotonic()
+    statuses: dict[str, int | None] = dict.fromkeys(urls, 0)
+
+    def ask(url: str) -> int | None:
+        return head(url) if time.monotonic() - start < budget else statuses[url]
+
+    pending = list(statuses)
+    for attempt in range(IMAGE_PASSES):
+        if attempt:
+            time.sleep(IMAGE_PASS_PAUSE)
+        with ThreadPoolExecutor(workers) as pool:
+            statuses.update(zip(pending, pool.map(ask, pending)))
+        asked, pending = len(pending), [url for url in pending if _unanswered(statuses[url])]
+        spent = time.monotonic() - start
+        print(f"{host}: pass {attempt + 1}, {asked - len(pending)} of {asked} images answered, {spent:.0f}s in all",
+              flush=True)
+        if not pending or spent >= budget:
+            break
+    return statuses
+
+
 def image_errors(printings: dict[str, dict], head=None, workers: int = IMAGE_WORKERS,
                  broken_images: dict[str, str] | None = None) -> list[str]:
+    """A message for each Bandai printing whose image is not served, and one for each host that left more than
+    UNANSWERED_NAMED images unanswered."""
+    if head is None:
+        with _KeepAliveHead(tries=1, timeout=IMAGE_TIMEOUT) as checker:
+            return image_errors(printings, checker, workers, broken_images)
     skip = broken_images or {}
-    urls = {
-        pid: p["image"]
-        for pid, p in printings.items()
-        if p["source"] == "bandai" and skip.get(pid) != p["image"]
-    }
-    if not urls:
+    by_host: dict[str, dict[str, str]] = collections.defaultdict(dict)
+    for pid, p in printings.items():
+        if p["source"] == "bandai" and skip.get(pid) != p["image"]:
+            by_host[urllib.parse.urlsplit(p["image"]).netloc][pid] = p["image"]
+    if not by_host:
         return []
-    if head is not None:
-        with ThreadPoolExecutor(workers) as pool:
-            statuses = dict(zip(urls, pool.map(head, urls.values())))
-    else:
-        by_host: dict[str, list[tuple[str, str]]] = collections.defaultdict(list)
-        for pid, url in urls.items():
-            by_host[urllib.parse.urlsplit(url).netloc].append((pid, url))
-        statuses = {}
-        with _KeepAliveHead(tries=IMAGE_TRIES + 1) as checker:
-            def _check_host(items: list[tuple[str, str]]) -> dict[str, int | None]:
-                with ThreadPoolExecutor(min(workers, len(items))) as pool:
-                    return dict(zip((pid for pid, _ in items), pool.map(checker, (u for _, u in items))))
-            with ThreadPoolExecutor(len(by_host)) as host_pool:
-                for part in host_pool.map(_check_host, by_host.values()):
-                    statuses.update(part)
-    return [f"printing {pid}: Bandai image answers {status or 'nothing'}"
-            for pid, status in sorted(statuses.items()) if status is not None]
+    with ThreadPoolExecutor(len(by_host)) as pool:
+        found = dict(zip(by_host, pool.map(
+            lambda host: host_statuses(host, list(by_host[host].values()), head, workers), by_host)))
+    hosts, images = [], {}
+    for host, urls in by_host.items():
+        bad = {pid: found[host][url] for pid, url in urls.items() if found[host][url] is not None}
+        unanswered = [pid for pid, status in bad.items() if _unanswered(status)]
+        if len(unanswered) > UNANSWERED_NAMED:
+            hosts.append(f"{host}: {len(unanswered)} of {len(urls)} Bandai images gave no answer, so they are "
+                         "unchecked. Run this again when the host answers.")
+            for pid in unanswered:
+                del bad[pid]
+        images.update(bad)
+    return sorted(hosts) + [f"printing {pid}: Bandai image answers {status or 'nothing'}"
+                            for pid, status in sorted(images.items())]
 
 
 def registry_at(ref: str) -> dict:

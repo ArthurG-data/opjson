@@ -370,3 +370,18 @@ def test_image_errors_sums_up_a_host_that_gives_no_answer_and_names_each_dead_im
         "cn: 50 of 50 Bandai images gave no answer, so they are unchecked. Run this again when the host answers.",
         "printing OP02-002: Bandai image answers 404",
     ]
+
+
+def test_a_printing_whose_block_is_not_its_english_twins_is_an_error():
+    sets, files, sealed, registry = copy.deepcopy(_SETS), _files(), {}, uuids.empty()
+    sets[0]["releases"].append({"language": "ja", "name": "ROMANCE DAWN", "source": "https://example.com/ja"})
+    files["OP01"]["cards"][0]["names"]["ja"] = "ゾロ"
+    printings = files["OP01"]["cards"][0]["printings"]
+    printings[0]["block"] = "2"
+    printings.append({"id": "OP01-001~ja", "language": "ja", "set": "OP01", "rarity": "L", "block": "1",
+                      "image": "https://example.com/ja.png", "source": "bandai", "twinOf": "OP01-001"})
+    uuids.assign(sets, files, sealed, registry)
+    message = "printing OP01-001~ja: block 1, but its twin OP01-001 has block 2"
+    assert opjson.validate(sets, files) == [message]
+    printings[1]["block"] = "2"
+    assert opjson.validate(sets, files) == []

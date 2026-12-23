@@ -219,6 +219,19 @@ def fill_missing_blocks(files: dict[str, dict], refs: dict[str, np.ndarray] | No
     return stats, still_missing
 
 
+def align_twins(files: dict[str, dict]) -> int:
+    """Give each printing the block of the English printing it is the twin of, and return how many changed. An
+    importer copies the English block, which is wrong when it runs before this tool corrects that block."""
+    by_id = {p["id"]: p for body in files.values() for card in body["cards"] for p in card["printings"]}
+    changed = 0
+    for p in by_id.values():
+        block = by_id.get(p.get("twinOf"), {}).get("block")
+        if block and p.get("block") != block:
+            p["block"] = block
+            changed += 1
+    return changed
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--fill-missing", action="store_true",
@@ -230,11 +243,13 @@ def main() -> None:
     bandai = [p for p in flat["printings"].values() if p["source"] == "bandai" and opjson.language(p) == "en"]
     refs = build_references(bandai)
     if args.fill_missing:
+        aligned = align_twins(files)
         stats, still = fill_missing_blocks(files, refs)
         for stem, body in files.items():
             (opjson.CARDS / f"{stem}.json").write_text(json.dumps(body, indent=2, ensure_ascii=False) + "\n",
                                                        encoding="utf-8")
-        print(f"filled {sum(stats.values())} missing blocks {dict(stats)}; {len(still)} still missing")
+        print(f"filled {sum(stats.values())} missing blocks {dict(stats)}; {len(still)} still missing; "
+              f"{aligned} set to their English twin's")
         return
     earlier = json.loads(REVIEW.read_text(encoding="utf-8"))["corrected"] if REVIEW.exists() else []
     reading: dict[str, tuple[str, float, float]] = {}
@@ -260,6 +275,7 @@ def main() -> None:
                     corrected.append({"printing": p["id"], "listed": p.get("block"), "printed": block,
                                       "score": round(score, 3), "evidence": p["image"]})
                     p["block"] = block
+    align_twins(files)
     fill_stats, still_missing = fill_missing_blocks(files, refs)
     corrected = merge_corrected(earlier, corrected, {p["id"]: p.get("block") for body in files.values()
                                                      for c in body["cards"] for p in c["printings"]})

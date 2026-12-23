@@ -75,3 +75,16 @@ def test_a_rerun_keeps_the_earlier_corrections_that_still_hold():
     # OP01-013_p4 is back to its listed block (import_bandai rewrote it) and OP99-001 is gone.
     blocks = {"OP01-004_p1": "2", "OP01-013_p4": "1", "OP01-020": "2"}
     assert [e["printing"] for e in check_blocks.merge_corrected(earlier, now, blocks)] == ["OP01-004_p1", "OP01-020"]
+
+
+def test_a_printing_takes_the_block_its_english_twin_was_corrected_to():
+    files = {"OP05": {"cards": [{"number": "OP05-003", "printings": [
+        {"id": "OP05-003", "block": "2"},
+        {"id": "OP05-003~ja", "language": "ja", "block": "1", "twinOf": "OP05-003"},
+        {"id": "OP05-003~ko", "language": "ko", "block": "2", "twinOf": "OP05-003"},
+        {"id": "OP05-003_p9~ja", "language": "ja", "block": "1"},
+        {"id": "OP05-003_p1"},
+        {"id": "OP05-003_p1~ja", "language": "ja", "block": "1", "twinOf": "OP05-003_p1"}]}]}}
+    assert check_blocks.align_twins(files) == 1
+    assert [p.get("block") for p in files["OP05"]["cards"][0]["printings"]] == ["2", "2", "2", "1", None, "1"]
+    assert check_blocks.align_twins(files) == 0

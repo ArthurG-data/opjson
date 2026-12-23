@@ -370,12 +370,13 @@ def validate(sets: list[dict], files: dict[str, dict], sealed: dict[str, dict] |
 
 def twin_errors(files: dict[str, dict]) -> list[str]:
     """A message for each twinOf that is on an English printing, does not name an English printing of the same
-    card, or names an English printing another printing of the same language already names."""
+    card, names an English printing another printing of the same language already names, or names one whose block
+    differs."""
     errors = []
     claims: dict[tuple[str, str], list[str]] = collections.defaultdict(list)
     for body in files.values():
         for card in body["cards"]:
-            english = {p["id"] for p in card["printings"] if language(p) == "en"}
+            english = {p["id"]: p for p in card["printings"] if language(p) == "en"}
             for p in card["printings"]:
                 if "twinOf" not in p:
                     continue
@@ -387,6 +388,10 @@ def twin_errors(files: dict[str, dict]) -> list[str]:
                                   f"{card['number']}")
                 else:
                     claims[(p["twinOf"], lang)].append(p["id"])
+                    ours, theirs = p.get("block"), english[p["twinOf"]].get("block")
+                    if ours and theirs and ours != theirs:
+                        errors.append(f"printing {p['id']}: block {ours}, but its twin {p['twinOf']} has block "
+                                      f"{theirs}")
     errors += [f"printing {en}: {en} is the {lang} twin of {' and '.join(sorted(who))}"
                for (en, lang), who in sorted(claims.items()) if len(who) > 1]
     return errors

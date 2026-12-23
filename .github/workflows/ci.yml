@@ -20,6 +20,8 @@ concurrency:
 jobs:
   validate:
     runs-on: ubuntu-latest
+    # The image check of a tag gives each host 45 minutes (IMAGE_BUDGET in tools/validate.py). The rest takes 2.
+    timeout-minutes: 60
     steps:
       # Actions are pinned to a commit, since the release jobs can write: a moved tag cannot change what runs.
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1

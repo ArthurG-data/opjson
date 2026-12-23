@@ -516,7 +516,9 @@ snapshot's finishes to it and never removes one.
 two printings. It checks language invariants across all 5 languages (`en`, `ja`, `fr`, `zh-cn`, `ko`), every `twinOf`
 link, and every UUID against `data/uuids.json`. It also builds the release documents in memory and checks them against
 their release schemas and `dataset_uuids.schema.json`. `--online` checks every TCGplayer product id against live
-TCGCSV category 68, and `--images` adds a HEAD check for every Bandai printing image.
+TCGCSV category 68, and `--images` adds a HEAD check for every Bandai printing image. Each image host has 45 minutes
+to answer. One that stalls fails the check with a line that says how many of its images are unchecked; run the job
+again when the host answers.
 
 Data that is only missing something passes every check above, and a page a site serves wrong can make an importer
 drop a set's cards, its logo or an artist's credits. The fetchers refuse to cache a page that lacks what every page

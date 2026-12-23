@@ -62,7 +62,8 @@ def test_a_server_that_keeps_failing_reports_its_last_status(monkeypatch):
     assert validate.head_status("https://x/a.png") == 500
 
 
-def test_image_errors_checks_only_bandai_printings_and_names_each_failure():
+def test_image_errors_checks_only_bandai_printings_and_names_each_failure(monkeypatch):
+    _use_clock(monkeypatch)
     printings = {
         "OP01-002": {"source": "bandai", "image": "https://b/OP01-002.png"},
         "OP01-001": {"source": "bandai", "image": "https://b/OP01-001.png"},
@@ -80,7 +81,7 @@ def test_image_errors_checks_only_bandai_printings_and_names_each_failure():
         "printing OP01-001: Bandai image answers 404",
         "printing OP01-003: Bandai image answers nothing",
     ]
-    assert sorted(seen) == sorted(statuses)
+    assert set(seen) == set(statuses)
 
 
 def test_a_product_gone_from_tcgplayer_is_an_error_on_printings_and_sealed_products():
@@ -296,3 +297,76 @@ def test_keepalive_head_reuses_connection_reconnects_stale_and_follows_redirects
     assert opened[1].paths == ["/b.png", "/redir.png", "/final.png", "/rate.png", "/rate.png", "/missing.png"]
 
 
+
+
+class _Clock:
+    """A monotonic clock that only sleep() and the fake HEADs move."""
+
+    def __init__(self):
+        self.now = 0.0
+
+    def monotonic(self):
+        return self.now
+
+    def sleep(self, seconds):
+        self.now += seconds
+
+
+def _use_clock(monkeypatch):
+    clock = _Clock()
+    monkeypatch.setattr(validate.time, "monotonic", clock.monotonic)
+    monkeypatch.setattr(validate.time, "sleep", clock.sleep)
+    return clock
+
+
+def test_a_host_that_stalls_stops_at_its_budget(monkeypatch):
+    clock, calls = _use_clock(monkeypatch), []
+
+    def stalled(url):
+        calls.append(url)
+        clock.now += 60
+        return 0
+
+    urls = [f"https://cn/{n}.png" for n in range(5000)]
+    statuses = validate.host_statuses("cn", urls, stalled, workers=1, budget=600)
+    assert len(calls) == 10
+    assert set(statuses) == set(urls)
+    assert set(statuses.values()) == {0}
+
+
+def test_an_image_without_an_answer_is_asked_again_after_the_others(monkeypatch):
+    _use_clock(monkeypatch)
+    answers = {"https://cn/a.png": [0, 503, None], "https://cn/b.png": [None], "https://cn/c.png": [404]}
+    calls = []
+
+    def head(url):
+        calls.append(url)
+        return answers[url].pop(0)
+
+    assert validate.host_statuses("cn", list(answers), head, workers=1, budget=600) == {
+        "https://cn/a.png": None, "https://cn/b.png": None, "https://cn/c.png": 404}
+    assert calls == ["https://cn/a.png", "https://cn/b.png", "https://cn/c.png", "https://cn/a.png", "https://cn/a.png"]
+
+
+def test_an_image_that_never_answers_is_still_a_failure(monkeypatch):
+    _use_clock(monkeypatch)
+    calls = []
+
+    def head(url):
+        calls.append(url)
+        return 503
+
+    assert validate.host_statuses("cn", ["https://cn/a.png"], head, workers=1, budget=600) == {"https://cn/a.png": 503}
+    assert len(calls) == validate.IMAGE_PASSES
+
+
+def test_image_errors_sums_up_a_host_that_gives_no_answer_and_names_each_dead_image(monkeypatch):
+    _use_clock(monkeypatch)
+    printings = {f"OP01-{n:03}": {"source": "bandai", "image": f"https://cn/{n}.png"} for n in range(50)}
+    printings["OP02-001"] = {"source": "bandai", "image": "https://en/1.png"}
+    printings["OP02-002"] = {"source": "bandai", "image": "https://en/2.png"}
+    statuses = {"https://en/1.png": None, "https://en/2.png": 404}
+    assert validate.image_errors(printings, head=lambda url: statuses.get(url, 0), workers=2) == [
+        "cn: 50 of 50 Bandai images gave no answer, so they are unchecked. Run this again when the host answers.",
+        "printing OP02-002: Bandai image answers 404",
+    ]

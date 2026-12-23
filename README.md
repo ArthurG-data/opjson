@@ -8,8 +8,8 @@ and marketplaces list products with no printing ids; opjson ties them together c
 perceptual/RGB image comparisons rather than name order, sending unresolved items to `review/` files instead of
 guessing.
 
-The data holds 99 sets, 3,055 cards, 24,992 printings across 5 languages (7,770 English, 5,308 Japanese, 3,179
-French, 5,298 Simplified Chinese and 3,437 Korean) and 539 sealed products (475 English and 64 Japanese).
+The data holds 99 sets, 3,055 cards, 25,149 printings across 5 languages (7,808 English, 5,342 Japanese, 3,213
+French, 5,332 Simplified Chinese and 3,454 Korean) and 540 sealed products (476 English and 64 Japanese).
 
 ## Using the data
 

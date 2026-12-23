@@ -85,6 +85,8 @@ def test_a_japanese_product_page_without_its_marker_is_not_cached(tmp_path, serv
     assert list((tmp_path / "ja").iterdir()) == []
     serve(f"<dt>{bandai.PRODUCT_MARKER_JA}</dt><dd>2022年7月22日</dd>")
     assert import_bandai_ja.release_dates([], [], refresh=True) == {"550101": "2022-07-22"}
+    serve('<div class="mvColDate"><p class="text text-date">2026年12月19日[土]発売</p></div>')
+    assert import_bandai_ja.release_dates([], [], refresh=True) == {"550101": "2026-12-19"}
 
 
 def test_a_series_page_with_no_printing_stops_the_crawl():

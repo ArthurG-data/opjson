@@ -1,8 +1,6 @@
 {
   "reconciledSummary": {
-    "jaSuffixNotOnEnBandai": 106,
-    "jaTwinSuffixOffset": 7,
-    "limitlessIdNotInEnBandai": 51,
+    "limitlessIdNotInEnBandai": 162,
     "mintedCollapsedByLimitless": 135,
     "mintedNotOnEnBandai": 280,
     "sameIllustrationSuffix": 32
@@ -36,6 +34,26 @@
         "name": "Scratchmen Apoo - EB01-015 (Alternate Art)",
         "match": "image",
         "distance": 2
+      }
+    },
+    {
+      "product": 587966,
+      "limitless": "OP01-016_p7",
+      "opjson": "OP01-016_p8",
+      "opjsonMatch": {
+        "name": "Nami (OP01-016) (Manga)",
+        "match": "image-only-candidate",
+        "distance": 0
+      }
+    },
+    {
+      "product": 712884,
+      "limitless": "OP01-016_p8",
+      "opjson": "OP01-016_p10",
+      "opjsonMatch": {
+        "name": "Nami (OP01-016) (SP)",
+        "match": "image-only-candidate",
+        "distance": 3
       }
     },
     {
@@ -459,6 +477,16 @@
       }
     },
     {
+      "product": 654096,
+      "limitless": "OP05-030_p2",
+      "opjson": "OP05-030_p1",
+      "opjsonMatch": {
+        "name": "Donquixote Rosinante (Alternate Art)",
+        "match": "image",
+        "distance": 6
+      }
+    },
+    {
       "product": 593437,
       "limitless": "OP05-034_p4",
       "opjson": "OP05-034_p5",
@@ -514,6 +542,26 @@
       "opjson": "OP05-076_p3",
       "opjsonMatch": {
         "name": "When You're at Sea You Fight against Pirates!! (2025 Pirates League Store Qualifier Winner)",
+        "match": "image",
+        "distance": 1
+      }
+    },
+    {
+      "product": 593469,
+      "limitless": "OP05-081_p2",
+      "opjson": "OP05-081_p3",
+      "opjsonMatch": {
+        "name": "One-Legged Toy Soldier (Full Art)",
+        "match": "image",
+        "distance": 2
+      }
+    },
+    {
+      "product": 593470,
+      "limitless": "OP05-081_p3",
+      "opjson": "OP05-081_p4",
+      "opjsonMatch": {
+        "name": "One-Legged Toy Soldier (Alternate Art)",
         "match": "image",
         "distance": 1
       }
@@ -776,6 +824,16 @@
         "name": "Wyper (Full Art)",
         "match": "image",
         "distance": 3
+      }
+    },
+    {
+      "product": 617029,
+      "limitless": "OP07-021_p1",
+      "opjson": "OP07-021_p2",
+      "opjsonMatch": {
+        "name": "Urouge (SP)",
+        "match": "image-only-candidate",
+        "distance": 1
       }
     },
     {
@@ -1079,6 +1137,16 @@
       }
     },
     {
+      "product": 656222,
+      "limitless": "P-078_p2",
+      "opjson": "P-078_p6",
+      "opjsonMatch": {
+        "name": "Adio (Pirate Foil)",
+        "match": "image+name",
+        "distance": 4
+      }
+    },
+    {
       "product": 656229,
       "limitless": "P-079_p2",
       "opjson": "P-079_r1",
@@ -1369,6 +1437,16 @@
       }
     },
     {
+      "product": 656043,
+      "limitless": "ST17-003_p2",
+      "opjson": "ST17-003_p3",
+      "opjsonMatch": {
+        "name": "Buggy - ST17-003 (Pirate Foil)",
+        "match": "image+name",
+        "distance": 4
+      }
+    },
+    {
       "product": 648105,
       "limitless": "ST17-003_p3",
       "opjson": "ST17-003_p4",
@@ -1619,6 +1697,7 @@
     "OP12-112_p4",
     "OP13-002_p2",
     "OP13-004_p3",
+    "OP13-012_p2",
     "OP13-016_p2",
     "OP13-019_p1",
     "OP13-027_p2",

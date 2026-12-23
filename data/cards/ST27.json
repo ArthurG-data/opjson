@@ -9,8 +9,8 @@
         "en": "Avalo Pizarro",
         "ja": "アバロ・ピサロ",
         "fr": "Avalo Pizarro",
-        "ko": "아발로 피사로",
-        "zh-cn": "阿瓦罗·匹萨罗"
+        "zh-cn": "阿瓦罗·匹萨罗",
+        "ko": "아발로 피사로"
       },
       "category": "Character",
       "cost": 1,
@@ -35,11 +35,11 @@
         "fr": {
           "effect": "[Activation : Principale] [Une fois par tour] Vous pouvez épuiser 1 de vos [Ruche] : Si votre Leader est de type {Équipage de Barbe Noire}, ce Personnage gagne +4000 de puissance pour tout le tour.\n[En cas de KO] Piochez 1 carte."
         },
-        "ko": {
-          "effect": "【기동: 메인】【턴 1회】자신의 「벌집」 1장을 레스트할 수 있다: 자신의 리더가 《검은 수염 해적단》 특징을 가진 경우, 이번 턴 동안, 이 캐릭터의 파워 +4000.\n【KO 시】카드를 1장 뽑는다."
-        },
         "zh-cn": {
           "effect": "【启动主要】【每回合1次】可以将我方的1张“哈奇诺斯”转为休息状态：我方领袖拥有《黑胡子海盗团》特征的场合，本回合中，此角色的力量+4000。\n【KO时】抽取1张卡牌。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】자신의 「벌집」 1장을 레스트할 수 있다: 자신의 리더가 《검은 수염 해적단》 특징을 가진 경우, 이번 턴 동안, 이 캐릭터의 파워 +4000.\n【KO 시】카드를 1장 뽑는다."
         }
       },
       "keywords": [
@@ -59,13 +59,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST27-001.png",
           "cardSet": "-BLACK Marshall.D.Teach- [ST-27]",
           "source": "bandai",
+          "artist": "kankurou",
           "identifiers": {
-            "cardmarketProductId": 829167,
             "tcgplayerProductIds": [
               633179
-            ]
+            ],
+            "cardmarketProductId": 829167
           },
-          "artist": "kankurou",
           "finishes": [
             "nonfoil"
           ],
@@ -74,38 +74,6 @@
             "match": "image-only-candidate",
             "distance": 2
           }
-        },
-        {
-          "id": "ST27-001_c4939~zh-cn",
-          "uuid": "8cdedfd6-f9c0-5c03-9f7c-420a20ccb70d",
-          "versionId": "fcd5e045-54dc-5be2-90e0-7609b6939063",
-          "illustrationId": "06f29e69-b09b-5ab8-82bf-7ad2017dac4c",
-          "language": "zh-cn",
-          "set": "CN-BATTLE-2025",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797262ST27-001.png",
-          "cardSet": "对战进阶套组2025",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST27-001~fr",
-          "uuid": "fd78a3e3-f1db-5585-a406-7aeabe60b5fa",
-          "versionId": "ee639621-abc7-56e7-9da9-af0438f76fd6",
-          "illustrationId": "58866605-5c7e-5d02-9002-1919c5d175f5",
-          "language": "fr",
-          "set": "ST27",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST27-001.webp",
-          "cardSet": "-NOIR Marshall D. Teach- [ST-27]",
-          "source": "bandai",
-          "twinOf": "ST27-001",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "kankurou"
         },
         {
           "id": "ST27-001~ja",
@@ -127,6 +95,38 @@
             "cardmarketProductId": 850876
           },
           "artist": "kankurou"
+        },
+        {
+          "id": "ST27-001~fr",
+          "uuid": "fd78a3e3-f1db-5585-a406-7aeabe60b5fa",
+          "versionId": "ee639621-abc7-56e7-9da9-af0438f76fd6",
+          "illustrationId": "58866605-5c7e-5d02-9002-1919c5d175f5",
+          "language": "fr",
+          "set": "ST27",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST27-001.webp",
+          "cardSet": "-NOIR Marshall D. Teach- [ST-27]",
+          "source": "bandai",
+          "twinOf": "ST27-001",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "kankurou"
+        },
+        {
+          "id": "ST27-001_c4939~zh-cn",
+          "uuid": "8cdedfd6-f9c0-5c03-9f7c-420a20ccb70d",
+          "versionId": "fcd5e045-54dc-5be2-90e0-7609b6939063",
+          "illustrationId": "06f29e69-b09b-5ab8-82bf-7ad2017dac4c",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797262ST27-001.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST27-001~ko",
@@ -157,8 +157,8 @@
         "en": "Catarina Devon",
         "ja": "カタリーナ・デボン",
         "fr": "Catarina Devon",
-        "ko": "카타리나 데본",
-        "zh-cn": "卡特琳·蝶美"
+        "zh-cn": "卡特琳·蝶美",
+        "ko": "카타리나 데본"
       },
       "category": "Character",
       "cost": 1,
@@ -183,11 +183,11 @@
         "fr": {
           "effect": "[Activation : Principale] Vous pouvez placer ce Personnage dans votre Défausse : Si votre Leader est de type {Équipage de Barbe Noire}, réduisez de -1 le coût de jusqu'à 1 Personnage adverse pour tout le tour.\n[En cas de KO] Piochez 1 carte."
         },
-        "ko": {
-          "effect": "【기동: 메인】이 캐릭터를 트래시에 놓을 수 있다: 자신의 리더가 《검은 수염 해적단》 특징을 가진 경우, 이번 턴 동안, 상대의 캐릭터 1장까지의 코스트 -1.\n【KO 시】카드를 1장 뽑는다."
-        },
         "zh-cn": {
           "effect": "【启动主要】可以将此角色放置到废弃区：我方领袖拥有《黑胡子海盗团》特征的场合，本回合中，对方最多1张角色费用-1。\n【KO时】抽取1张卡牌。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】이 캐릭터를 트래시에 놓을 수 있다: 자신의 리더가 《검은 수염 해적단》 특징을 가진 경우, 이번 턴 동안, 상대의 캐릭터 1장까지의 코스트 -1.\n【KO 시】카드를 1장 뽑는다."
         }
       },
       "keywords": [
@@ -206,13 +206,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST27-002.png",
           "cardSet": "-BLACK Marshall.D.Teach- [ST-27]",
           "source": "bandai",
+          "artist": "HISASHI HUJIWARA",
           "identifiers": {
-            "cardmarketProductId": 829168,
             "tcgplayerProductIds": [
               633180
-            ]
+            ],
+            "cardmarketProductId": 829168
           },
-          "artist": "HISASHI HUJIWARA",
           "finishes": [
             "nonfoil"
           ],
@@ -221,38 +221,6 @@
             "match": "image-only-candidate",
             "distance": 4
           }
-        },
-        {
-          "id": "ST27-002_c4940~zh-cn",
-          "uuid": "45ed109e-aad3-5500-855b-e88017843857",
-          "versionId": "ae9d398d-ec3c-598d-9a66-5a2aa80dba02",
-          "illustrationId": "f06e6520-dde6-513d-8f97-7abceab46f52",
-          "language": "zh-cn",
-          "set": "CN-BATTLE-2025",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797263ST27-002.png",
-          "cardSet": "对战进阶套组2025",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST27-002~fr",
-          "uuid": "003c9616-b021-5d2d-a27a-0440ea05325a",
-          "versionId": "d03070f7-5a50-5c1d-84e3-3ca947349acf",
-          "illustrationId": "22bb11e6-a07e-566b-bb21-a517c1dc49d8",
-          "language": "fr",
-          "set": "ST27",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST27-002.webp",
-          "cardSet": "-NOIR Marshall D. Teach- [ST-27]",
-          "source": "bandai",
-          "twinOf": "ST27-002",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "HISASHI HUJIWARA"
         },
         {
           "id": "ST27-002~ja",
@@ -274,6 +242,38 @@
             "cardmarketProductId": 850877
           },
           "artist": "HISASHI HUJIWARA"
+        },
+        {
+          "id": "ST27-002~fr",
+          "uuid": "003c9616-b021-5d2d-a27a-0440ea05325a",
+          "versionId": "d03070f7-5a50-5c1d-84e3-3ca947349acf",
+          "illustrationId": "22bb11e6-a07e-566b-bb21-a517c1dc49d8",
+          "language": "fr",
+          "set": "ST27",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST27-002.webp",
+          "cardSet": "-NOIR Marshall D. Teach- [ST-27]",
+          "source": "bandai",
+          "twinOf": "ST27-002",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "HISASHI HUJIWARA"
+        },
+        {
+          "id": "ST27-002_c4940~zh-cn",
+          "uuid": "45ed109e-aad3-5500-855b-e88017843857",
+          "versionId": "ae9d398d-ec3c-598d-9a66-5a2aa80dba02",
+          "illustrationId": "f06e6520-dde6-513d-8f97-7abceab46f52",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797263ST27-002.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST27-002~ko",
@@ -304,8 +304,8 @@
         "en": "Kuzan",
         "ja": "クザン",
         "fr": "Kuzan",
-        "ko": "쿠잔",
-        "zh-cn": "库赞"
+        "zh-cn": "库赞",
+        "ko": "쿠잔"
       },
       "category": "Character",
       "cost": 6,
@@ -331,11 +331,11 @@
         "fr": {
           "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[En cas de KO] Jouez jusqu'à 1 carte Personnage de type {Équipage de Barbe Noire} épuisée de votre Défausse ayant un coût de 5 ou moins."
         },
-        "ko": {
-          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【KO 시】자신의 트래시에서 코스트 5 이하인 《검은 수염 해적단》 특징을 가진 캐릭터 카드를 1장까지 레스트 상태로 등장시킨다."
-        },
         "zh-cn": {
           "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【KO时】将我方废弃区中最多1张费用不高于5且拥有《黑胡子海盗团》特征的角色卡牌以休息状态登场。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【KO 시】자신의 트래시에서 코스트 5 이하인 《검은 수염 해적단》 특징을 가진 캐릭터 카드를 1장까지 레스트 상태로 등장시킨다."
         }
       },
       "keywords": [
@@ -354,13 +354,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST27-003.png",
           "cardSet": "-BLACK Marshall.D.Teach- [ST-27]",
           "source": "bandai",
+          "artist": "Koushi Rokushiro",
           "identifiers": {
-            "cardmarketProductId": 829169,
             "tcgplayerProductIds": [
               633092
-            ]
+            ],
+            "cardmarketProductId": 829169
           },
-          "artist": "Koushi Rokushiro",
           "finishes": [
             "foil"
           ],
@@ -369,38 +369,6 @@
             "match": "image-only-candidate",
             "distance": 3
           }
-        },
-        {
-          "id": "ST27-003_c4941~zh-cn",
-          "uuid": "fda7148f-a710-5b9f-9066-25ae388d52a9",
-          "versionId": "6c2e43e2-1a1f-531e-b53a-0d7701ebbc15",
-          "illustrationId": "224cddd7-e36e-5ca6-b768-c7ed1f8bbb7d",
-          "language": "zh-cn",
-          "set": "CN-BATTLE-2025",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797263ST27-003.png",
-          "cardSet": "对战进阶套组2025",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST27-003~fr",
-          "uuid": "6b143872-1a1e-5fa9-8b16-69d63ad1508e",
-          "versionId": "ac40b4d7-5ddc-5aae-8109-e5ee19787064",
-          "illustrationId": "d3a3d61b-53db-566e-9670-8bc1cc85f3ea",
-          "language": "fr",
-          "set": "ST27",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST27-003.webp",
-          "cardSet": "-NOIR Marshall D. Teach- [ST-27]",
-          "source": "bandai",
-          "twinOf": "ST27-003",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST27-003~ja",
@@ -422,6 +390,38 @@
             "cardmarketProductId": 850878
           },
           "artist": "Koushi Rokushiro"
+        },
+        {
+          "id": "ST27-003~fr",
+          "uuid": "6b143872-1a1e-5fa9-8b16-69d63ad1508e",
+          "versionId": "ac40b4d7-5ddc-5aae-8109-e5ee19787064",
+          "illustrationId": "d3a3d61b-53db-566e-9670-8bc1cc85f3ea",
+          "language": "fr",
+          "set": "ST27",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST27-003.webp",
+          "cardSet": "-NOIR Marshall D. Teach- [ST-27]",
+          "source": "bandai",
+          "twinOf": "ST27-003",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Koushi Rokushiro"
+        },
+        {
+          "id": "ST27-003_c4941~zh-cn",
+          "uuid": "fda7148f-a710-5b9f-9066-25ae388d52a9",
+          "versionId": "6c2e43e2-1a1f-531e-b53a-0d7701ebbc15",
+          "illustrationId": "224cddd7-e36e-5ca6-b768-c7ed1f8bbb7d",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797263ST27-003.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST27-003~ko",
@@ -452,8 +452,8 @@
         "en": "Sanjuan.Wolf",
         "ja": "サンファン・ウルフ",
         "fr": "Sanjuan Wolf",
-        "ko": "산후안 울프",
-        "zh-cn": "圣胡安·恶狼"
+        "zh-cn": "圣胡安·恶狼",
+        "ko": "산후안 울프"
       },
       "category": "Character",
       "cost": 4,
@@ -479,11 +479,11 @@
         "fr": {
           "effect": "Si votre Leader est de type {Équipage de Barbe Noire}, ce Personnage gagne [Bloqueur] ; pour chaque tranche de 4 cartes dans votre Défausse, augmentez de +1 le coût de ce Personnage.\n(Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Jouée] Défaussez 1 carte de votre main."
         },
-        "ko": {
-          "effect": "자신의 리더가 《검은 수염 해적단》 특징을 가진 경우, 이 캐릭터는 【블로커】를 얻고, 자신의 트래시 4장당, 코스트 +1.\n(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【등장 시】자신의 패 1장을 버린다."
-        },
         "zh-cn": {
           "effect": "我方领袖拥有《黑胡子海盗团》特征的场合，此角色获得【阻挡者】效果，且我方废弃区中每有4张卡牌，此角色的费用+1。\n（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】丢弃我方的1张手牌。"
+        },
+        "ko": {
+          "effect": "자신의 리더가 《검은 수염 해적단》 특징을 가진 경우, 이 캐릭터는 【블로커】를 얻고, 자신의 트래시 4장당, 코스트 +1.\n(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【등장 시】자신의 패 1장을 버린다."
         }
       },
       "keywords": [
@@ -502,13 +502,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST27-004.png",
           "cardSet": "-BLACK Marshall.D.Teach- [ST-27]",
           "source": "bandai",
+          "artist": "kankurou",
           "identifiers": {
-            "cardmarketProductId": 829170,
             "tcgplayerProductIds": [
               633181
-            ]
+            ],
+            "cardmarketProductId": 829170
           },
-          "artist": "kankurou",
           "finishes": [
             "nonfoil"
           ],
@@ -517,38 +517,6 @@
             "match": "image-only-candidate",
             "distance": 3
           }
-        },
-        {
-          "id": "ST27-004_c4942~zh-cn",
-          "uuid": "895e3115-e32a-5f3c-917f-58643fcbbe1d",
-          "versionId": "fae5643a-9379-5d82-8191-8d414a39f225",
-          "illustrationId": "0e33910c-2f99-5202-9378-176dd8cbddc3",
-          "language": "zh-cn",
-          "set": "CN-BATTLE-2025",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797263ST27-004.png",
-          "cardSet": "对战进阶套组2025",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST27-004~fr",
-          "uuid": "8b9e2488-9459-548d-9f26-8995e10ed817",
-          "versionId": "ef879da3-cb42-5392-b616-140efd4b6716",
-          "illustrationId": "61d7242e-7271-5456-87dd-8141c65ddbcd",
-          "language": "fr",
-          "set": "ST27",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST27-004.webp",
-          "cardSet": "-NOIR Marshall D. Teach- [ST-27]",
-          "source": "bandai",
-          "twinOf": "ST27-004",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "kankurou"
         },
         {
           "id": "ST27-004~ja",
@@ -570,6 +538,38 @@
             "cardmarketProductId": 850879
           },
           "artist": "kankurou"
+        },
+        {
+          "id": "ST27-004~fr",
+          "uuid": "8b9e2488-9459-548d-9f26-8995e10ed817",
+          "versionId": "ef879da3-cb42-5392-b616-140efd4b6716",
+          "illustrationId": "61d7242e-7271-5456-87dd-8141c65ddbcd",
+          "language": "fr",
+          "set": "ST27",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST27-004.webp",
+          "cardSet": "-NOIR Marshall D. Teach- [ST-27]",
+          "source": "bandai",
+          "twinOf": "ST27-004",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "kankurou"
+        },
+        {
+          "id": "ST27-004_c4942~zh-cn",
+          "uuid": "895e3115-e32a-5f3c-917f-58643fcbbe1d",
+          "versionId": "fae5643a-9379-5d82-8191-8d414a39f225",
+          "illustrationId": "0e33910c-2f99-5202-9378-176dd8cbddc3",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797263ST27-004.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST27-004~ko",
@@ -600,8 +600,8 @@
         "en": "Marshall.D.Teach",
         "ja": "マーシャル・Ｄ・ティーチ",
         "fr": "Marshall D. Teach",
-        "ko": "마샬 D. 티치",
-        "zh-cn": "马歇尔·D·提奇"
+        "zh-cn": "马歇尔·D·提奇",
+        "ko": "마샬 D. 티치"
       },
       "category": "Character",
       "cost": 7,
@@ -626,11 +626,11 @@
         "fr": {
           "effect": "[Activation : Principale] Vous pouvez épuiser ce Personnage : Mettez KO jusqu'à 1 Personnage ayant un coût de 3 ou moins.\n[En cas de KO] Ajoutez à votre main jusqu'à 1 carte noire de votre Défausse."
         },
-        "ko": {
-          "effect": "【기동: 메인】이 캐릭터를 레스트할 수 있다: 코스트 3 이하인 캐릭터를 1장까지 KO 시킨다.\n【KO 시】자신의 트래시에서 흑색 카드를 1장까지 패에 더한다."
-        },
         "zh-cn": {
           "effect": "【启动主要】可以将此角色转为休息状态：将最多1张费用不高于3的角色KO。\n【KO时】将我方废弃区中最多1张黑色卡牌加入手牌。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】이 캐릭터를 레스트할 수 있다: 코스트 3 이하인 캐릭터를 1장까지 KO 시킨다.\n【KO 시】자신의 트래시에서 흑색 카드를 1장까지 패에 더한다."
         }
       },
       "keywords": [
@@ -649,13 +649,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST27-005.png",
           "cardSet": "-BLACK Marshall.D.Teach- [ST-27]",
           "source": "bandai",
+          "artist": "eiji kaneda",
           "identifiers": {
-            "cardmarketProductId": 829171,
             "tcgplayerProductIds": [
               633093
-            ]
+            ],
+            "cardmarketProductId": 829171
           },
-          "artist": "eiji kaneda",
           "finishes": [
             "foil"
           ],
@@ -664,42 +664,6 @@
             "match": "image-only-candidate",
             "distance": 3
           }
-        },
-        {
-          "id": "ST27-005_c4943~zh-cn",
-          "uuid": "fae2236d-2bc1-5c44-928c-9390822106a9",
-          "versionId": "812fa2cc-9624-5a29-99a1-9e92373c368f",
-          "illustrationId": "e2ae2a9d-235f-5fa5-851b-b98936a341b0",
-          "language": "zh-cn",
-          "set": "CN-BATTLE-2025",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797264ST27-005.png",
-          "cardSet": "对战进阶套组2025",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST27-005_c6989~zh-cn",
-          "uuid": "8fb59239-8b49-5366-a072-7e321a7dd2e9",
-          "versionId": "bf444a7b-b7a4-534f-b598-8f66e3e9e3ff",
-          "illustrationId": "356d6796-77b7-5848-bdd3-c679842c72a3",
-          "language": "zh-cn",
-          "set": "OP17",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/773181e55b7649d48f73f70edcb25703.png",
-          "cardSet": "补充包 最强斗士【OP-17】",
-          "source": "bandai",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
         },
         {
           "id": "ST27-005_p1",
@@ -712,16 +676,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST27-005_p1.png",
           "cardSet": "BOOSTER PACK -THE WORLD’S STRONGEST WARRIORS- [OP-17]",
           "source": "bandai",
+          "artist": "Bashikou",
           "identifiers": {
-            "cardmarketProductId": 904157,
             "tcgplayerProductIds": [
               707128
-            ]
+            ],
+            "cardmarketProductId": 904157
           },
-          "artist": "Bashikou",
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
           "finishes": [
             "foil"
           ],
@@ -732,31 +693,31 @@
           },
           "treatments": [
             "sp"
-          ]
-        },
-        {
-          "id": "ST27-005_p1~fr",
-          "uuid": "8ccf1cb5-ec19-58c8-a3c2-51e80db67813",
-          "versionId": "e9bbc120-1b25-5524-8fac-f86a5b95c54d",
-          "illustrationId": "e4ec3dc2-49aa-50a7-8b49-478370896fed",
-          "language": "fr",
-          "set": "OP17",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST27-005_p1.webp",
-          "cardSet": "BOOSTER -LES GUERRIERS LES PLUS PUISSANTS AU MONDE- [OP-17]",
-          "source": "bandai",
-          "twinOf": "ST27-005_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Bashikou",
-          "treatments": [
-            "sp"
           ],
           "hasParallelStar": true,
           "isFullArt": true,
           "isReprint": true
+        },
+        {
+          "id": "ST27-005~ja",
+          "uuid": "c7660325-4536-5436-a4c3-dc0b0efe810e",
+          "versionId": "508c0581-9196-5e54-b3b4-3c18febd6a76",
+          "illustrationId": "74d4dbb4-fe57-5ce5-880c-53e7dadcd72c",
+          "language": "ja",
+          "set": "ST27",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST27-005.png",
+          "cardSet": "スタートデッキ 黒 マーシャル・Ｄ・ティーチ【ST-27】",
+          "source": "bandai",
+          "twinOf": "ST27-005",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 850880
+          },
+          "artist": "eiji kaneda"
         },
         {
           "id": "ST27-005_p1~ja",
@@ -804,25 +765,64 @@
           "artist": "eiji kaneda"
         },
         {
-          "id": "ST27-005~ja",
-          "uuid": "c7660325-4536-5436-a4c3-dc0b0efe810e",
-          "versionId": "508c0581-9196-5e54-b3b4-3c18febd6a76",
-          "illustrationId": "74d4dbb4-fe57-5ce5-880c-53e7dadcd72c",
-          "language": "ja",
-          "set": "ST27",
-          "rarity": "SR",
+          "id": "ST27-005_p1~fr",
+          "uuid": "8ccf1cb5-ec19-58c8-a3c2-51e80db67813",
+          "versionId": "e9bbc120-1b25-5524-8fac-f86a5b95c54d",
+          "illustrationId": "e4ec3dc2-49aa-50a7-8b49-478370896fed",
+          "language": "fr",
+          "set": "OP17",
+          "rarity": "SP",
           "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST27-005.png",
-          "cardSet": "スタートデッキ 黒 マーシャル・Ｄ・ティーチ【ST-27】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST27-005_p1.webp",
+          "cardSet": "BOOSTER -LES GUERRIERS LES PLUS PUISSANTS AU MONDE- [OP-17]",
           "source": "bandai",
-          "twinOf": "ST27-005",
+          "twinOf": "ST27-005_p1",
           "finishes": [
             "foil"
           ],
-          "identifiers": {
-            "cardmarketProductId": 850880
-          },
-          "artist": "eiji kaneda"
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST27-005_c4943~zh-cn",
+          "uuid": "fae2236d-2bc1-5c44-928c-9390822106a9",
+          "versionId": "812fa2cc-9624-5a29-99a1-9e92373c368f",
+          "illustrationId": "e2ae2a9d-235f-5fa5-851b-b98936a341b0",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797264ST27-005.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST27-005_c6989~zh-cn",
+          "uuid": "8fb59239-8b49-5366-a072-7e321a7dd2e9",
+          "versionId": "bf444a7b-b7a4-534f-b598-8f66e3e9e3ff",
+          "illustrationId": "356d6796-77b7-5848-bdd3-c679842c72a3",
+          "language": "zh-cn",
+          "set": "OP17",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/773181e55b7649d48f73f70edcb25703.png",
+          "cardSet": "补充包 最强斗士【OP-17】",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST27-005~ko",

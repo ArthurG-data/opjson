@@ -54,6 +54,8 @@ def test_release_date_from_a_product_page():
     assert bandai.parse_release_date('<h4 class="prodStatusTit">発売日</h4>\n<div class="prodStatusContents">'
                                      '2024.1.27(土)</div>') == "2024-01-27"
     assert bandai.parse_release_date("<dt>発売日</dt>\n<dd>2026年7月11(土)</dd>") == "2026-07-11"
+    assert bandai.parse_release_date('<div class="mvColDate"><p class="text text-date">'
+                                     '2026年12月19日[土]発売</p></div>') == "2026-12-19"
     assert bandai.parse_release_date("<p>no date</p>") is None
 
 

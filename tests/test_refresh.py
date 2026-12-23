@@ -21,11 +21,12 @@ def test_a_daily_run_crawls_again_and_refreshes_nothing_weekly():
         "crawl_bandai", "import_bandai_lang",
         "crawl_bandai", "import_bandai_lang",
         "import_bandai_cn", "import_bandai_kr", "import_rules", "import_cardmarket",
-        "images", "link_twins", "enrich", "enrich_sealed", "infer_finishes",
+        "images", "link_twins", "enrich", "check_blocks", "enrich_sealed", "infer_finishes",
         "build_translations", "sources", "uuids", "readme_counts",
     ]
     assert got[0] == ("crawl_bandai", ["--refresh"])
     assert got[3] == ("images", ["fetch"]) and got[22] == ("images", ["fetch"])
+    assert ("check_blocks", []) in got
     assert ("check_blocks", ["--fill-missing"]) in got
     assert ("crawl_bandai", ["--language", "ja", "--refresh"]) in got
     assert ("crawl_bandai", ["--language", "fr", "--refresh"]) in got

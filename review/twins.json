@@ -847,6 +847,16 @@
       ]
     },
     {
+      "printing": "ST01-012_p7~ja",
+      "reason": "catchAll",
+      "candidates": [
+        {
+          "printing": "ST01-012_p5",
+          "distance": 4
+        }
+      ]
+    },
+    {
       "printing": "ST01-013_p3~ja",
       "reason": "catchAll",
       "candidates": [
@@ -1027,14 +1037,5 @@
       ]
     }
   ],
-  "noImage": [
-    {
-      "printing": "OP17-048_p2~ja",
-      "reason": "noImage"
-    },
-    {
-      "printing": "OP18-119_p3~ja",
-      "reason": "noImage"
-    }
-  ]
+  "noImage": []
 }

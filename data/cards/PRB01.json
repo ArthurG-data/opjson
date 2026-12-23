@@ -9,8 +9,8 @@
         "en": "Sanji",
         "ja": "サンジ",
         "fr": "Sanji",
-        "ko": "상디",
-        "zh-cn": "山智"
+        "zh-cn": "山智",
+        "ko": "상디"
       },
       "category": "Leader",
       "power": 5000,
@@ -34,11 +34,11 @@
         "fr": {
           "effect": "[Activation : Principale] [Une fois par tour] Jusqu'à 1 de vos Personnages ayant un coût de 8 ou moins et n'ayant pas d'effet [Jouée] gagne [Initiative] pour tout le tour.\n(Cette carte peut attaquer durant le tour où elle est jouée.)"
         },
-        "ko": {
-          "effect": "【기동: 메인】【턴 1회】자신의 코스트 8 이하인 【등장 시】 효과를 가지지 않은 캐릭터 1장까지는, 이번 턴 동안, 【속공】을 얻는다.\n(이 카드는 등장한 턴에 어택할 수 있다.)"
-        },
         "zh-cn": {
           "effect": "【启动主要】【每回合1次】本回合中，我方最多1张费用不高于8且没有【登场时】效果的角色获得【速攻】效果。\n（此卡牌在登场的回合中可以进行攻击）"
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】자신의 코스트 8 이하인 【등장 시】 효과를 가지지 않은 캐릭터 1장까지는, 이번 턴 동안, 【속공】을 얻는다.\n(이 카드는 등장한 턴에 어택할 수 있다.)"
         }
       },
       "keywords": [
@@ -75,6 +75,116 @@
           }
         },
         {
+          "id": "PRB01-001_p1",
+          "uuid": "65a59bbb-1929-5704-a6ba-4dd3e5ba3bb8",
+          "versionId": "c476fcfa-f3d4-5fe7-9874-e3bd9ec295af",
+          "illustrationId": "5ec2e3bc-ba88-58c8-b0ce-f73881d9654b",
+          "set": "PRB01",
+          "rarity": "L",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/PRB01-001_p1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              586608
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Sanji (PRB01-001) (Alternate Art)",
+            "match": "image",
+            "distance": 4
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
+        },
+        {
+          "id": "PRB01-001~ja",
+          "uuid": "9aaedd9c-26ca-51bc-a115-510143bbc363",
+          "versionId": "f635147e-ea8a-54d1-abd8-72bb46e628c4",
+          "illustrationId": "e1c602ec-4b29-5314-9cca-44712cbe231f",
+          "language": "ja",
+          "set": "PRB01",
+          "rarity": "L",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/PRB01-001.png",
+          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
+          "source": "bandai",
+          "twinOf": "PRB01-001",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Studio Vigor Co. Ltd"
+        },
+        {
+          "id": "PRB01-001_p1~ja",
+          "uuid": "f101c94b-c33c-5450-8864-fa35ea90a506",
+          "versionId": "c476fcfa-f3d4-5fe7-9874-e3bd9ec295af",
+          "illustrationId": "5ec2e3bc-ba88-58c8-b0ce-f73881d9654b",
+          "language": "ja",
+          "set": "PRB01",
+          "rarity": "L",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/PRB01-001_p1.png",
+          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
+          "source": "bandai",
+          "twinOf": "PRB01-001_p1",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
+        },
+        {
+          "id": "PRB01-001~fr",
+          "uuid": "61e147a5-79e0-5089-8467-b0e312a6a826",
+          "versionId": "f635147e-ea8a-54d1-abd8-72bb46e628c4",
+          "illustrationId": "e1c602ec-4b29-5314-9cca-44712cbe231f",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "L",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB01-001.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "PRB01-001",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Studio Vigor Co. Ltd"
+        },
+        {
+          "id": "PRB01-001_p1~fr",
+          "uuid": "1b95056d-fb9c-5146-b8ea-fc6f17abc852",
+          "versionId": "c476fcfa-f3d4-5fe7-9874-e3bd9ec295af",
+          "illustrationId": "5ec2e3bc-ba88-58c8-b0ce-f73881d9654b",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "L",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB01-001_p1.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "PRB01-001_p1",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
+        },
+        {
           "id": "PRB01-001_c3410~zh-cn",
           "uuid": "fc33f68c-8976-5818-8efd-c9e46daec217",
           "versionId": "af0cf04a-1908-5033-85be-9aa73d05f889",
@@ -101,78 +211,18 @@
           "source": "bandai"
         },
         {
-          "id": "PRB01-001_p1",
-          "uuid": "65a59bbb-1929-5704-a6ba-4dd3e5ba3bb8",
-          "versionId": "c476fcfa-f3d4-5fe7-9874-e3bd9ec295af",
-          "illustrationId": "5ec2e3bc-ba88-58c8-b0ce-f73881d9654b",
-          "set": "PRB01",
+          "id": "PRB01-001~ko",
+          "uuid": "68c2e55c-eb71-554a-b3a7-c7fcced42edc",
+          "versionId": "08f17104-5814-547b-aef6-ddfd0201f52e",
+          "illustrationId": "1706c460-0253-5506-917c-c87a7482bdef",
+          "language": "ko",
+          "set": "P",
           "rarity": "L",
           "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/PRB01-001_p1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_103353_feed50760b",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
           "source": "bandai",
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              586608
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Sanji (PRB01-001) (Alternate Art)",
-            "match": "image",
-            "distance": 4
-          },
-          "treatments": [
-            "alternate_art"
-          ]
-        },
-        {
-          "id": "PRB01-001_p1~fr",
-          "uuid": "1b95056d-fb9c-5146-b8ea-fc6f17abc852",
-          "versionId": "c476fcfa-f3d4-5fe7-9874-e3bd9ec295af",
-          "illustrationId": "5ec2e3bc-ba88-58c8-b0ce-f73881d9654b",
-          "language": "fr",
-          "set": "PRB01",
-          "rarity": "L",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB01-001_p1.webp",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "twinOf": "PRB01-001_p1",
-          "finishes": [
-            "foil"
-          ],
-          "treatments": [
-            "alternate_art"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true
-        },
-        {
-          "id": "PRB01-001_p1~ja",
-          "uuid": "f101c94b-c33c-5450-8864-fa35ea90a506",
-          "versionId": "c476fcfa-f3d4-5fe7-9874-e3bd9ec295af",
-          "illustrationId": "5ec2e3bc-ba88-58c8-b0ce-f73881d9654b",
-          "language": "ja",
-          "set": "PRB01",
-          "rarity": "L",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/PRB01-001_p1.png",
-          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
-          "source": "bandai",
-          "twinOf": "PRB01-001_p1",
-          "finishes": [
-            "foil"
-          ],
-          "treatments": [
-            "alternate_art"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true
+          "isReprint": true
         },
         {
           "id": "PRB01-001_p1~ko",
@@ -186,59 +236,9 @@
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_103401_c2791adbc7",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
           "source": "bandai",
-          "isReprint": true,
           "finishes": [
             "foil"
-          ]
-        },
-        {
-          "id": "PRB01-001~fr",
-          "uuid": "61e147a5-79e0-5089-8467-b0e312a6a826",
-          "versionId": "f635147e-ea8a-54d1-abd8-72bb46e628c4",
-          "illustrationId": "e1c602ec-4b29-5314-9cca-44712cbe231f",
-          "language": "fr",
-          "set": "PRB01",
-          "rarity": "L",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/PRB01-001.webp",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "twinOf": "PRB01-001",
-          "finishes": [
-            "nonfoil"
           ],
-          "artist": "Studio Vigor Co. Ltd"
-        },
-        {
-          "id": "PRB01-001~ja",
-          "uuid": "9aaedd9c-26ca-51bc-a115-510143bbc363",
-          "versionId": "f635147e-ea8a-54d1-abd8-72bb46e628c4",
-          "illustrationId": "e1c602ec-4b29-5314-9cca-44712cbe231f",
-          "language": "ja",
-          "set": "PRB01",
-          "rarity": "L",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/PRB01-001.png",
-          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
-          "source": "bandai",
-          "twinOf": "PRB01-001",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Studio Vigor Co. Ltd"
-        },
-        {
-          "id": "PRB01-001~ko",
-          "uuid": "68c2e55c-eb71-554a-b3a7-c7fcced42edc",
-          "versionId": "08f17104-5814-547b-aef6-ddfd0201f52e",
-          "illustrationId": "1706c460-0253-5506-917c-c87a7482bdef",
-          "language": "ko",
-          "set": "P",
-          "rarity": "L",
-          "block": "3",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_103353_feed50760b",
-          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai",
           "isReprint": true
         }
       ]

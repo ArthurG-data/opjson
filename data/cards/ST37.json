@@ -26,6 +26,12 @@
         "Straw Hat Crew"
       ],
       "texts": {
+        "en": {
+          "effect": "Under the rules of this game, you can only include {Alabasta} type cards in your deck.\n[When Attacking] Draw 2 cards. Then, at the end of this turn, trash cards from your hand until you have 7 cards in your hand."
+        },
+        "ja": {
+          "effect": "ルール上、自分は特徴《アラバスタ王国》を持つカードしかデッキに入れることができない。\n【アタック時】カード2枚を引く。その後、このターン終了時、自分の手札が7枚になるように手札を捨てる。"
+        },
         "fr": {
           "effect": "Vous ne pouvez mettre dans votre deck que des cartes de type {Royaume d'Alabasta} selon les règles.\n[En attaquant] Piochez 2 cartes. Puis, à la fin de ce tour, défaussez des cartes de votre main jusqu'à n'en avoir plus que 7."
         },
@@ -33,6 +39,9 @@
           "effect": "规则上，我方只能将拥有《阿拉巴斯坦王国》特征的卡牌放入卡组。\n【攻击时】抽取2张卡牌。之后，当本回合结束时，丢弃手牌直到我方手牌变为7张。"
         }
       },
+      "keywords": [
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "ST37-001",
@@ -50,31 +59,83 @@
               738535
             ]
           },
-          "tcgplayer": {
-            "name": "Monkey.D.Luffy",
-            "match": "image-only-candidate",
-            "distance": 6
-          },
           "finishes": [
             "foil"
-          ]
+          ],
+          "tcgplayer": {
+            "name": "Monkey.D.Luffy (001)",
+            "match": "image",
+            "distance": 6
+          }
         },
         {
-          "id": "ST37-001_c7392~zh-cn",
-          "uuid": "bc3b4de8-829b-585f-9dfd-43be10e33c09",
-          "versionId": "126a2078-dc67-5aeb-87b6-81276d893435",
-          "illustrationId": "c6a80357-a130-5478-a7d5-af9d8355b800",
-          "language": "zh-cn",
+          "id": "ST37-001_p1",
+          "uuid": "2dd7d81d-5300-507b-ab4c-e0770b61ff2c",
+          "versionId": "38546998-27de-5301-966d-040137c90edc",
+          "illustrationId": "0de24d25-a573-5f45-ae83-d99b06970d15",
           "set": "ST37",
           "rarity": "L",
           "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/65e077adf415446a8d79fe0c90dbafbb/ST37-001.png",
-          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-001_p1.png",
+          "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739356
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Monkey.D.Luffy (001) (Alternate Art)",
+            "match": "image",
+            "distance": 4
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-001~ja",
+          "uuid": "0d8a2658-bfd8-51e3-b974-64baf5101cf8",
+          "versionId": "126a2078-dc67-5aeb-87b6-81276d893435",
+          "illustrationId": "c6a80357-a130-5478-a7d5-af9d8355b800",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-001.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-001",
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST37-001_p1~ja",
+          "uuid": "7a54374f-04dd-5e94-b79d-4218a29418ce",
+          "versionId": "38546998-27de-5301-966d-040137c90edc",
+          "illustrationId": "0de24d25-a573-5f45-ae83-d99b06970d15",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-001_p1.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-001_p1",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST37-001~fr",
@@ -94,18 +155,56 @@
           ]
         },
         {
-          "id": "ST37-001~ja",
-          "uuid": "0d8a2658-bfd8-51e3-b974-64baf5101cf8",
-          "versionId": "126a2078-dc67-5aeb-87b6-81276d893435",
-          "illustrationId": "c6a80357-a130-5478-a7d5-af9d8355b800",
-          "language": "ja",
+          "id": "ST37-001_p1~fr",
+          "uuid": "ef093e8e-4ce8-5b2e-b465-60d69f257a04",
+          "versionId": "38546998-27de-5301-966d-040137c90edc",
+          "illustrationId": "0de24d25-a573-5f45-ae83-d99b06970d15",
+          "language": "fr",
           "set": "ST37",
           "rarity": "L",
           "block": "5",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-001.png",
-          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-001_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-001_p1",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-001_c7392~zh-cn",
+          "uuid": "bc3b4de8-829b-585f-9dfd-43be10e33c09",
+          "versionId": "126a2078-dc67-5aeb-87b6-81276d893435",
+          "illustrationId": "c6a80357-a130-5478-a7d5-af9d8355b800",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/65e077adf415446a8d79fe0c90dbafbb/ST37-001.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST37-001_c7426~zh-cn",
+          "uuid": "fa5efdbf-a94a-5182-b7d4-8e0a63ddd5f8",
+          "versionId": "8f7a2903-86f8-52ff-9b44-05f64d78a56b",
+          "illustrationId": "32f9079b-cb5b-5172-b29e-92f127c78b21",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/5ea8675efacb42d8a9aa6ac907f28480/ST37-001_01.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
           "finishes": [
             "foil"
           ]
@@ -138,6 +237,12 @@
         "Straw Hat Crew"
       ],
       "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On K.O.] K.O. up to 1 of your opponent's Characters with 2000 power or less."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【KO時】相手のパワー2000以下のキャラ1枚までを、KOする。"
+        },
         "fr": {
           "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[En cas de KO] Mettez KO jusqu'à 1 Personnage adverse ayant 2000 de puissance ou moins."
         },
@@ -145,6 +250,10 @@
           "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【KO时】将对方最多1张力量不高于2000的角色KO。"
         }
       },
+      "keywords": [
+        "Blocker",
+        "On K.O."
+      ],
       "printings": [
         {
           "id": "ST37-002",
@@ -157,53 +266,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-002.png",
           "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
           "source": "bandai",
+          "artist": "HISASHI HUJIWARA",
           "identifiers": {
             "tcgplayerProductIds": [
               738536
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Usopp",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 6
+          }
+        },
+        {
+          "id": "ST37-002_p1",
+          "uuid": "a1e7d6e2-cabd-50db-83e2-90452a5dd00a",
+          "versionId": "2f2fe39c-39be-5741-af3e-ac170cb78177",
+          "illustrationId": "c8180841-1560-5c50-981e-39d69feed875",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-002_p1.png",
+          "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+          "source": "bandai",
+          "artist": "HISASHI HUJIWARA",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739357
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-002_c7393~zh-cn",
-          "uuid": "6fc88fda-7072-5807-b446-f3668884193b",
-          "versionId": "840be65f-7fed-5759-a43e-21dd64299054",
-          "illustrationId": "27df8dde-0988-5706-9f6d-9bf2ff9c4b5a",
-          "language": "zh-cn",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/9f194b78a0f94149a34b1e7745cc3612/ST37-002.png",
-          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
-          "source": "bandai",
-          "twinOf": "ST37-002",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-002~fr",
-          "uuid": "025b1b0a-785e-561e-af75-2acad3375bda",
-          "versionId": "840be65f-7fed-5759-a43e-21dd64299054",
-          "illustrationId": "27df8dde-0988-5706-9f6d-9bf2ff9c4b5a",
-          "language": "fr",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-002.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
-          "source": "bandai",
-          "twinOf": "ST37-002",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Usopp (Full Art)",
+            "match": "image",
+            "distance": 8
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST37-002~ja",
@@ -220,7 +326,101 @@
           "twinOf": "ST37-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
+        },
+        {
+          "id": "ST37-002_p1~ja",
+          "uuid": "848609a5-d53a-5927-af9d-846d42f20769",
+          "versionId": "2f2fe39c-39be-5741-af3e-ac170cb78177",
+          "illustrationId": "c8180841-1560-5c50-981e-39d69feed875",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-002_p1.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-002_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "HISASHI HUJIWARA",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-002~fr",
+          "uuid": "025b1b0a-785e-561e-af75-2acad3375bda",
+          "versionId": "840be65f-7fed-5759-a43e-21dd64299054",
+          "illustrationId": "27df8dde-0988-5706-9f6d-9bf2ff9c4b5a",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-002.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-002",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "HISASHI HUJIWARA"
+        },
+        {
+          "id": "ST37-002_p1~fr",
+          "uuid": "d8f63655-f4d4-537a-9386-fd038da3fb14",
+          "versionId": "2f2fe39c-39be-5741-af3e-ac170cb78177",
+          "illustrationId": "c8180841-1560-5c50-981e-39d69feed875",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-002_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-002_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "HISASHI HUJIWARA",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-002_c7393~zh-cn",
+          "uuid": "6fc88fda-7072-5807-b446-f3668884193b",
+          "versionId": "840be65f-7fed-5759-a43e-21dd64299054",
+          "illustrationId": "27df8dde-0988-5706-9f6d-9bf2ff9c4b5a",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/9f194b78a0f94149a34b1e7745cc3612/ST37-002.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-002",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "HISASHI HUJIWARA"
+        },
+        {
+          "id": "ST37-002_c7427~zh-cn",
+          "uuid": "7ecd8d4b-6add-5b63-8d53-ecb69a15339c",
+          "versionId": "676a5747-8856-5d4b-8532-3e41ff9dff3c",
+          "illustrationId": "e304bd4b-f284-5280-a140-7d831b13dce2",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/c6f045d279bd4fe5ad888b1f22503e29/ST37-002_01.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai"
         }
       ]
     },
@@ -250,6 +450,12 @@
         "Straw Hat Crew"
       ],
       "texts": {
+        "en": {
+          "effect": "[On Play] If your Leader has the {Alabasta} type, K.O. up to 1 of your opponent's Characters with 4000 base power or less."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダーが特徴《アラバスタ王国》を持つ場合、相手の元々のパワー4000以下のキャラ1枚までを、KOする。"
+        },
         "fr": {
           "effect": "[Jouée] Si votre Leader est de type {Royaume d'Alabasta}, mettez KO jusqu'à 1 Personnage adverse ayant 4000 de puissance de base ou moins."
         },
@@ -257,6 +463,9 @@
           "effect": "【登场时】我方领袖拥有《阿拉巴斯坦王国》特征的场合，将对方最多1张原本的力量不高于4000的角色KO。"
         }
       },
+      "keywords": [
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST37-003",
@@ -269,53 +478,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-003.png",
           "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
           "source": "bandai",
+          "artist": "tatsuya",
           "identifiers": {
             "tcgplayerProductIds": [
               738537
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Sanji",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 4
+          }
+        },
+        {
+          "id": "ST37-003_p1",
+          "uuid": "9a3ec279-1aaf-57af-ba19-bad8e170aba9",
+          "versionId": "eec7ee7a-7a1c-5657-b61c-90d876fd7d61",
+          "illustrationId": "dcc885a1-1f1e-5975-9532-927f495160b9",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-003_p1.png",
+          "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+          "source": "bandai",
+          "artist": "tatsuya",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739358
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-003_c7394~zh-cn",
-          "uuid": "9d387cb1-f27d-5e5f-85fc-441abe0ae20f",
-          "versionId": "f4129ee8-9253-5679-8169-47d9edcc404c",
-          "illustrationId": "0a111e9d-0013-56c5-9b0c-626ec21c1c0b",
-          "language": "zh-cn",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/4dd89404b0bf4b4e9bd23c032a97e7f3/ST37-003.png",
-          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
-          "source": "bandai",
-          "twinOf": "ST37-003",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-003~fr",
-          "uuid": "f4164556-8e42-548b-9eda-b08d35d43587",
-          "versionId": "f4129ee8-9253-5679-8169-47d9edcc404c",
-          "illustrationId": "0a111e9d-0013-56c5-9b0c-626ec21c1c0b",
-          "language": "fr",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-003.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
-          "source": "bandai",
-          "twinOf": "ST37-003",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Sanji (Full Art)",
+            "match": "image",
+            "distance": 5
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST37-003~ja",
@@ -332,7 +538,101 @@
           "twinOf": "ST37-003",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "tatsuya"
+        },
+        {
+          "id": "ST37-003_p1~ja",
+          "uuid": "d46f2458-494c-5839-bd80-0dc403d76714",
+          "versionId": "eec7ee7a-7a1c-5657-b61c-90d876fd7d61",
+          "illustrationId": "dcc885a1-1f1e-5975-9532-927f495160b9",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-003_p1.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-003_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "tatsuya",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-003~fr",
+          "uuid": "f4164556-8e42-548b-9eda-b08d35d43587",
+          "versionId": "f4129ee8-9253-5679-8169-47d9edcc404c",
+          "illustrationId": "0a111e9d-0013-56c5-9b0c-626ec21c1c0b",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-003.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-003",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "tatsuya"
+        },
+        {
+          "id": "ST37-003_p1~fr",
+          "uuid": "432c6113-5b55-5417-89b6-9989c697b08b",
+          "versionId": "eec7ee7a-7a1c-5657-b61c-90d876fd7d61",
+          "illustrationId": "dcc885a1-1f1e-5975-9532-927f495160b9",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-003_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-003_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "tatsuya",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-003_c7394~zh-cn",
+          "uuid": "9d387cb1-f27d-5e5f-85fc-441abe0ae20f",
+          "versionId": "f4129ee8-9253-5679-8169-47d9edcc404c",
+          "illustrationId": "0a111e9d-0013-56c5-9b0c-626ec21c1c0b",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/4dd89404b0bf4b4e9bd23c032a97e7f3/ST37-003.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-003",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "tatsuya"
+        },
+        {
+          "id": "ST37-003_c7428~zh-cn",
+          "uuid": "fec08c16-e91f-514e-b762-ac2ae3c8f0fc",
+          "versionId": "2e792c3c-c215-5778-b43e-1146243e8ea5",
+          "illustrationId": "657a2736-6e66-51e2-9f74-9cbbe2c0c81f",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/8fc2f2be6fdb4a4d9fb83f4fed158162/ST37-003_01.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai"
         }
       ]
     },
@@ -374,53 +674,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-004.png",
           "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
           "source": "bandai",
+          "artist": "HISASHI HUJIWARA",
           "identifiers": {
             "tcgplayerProductIds": [
               738538
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Tony Tony.Chopper",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 5
+          }
+        },
+        {
+          "id": "ST37-004_p1",
+          "uuid": "21a9148c-2038-53a7-abca-692022d12129",
+          "versionId": "26d48e41-fcef-5e71-878d-a11daf490479",
+          "illustrationId": "a6130e8b-c334-55ea-9a1e-897544f7642d",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-004_p1.png",
+          "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+          "source": "bandai",
+          "artist": "HISASHI HUJIWARA",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739359
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-004_c7395~zh-cn",
-          "uuid": "3ec5e451-a4fa-53be-a15b-187e3a2bcbd9",
-          "versionId": "d9f49a6a-8ed8-53ec-9d05-6aebb12d2292",
-          "illustrationId": "34596803-e306-5db9-8759-523f4b598f9b",
-          "language": "zh-cn",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/7c966c1ed7b746148094a440562d057a/ST37-004.png",
-          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
-          "source": "bandai",
-          "twinOf": "ST37-004",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-004~fr",
-          "uuid": "8f28f36c-f658-5d5a-894c-44aa50c4a7c0",
-          "versionId": "d9f49a6a-8ed8-53ec-9d05-6aebb12d2292",
-          "illustrationId": "34596803-e306-5db9-8759-523f4b598f9b",
-          "language": "fr",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-004.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
-          "source": "bandai",
-          "twinOf": "ST37-004",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Tony Tony.Chopper (Full Art)",
+            "match": "image",
+            "distance": 2
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST37-004~ja",
@@ -437,7 +734,101 @@
           "twinOf": "ST37-004",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
+        },
+        {
+          "id": "ST37-004_p1~ja",
+          "uuid": "7d852299-25cc-5289-8ee9-60eef166a6ff",
+          "versionId": "26d48e41-fcef-5e71-878d-a11daf490479",
+          "illustrationId": "a6130e8b-c334-55ea-9a1e-897544f7642d",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-004_p1.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-004_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "HISASHI HUJIWARA",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-004~fr",
+          "uuid": "8f28f36c-f658-5d5a-894c-44aa50c4a7c0",
+          "versionId": "d9f49a6a-8ed8-53ec-9d05-6aebb12d2292",
+          "illustrationId": "34596803-e306-5db9-8759-523f4b598f9b",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-004.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-004",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "HISASHI HUJIWARA"
+        },
+        {
+          "id": "ST37-004_p1~fr",
+          "uuid": "d8cc1dd5-fe33-5b73-b5e9-287d91753936",
+          "versionId": "26d48e41-fcef-5e71-878d-a11daf490479",
+          "illustrationId": "a6130e8b-c334-55ea-9a1e-897544f7642d",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-004_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-004_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "HISASHI HUJIWARA",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-004_c7395~zh-cn",
+          "uuid": "3ec5e451-a4fa-53be-a15b-187e3a2bcbd9",
+          "versionId": "d9f49a6a-8ed8-53ec-9d05-6aebb12d2292",
+          "illustrationId": "34596803-e306-5db9-8759-523f4b598f9b",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/7c966c1ed7b746148094a440562d057a/ST37-004.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-004",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "HISASHI HUJIWARA"
+        },
+        {
+          "id": "ST37-004_c7429~zh-cn",
+          "uuid": "aee69ec1-85ed-5d7b-9f20-8b22a22565a9",
+          "versionId": "05b266a8-a546-5458-b1ff-18dcd65f203f",
+          "illustrationId": "13cd4f9a-e211-549a-811d-d797c74fdf91",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/663c0398a1eb423fbe4d34a637ca5677/ST37-004_01.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai"
         }
       ]
     },
@@ -467,6 +858,12 @@
         "Straw Hat Crew"
       ],
       "texts": {
+        "en": {
+          "effect": "[Activate: Main] You may trash this Character: If your Leader has the {Alabasta} type, give up to 1 of your opponent's Characters −2000 power during this turn."
+        },
+        "ja": {
+          "effect": "【起動メイン】このキャラをトラッシュに置くことができる：自分のリーダーが特徴《アラバスタ王国》を持つ場合、相手のキャラ1枚までを、このターン中、パワー-2000。"
+        },
         "fr": {
           "effect": "[Activation : Principale] Vous pouvez placer ce Personnage dans votre Défausse : Si votre Leader est de type {Royaume d'Alabasta}, jusqu'à 1 Personnage adverse reçoit −2000 de puissance pour tout le tour."
         },
@@ -474,6 +871,9 @@
           "effect": "【启动主要】可以将此角色放置到废弃区：我方领袖拥有《阿拉巴斯坦王国》特征的场合，本回合中，对方最多1张角色力量-2000。"
         }
       },
+      "keywords": [
+        "Activate: Main"
+      ],
       "printings": [
         {
           "id": "ST37-005",
@@ -486,53 +886,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-005.png",
           "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
           "source": "bandai",
+          "artist": "Hashimoto Q",
           "identifiers": {
             "tcgplayerProductIds": [
               738539
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Nami",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 3
+          }
+        },
+        {
+          "id": "ST37-005_p1",
+          "uuid": "506c7639-cd62-5548-a514-c5002933e79b",
+          "versionId": "d2c5990b-8797-574e-a680-ad029540809c",
+          "illustrationId": "63376699-cd55-57f2-ba59-7599a9009299",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-005_p1.png",
+          "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+          "source": "bandai",
+          "artist": "Hashimoto Q",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739360
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-005_c7396~zh-cn",
-          "uuid": "73ff4e0b-efbc-5ee8-ab49-bc2bc94a96f2",
-          "versionId": "94bce154-328b-59da-871b-168bbc6ef4b1",
-          "illustrationId": "19b3822f-511e-518c-a878-1ddb6eb02ebf",
-          "language": "zh-cn",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/a37bcb579ed94d85980b5ee110bb7d38/ST37-005.png",
-          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
-          "source": "bandai",
-          "twinOf": "ST37-005",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-005~fr",
-          "uuid": "bb899f26-cd96-5964-ac8d-ccb7f7a2a1ce",
-          "versionId": "94bce154-328b-59da-871b-168bbc6ef4b1",
-          "illustrationId": "19b3822f-511e-518c-a878-1ddb6eb02ebf",
-          "language": "fr",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-005.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
-          "source": "bandai",
-          "twinOf": "ST37-005",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Nami (Full Art)",
+            "match": "image",
+            "distance": 6
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST37-005~ja",
@@ -549,7 +946,101 @@
           "twinOf": "ST37-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Hashimoto Q"
+        },
+        {
+          "id": "ST37-005_p1~ja",
+          "uuid": "e17430e3-6636-5161-b291-a6f292968bd6",
+          "versionId": "d2c5990b-8797-574e-a680-ad029540809c",
+          "illustrationId": "63376699-cd55-57f2-ba59-7599a9009299",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-005_p1.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-005_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-005~fr",
+          "uuid": "bb899f26-cd96-5964-ac8d-ccb7f7a2a1ce",
+          "versionId": "94bce154-328b-59da-871b-168bbc6ef4b1",
+          "illustrationId": "19b3822f-511e-518c-a878-1ddb6eb02ebf",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-005.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-005",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Hashimoto Q"
+        },
+        {
+          "id": "ST37-005_p1~fr",
+          "uuid": "1edcb82f-e87d-513b-8591-a87fc7de27e3",
+          "versionId": "d2c5990b-8797-574e-a680-ad029540809c",
+          "illustrationId": "63376699-cd55-57f2-ba59-7599a9009299",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-005_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-005_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-005_c7396~zh-cn",
+          "uuid": "73ff4e0b-efbc-5ee8-ab49-bc2bc94a96f2",
+          "versionId": "94bce154-328b-59da-871b-168bbc6ef4b1",
+          "illustrationId": "19b3822f-511e-518c-a878-1ddb6eb02ebf",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/a37bcb579ed94d85980b5ee110bb7d38/ST37-005.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-005",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Hashimoto Q"
+        },
+        {
+          "id": "ST37-005_c7430~zh-cn",
+          "uuid": "29d7a17a-1835-5a03-ba36-e02e0d5f0e9d",
+          "versionId": "e85b0bb2-d0de-5080-ac00-20161ac87f9a",
+          "illustrationId": "269db3bb-5b07-5eb3-bd24-646cc89625fd",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/b11a95c1b74f42fd86c99a7e5fb5ed3c/ST37-005_01.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai"
         }
       ]
     },
@@ -578,6 +1069,12 @@
         "Whitebeard Pirates"
       ],
       "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play] Give up to 1 of your opponent's Characters −3000 power during this turn."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】相手のキャラ1枚までを、このターン中、パワー-3000。"
+        },
         "fr": {
           "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Jouée] Jusqu'à 1 Personnage adverse reçoit −3000 de puissance pour tout le tour."
         },
@@ -585,6 +1082,10 @@
           "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】本回合中，对方最多1张角色力量-3000。"
         }
       },
+      "keywords": [
+        "Blocker",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST37-006",
@@ -597,53 +1098,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-006.png",
           "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
           "source": "bandai",
+          "artist": "kankurou",
           "identifiers": {
             "tcgplayerProductIds": [
               738540
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Portgas.D.Ace",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 4
+          }
+        },
+        {
+          "id": "ST37-006_p1",
+          "uuid": "65fec96a-47c5-5f88-a00f-d59b7ec974ec",
+          "versionId": "08c05bba-5afc-56bb-98e9-446fd454e4e9",
+          "illustrationId": "237f6c3e-07fc-567d-afe7-7ed38da38af6",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-006_p1.png",
+          "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+          "source": "bandai",
+          "artist": "kankurou",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739361
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-006_c7397~zh-cn",
-          "uuid": "65de0715-384e-553e-b98f-b7304117721a",
-          "versionId": "14cd6bfd-4f30-508f-8d0c-e3b0c7d3284d",
-          "illustrationId": "3c9cc973-7f87-5ab0-a7f6-4ea497b07b5b",
-          "language": "zh-cn",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/8635be5274d44acbbfc9a35474943b6b/ST37-006.png",
-          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
-          "source": "bandai",
-          "twinOf": "ST37-006",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-006~fr",
-          "uuid": "26360398-8751-5ec2-9a9b-9d5dd08d448d",
-          "versionId": "14cd6bfd-4f30-508f-8d0c-e3b0c7d3284d",
-          "illustrationId": "3c9cc973-7f87-5ab0-a7f6-4ea497b07b5b",
-          "language": "fr",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-006.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
-          "source": "bandai",
-          "twinOf": "ST37-006",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Portgas.D.Ace (Full Art)",
+            "match": "image",
+            "distance": 3
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST37-006~ja",
@@ -660,7 +1158,101 @@
           "twinOf": "ST37-006",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
+        },
+        {
+          "id": "ST37-006_p1~ja",
+          "uuid": "37986967-f1dd-5c11-83b0-006396225ebd",
+          "versionId": "08c05bba-5afc-56bb-98e9-446fd454e4e9",
+          "illustrationId": "237f6c3e-07fc-567d-afe7-7ed38da38af6",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-006_p1.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-006_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "kankurou",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-006~fr",
+          "uuid": "26360398-8751-5ec2-9a9b-9d5dd08d448d",
+          "versionId": "14cd6bfd-4f30-508f-8d0c-e3b0c7d3284d",
+          "illustrationId": "3c9cc973-7f87-5ab0-a7f6-4ea497b07b5b",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-006.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-006",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "kankurou"
+        },
+        {
+          "id": "ST37-006_p1~fr",
+          "uuid": "6711059b-b37c-5268-9f33-ada674d68bdd",
+          "versionId": "08c05bba-5afc-56bb-98e9-446fd454e4e9",
+          "illustrationId": "237f6c3e-07fc-567d-afe7-7ed38da38af6",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-006_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-006_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "kankurou",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-006_c7397~zh-cn",
+          "uuid": "65de0715-384e-553e-b98f-b7304117721a",
+          "versionId": "14cd6bfd-4f30-508f-8d0c-e3b0c7d3284d",
+          "illustrationId": "3c9cc973-7f87-5ab0-a7f6-4ea497b07b5b",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/8635be5274d44acbbfc9a35474943b6b/ST37-006.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-006",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "kankurou"
+        },
+        {
+          "id": "ST37-006_c7431~zh-cn",
+          "uuid": "3f0d5522-0270-5fbd-8dec-337f2893ac68",
+          "versionId": "aac4ed6a-1508-5ab6-8cca-df77f9c1933b",
+          "illustrationId": "2b050acf-0681-54cb-9da6-4becfeeef339",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/ba07183230a4446ca0b3755dd6324578/ST37-006_01.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai"
         }
       ]
     },
@@ -689,6 +1281,12 @@
         "Straw Hat Crew"
       ],
       "texts": {
+        "en": {
+          "effect": "[Rush] (This card can attack on the turn in which it is played.)\n[Activate: Main] [Once Per Turn] You may trash 1 card from your hand: Negate the effect of up to 1 of your opponent's Characters with 10000 power or less during this turn."
+        },
+        "ja": {
+          "effect": "【速攻】(このカードは登場したターンにアタックできる)\n【起動メイン】【ターン1回】自分の手札1枚を捨てることができる：相手のパワー10000以下のキャラ1枚までを、このターン中、効果を無効にする。"
+        },
         "fr": {
           "effect": "[Initiative] (Cette carte peut attaquer durant le tour où elle est jouée.)\n[Activation : Principale] [Une fois par tour] Vous pouvez défausser 1 carte de votre main : Annulez les effets de jusqu'à 1 Personnage adverse ayant 10000 de puissance ou moins pour tout le tour."
         },
@@ -696,6 +1294,11 @@
           "effect": "【速攻】（此卡牌在登场的回合中可以进行攻击）\n【启动主要】【每回合1次】可以丢弃我方的1张手牌：本回合中，对方最多1张力量不高于10000的角色的效果无效。"
         }
       },
+      "keywords": [
+        "Activate: Main",
+        "Once Per Turn",
+        "Rush"
+      ],
       "printings": [
         {
           "id": "ST37-007",
@@ -708,44 +1311,52 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-007.png",
           "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
           "source": "bandai",
+          "artist": "Anderson",
           "identifiers": {
             "tcgplayerProductIds": [
               738541
             ]
           },
+          "finishes": [
+            "foil"
+          ],
           "tcgplayer": {
             "name": "Monkey.D.Luffy (007)",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 6
           }
         },
         {
-          "id": "ST37-007_c7398~zh-cn",
-          "uuid": "79d6cf1d-aff9-5cc8-bccc-c00b0f86c80e",
-          "versionId": "c09a58ac-1927-5bba-8b0b-8c074d83f0f6",
+          "id": "ST37-007_p1",
+          "uuid": "5367181f-aa8c-5d43-b12e-f0038e742608",
+          "versionId": "9f217ae5-92ea-56a3-9307-5cf25dd73aba",
           "illustrationId": "ba941e63-f27d-5f8f-a98c-bf5ec073ec17",
-          "language": "zh-cn",
           "set": "ST37",
           "rarity": "SR",
           "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/dd244e24870c4f62aa8d9ce09257e3a5/ST37-007.png",
-          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-007_p1.png",
+          "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
           "source": "bandai",
-          "twinOf": "ST37-007"
-        },
-        {
-          "id": "ST37-007~fr",
-          "uuid": "23961d06-95c2-575c-9e57-542ecedcd88b",
-          "versionId": "c09a58ac-1927-5bba-8b0b-8c074d83f0f6",
-          "illustrationId": "ba941e63-f27d-5f8f-a98c-bf5ec073ec17",
-          "language": "fr",
-          "set": "ST37",
-          "rarity": "SR",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-007.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
-          "source": "bandai",
-          "twinOf": "ST37-007"
+          "artist": "Anderson",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739362
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Monkey.D.Luffy (007) (Full Art)",
+            "match": "image",
+            "distance": 2
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "artOf": "ST37-007",
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST37-007~ja",
@@ -759,7 +1370,104 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-007.png",
           "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
-          "twinOf": "ST37-007"
+          "twinOf": "ST37-007",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Anderson"
+        },
+        {
+          "id": "ST37-007_p1~ja",
+          "uuid": "90233084-c420-5f6f-8041-c5f9f4e7903e",
+          "versionId": "9f217ae5-92ea-56a3-9307-5cf25dd73aba",
+          "illustrationId": "ba941e63-f27d-5f8f-a98c-bf5ec073ec17",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-007_p1.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-007_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Anderson",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-007~fr",
+          "uuid": "23961d06-95c2-575c-9e57-542ecedcd88b",
+          "versionId": "c09a58ac-1927-5bba-8b0b-8c074d83f0f6",
+          "illustrationId": "ba941e63-f27d-5f8f-a98c-bf5ec073ec17",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-007.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-007",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Anderson"
+        },
+        {
+          "id": "ST37-007_p1~fr",
+          "uuid": "0002d0e7-9165-5790-b1d5-8215775ddc11",
+          "versionId": "9f217ae5-92ea-56a3-9307-5cf25dd73aba",
+          "illustrationId": "ba941e63-f27d-5f8f-a98c-bf5ec073ec17",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-007_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-007_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Anderson",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-007_c7398~zh-cn",
+          "uuid": "79d6cf1d-aff9-5cc8-bccc-c00b0f86c80e",
+          "versionId": "c09a58ac-1927-5bba-8b0b-8c074d83f0f6",
+          "illustrationId": "ba941e63-f27d-5f8f-a98c-bf5ec073ec17",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/dd244e24870c4f62aa8d9ce09257e3a5/ST37-007.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-007",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Anderson"
+        },
+        {
+          "id": "ST37-007_c7432~zh-cn",
+          "uuid": "74d983f9-934b-516b-be12-48b193137f06",
+          "versionId": "92196b45-4e40-53d9-9196-3230a471c432",
+          "illustrationId": "dda668c1-42d8-5eb0-98e0-0d93fdfbd4f1",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/9991f2f7c3484ef9b8cd0223a53c5378/ST37-007_01.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai"
         }
       ]
     },
@@ -788,6 +1496,12 @@
         "Straw Hat Crew"
       ],
       "texts": {
+        "en": {
+          "effect": "[DON!! x1] This Character gains +1000 power."
+        },
+        "ja": {
+          "effect": "【ドン!!×1】このキャラのパワー+1000。"
+        },
         "fr": {
           "effect": "[DON!! x1] Ce Personnage gagne +1000 de puissance."
         },
@@ -795,6 +1509,9 @@
           "effect": "【咚!!×1】此角色的力量+1000。"
         }
       },
+      "keywords": [
+        "DON!! x"
+      ],
       "printings": [
         {
           "id": "ST37-008",
@@ -807,53 +1524,52 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-008.png",
           "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
           "source": "bandai",
+          "artist": "tessy",
           "identifiers": {
             "tcgplayerProductIds": [
               738542
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Roronoa Zoro",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 4
+          }
+        },
+        {
+          "id": "ST37-008_p1",
+          "uuid": "5745ab41-33b5-5222-b368-ce11ea56daf8",
+          "versionId": "3444aa3b-6e91-52a8-8a77-0133dcaae97b",
+          "illustrationId": "d8873e41-dae0-59c2-9489-35687b7b37c5",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-008_p1.png",
+          "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+          "source": "bandai",
+          "artist": "tessy",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739363
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-008_c7399~zh-cn",
-          "uuid": "7d52ae87-d351-531d-902e-b251d98aa8a9",
-          "versionId": "36f6ff2a-b922-5484-855d-44aca83ff582",
-          "illustrationId": "d8873e41-dae0-59c2-9489-35687b7b37c5",
-          "language": "zh-cn",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/125d4156a45049a8aa9d2682f62ad174/ST37-008.png",
-          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
-          "source": "bandai",
-          "twinOf": "ST37-008",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-008~fr",
-          "uuid": "4042cebb-9748-5566-ace1-974f059f9f63",
-          "versionId": "36f6ff2a-b922-5484-855d-44aca83ff582",
-          "illustrationId": "d8873e41-dae0-59c2-9489-35687b7b37c5",
-          "language": "fr",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-008.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
-          "source": "bandai",
-          "twinOf": "ST37-008",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Roronoa Zoro (Full Art)",
+            "match": "image",
+            "distance": 1
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "artOf": "ST37-008",
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST37-008~ja",
@@ -870,7 +1586,101 @@
           "twinOf": "ST37-008",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "tessy"
+        },
+        {
+          "id": "ST37-008_p1~ja",
+          "uuid": "46efbc33-f93d-5c4f-9104-427aa321472c",
+          "versionId": "3444aa3b-6e91-52a8-8a77-0133dcaae97b",
+          "illustrationId": "d8873e41-dae0-59c2-9489-35687b7b37c5",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-008_p1.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-008_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "tessy",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-008~fr",
+          "uuid": "4042cebb-9748-5566-ace1-974f059f9f63",
+          "versionId": "36f6ff2a-b922-5484-855d-44aca83ff582",
+          "illustrationId": "d8873e41-dae0-59c2-9489-35687b7b37c5",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-008.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-008",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "tessy"
+        },
+        {
+          "id": "ST37-008_p1~fr",
+          "uuid": "ac3734cd-14cd-520d-8b58-3d1ab28905f8",
+          "versionId": "3444aa3b-6e91-52a8-8a77-0133dcaae97b",
+          "illustrationId": "d8873e41-dae0-59c2-9489-35687b7b37c5",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-008_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-008_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "tessy",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-008_c7399~zh-cn",
+          "uuid": "7d52ae87-d351-531d-902e-b251d98aa8a9",
+          "versionId": "36f6ff2a-b922-5484-855d-44aca83ff582",
+          "illustrationId": "d8873e41-dae0-59c2-9489-35687b7b37c5",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/125d4156a45049a8aa9d2682f62ad174/ST37-008.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-008",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "tessy"
+        },
+        {
+          "id": "ST37-008_c7433~zh-cn",
+          "uuid": "1b1cef54-a048-53b2-bf3f-eb3ec60b112c",
+          "versionId": "971a0bfe-483a-52f7-86ab-106be4a6f656",
+          "illustrationId": "3c5a6dd3-8f0a-5ad2-93b7-229aad1db4a3",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/78c04ed7fd4e47f792be6f8f0c4572af/ST37-008_01.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai"
         }
       ]
     },
@@ -899,6 +1709,12 @@
         "Alabasta"
       ],
       "texts": {
+        "en": {
+          "effect": "If your {Alabasta} type Character would be removed from the field by your opponent's effect, you may place this Character at the bottom of the owner's deck instead."
+        },
+        "ja": {
+          "effect": "自分の特徴《アラバスタ王国》を持つキャラが相手の効果で場を離れる場合、代わりにこのキャラを持ち主のデッキの下に置くことができる。"
+        },
         "fr": {
           "effect": "Si un de vos Personnages de type {Royaume d'Alabasta} devait quitter le terrain à cause d'un effet adverse, vous pouvez placer ce Personnage au-dessous du deck de son propriétaire à la place."
         },
@@ -918,53 +1734,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-009.png",
           "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
           "source": "bandai",
+          "artist": "Yasushi Yamaguchi",
           "identifiers": {
             "tcgplayerProductIds": [
               738543
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Igaram",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 3
+          }
+        },
+        {
+          "id": "ST37-009_p1",
+          "uuid": "8bdade93-2aec-5f9a-b5fc-5d3f4ea9737a",
+          "versionId": "2a38aaa6-4394-5fc9-89f9-8b5604054a39",
+          "illustrationId": "3dbd4e57-54e0-58b8-ae62-c13124242d7a",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-009_p1.png",
+          "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+          "source": "bandai",
+          "artist": "Yasushi Yamaguchi",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739364
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-009_c7400~zh-cn",
-          "uuid": "dc800cce-77e5-5a9d-af30-a578fc249588",
-          "versionId": "095baef3-5274-5416-bc14-8302246f429a",
-          "illustrationId": "bb02034c-070f-53c0-9224-071ee3d0a22e",
-          "language": "zh-cn",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/580d767aeb6d4755a024d1cd7db8e361/ST37-009.png",
-          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
-          "source": "bandai",
-          "twinOf": "ST37-009",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-009~fr",
-          "uuid": "52acf44e-19e0-5ac7-94ae-f93386ac2b41",
-          "versionId": "095baef3-5274-5416-bc14-8302246f429a",
-          "illustrationId": "bb02034c-070f-53c0-9224-071ee3d0a22e",
-          "language": "fr",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-009.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
-          "source": "bandai",
-          "twinOf": "ST37-009",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Igaram (Full Art)",
+            "match": "image",
+            "distance": 10
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST37-009~ja",
@@ -981,7 +1794,101 @@
           "twinOf": "ST37-009",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Yasushi Yamaguchi"
+        },
+        {
+          "id": "ST37-009_p1~ja",
+          "uuid": "f499c0cf-d481-5bce-8d4c-986f441b4a85",
+          "versionId": "2a38aaa6-4394-5fc9-89f9-8b5604054a39",
+          "illustrationId": "3dbd4e57-54e0-58b8-ae62-c13124242d7a",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-009_p1.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-009_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Yasushi Yamaguchi",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-009~fr",
+          "uuid": "52acf44e-19e0-5ac7-94ae-f93386ac2b41",
+          "versionId": "095baef3-5274-5416-bc14-8302246f429a",
+          "illustrationId": "bb02034c-070f-53c0-9224-071ee3d0a22e",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-009.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-009",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Yasushi Yamaguchi"
+        },
+        {
+          "id": "ST37-009_p1~fr",
+          "uuid": "d488f410-44d7-5e19-9f54-bd4623675feb",
+          "versionId": "2a38aaa6-4394-5fc9-89f9-8b5604054a39",
+          "illustrationId": "3dbd4e57-54e0-58b8-ae62-c13124242d7a",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-009_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-009_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Yasushi Yamaguchi",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-009_c7400~zh-cn",
+          "uuid": "dc800cce-77e5-5a9d-af30-a578fc249588",
+          "versionId": "095baef3-5274-5416-bc14-8302246f429a",
+          "illustrationId": "bb02034c-070f-53c0-9224-071ee3d0a22e",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/580d767aeb6d4755a024d1cd7db8e361/ST37-009.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-009",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Yasushi Yamaguchi"
+        },
+        {
+          "id": "ST37-009_c7434~zh-cn",
+          "uuid": "a72b8011-51c4-5fae-8287-8322cfe9e355",
+          "versionId": "9579197e-4e07-573b-aab8-f2cd0f2826c2",
+          "illustrationId": "aada1808-f7ee-5bff-9f2b-88344d272fdb",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/8f08439156444fb3bfec8f32829aecaa/ST37-009_01.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai"
         }
       ]
     },
@@ -1010,6 +1917,12 @@
         "Alabasta"
       ],
       "texts": {
+        "en": {
+          "effect": "[On Play] Draw 1 card and trash 1 card from your hand.\n[On K.O.] Your opponent trashes 1 card from their hand."
+        },
+        "ja": {
+          "effect": "【登場時】カード1枚を引き、自分の手札1枚を捨てる。\n【KO時】相手は自身の手札1枚を捨てる。"
+        },
         "fr": {
           "effect": "[Jouée] Piochez 1 carte et défaussez 1 carte de votre main.\n[En cas de KO] Votre adversaire défausse 1 carte de sa main."
         },
@@ -1017,6 +1930,10 @@
           "effect": "【登场时】抽取1张卡牌，丢弃我方的1张手牌。\n【KO时】对方丢弃其1张手牌。"
         }
       },
+      "keywords": [
+        "On K.O.",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST37-010",
@@ -1029,53 +1946,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-010.png",
           "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
           "source": "bandai",
+          "artist": "Morechand",
           "identifiers": {
             "tcgplayerProductIds": [
               738544
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Koza",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 5
+          }
+        },
+        {
+          "id": "ST37-010_p1",
+          "uuid": "99de3803-8de8-5946-aaf4-940886237b1f",
+          "versionId": "e068f99a-783f-59c5-ac11-1b5cffdd4d12",
+          "illustrationId": "771da39c-6e3d-517a-a032-c3f765b57a5b",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-010_p1.png",
+          "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+          "source": "bandai",
+          "artist": "Morechand",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739365
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-010_c7401~zh-cn",
-          "uuid": "ebeeb7cd-f115-53b8-9949-5e6b6f6309a1",
-          "versionId": "899e93a7-b85e-586d-a7e0-62cf7c6040eb",
-          "illustrationId": "8c43c8d6-7bea-53d2-8045-edbc16ba7adb",
-          "language": "zh-cn",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/ce010ba3018345b39fecbb809ba6ded6/ST37-010.png",
-          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
-          "source": "bandai",
-          "twinOf": "ST37-010",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-010~fr",
-          "uuid": "70e4162f-6208-5dd2-85c2-f0b671fff464",
-          "versionId": "899e93a7-b85e-586d-a7e0-62cf7c6040eb",
-          "illustrationId": "8c43c8d6-7bea-53d2-8045-edbc16ba7adb",
-          "language": "fr",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-010.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
-          "source": "bandai",
-          "twinOf": "ST37-010",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Koza (Full Art)",
+            "match": "image",
+            "distance": 7
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST37-010~ja",
@@ -1092,7 +2006,101 @@
           "twinOf": "ST37-010",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Morechand"
+        },
+        {
+          "id": "ST37-010_p1~ja",
+          "uuid": "108723ca-afeb-527a-a7ee-d0df617277be",
+          "versionId": "e068f99a-783f-59c5-ac11-1b5cffdd4d12",
+          "illustrationId": "771da39c-6e3d-517a-a032-c3f765b57a5b",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-010_p1.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-010_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Morechand",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-010~fr",
+          "uuid": "70e4162f-6208-5dd2-85c2-f0b671fff464",
+          "versionId": "899e93a7-b85e-586d-a7e0-62cf7c6040eb",
+          "illustrationId": "8c43c8d6-7bea-53d2-8045-edbc16ba7adb",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-010.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-010",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Morechand"
+        },
+        {
+          "id": "ST37-010_p1~fr",
+          "uuid": "a80645b4-0ff7-5ba4-953a-8791c70ddde9",
+          "versionId": "e068f99a-783f-59c5-ac11-1b5cffdd4d12",
+          "illustrationId": "771da39c-6e3d-517a-a032-c3f765b57a5b",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-010_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-010_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Morechand",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-010_c7401~zh-cn",
+          "uuid": "ebeeb7cd-f115-53b8-9949-5e6b6f6309a1",
+          "versionId": "899e93a7-b85e-586d-a7e0-62cf7c6040eb",
+          "illustrationId": "8c43c8d6-7bea-53d2-8045-edbc16ba7adb",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/ce010ba3018345b39fecbb809ba6ded6/ST37-010.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-010",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Morechand"
+        },
+        {
+          "id": "ST37-010_c7435~zh-cn",
+          "uuid": "59820a09-63ca-55b9-9bb3-cc6e0d658765",
+          "versionId": "cb46d8f6-cd3d-55de-b25b-82ea90484255",
+          "illustrationId": "28352527-731b-56d9-a29b-dcc6d5b71bc8",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/874b6164149e4ed0929a5d36926d5a8d/ST37-010_01.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai"
         }
       ]
     },
@@ -1133,53 +2141,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-011.png",
           "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
           "source": "bandai",
+          "artist": "touge369",
           "identifiers": {
             "tcgplayerProductIds": [
               738545
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Smoker",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 4
+          }
+        },
+        {
+          "id": "ST37-011_p1",
+          "uuid": "faaefdac-f620-528e-bc5f-7408e22a10e8",
+          "versionId": "3f3a571d-a22d-52b2-aae8-bb5777eb470a",
+          "illustrationId": "23904ac6-fd42-536c-ad4e-69ccaa97575d",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-011_p1.png",
+          "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+          "source": "bandai",
+          "artist": "touge369",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739366
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-011_c7402~zh-cn",
-          "uuid": "93020c74-e10a-5236-8c7b-88727c803c4e",
-          "versionId": "32232a47-3deb-5371-a76c-90ed1149e93a",
-          "illustrationId": "94b66f37-74f0-532e-b2a1-cfff3b197b02",
-          "language": "zh-cn",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/5cd9f917742b4708a6a0ba1c45699e75/ST37-011.png",
-          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
-          "source": "bandai",
-          "twinOf": "ST37-011",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-011~fr",
-          "uuid": "e5bf7ace-d5ff-5f56-a400-cc2cc012f36d",
-          "versionId": "32232a47-3deb-5371-a76c-90ed1149e93a",
-          "illustrationId": "94b66f37-74f0-532e-b2a1-cfff3b197b02",
-          "language": "fr",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-011.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
-          "source": "bandai",
-          "twinOf": "ST37-011",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Smoker (Full Art)",
+            "match": "image",
+            "distance": 5
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST37-011~ja",
@@ -1196,7 +2201,101 @@
           "twinOf": "ST37-011",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "touge369"
+        },
+        {
+          "id": "ST37-011_p1~ja",
+          "uuid": "ed1fde1e-77d4-594b-8796-616575019ef2",
+          "versionId": "3f3a571d-a22d-52b2-aae8-bb5777eb470a",
+          "illustrationId": "23904ac6-fd42-536c-ad4e-69ccaa97575d",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-011_p1.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-011_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "touge369",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-011~fr",
+          "uuid": "e5bf7ace-d5ff-5f56-a400-cc2cc012f36d",
+          "versionId": "32232a47-3deb-5371-a76c-90ed1149e93a",
+          "illustrationId": "94b66f37-74f0-532e-b2a1-cfff3b197b02",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-011.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-011",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "touge369"
+        },
+        {
+          "id": "ST37-011_p1~fr",
+          "uuid": "580c64c8-218a-5310-abed-ba81f5922dea",
+          "versionId": "3f3a571d-a22d-52b2-aae8-bb5777eb470a",
+          "illustrationId": "23904ac6-fd42-536c-ad4e-69ccaa97575d",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-011_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-011_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "touge369",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-011_c7402~zh-cn",
+          "uuid": "93020c74-e10a-5236-8c7b-88727c803c4e",
+          "versionId": "32232a47-3deb-5371-a76c-90ed1149e93a",
+          "illustrationId": "94b66f37-74f0-532e-b2a1-cfff3b197b02",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/5cd9f917742b4708a6a0ba1c45699e75/ST37-011.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-011",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "touge369"
+        },
+        {
+          "id": "ST37-011_c7436~zh-cn",
+          "uuid": "035f0de7-e7c8-5c02-94a4-d011d69b0fdc",
+          "versionId": "607ce973-5f3e-5db1-812c-213107baf623",
+          "illustrationId": "9c2a15fb-64ab-5e9d-b12c-d2fb1ffe5fac",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/b25e3076b6f24997906e929748e18b8f/ST37-011_01.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai"
         }
       ]
     },
@@ -1224,6 +2323,12 @@
         "Alabasta"
       ],
       "texts": {
+        "en": {
+          "effect": "[Rush] (This card can attack on the turn in which it is played.)\n[On Your Opponent's Attack] [Once Per Turn] You may trash 1 card from your hand: If your Leader has the {Alabasta} type, make this Character the new target of the attack."
+        },
+        "ja": {
+          "effect": "【速攻】(このカードは登場したターンにアタックできる)\n【相手のアタック時】【ターン1回】自分の手札1枚を捨てることができる：自分のリーダーが特徴《アラバスタ王国》を持つ場合、アタックの対象をこのキャラにする。"
+        },
         "fr": {
           "effect": "[Initiative] (Cette carte peut attaquer durant le tour où elle est jouée.)\n[Attaque adverse] [Une fois par tour] Vous pouvez défausser 1 carte de votre main : Si votre Leader est de type {Royaume d'Alabasta}, ce Personnage devient la cible de l'attaque."
         },
@@ -1231,6 +2336,11 @@
           "effect": "【速攻】（此卡牌在登场的回合中可以进行攻击）\n【对方的攻击时】【每回合1次】可以丢弃我方的1张手牌：我方领袖拥有《阿拉巴斯坦王国》特征的场合，将攻击对象改为此角色。"
         }
       },
+      "keywords": [
+        "On Your Opponent's Attack",
+        "Once Per Turn",
+        "Rush"
+      ],
       "printings": [
         {
           "id": "ST37-012",
@@ -1243,53 +2353,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-012.png",
           "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
           "source": "bandai",
+          "artist": "BISAI",
           "identifiers": {
             "tcgplayerProductIds": [
               738546
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Chaka & Pell",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 4
+          }
+        },
+        {
+          "id": "ST37-012_p1",
+          "uuid": "c5415406-99a8-5fc4-ba4f-f42e594a086d",
+          "versionId": "820a70e7-f9fc-55cc-9363-69fc714e9fd6",
+          "illustrationId": "62da269e-bc41-52e4-ac7b-fc67265c43b6",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-012_p1.png",
+          "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+          "source": "bandai",
+          "artist": "BISAI",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739367
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-012_c7403~zh-cn",
-          "uuid": "a712f300-e956-537e-8488-c82c23ce306f",
-          "versionId": "6fcebc26-8ccf-57cb-9d96-b05ee22b6b3b",
-          "illustrationId": "570cd1bf-32d0-5bbc-ae74-be6a230e3429",
-          "language": "zh-cn",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/05a3feb5dc4e4e82a29fb3930c84f0dc/ST37-012.png",
-          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
-          "source": "bandai",
-          "twinOf": "ST37-012",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-012~fr",
-          "uuid": "3ef0e7d0-244d-5bcf-989e-dc0b12808240",
-          "versionId": "6fcebc26-8ccf-57cb-9d96-b05ee22b6b3b",
-          "illustrationId": "570cd1bf-32d0-5bbc-ae74-be6a230e3429",
-          "language": "fr",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-012.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
-          "source": "bandai",
-          "twinOf": "ST37-012",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Chaka & Pell (Full Art)",
+            "match": "image",
+            "distance": 1
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST37-012~ja",
@@ -1306,7 +2413,101 @@
           "twinOf": "ST37-012",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "BISAI"
+        },
+        {
+          "id": "ST37-012_p1~ja",
+          "uuid": "e19de9a2-346d-5521-8e03-013d6942aab1",
+          "versionId": "820a70e7-f9fc-55cc-9363-69fc714e9fd6",
+          "illustrationId": "62da269e-bc41-52e4-ac7b-fc67265c43b6",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-012_p1.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-012_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "BISAI",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-012~fr",
+          "uuid": "3ef0e7d0-244d-5bcf-989e-dc0b12808240",
+          "versionId": "6fcebc26-8ccf-57cb-9d96-b05ee22b6b3b",
+          "illustrationId": "570cd1bf-32d0-5bbc-ae74-be6a230e3429",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-012.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-012",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "BISAI"
+        },
+        {
+          "id": "ST37-012_p1~fr",
+          "uuid": "b5b78090-a28e-506b-809e-6a4921b75a1c",
+          "versionId": "820a70e7-f9fc-55cc-9363-69fc714e9fd6",
+          "illustrationId": "62da269e-bc41-52e4-ac7b-fc67265c43b6",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-012_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-012_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "BISAI",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-012_c7403~zh-cn",
+          "uuid": "a712f300-e956-537e-8488-c82c23ce306f",
+          "versionId": "6fcebc26-8ccf-57cb-9d96-b05ee22b6b3b",
+          "illustrationId": "570cd1bf-32d0-5bbc-ae74-be6a230e3429",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/05a3feb5dc4e4e82a29fb3930c84f0dc/ST37-012.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-012",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "BISAI"
+        },
+        {
+          "id": "ST37-012_c7437~zh-cn",
+          "uuid": "8a01c84c-c8d3-590c-87b3-0fe82c7a389c",
+          "versionId": "5b72c17b-0ef5-5314-89e8-3ce83fb5aee5",
+          "illustrationId": "e9dd0ffe-e007-5587-9486-1dcaf7ef72f8",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/658894af4dda486681e99aa2a2086195/ST37-012_01.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai"
         }
       ]
     },
@@ -1336,6 +2537,12 @@
         "Alabasta"
       ],
       "texts": {
+        "en": {
+          "effect": "[On K.O.] Play up to 1 Character card with a cost of 5 or less from your hand.\n[Activate: Main] [Once Per Turn] You may trash 1 card from your hand: Give up to 1 rested DON!! card to your Leader or 1 of your Characters. Then, if your opponent has 5 or more cards in their hand, your opponent trashes 1 card from their hand."
+        },
+        "ja": {
+          "effect": "【KO時】自分の手札からコスト5以下のキャラカード1枚までを、登場させる。\n【起動メイン】【ターン1回】自分の手札1枚を捨てることができる：自分のリーダーかキャラ1枚にレストのドン!!1枚までを、付与する。その後、相手の手札が5枚以上ある場合、相手は自身の手札1枚を捨てる。"
+        },
         "fr": {
           "effect": "[En cas de KO] Jouez jusqu'à 1 carte Personnage de votre main ayant un coût de 5 ou moins.\n[Activation : Principale] [Une fois par tour] Vous pouvez défausser 1 carte de votre main : Donnez jusqu'à 1 carte DON!! épuisée à votre Leader ou à 1 de vos Personnages. Puis, si votre adversaire a 5 cartes ou plus dans sa main, il défausse 1 carte de sa main."
         },
@@ -1343,6 +2550,11 @@
           "effect": "【KO时】将我方手牌中最多1张费用不高于5的角色卡牌登场。\n【启动主要】【每回合1次】可以丢弃我方的1张手牌：赋予我方1张领袖或角色最多1张休息状态的咚!!。之后，对方持有5张或更多手牌的场合，对方丢弃其1张手牌。"
         }
       },
+      "keywords": [
+        "Activate: Main",
+        "On K.O.",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "ST37-013",
@@ -1355,44 +2567,52 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-013.png",
           "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
           "source": "bandai",
+          "artist": "NAKAuMA",
           "identifiers": {
             "tcgplayerProductIds": [
               738547
             ]
           },
+          "finishes": [
+            "foil"
+          ],
           "tcgplayer": {
             "name": "Nefeltari Vivi & Karoo",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 4
           }
         },
         {
-          "id": "ST37-013_c7404~zh-cn",
-          "uuid": "86b15541-7b17-5f98-a67b-275a015e4e29",
-          "versionId": "3f6915a5-b122-5d5c-8f28-27c2fbe24263",
+          "id": "ST37-013_p1",
+          "uuid": "af97c4bf-cecb-5392-87c5-ab2572972aa1",
+          "versionId": "8deb63e1-0cc1-51db-8564-8631e2064b2d",
           "illustrationId": "06f23505-9187-59bf-a2bf-2a34cb4d905b",
-          "language": "zh-cn",
           "set": "ST37",
           "rarity": "SR",
           "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/ef0e09460d384a6db965d7590e2c23bc/ST37-013.png",
-          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-013_p1.png",
+          "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
           "source": "bandai",
-          "twinOf": "ST37-013"
-        },
-        {
-          "id": "ST37-013~fr",
-          "uuid": "54a422d4-08b9-53ae-b24c-d9918dec82fa",
-          "versionId": "3f6915a5-b122-5d5c-8f28-27c2fbe24263",
-          "illustrationId": "06f23505-9187-59bf-a2bf-2a34cb4d905b",
-          "language": "fr",
-          "set": "ST37",
-          "rarity": "SR",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-013.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
-          "source": "bandai",
-          "twinOf": "ST37-013"
+          "artist": "NAKAuMA",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739369
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Nefeltari Vivi & Karoo (Full Art)",
+            "match": "image",
+            "distance": 4
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "artOf": "ST37-013",
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST37-013~ja",
@@ -1406,7 +2626,104 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-013.png",
           "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
-          "twinOf": "ST37-013"
+          "twinOf": "ST37-013",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "NAKAuMA"
+        },
+        {
+          "id": "ST37-013_p1~ja",
+          "uuid": "d2f994f0-f286-5995-9229-b7394651f45d",
+          "versionId": "8deb63e1-0cc1-51db-8564-8631e2064b2d",
+          "illustrationId": "06f23505-9187-59bf-a2bf-2a34cb4d905b",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-013_p1.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-013_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "NAKAuMA",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-013~fr",
+          "uuid": "54a422d4-08b9-53ae-b24c-d9918dec82fa",
+          "versionId": "3f6915a5-b122-5d5c-8f28-27c2fbe24263",
+          "illustrationId": "06f23505-9187-59bf-a2bf-2a34cb4d905b",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-013.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-013",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "NAKAuMA"
+        },
+        {
+          "id": "ST37-013_p1~fr",
+          "uuid": "a69bb096-fd47-55eb-8360-8a0c56e9bc17",
+          "versionId": "8deb63e1-0cc1-51db-8564-8631e2064b2d",
+          "illustrationId": "06f23505-9187-59bf-a2bf-2a34cb4d905b",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-013_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-013_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "NAKAuMA",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-013_c7404~zh-cn",
+          "uuid": "86b15541-7b17-5f98-a67b-275a015e4e29",
+          "versionId": "3f6915a5-b122-5d5c-8f28-27c2fbe24263",
+          "illustrationId": "06f23505-9187-59bf-a2bf-2a34cb4d905b",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/ef0e09460d384a6db965d7590e2c23bc/ST37-013.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-013",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "NAKAuMA"
+        },
+        {
+          "id": "ST37-013_c7438~zh-cn",
+          "uuid": "662744d7-098c-5184-8d18-72b79b2267f0",
+          "versionId": "32506e99-b531-5e4a-9f31-5f7c72681212",
+          "illustrationId": "21990b62-97b8-581d-9f06-f44a502400cd",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/20b15b3d15a349eca4e2a4ab1e91898c/ST37-013_01.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai"
         }
       ]
     },
@@ -1436,6 +2753,12 @@
         "Alabasta"
       ],
       "texts": {
+        "en": {
+          "effect": "If you only have {Alabasta} type Characters, this Character gains [Blocker].\n(After your opponent declares an attack, you may rest this card to make it the new target of the attack.)"
+        },
+        "ja": {
+          "effect": "自分のキャラが特徴《アラバスタ王国》を持つキャラのみの場合、このキャラは【ブロッカー】を得る。\n(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
+        },
         "fr": {
           "effect": "Si tous vos Personnages sont de type {Royaume d'Alabasta}, ce Personnage gagne [Bloqueur].\n(Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)"
         },
@@ -1443,6 +2766,9 @@
           "effect": "我方场上的角色仅为拥有《阿拉巴斯坦王国》特征的角色的场合，此角色获得【阻挡者】效果。\n（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）"
         }
       },
+      "keywords": [
+        "Blocker"
+      ],
       "printings": [
         {
           "id": "ST37-014",
@@ -1455,53 +2781,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-014.png",
           "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
           "source": "bandai",
+          "artist": "Yasushi Yamaguchi",
           "identifiers": {
             "tcgplayerProductIds": [
               738548
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Eyelashes",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 3
+          }
+        },
+        {
+          "id": "ST37-014_p1",
+          "uuid": "8ddd1665-f750-5021-bc03-b20743530fb4",
+          "versionId": "1ed93980-02bc-5241-8a45-c3d49868cd79",
+          "illustrationId": "62c2dacb-210d-5e42-97fd-f6d0e8b0d071",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-014_p1.png",
+          "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+          "source": "bandai",
+          "artist": "Yasushi Yamaguchi",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739370
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-014_c7405~zh-cn",
-          "uuid": "cd1fe65c-e835-5bb2-9758-20f48dfa3b06",
-          "versionId": "f57b7f1a-c048-566b-b5a0-b2005576d73a",
-          "illustrationId": "553fff70-d29e-55eb-81a6-753980562d39",
-          "language": "zh-cn",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/5ac7daf2bef64a61acfa236398fd49c9/ST37-014.png",
-          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
-          "source": "bandai",
-          "twinOf": "ST37-014",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST37-014~fr",
-          "uuid": "f9d0d25f-faa2-5e6c-a615-b2606b516f0d",
-          "versionId": "f57b7f1a-c048-566b-b5a0-b2005576d73a",
-          "illustrationId": "553fff70-d29e-55eb-81a6-753980562d39",
-          "language": "fr",
-          "set": "ST37",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-014.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
-          "source": "bandai",
-          "twinOf": "ST37-014",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Eyelashes (Full Art)",
+            "match": "image",
+            "distance": 3
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST37-014~ja",
@@ -1518,7 +2841,101 @@
           "twinOf": "ST37-014",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Yasushi Yamaguchi"
+        },
+        {
+          "id": "ST37-014_p1~ja",
+          "uuid": "25dff0c6-9b52-5cc7-9261-e7023d9ac563",
+          "versionId": "1ed93980-02bc-5241-8a45-c3d49868cd79",
+          "illustrationId": "62c2dacb-210d-5e42-97fd-f6d0e8b0d071",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-014_p1.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-014_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Yasushi Yamaguchi",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-014~fr",
+          "uuid": "f9d0d25f-faa2-5e6c-a615-b2606b516f0d",
+          "versionId": "f57b7f1a-c048-566b-b5a0-b2005576d73a",
+          "illustrationId": "553fff70-d29e-55eb-81a6-753980562d39",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-014.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-014",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Yasushi Yamaguchi"
+        },
+        {
+          "id": "ST37-014_p1~fr",
+          "uuid": "1f8a34bf-18aa-562b-bad6-90e679834371",
+          "versionId": "1ed93980-02bc-5241-8a45-c3d49868cd79",
+          "illustrationId": "62c2dacb-210d-5e42-97fd-f6d0e8b0d071",
+          "language": "fr",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-014_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-014_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Yasushi Yamaguchi",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-014_c7405~zh-cn",
+          "uuid": "cd1fe65c-e835-5bb2-9758-20f48dfa3b06",
+          "versionId": "f57b7f1a-c048-566b-b5a0-b2005576d73a",
+          "illustrationId": "553fff70-d29e-55eb-81a6-753980562d39",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/5ac7daf2bef64a61acfa236398fd49c9/ST37-014.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-014",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Yasushi Yamaguchi"
+        },
+        {
+          "id": "ST37-014_c7439~zh-cn",
+          "uuid": "32dc11fa-522a-5b86-a3b7-41ada7ff1cce",
+          "versionId": "9bddcb9b-aeee-52bc-84e7-6f58ed7538ae",
+          "illustrationId": "9ae848ac-c33e-59f6-b96a-f1b1eb636f25",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/62b89537359443688bb020187decd24b/ST37-014_01.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai"
         }
       ]
     },
@@ -1543,6 +2960,14 @@
         "Straw Hat Crew"
       ],
       "texts": {
+        "en": {
+          "effect": "[Counter] If you only have {Alabasta} type Characters, up to 1 of your Leader or Character cards gains +4000 power during this battle.",
+          "trigger": "[Trigger] Trash up to 1 of your opponent's Characters with 5000 power or less."
+        },
+        "ja": {
+          "effect": "【カウンター】自分のキャラが特徴《アラバスタ王国》を持つキャラのみの場合、自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。",
+          "trigger": "【トリガー】相手のパワー5000以下のキャラ1枚までを、トラッシュに置く。"
+        },
         "fr": {
           "effect": "[Contre] Si tous vos Personnages sont de type {Royaume d'Alabasta}, jusqu'à 1 de vos Leaders ou Personnages gagne +4000 de puissance pour tout le combat.",
           "trigger": "[Déclenchement] Placez dans sa Défausse jusqu'à 1 Personnage adverse ayant 5000 de puissance ou moins."
@@ -1552,6 +2977,10 @@
           "trigger": "【触发】将对方最多1张力量不高于5000的角色放置到废弃区。"
         }
       },
+      "keywords": [
+        "Counter",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST37-015",
@@ -1569,31 +2998,85 @@
               738549
             ]
           },
-          "tcgplayer": {
-            "name": "You're the One Who's a Minnow!!!",
-            "match": "image-only-candidate",
-            "distance": 8
-          },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "tcgplayer": {
+            "name": "You're the One Who's a Minnow!!!",
+            "match": "image-other-set",
+            "distance": 8
+          }
         },
         {
-          "id": "ST37-015_c7406~zh-cn",
-          "uuid": "698b21d6-a15a-5f72-816e-042a88c99e2c",
-          "versionId": "f3a8e31f-7389-5ab6-81bc-bbfacb5b0651",
+          "id": "ST37-015_p1",
+          "uuid": "defabcdd-b687-5a80-896b-3cc9346b8bcb",
+          "versionId": "6d4df309-f56e-5e64-8e17-76de5717ad74",
           "illustrationId": "9cc19ee7-875d-5848-81de-926f04d65d79",
-          "language": "zh-cn",
           "set": "ST37",
           "rarity": "C",
           "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/4ef5a8a940b04e5b856a83c22acbd65f/ST37-015.png",
-          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-015_p1.png",
+          "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739371
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "You're the One Who's a Minnow!!! (Parallel)",
+            "match": "image+name",
+            "distance": 7
+          },
+          "treatments": [
+            "parallel"
+          ],
+          "artOf": "ST37-015",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST37-015~ja",
+          "uuid": "3dc3774f-a8df-5cb0-aad1-0ba2a2ffb714",
+          "versionId": "f3a8e31f-7389-5ab6-81bc-bbfacb5b0651",
+          "illustrationId": "9cc19ee7-875d-5848-81de-926f04d65d79",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-015.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-015",
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST37-015_p1~ja",
+          "uuid": "029f84f6-e8d9-51bf-8215-531ac7fabe21",
+          "versionId": "6d4df309-f56e-5e64-8e17-76de5717ad74",
+          "illustrationId": "9cc19ee7-875d-5848-81de-926f04d65d79",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-015_p1.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-015_p1",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST37-015~fr",
@@ -1613,21 +3096,56 @@
           ]
         },
         {
-          "id": "ST37-015~ja",
-          "uuid": "3dc3774f-a8df-5cb0-aad1-0ba2a2ffb714",
-          "versionId": "f3a8e31f-7389-5ab6-81bc-bbfacb5b0651",
+          "id": "ST37-015_p1~fr",
+          "uuid": "85731af3-28ae-5a83-adaa-510d03cd534e",
+          "versionId": "6d4df309-f56e-5e64-8e17-76de5717ad74",
           "illustrationId": "9cc19ee7-875d-5848-81de-926f04d65d79",
-          "language": "ja",
+          "language": "fr",
           "set": "ST37",
           "rarity": "C",
           "block": "5",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-015.png",
-          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-015_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-015_p1",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-015_c7406~zh-cn",
+          "uuid": "698b21d6-a15a-5f72-816e-042a88c99e2c",
+          "versionId": "f3a8e31f-7389-5ab6-81bc-bbfacb5b0651",
+          "illustrationId": "9cc19ee7-875d-5848-81de-926f04d65d79",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/4ef5a8a940b04e5b856a83c22acbd65f/ST37-015.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-015",
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST37-015_c7440~zh-cn",
+          "uuid": "f09f8a9e-d1b9-5469-9367-22b2e56b49ba",
+          "versionId": "7b83103e-c040-5c09-a834-e15d32cd8d8c",
+          "illustrationId": "600b91e3-6894-586e-9b7c-93a060730171",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/261b440f2b7a4a29a027d50930218b22/ST37-015_01.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai"
         }
       ]
     },
@@ -1652,6 +3170,12 @@
         "Straw Hat Crew"
       ],
       "texts": {
+        "en": {
+          "effect": "[Main] If your Leader has the {Alabasta} type, K.O. up to 1 of your opponent's Characters with 3000 base power or less.\n[Counter] Your Leader gains +3000 power during this battle."
+        },
+        "ja": {
+          "effect": "【メイン】自分のリーダーが特徴《アラバスタ王国》を持つ場合、相手の元々のパワー3000以下のキャラ1枚までを、KOする。\n【カウンター】自分のリーダーを、このバトル中、パワー+3000。"
+        },
         "fr": {
           "effect": "[Principale] Si votre Leader est de type {Royaume d'Alabasta}, mettez KO jusqu'à 1 Personnage adverse ayant 3000 de puissance de base ou moins.\n[Contre] Votre Leader gagne +3000 de puissance pour tout le combat."
         },
@@ -1659,6 +3183,10 @@
           "effect": "【主要】我方领袖拥有《阿拉巴斯坦王国》特征的场合，将对方最多1张原本的力量不高于3000的角色KO。\n【反击】本次战斗中，我方领袖力量+3000。"
         }
       },
+      "keywords": [
+        "Counter",
+        "Main"
+      ],
       "printings": [
         {
           "id": "ST37-016",
@@ -1676,31 +3204,85 @@
               738550
             ]
           },
-          "tcgplayer": {
-            "name": "You Still Don't Get It!!",
-            "match": "image-only-candidate",
-            "distance": 4
-          },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "tcgplayer": {
+            "name": "You Still Don't Get It!!",
+            "match": "image-other-set",
+            "distance": 4
+          }
         },
         {
-          "id": "ST37-016_c7407~zh-cn",
-          "uuid": "b86847c8-46e5-5893-ab15-cb17b89ff20f",
-          "versionId": "ddbd2ad8-a57c-5e4c-863d-78d5b81d52a8",
+          "id": "ST37-016_p1",
+          "uuid": "5b2876db-aeef-5a43-8b10-9763274d56c9",
+          "versionId": "a4411988-196d-5b0b-9692-f8cae1368e79",
           "illustrationId": "d51f150b-90ff-5006-ac37-7adff6cb287d",
-          "language": "zh-cn",
           "set": "ST37",
           "rarity": "C",
           "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/a0566451d4eb414ca8370a89db28efd0/ST37-016.png",
-          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-016_p1.png",
+          "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739372
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "You Still Don't Get It!! (Parallel)",
+            "match": "image+name",
+            "distance": 3
+          },
+          "treatments": [
+            "parallel"
+          ],
+          "artOf": "ST37-016",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST37-016~ja",
+          "uuid": "4e518b22-461b-52c2-b628-f777452c4354",
+          "versionId": "ddbd2ad8-a57c-5e4c-863d-78d5b81d52a8",
+          "illustrationId": "d51f150b-90ff-5006-ac37-7adff6cb287d",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-016.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-016",
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST37-016_p1~ja",
+          "uuid": "4ab696fa-1785-5c4c-b392-89b6d02466e2",
+          "versionId": "a4411988-196d-5b0b-9692-f8cae1368e79",
+          "illustrationId": "d51f150b-90ff-5006-ac37-7adff6cb287d",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-016_p1.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-016_p1",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST37-016~fr",
@@ -1720,21 +3302,56 @@
           ]
         },
         {
-          "id": "ST37-016~ja",
-          "uuid": "4e518b22-461b-52c2-b628-f777452c4354",
-          "versionId": "ddbd2ad8-a57c-5e4c-863d-78d5b81d52a8",
+          "id": "ST37-016_p1~fr",
+          "uuid": "a3b9efef-442f-554f-9ec5-36bfb5e3783b",
+          "versionId": "a4411988-196d-5b0b-9692-f8cae1368e79",
           "illustrationId": "d51f150b-90ff-5006-ac37-7adff6cb287d",
-          "language": "ja",
+          "language": "fr",
           "set": "ST37",
           "rarity": "C",
           "block": "5",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-016.png",
-          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-016_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-016_p1",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-016_c7407~zh-cn",
+          "uuid": "b86847c8-46e5-5893-ab15-cb17b89ff20f",
+          "versionId": "ddbd2ad8-a57c-5e4c-863d-78d5b81d52a8",
+          "illustrationId": "d51f150b-90ff-5006-ac37-7adff6cb287d",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/a0566451d4eb414ca8370a89db28efd0/ST37-016.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-016",
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST37-016_c7441~zh-cn",
+          "uuid": "f6e17db8-0da0-5f77-9b68-62f5d5d978ee",
+          "versionId": "dc5cfcc9-abd0-51d7-b922-9bf1b1a7342b",
+          "illustrationId": "bc52a0df-d4f3-509c-bb5e-c1c2e550112b",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/e73582a236064cfa927c9e95a22ec138/ST37-016_01.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai"
         }
       ]
     },
@@ -1759,6 +3376,14 @@
         "Straw Hat Crew"
       ],
       "texts": {
+        "en": {
+          "effect": "[Main] If you only have {Alabasta} type Characters, trash up to 1 of your opponent's Characters with 10000 base power or less.",
+          "trigger": "[Trigger] Give up to 1 of your opponent's Leader or Character cards −3000 power during this turn."
+        },
+        "ja": {
+          "effect": "【メイン】自分のキャラが特徴《アラバスタ王国》を持つキャラのみの場合、相手の元々のパワー10000以下のキャラ1枚までを、トラッシュに置く。",
+          "trigger": "【トリガー】相手のリーダーかキャラ1枚までを、このターン中、パワー-3000。"
+        },
         "fr": {
           "effect": "[Principale] Si tous vos Personnages sont de type {Royaume d'Alabasta}, placez dans sa Défausse jusqu'à 1 Personnage adverse ayant 10000 de puissance de base ou moins.",
           "trigger": "[Déclenchement] Jusqu'à 1 Leader ou Personnage adverse reçoit −3000 de puissance pour tout le tour."
@@ -1768,6 +3393,10 @@
           "trigger": "【触发】本回合中，对方最多1张领袖或角色力量-3000。"
         }
       },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST37-017",
@@ -1785,31 +3414,85 @@
               738551
             ]
           },
-          "tcgplayer": {
-            "name": "I'm Gonna Defeat You!!!",
-            "match": "image-only-candidate",
-            "distance": 5
-          },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "tcgplayer": {
+            "name": "I'm Gonna Defeat You!!!",
+            "match": "image-other-set",
+            "distance": 5
+          }
         },
         {
-          "id": "ST37-017_c7408~zh-cn",
-          "uuid": "556e323d-b4a5-5f30-a8a3-3361abf011a6",
-          "versionId": "898cdaf3-d424-5c93-932f-00aa4afdac15",
+          "id": "ST37-017_p1",
+          "uuid": "6a56e570-0a24-55d9-94e3-1eb5c82fa1fe",
+          "versionId": "af41cd67-4233-5bd4-9211-6a41a63ea219",
           "illustrationId": "bd6c4b17-4cf7-54c2-a275-e094fa9b5b3a",
-          "language": "zh-cn",
           "set": "ST37",
           "rarity": "C",
           "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/b6c2eb1ec7014c24b3aad929e1999798/ST37-017.png",
-          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST37-017_p1.png",
+          "cardSet": "STARTER DECK -The Desert Princess and the Pirates- [ST-37]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739373
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "I'm Gonna Defeat You!!! (Parallel)",
+            "match": "image+name",
+            "distance": 3
+          },
+          "treatments": [
+            "parallel"
+          ],
+          "artOf": "ST37-017",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST37-017~ja",
+          "uuid": "dd6caca0-05d0-56d2-b4b7-ba30ecc6d7bf",
+          "versionId": "898cdaf3-d424-5c93-932f-00aa4afdac15",
+          "illustrationId": "bd6c4b17-4cf7-54c2-a275-e094fa9b5b3a",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-017.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-017",
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST37-017_p1~ja",
+          "uuid": "fa155d62-d5d5-5f13-aca4-489f0aef74aa",
+          "versionId": "af41cd67-4233-5bd4-9211-6a41a63ea219",
+          "illustrationId": "bd6c4b17-4cf7-54c2-a275-e094fa9b5b3a",
+          "language": "ja",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-017_p1.png",
+          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "source": "bandai",
+          "twinOf": "ST37-017_p1",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST37-017~fr",
@@ -1829,21 +3512,56 @@
           ]
         },
         {
-          "id": "ST37-017~ja",
-          "uuid": "dd6caca0-05d0-56d2-b4b7-ba30ecc6d7bf",
-          "versionId": "898cdaf3-d424-5c93-932f-00aa4afdac15",
+          "id": "ST37-017_p1~fr",
+          "uuid": "330ed001-419a-5574-999b-ee737cc187f0",
+          "versionId": "af41cd67-4233-5bd4-9211-6a41a63ea219",
           "illustrationId": "bd6c4b17-4cf7-54c2-a275-e094fa9b5b3a",
-          "language": "ja",
+          "language": "fr",
           "set": "ST37",
           "rarity": "C",
           "block": "5",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST37-017.png",
-          "cardSet": "スタートデッキ 砂漠の王女と海賊たち【ST-37】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST37-017_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Les Pirates et la Princesse du Désert- [ST-37]",
+          "source": "bandai",
+          "twinOf": "ST37-017_p1",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
+        },
+        {
+          "id": "ST37-017_c7408~zh-cn",
+          "uuid": "556e323d-b4a5-5f30-a8a3-3361abf011a6",
+          "versionId": "898cdaf3-d424-5c93-932f-00aa4afdac15",
+          "illustrationId": "bd6c4b17-4cf7-54c2-a275-e094fa9b5b3a",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/b6c2eb1ec7014c24b3aad929e1999798/ST37-017.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
           "source": "bandai",
           "twinOf": "ST37-017",
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST37-017_c7442~zh-cn",
+          "uuid": "967ba2ea-8fd7-5620-ab55-b3c27fdd43f7",
+          "versionId": "3f9aa278-5da0-5126-b22f-4de289a35ae7",
+          "illustrationId": "b8af4894-f737-5193-9fdd-8cf364ce3017",
+          "language": "zh-cn",
+          "set": "ST37",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/dd711e479764456496b88876a0be0a0e/ST37-017_01.png",
+          "cardSet": "基本卡组 沙漠王女与海盗们【ST-37】",
+          "source": "bandai"
         }
       ]
     }

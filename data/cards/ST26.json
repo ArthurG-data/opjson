@@ -9,8 +9,8 @@
         "en": "Soba Mask",
         "ja": "おそばマスク",
         "fr": "O-Soba Mask",
-        "ko": "소바 마스크",
-        "zh-cn": "面条假面"
+        "zh-cn": "面条假面",
+        "ko": "소바 마스크"
       },
       "category": "Character",
       "cost": 7,
@@ -34,11 +34,11 @@
         "fr": {
           "effect": "Si vous avez un Personnage [Sangoro] ou [Sanji] ayant 7000 de puissance de base ou plus, réduisez de -5 le coût de cette carte de votre main.\n[Jouée] Renvoyez à la main de leur propriétaire tous vos [Sangoro] et [Sanji]."
         },
-        "ko": {
-          "effect": "패의 이 카드는 자신의 원래 파워가 7000 이상인 캐릭터 「상고로」 또는 「상디」가 있을 경우, 코스트 -5.\n【등장 시】자신의 모든 「상고로」 와 「상디」를 주인의 패로 되돌린다."
-        },
         "zh-cn": {
           "effect": "我方场上存在原本的力量为7000或更高的角色“山五郎”或“山智”的场合，手牌中的此卡牌费用-5。\n【登场时】将我方所有的“山五郎”和“山智”放回其持有者的手牌。"
+        },
+        "ko": {
+          "effect": "패의 이 카드는 자신의 원래 파워가 7000 이상인 캐릭터 「상고로」 또는 「상디」가 있을 경우, 코스트 -5.\n【등장 시】자신의 모든 「상고로」 와 「상디」를 주인의 패로 되돌린다."
         }
       },
       "keywords": [
@@ -56,13 +56,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST26-001.png",
           "cardSet": "-PURPLE/BLACK Monkey.D.Luffy- [ST-26]",
           "source": "bandai",
+          "artist": "touge369",
           "identifiers": {
-            "cardmarketProductId": 829152,
             "tcgplayerProductIds": [
               632779
-            ]
+            ],
+            "cardmarketProductId": 829152
           },
-          "artist": "touge369",
           "finishes": [
             "nonfoil"
           ],
@@ -71,38 +71,6 @@
             "match": "image-only-candidate",
             "distance": 2
           }
-        },
-        {
-          "id": "ST26-001_c4934~zh-cn",
-          "uuid": "9c5c6efb-209a-57c2-862b-256a2d64f92d",
-          "versionId": "d2f090ef-0105-5f8e-8c2d-fd4baec3a9b2",
-          "illustrationId": "7fe1247f-1332-593b-9129-85044edb75ad",
-          "language": "zh-cn",
-          "set": "CN-BATTLE-2025",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797261ST26-001.png",
-          "cardSet": "对战进阶套组2025",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST26-001~fr",
-          "uuid": "feb9ce36-80cb-58a7-a203-d638dad387bf",
-          "versionId": "541938e1-ff4a-5da0-a990-4cc7bb350107",
-          "illustrationId": "fa071432-50e5-5e82-9c08-2e6a2247a3ed",
-          "language": "fr",
-          "set": "ST26",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST26-001.webp",
-          "cardSet": "-VIOLET/NOIR Monkey D. Luffy- [ST-26]",
-          "source": "bandai",
-          "twinOf": "ST26-001",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "touge369"
         },
         {
           "id": "ST26-001~ja",
@@ -124,6 +92,38 @@
             "cardmarketProductId": 850861
           },
           "artist": "touge369"
+        },
+        {
+          "id": "ST26-001~fr",
+          "uuid": "feb9ce36-80cb-58a7-a203-d638dad387bf",
+          "versionId": "541938e1-ff4a-5da0-a990-4cc7bb350107",
+          "illustrationId": "fa071432-50e5-5e82-9c08-2e6a2247a3ed",
+          "language": "fr",
+          "set": "ST26",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST26-001.webp",
+          "cardSet": "-VIOLET/NOIR Monkey D. Luffy- [ST-26]",
+          "source": "bandai",
+          "twinOf": "ST26-001",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "touge369"
+        },
+        {
+          "id": "ST26-001_c4934~zh-cn",
+          "uuid": "9c5c6efb-209a-57c2-862b-256a2d64f92d",
+          "versionId": "d2f090ef-0105-5f8e-8c2d-fd4baec3a9b2",
+          "illustrationId": "7fe1247f-1332-593b-9129-85044edb75ad",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797261ST26-001.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST26-001~ko",
@@ -154,8 +154,8 @@
         "en": "Tony Tony.Chopper",
         "ja": "トニートニー・チョッパー",
         "fr": "Tony-Tony Chopper",
-        "ko": "토니토니 쵸파",
-        "zh-cn": "托尼托尼·乔巴"
+        "zh-cn": "托尼托尼·乔巴",
+        "ko": "토니토니 쵸파"
       },
       "category": "Character",
       "cost": 3,
@@ -181,11 +181,11 @@
         "fr": {
           "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Jouée] DON!! -2 (Vous pouvez renvoyer à votre deck DON!! le nombre indiqué de cartes DON!! de votre terrain.) : Épuisez jusqu'à 1 Personnage adverse ayant un coût de 1 ou moins ou jusqu'à 1 carte DON!! adverse."
         },
-        "ko": {
-          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【등장 시】두웅!!-2(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 코스트 1 이하인 캐릭터 또는 두웅!!을 1장까지 레스트로 한다."
-        },
         "zh-cn": {
           "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】咚!!-2（可以将我方场上指定数量的咚!!放回咚!!卡组）：将对方最多1张费用不高于1的角色或最多1张咚!!转为休息状态。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【등장 시】두웅!!-2(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 코스트 1 이하인 캐릭터 또는 두웅!!을 1장까지 레스트로 한다."
         }
       },
       "keywords": [
@@ -205,13 +205,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST26-002.png",
           "cardSet": "-PURPLE/BLACK Monkey.D.Luffy- [ST-26]",
           "source": "bandai",
+          "artist": "kito",
           "identifiers": {
-            "cardmarketProductId": 829153,
             "tcgplayerProductIds": [
               632780
-            ]
+            ],
+            "cardmarketProductId": 829153
           },
-          "artist": "kito",
           "finishes": [
             "nonfoil"
           ],
@@ -220,38 +220,6 @@
             "match": "image-only-candidate",
             "distance": 0
           }
-        },
-        {
-          "id": "ST26-002_c4935~zh-cn",
-          "uuid": "55a5c192-8846-5721-b99d-5d58e5bcaf80",
-          "versionId": "f388b9a8-d6ed-5fd1-b942-2026a5cdcd70",
-          "illustrationId": "1a45b893-0e6d-5683-b282-efc2df766fe3",
-          "language": "zh-cn",
-          "set": "CN-BATTLE-2025",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797261ST26-002.png",
-          "cardSet": "对战进阶套组2025",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST26-002~fr",
-          "uuid": "f0e5c779-dffc-585a-b482-cc84ffa6d2ed",
-          "versionId": "558784ec-4a11-5d32-a6f5-fe77c13aaf4b",
-          "illustrationId": "f359b0c4-8999-5e54-b883-271189e5e668",
-          "language": "fr",
-          "set": "ST26",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST26-002.webp",
-          "cardSet": "-VIOLET/NOIR Monkey D. Luffy- [ST-26]",
-          "source": "bandai",
-          "twinOf": "ST26-002",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "kito"
         },
         {
           "id": "ST26-002~ja",
@@ -273,6 +241,38 @@
             "cardmarketProductId": 850862
           },
           "artist": "kito"
+        },
+        {
+          "id": "ST26-002~fr",
+          "uuid": "f0e5c779-dffc-585a-b482-cc84ffa6d2ed",
+          "versionId": "558784ec-4a11-5d32-a6f5-fe77c13aaf4b",
+          "illustrationId": "f359b0c4-8999-5e54-b883-271189e5e668",
+          "language": "fr",
+          "set": "ST26",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST26-002.webp",
+          "cardSet": "-VIOLET/NOIR Monkey D. Luffy- [ST-26]",
+          "source": "bandai",
+          "twinOf": "ST26-002",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "kito"
+        },
+        {
+          "id": "ST26-002_c4935~zh-cn",
+          "uuid": "55a5c192-8846-5721-b99d-5d58e5bcaf80",
+          "versionId": "f388b9a8-d6ed-5fd1-b942-2026a5cdcd70",
+          "illustrationId": "1a45b893-0e6d-5683-b282-efc2df766fe3",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797261ST26-002.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST26-002~ko",
@@ -303,8 +303,8 @@
         "en": "Nico Robin",
         "ja": "ニコ・ロビン",
         "fr": "Nico Robin",
-        "ko": "니코 로빈",
-        "zh-cn": "妮古·罗宾"
+        "zh-cn": "妮古·罗宾",
+        "ko": "니코 로빈"
       },
       "category": "Character",
       "cost": 3,
@@ -329,11 +329,11 @@
         "fr": {
           "effect": "[Jouée] DON!! -2 (Vous pouvez renvoyer à votre deck DON!! le nombre indiqué de cartes DON!! de votre terrain.) : Ajoutez jusqu'à 1 carte DON!! redressée de votre deck DON!!."
         },
-        "ko": {
-          "effect": "【등장 시】두웅!!-2(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다."
-        },
         "zh-cn": {
           "effect": "【登场时】咚!!-2（可以将我方场上指定数量的咚!!放回咚!!卡组）：从咚!!卡组中追加最多1张活跃状态的咚!!。"
+        },
+        "ko": {
+          "effect": "【등장 시】두웅!!-2(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다."
         }
       },
       "keywords": [
@@ -352,13 +352,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST26-003.png",
           "cardSet": "-PURPLE/BLACK Monkey.D.Luffy- [ST-26]",
           "source": "bandai",
+          "artist": "Nijihayashi",
           "identifiers": {
-            "cardmarketProductId": 829154,
             "tcgplayerProductIds": [
               632777
-            ]
+            ],
+            "cardmarketProductId": 829154
           },
-          "artist": "Nijihayashi",
           "finishes": [
             "foil"
           ],
@@ -367,38 +367,6 @@
             "match": "image-only-candidate",
             "distance": 2
           }
-        },
-        {
-          "id": "ST26-003_c4936~zh-cn",
-          "uuid": "cc1d26be-288b-5a95-84ff-e40bdfa6ed22",
-          "versionId": "d8c188ea-1c4a-50d0-93ab-44710335d101",
-          "illustrationId": "cbb9782b-e5c5-50c2-a894-57271fa8b7b4",
-          "language": "zh-cn",
-          "set": "CN-BATTLE-2025",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797261ST26-003.png",
-          "cardSet": "对战进阶套组2025",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST26-003~fr",
-          "uuid": "c2fda6ad-756e-59b4-a889-6384a7d6b4fa",
-          "versionId": "b84354c6-645e-5848-8b60-e2c48496929d",
-          "illustrationId": "fc1f99db-7a4b-5903-992b-f499e04354f6",
-          "language": "fr",
-          "set": "ST26",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST26-003.webp",
-          "cardSet": "-VIOLET/NOIR Monkey D. Luffy- [ST-26]",
-          "source": "bandai",
-          "twinOf": "ST26-003",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Nijihayashi"
         },
         {
           "id": "ST26-003~ja",
@@ -420,6 +388,38 @@
             "cardmarketProductId": 850863
           },
           "artist": "Nijihayashi"
+        },
+        {
+          "id": "ST26-003~fr",
+          "uuid": "c2fda6ad-756e-59b4-a889-6384a7d6b4fa",
+          "versionId": "b84354c6-645e-5848-8b60-e2c48496929d",
+          "illustrationId": "fc1f99db-7a4b-5903-992b-f499e04354f6",
+          "language": "fr",
+          "set": "ST26",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST26-003.webp",
+          "cardSet": "-VIOLET/NOIR Monkey D. Luffy- [ST-26]",
+          "source": "bandai",
+          "twinOf": "ST26-003",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Nijihayashi"
+        },
+        {
+          "id": "ST26-003_c4936~zh-cn",
+          "uuid": "cc1d26be-288b-5a95-84ff-e40bdfa6ed22",
+          "versionId": "d8c188ea-1c4a-50d0-93ab-44710335d101",
+          "illustrationId": "cbb9782b-e5c5-50c2-a894-57271fa8b7b4",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797261ST26-003.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST26-003~ko",
@@ -450,8 +450,8 @@
         "en": "General Franky",
         "ja": "フランキー将軍",
         "fr": "Général Franky",
-        "ko": "프랑키 장군",
-        "zh-cn": "弗兰奇将军"
+        "zh-cn": "弗兰奇将军",
+        "ko": "프랑키 장군"
       },
       "category": "Character",
       "cost": 8,
@@ -475,11 +475,11 @@
         "fr": {
           "effect": "[Jouée] DON!! -2 (Vous pouvez renvoyer à votre deck DON!! le nombre indiqué de cartes DON!! de votre terrain.) : Jusqu'à 2 Personnages adverses perdent -2000 de puissance pour tout le tour."
         },
-        "ko": {
-          "effect": "【등장 시】두웅!!-2(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 이번 턴 동안, 상대의 캐릭터 2장까지의 파워 -2000."
-        },
         "zh-cn": {
           "effect": "【登场时】咚!!-2（可以将我方场上指定数量的咚!!放回咚!!卡组）：本回合中，对方最多2张角色力量-2000。"
+        },
+        "ko": {
+          "effect": "【등장 시】두웅!!-2(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 이번 턴 동안, 상대의 캐릭터 2장까지의 파워 -2000."
         }
       },
       "keywords": [
@@ -498,13 +498,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST26-004.png",
           "cardSet": "-PURPLE/BLACK Monkey.D.Luffy- [ST-26]",
           "source": "bandai",
+          "artist": "shosuke",
           "identifiers": {
-            "cardmarketProductId": 829155,
             "tcgplayerProductIds": [
               632781
-            ]
+            ],
+            "cardmarketProductId": 829155
           },
-          "artist": "shosuke",
           "finishes": [
             "nonfoil"
           ],
@@ -513,38 +513,6 @@
             "match": "image-only-candidate",
             "distance": 10
           }
-        },
-        {
-          "id": "ST26-004_c4937~zh-cn",
-          "uuid": "8c05eabd-1a96-5d0c-8adb-e6ef0d74d848",
-          "versionId": "27416ba0-41e2-59eb-b0ca-b4cf3e1c2054",
-          "illustrationId": "70746c0d-d157-5405-85c9-b5f495e02428",
-          "language": "zh-cn",
-          "set": "CN-BATTLE-2025",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797262ST26-004.png",
-          "cardSet": "对战进阶套组2025",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST26-004~fr",
-          "uuid": "df45e68d-2745-5529-9309-9d6b01bfaff3",
-          "versionId": "72632458-eaf1-588f-aa6b-e919d847c0c6",
-          "illustrationId": "db7ceac1-5046-5c16-9346-8f613ecc1ff4",
-          "language": "fr",
-          "set": "ST26",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST26-004.webp",
-          "cardSet": "-VIOLET/NOIR Monkey D. Luffy- [ST-26]",
-          "source": "bandai",
-          "twinOf": "ST26-004",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "shosuke"
         },
         {
           "id": "ST26-004~ja",
@@ -566,6 +534,38 @@
             "cardmarketProductId": 850864
           },
           "artist": "shosuke"
+        },
+        {
+          "id": "ST26-004~fr",
+          "uuid": "df45e68d-2745-5529-9309-9d6b01bfaff3",
+          "versionId": "72632458-eaf1-588f-aa6b-e919d847c0c6",
+          "illustrationId": "db7ceac1-5046-5c16-9346-8f613ecc1ff4",
+          "language": "fr",
+          "set": "ST26",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST26-004.webp",
+          "cardSet": "-VIOLET/NOIR Monkey D. Luffy- [ST-26]",
+          "source": "bandai",
+          "twinOf": "ST26-004",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "shosuke"
+        },
+        {
+          "id": "ST26-004_c4937~zh-cn",
+          "uuid": "8c05eabd-1a96-5d0c-8adb-e6ef0d74d848",
+          "versionId": "27416ba0-41e2-59eb-b0ca-b4cf3e1c2054",
+          "illustrationId": "70746c0d-d157-5405-85c9-b5f495e02428",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1754038797262ST26-004.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST26-004~ko",
@@ -596,8 +596,8 @@
         "en": "Monkey.D.Luffy",
         "ja": "モンキー・Ｄ・ルフィ",
         "fr": "Monkey D. Luffy",
-        "ko": "몽키 D. 루피",
-        "zh-cn": "蒙奇·D·路飞"
+        "zh-cn": "蒙奇·D·路飞",
+        "ko": "몽키 D. 루피"
       },
       "category": "Character",
       "cost": 6,
@@ -621,11 +621,11 @@
         "fr": {
           "effect": "[Jouée]/[En attaquant] DON!! -2 (Vous pouvez renvoyer à votre deck DON!! le nombre indiqué de cartes DON!! de votre terrain.) : Si votre Leader est multicolore et que votre adversaire a 5 cartes DON!! ou plus sur son terrain, passez à 7000 la puissance de base de votre Leader de type {Équipage de Chapeau de paille} jusqu'à la fin de la prochaine phase de Fin de votre adversaire."
         },
-        "ko": {
-          "effect": "【등장 시】/【어택 시】두웅!!-2(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 자신의 리더가 다색이고, 상대 필드의 두웅!!이 5장 이상인 경우, 다음 상대의 엔드 페이즈 종료 시까지, 자신의 《밀짚모자 일당》 특징을 가진 리더의 원래 파워를 7000으로 한다."
-        },
         "zh-cn": {
           "effect": "【登场时】/【攻击时】咚!!-2（可以将我方场上指定数量的咚!!放回咚!!卡组）：我方领袖为多种颜色且对方场上存在5张或更多咚!!的场合，直到下个对方的结束阶段结束时为止，我方拥有《草帽一伙》特征的领袖原本的力量变为7000。"
+        },
+        "ko": {
+          "effect": "【등장 시】/【어택 시】두웅!!-2(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 자신의 리더가 다색이고, 상대 필드의 두웅!!이 5장 이상인 경우, 다음 상대의 엔드 페이즈 종료 시까지, 자신의 《밀짚모자 일당》 특징을 가진 리더의 원래 파워를 7000으로 한다."
         }
       },
       "keywords": [
@@ -645,13 +645,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST26-005.png",
           "cardSet": "-PURPLE/BLACK Monkey.D.Luffy- [ST-26]",
           "source": "bandai",
+          "artist": "Yosuke Adachi",
           "identifiers": {
-            "cardmarketProductId": 829156,
             "tcgplayerProductIds": [
               632778
-            ]
+            ],
+            "cardmarketProductId": 829156
           },
-          "artist": "Yosuke Adachi",
           "finishes": [
             "foil"
           ],
@@ -660,42 +660,6 @@
             "match": "image-only-candidate",
             "distance": 0
           }
-        },
-        {
-          "id": "ST26-005_c4938~zh-cn",
-          "uuid": "f327049a-611e-564f-bdfe-877b4b3c3148",
-          "versionId": "19692ba9-8cdc-5386-83ec-e044e7845298",
-          "illustrationId": "b4adfe5e-2325-5cea-bd51-e1f6cb1a01e5",
-          "language": "zh-cn",
-          "set": "OP15",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1774257171648ST26-005.png",
-          "cardSet": "补充包 神之岛的冒险【OPC-15】",
-          "source": "bandai",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST26-005_c6389~zh-cn",
-          "uuid": "46e34594-183a-5bce-b075-f645154b633c",
-          "versionId": "e87390a8-038f-5b32-bd19-a4208d52bf37",
-          "illustrationId": "5d738b58-f2a1-5df5-8815-efc15b7776f1",
-          "language": "zh-cn",
-          "set": "CN-BATTLE-2025",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1773978118556ST26-005.png",
-          "cardSet": "对战进阶套组2025",
-          "source": "bandai",
-          "isReprint": true
         },
         {
           "id": "ST26-005_p1",
@@ -708,16 +672,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST26-005_p1.png",
           "cardSet": "-ADVENTURE ON KAMI'S ISLAND- [OP15-EB04]",
           "source": "bandai",
+          "artist": "Bashikou",
           "identifiers": {
-            "cardmarketProductId": 880061,
             "tcgplayerProductIds": [
               685194
-            ]
+            ],
+            "cardmarketProductId": 880061
           },
-          "artist": "Bashikou",
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
           "finishes": [
             "foil"
           ],
@@ -728,31 +689,31 @@
           },
           "treatments": [
             "sp"
-          ]
-        },
-        {
-          "id": "ST26-005_p1~fr",
-          "uuid": "e03d7a5f-4264-5174-813c-15b0916cc55a",
-          "versionId": "e779053e-b6db-5528-ba94-27b175c6c489",
-          "illustrationId": "bcc99ea1-eaac-56b8-a75a-cd903ce3fb26",
-          "language": "fr",
-          "set": "OP15-EB04",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST26-005_p1.webp",
-          "cardSet": "-AVENTURE SUR L'ÎLE DE DIEU- [OP15-EB04]",
-          "source": "bandai",
-          "twinOf": "ST26-005_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Bashikou",
-          "treatments": [
-            "sp"
           ],
           "hasParallelStar": true,
           "isFullArt": true,
           "isReprint": true
+        },
+        {
+          "id": "ST26-005~ja",
+          "uuid": "c8c053e7-74a0-544f-84b6-193f49c8b71c",
+          "versionId": "20251b0f-09bf-5658-8c24-f5b798986961",
+          "illustrationId": "f28ef507-3695-5f3e-9803-1b6e13befee2",
+          "language": "ja",
+          "set": "ST26",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST26-005.png",
+          "cardSet": "スタートデッキ 紫黒 モンキー・D・ルフィ【ST-26】",
+          "source": "bandai",
+          "twinOf": "ST26-005",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 850865
+          },
+          "artist": "Yosuke Adachi"
         },
         {
           "id": "ST26-005_p1~ja",
@@ -782,6 +743,102 @@
           "isReprint": true
         },
         {
+          "id": "ST26-005~fr",
+          "uuid": "4b3862cf-e253-5089-8de0-85465a9748e9",
+          "versionId": "20251b0f-09bf-5658-8c24-f5b798986961",
+          "illustrationId": "f28ef507-3695-5f3e-9803-1b6e13befee2",
+          "language": "fr",
+          "set": "ST26",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST26-005.webp",
+          "cardSet": "-VIOLET/NOIR Monkey D. Luffy- [ST-26]",
+          "source": "bandai",
+          "twinOf": "ST26-005",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Yosuke Adachi"
+        },
+        {
+          "id": "ST26-005_p1~fr",
+          "uuid": "e03d7a5f-4264-5174-813c-15b0916cc55a",
+          "versionId": "e779053e-b6db-5528-ba94-27b175c6c489",
+          "illustrationId": "bcc99ea1-eaac-56b8-a75a-cd903ce3fb26",
+          "language": "fr",
+          "set": "OP15-EB04",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST26-005_p1.webp",
+          "cardSet": "-AVENTURE SUR L'ÎLE DE DIEU- [OP15-EB04]",
+          "source": "bandai",
+          "twinOf": "ST26-005_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Bashikou",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST26-005_c4938~zh-cn",
+          "uuid": "f327049a-611e-564f-bdfe-877b4b3c3148",
+          "versionId": "19692ba9-8cdc-5386-83ec-e044e7845298",
+          "illustrationId": "b4adfe5e-2325-5cea-bd51-e1f6cb1a01e5",
+          "language": "zh-cn",
+          "set": "OP15",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1774257171648ST26-005.png",
+          "cardSet": "补充包 神之岛的冒险【OPC-15】",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST26-005_c6389~zh-cn",
+          "uuid": "46e34594-183a-5bce-b075-f645154b633c",
+          "versionId": "e87390a8-038f-5b32-bd19-a4208d52bf37",
+          "illustrationId": "5d738b58-f2a1-5df5-8815-efc15b7776f1",
+          "language": "zh-cn",
+          "set": "CN-BATTLE-2025",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1773978118556ST26-005.png",
+          "cardSet": "对战进阶套组2025",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST26-005~ko",
+          "uuid": "7b5f197b-f4e2-5a65-a057-6a64359537ba",
+          "versionId": "20251b0f-09bf-5658-8c24-f5b798986961",
+          "illustrationId": "f28ef507-3695-5f3e-9803-1b6e13befee2",
+          "language": "ko",
+          "set": "ST26",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_192736_e1675cb585bb4202a1bf6882e3fbed53",
+          "cardSet": "[STK-26] 스타트 덱 자흑 몽키 D. 루피",
+          "source": "bandai",
+          "twinOf": "ST26-005",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Yosuke Adachi"
+        },
+        {
           "id": "ST26-005_p1~ko",
           "uuid": "007eb7c8-ea0c-5985-ae27-d550e7c3c92e",
           "versionId": "e779053e-b6db-5528-ba94-27b175c6c489",
@@ -804,63 +861,6 @@
           "hasParallelStar": true,
           "isFullArt": true,
           "isReprint": true
-        },
-        {
-          "id": "ST26-005~fr",
-          "uuid": "4b3862cf-e253-5089-8de0-85465a9748e9",
-          "versionId": "20251b0f-09bf-5658-8c24-f5b798986961",
-          "illustrationId": "f28ef507-3695-5f3e-9803-1b6e13befee2",
-          "language": "fr",
-          "set": "ST26",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST26-005.webp",
-          "cardSet": "-VIOLET/NOIR Monkey D. Luffy- [ST-26]",
-          "source": "bandai",
-          "twinOf": "ST26-005",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Yosuke Adachi"
-        },
-        {
-          "id": "ST26-005~ja",
-          "uuid": "c8c053e7-74a0-544f-84b6-193f49c8b71c",
-          "versionId": "20251b0f-09bf-5658-8c24-f5b798986961",
-          "illustrationId": "f28ef507-3695-5f3e-9803-1b6e13befee2",
-          "language": "ja",
-          "set": "ST26",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST26-005.png",
-          "cardSet": "スタートデッキ 紫黒 モンキー・D・ルフィ【ST-26】",
-          "source": "bandai",
-          "twinOf": "ST26-005",
-          "finishes": [
-            "foil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 850865
-          },
-          "artist": "Yosuke Adachi"
-        },
-        {
-          "id": "ST26-005~ko",
-          "uuid": "7b5f197b-f4e2-5a65-a057-6a64359537ba",
-          "versionId": "20251b0f-09bf-5658-8c24-f5b798986961",
-          "illustrationId": "f28ef507-3695-5f3e-9803-1b6e13befee2",
-          "language": "ko",
-          "set": "ST26",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260515_192736_e1675cb585bb4202a1bf6882e3fbed53",
-          "cardSet": "[STK-26] 스타트 덱 자흑 몽키 D. 루피",
-          "source": "bandai",
-          "twinOf": "ST26-005",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Yosuke Adachi"
         }
       ]
     }

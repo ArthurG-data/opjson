@@ -8,8 +8,8 @@
       "names": {
         "en": "Shanks",
         "ja": "シャンクス",
-        "ko": "샹크스",
-        "zh-cn": "杰克斯"
+        "zh-cn": "杰克斯",
+        "ko": "샹크스"
       },
       "category": "Leader",
       "power": 5000,
@@ -32,11 +32,11 @@
         "ja": {
           "effect": "【起動メイン】【ターン1回】ドン‼-3(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：自分の特徴《FILM》を持つキャラすべてを、このターン中、パワー+2000。"
         },
-        "ko": {
-          "effect": "【기동: 메인】【턴 1회】두웅!!-3(자신 필드의 두웅!!을 지정된 수 만큼 두웅!! 덱으로 되돌릴 수 있다): 이번 턴 동안, 자신의 《FILM》 특징을 가진 모든 캐릭터의 파워 +2000."
-        },
         "zh-cn": {
           "effect": "【启动主要】【每回合1次】咚!!-3（可以将我方场上指定数量的咚‼放回咚‼卡组）：本回合中，我方所有拥有《FILM》特征的角色力量+2000。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】두웅!!-3(자신 필드의 두웅!!을 지정된 수 만큼 두웅!! 덱으로 되돌릴 수 있다): 이번 턴 동안, 자신의 《FILM》 특징을 가진 모든 캐릭터의 파워 +2000."
         }
       },
       "keywords": [
@@ -57,10 +57,10 @@
           "cardSet": "ONE PIECE FILM edition [ST-05]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 695244,
             "tcgplayerProductIds": [
               477316
-            ]
+            ],
+            "cardmarketProductId": 695244
           },
           "finishes": [
             "foil"
@@ -72,16 +72,16 @@
           }
         },
         {
-          "id": "ST05-001_c1799~zh-cn",
-          "uuid": "468bcca5-ed2b-5b87-90de-e1600f271827",
+          "id": "ST05-001~ja",
+          "uuid": "55abb420-19cc-5b8c-bb23-b05e24991201",
           "versionId": "ceca5884-a670-5185-9eac-0bb31e1890cb",
           "illustrationId": "9d8ed0d4-4da1-5d6a-b609-99ac04aa73e6",
-          "language": "zh-cn",
+          "language": "ja",
           "set": "ST05",
           "rarity": "L",
           "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722108ST05-001.png",
-          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-001.png",
+          "cardSet": "ONE PIECE FILM edition【ST-05】",
           "source": "bandai",
           "twinOf": "ST05-001",
           "finishes": [
@@ -103,16 +103,16 @@
           "isReprint": true
         },
         {
-          "id": "ST05-001~ja",
-          "uuid": "55abb420-19cc-5b8c-bb23-b05e24991201",
+          "id": "ST05-001_c1799~zh-cn",
+          "uuid": "468bcca5-ed2b-5b87-90de-e1600f271827",
           "versionId": "ceca5884-a670-5185-9eac-0bb31e1890cb",
           "illustrationId": "9d8ed0d4-4da1-5d6a-b609-99ac04aa73e6",
-          "language": "ja",
+          "language": "zh-cn",
           "set": "ST05",
           "rarity": "L",
           "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-001.png",
-          "cardSet": "ONE PIECE FILM edition【ST-05】",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722108ST05-001.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
           "source": "bandai",
           "twinOf": "ST05-001",
           "finishes": [
@@ -146,8 +146,8 @@
       "names": {
         "en": "Ain",
         "ja": "アイン",
-        "ko": "아인",
-        "zh-cn": "艾恩"
+        "zh-cn": "艾恩",
+        "ko": "아인"
       },
       "category": "Character",
       "cost": 4,
@@ -169,11 +169,11 @@
         "ja": {
           "effect": "【登場時】ドン‼デッキからドン‼1枚までをレストで追加する。"
         },
-        "ko": {
-          "effect": "【등장 시】두웅!! 덱에서 두웅!!을 1장까지 레스트 상태로 추가한다."
-        },
         "zh-cn": {
           "effect": "【登场时】从咚!!卡组中追加1张休息状态的咚!!。"
+        },
+        "ko": {
+          "effect": "【등장 시】두웅!! 덱에서 두웅!!을 1장까지 레스트 상태로 추가한다."
         }
       },
       "keywords": [
@@ -192,10 +192,10 @@
           "cardSet": "ONE PIECE FILM edition [ST-05]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 695245,
             "tcgplayerProductIds": [
               479844
-            ]
+            ],
+            "cardmarketProductId": 695245
           },
           "finishes": [
             "nonfoil"
@@ -205,37 +205,6 @@
             "match": "image-only-candidate",
             "distance": 1
           }
-        },
-        {
-          "id": "ST05-002_c1800~zh-cn",
-          "uuid": "74471793-29a3-53fe-9f77-39fd4fa484c5",
-          "versionId": "d7a51130-fc9c-55b9-9c3c-c965847c29a3",
-          "illustrationId": "57e005ae-6d8d-5ff9-9c6c-23260fe4d640",
-          "language": "zh-cn",
-          "set": "ST05",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722111ST05-002.png",
-          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
-          "source": "bandai",
-          "twinOf": "ST05-002",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST05-002_c4079~zh-cn",
-          "uuid": "cdbad175-b54b-571c-81fb-0adcf783fe9e",
-          "versionId": "e538bcea-2ab5-579b-ae58-f69a9fca95ee",
-          "illustrationId": "587c6b0f-b89e-5eab-ae0e-87cc7612cbb1",
-          "language": "zh-cn",
-          "set": "OTHER",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1730712486931ST05-002_01.png",
-          "cardSet": "豪华卡牌收藏 精选套装 Vol.3",
-          "source": "bandai",
-          "isReprint": true
         },
         {
           "id": "ST05-002_p1",
@@ -249,7 +218,6 @@
           "cardSet": "Premium Card Collection -Best Selection Vol.3-",
           "source": "bandai",
           "artist": "Hashimoto Q",
-          "isReprint": true,
           "identifiers": {
             "tcgplayerProductIds": [
               627320
@@ -268,6 +236,56 @@
               "type": "retail_product",
               "category": "retail"
             }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST05-002~tcg583755",
+          "uuid": "b764bef1-68b5-5790-90e8-a0bd952fabec",
+          "versionId": "3ff4a913-f166-5ff7-8b7b-474171362682",
+          "illustrationId": "c6a521f0-3ab4-5101-8099-aed13fe9c726",
+          "set": "P",
+          "rarity": "C",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/583755_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              583755
+            ]
+          },
+          "tcgplayer": {
+            "name": "Ain (Judge Pack Vol. 4)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "judgegift",
+              "category": "program"
+            }
+          ],
+          "stamp": "Judge",
+          "isReprint": true,
+          "block": "1"
+        },
+        {
+          "id": "ST05-002~ja",
+          "uuid": "7497d7ae-4fac-54ce-80b7-c33a552d213b",
+          "versionId": "d7a51130-fc9c-55b9-9c3c-c965847c29a3",
+          "illustrationId": "57e005ae-6d8d-5ff9-9c6c-23260fe4d640",
+          "language": "ja",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-002.png",
+          "cardSet": "ONE PIECE FILM edition【ST-05】",
+          "source": "bandai",
+          "twinOf": "ST05-002",
+          "finishes": [
+            "nonfoil"
           ]
         },
         {
@@ -302,21 +320,35 @@
           "isReprint": true
         },
         {
-          "id": "ST05-002~ja",
-          "uuid": "7497d7ae-4fac-54ce-80b7-c33a552d213b",
+          "id": "ST05-002_c1800~zh-cn",
+          "uuid": "74471793-29a3-53fe-9f77-39fd4fa484c5",
           "versionId": "d7a51130-fc9c-55b9-9c3c-c965847c29a3",
           "illustrationId": "57e005ae-6d8d-5ff9-9c6c-23260fe4d640",
-          "language": "ja",
+          "language": "zh-cn",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-002.png",
-          "cardSet": "ONE PIECE FILM edition【ST-05】",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722111ST05-002.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
           "source": "bandai",
           "twinOf": "ST05-002",
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST05-002_c4079~zh-cn",
+          "uuid": "cdbad175-b54b-571c-81fb-0adcf783fe9e",
+          "versionId": "e538bcea-2ab5-579b-ae58-f69a9fca95ee",
+          "illustrationId": "587c6b0f-b89e-5eab-ae0e-87cc7612cbb1",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1730712486931ST05-002_01.png",
+          "cardSet": "豪华卡牌收藏 精选套装 Vol.3",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST05-002~ko",
@@ -334,38 +366,6 @@
           "finishes": [
             "nonfoil"
           ]
-        },
-        {
-          "id": "ST05-002~tcg583755",
-          "uuid": "b764bef1-68b5-5790-90e8-a0bd952fabec",
-          "versionId": "3ff4a913-f166-5ff7-8b7b-474171362682",
-          "illustrationId": "c6a521f0-3ab4-5101-8099-aed13fe9c726",
-          "set": "P",
-          "rarity": "C",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/583755_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              583755
-            ]
-          },
-          "tcgplayer": {
-            "name": "Ain (Judge Pack Vol. 4)",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "judgegift",
-              "category": "program"
-            }
-          ],
-          "block": "1",
-          "stamp": "Judge",
-          "isReprint": true
         }
       ]
     },
@@ -377,8 +377,8 @@
       "names": {
         "en": "Ann",
         "ja": "アン",
-        "ko": "앤",
-        "zh-cn": "安"
+        "zh-cn": "安",
+        "ko": "앤"
       },
       "category": "Character",
       "cost": 2,
@@ -400,11 +400,11 @@
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)"
         },
-        "ko": {
-          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)"
-        },
         "zh-cn": {
           "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)"
         }
       },
       "keywords": [
@@ -423,10 +423,10 @@
           "cardSet": "ONE PIECE FILM edition [ST-05]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 695246,
             "tcgplayerProductIds": [
               479845
-            ]
+            ],
+            "cardmarketProductId": 695246
           },
           "finishes": [
             "nonfoil"
@@ -438,16 +438,16 @@
           }
         },
         {
-          "id": "ST05-003_c1801~zh-cn",
-          "uuid": "64ca67b1-d203-5507-890f-aa8ed77669b5",
+          "id": "ST05-003~ja",
+          "uuid": "3cf935cb-d5de-5ecf-a7af-26f28e914702",
           "versionId": "cf912156-c5e8-52de-88ca-91ae3eba7328",
           "illustrationId": "f4798404-d490-5a76-9441-237a4741c98b",
-          "language": "zh-cn",
+          "language": "ja",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722112ST05-003.png",
-          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-003.png",
+          "cardSet": "ONE PIECE FILM edition【ST-05】",
           "source": "bandai",
           "twinOf": "ST05-003",
           "finishes": [
@@ -472,16 +472,16 @@
           "isReprint": true
         },
         {
-          "id": "ST05-003~ja",
-          "uuid": "3cf935cb-d5de-5ecf-a7af-26f28e914702",
+          "id": "ST05-003_c1801~zh-cn",
+          "uuid": "64ca67b1-d203-5507-890f-aa8ed77669b5",
           "versionId": "cf912156-c5e8-52de-88ca-91ae3eba7328",
           "illustrationId": "f4798404-d490-5a76-9441-237a4741c98b",
-          "language": "ja",
+          "language": "zh-cn",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-003.png",
-          "cardSet": "ONE PIECE FILM edition【ST-05】",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722112ST05-003.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
           "source": "bandai",
           "twinOf": "ST05-003",
           "finishes": [
@@ -515,8 +515,8 @@
       "names": {
         "en": "Uta",
         "ja": "ウタ",
-        "ko": "우타",
-        "zh-cn": "乌塔"
+        "zh-cn": "乌塔",
+        "ko": "우타"
       },
       "category": "Character",
       "cost": 4,
@@ -538,11 +538,11 @@
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【ブロック時】ドン‼-1(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手のコスト5以下のキャラ1枚までを、レストにする。"
         },
-        "ko": {
-          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【블록 시】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 코스트 5 이하인 캐릭터를 1장까지 레스트로 한다."
-        },
         "zh-cn": {
           "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【阻挡时】咚!!-1（可以将我方场上指定数量的咚‼放回咚‼卡组）：将对方最多1张费用不高于5的角色转为休息状态。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【블록 시】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 코스트 5 이하인 캐릭터를 1장까지 레스트로 한다."
         }
       },
       "keywords": [
@@ -563,10 +563,10 @@
           "cardSet": "ONE PIECE FILM edition [ST-05]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 695247,
             "tcgplayerProductIds": [
               477317
-            ]
+            ],
+            "cardmarketProductId": 695247
           },
           "finishes": [
             "foil"
@@ -576,6 +576,82 @@
             "match": "image-only-candidate",
             "distance": 2
           }
+        },
+        {
+          "id": "ST05-004~tcg564140",
+          "uuid": "024567a1-0e49-5554-bfef-89807892c9fc",
+          "versionId": "d37fe04f-afe8-50d6-94c3-9ca4e30f8deb",
+          "illustrationId": "06be32e6-a67b-5212-baf8-ee1efd55b1f2",
+          "set": "P",
+          "rarity": "SR",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/564140_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              564140
+            ]
+          },
+          "tcgplayer": {
+            "name": "Uta - ST05-004 (Premium Card Collection -Uta-)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "retail_product",
+              "category": "retail"
+            }
+          ],
+          "isReprint": true,
+          "block": "1"
+        },
+        {
+          "id": "ST05-004~ja",
+          "uuid": "f930b9b5-ad3d-5844-9a59-cad420cd72d9",
+          "versionId": "4ae74466-cffe-5d8f-8507-59d9b7666ece",
+          "illustrationId": "fdd9b863-4f9e-5f6f-be05-dfb89849e44a",
+          "language": "ja",
+          "set": "ST05",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-004.png",
+          "cardSet": "ONE PIECE FILM edition【ST-05】",
+          "source": "bandai",
+          "twinOf": "ST05-004",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST05-004_p2~ja",
+          "uuid": "40f1b34f-61b3-5f84-b69f-50584840ff90",
+          "versionId": "e9ac6a53-e957-5190-82ee-25681d15bd49",
+          "illustrationId": "e849eeb8-2d45-52e8-b1d7-d0a7c51eb121",
+          "language": "ja",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-004_p2.png",
+          "cardSet": "プレミアムカードコレクション-ウタ-",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST05-004_r1~ja",
+          "uuid": "77f3f54a-5c25-534f-9de6-70679da9792a",
+          "versionId": "cfcc714f-c1ae-576a-9060-eac027974a1d",
+          "illustrationId": "c1aa73ed-0a69-51f5-b4a6-c18841204af4",
+          "language": "ja",
+          "set": "FAMILY",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-004_r1.png",
+          "cardSet": "ファミリーデッキセット",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST05-004_c1802~zh-cn",
@@ -609,51 +685,6 @@
           "isReprint": true
         },
         {
-          "id": "ST05-004_p2~ja",
-          "uuid": "40f1b34f-61b3-5f84-b69f-50584840ff90",
-          "versionId": "e9ac6a53-e957-5190-82ee-25681d15bd49",
-          "illustrationId": "e849eeb8-2d45-52e8-b1d7-d0a7c51eb121",
-          "language": "ja",
-          "set": "OTHER",
-          "rarity": "SR",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-004_p2.png",
-          "cardSet": "プレミアムカードコレクション-ウタ-",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST05-004_r1~ja",
-          "uuid": "77f3f54a-5c25-534f-9de6-70679da9792a",
-          "versionId": "cfcc714f-c1ae-576a-9060-eac027974a1d",
-          "illustrationId": "c1aa73ed-0a69-51f5-b4a6-c18841204af4",
-          "language": "ja",
-          "set": "FAMILY",
-          "rarity": "SR",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-004_r1.png",
-          "cardSet": "ファミリーデッキセット",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST05-004~ja",
-          "uuid": "f930b9b5-ad3d-5844-9a59-cad420cd72d9",
-          "versionId": "4ae74466-cffe-5d8f-8507-59d9b7666ece",
-          "illustrationId": "fdd9b863-4f9e-5f6f-be05-dfb89849e44a",
-          "language": "ja",
-          "set": "ST05",
-          "rarity": "SR",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-004.png",
-          "cardSet": "ONE PIECE FILM edition【ST-05】",
-          "source": "bandai",
-          "twinOf": "ST05-004",
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
           "id": "ST05-004~ko",
           "uuid": "a48ec41f-8754-5cce-acf8-4d60c1375970",
           "versionId": "4ae74466-cffe-5d8f-8507-59d9b7666ece",
@@ -669,37 +700,6 @@
           "finishes": [
             "foil"
           ]
-        },
-        {
-          "id": "ST05-004~tcg564140",
-          "uuid": "024567a1-0e49-5554-bfef-89807892c9fc",
-          "versionId": "d37fe04f-afe8-50d6-94c3-9ca4e30f8deb",
-          "illustrationId": "06be32e6-a67b-5212-baf8-ee1efd55b1f2",
-          "set": "P",
-          "rarity": "SR",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/564140_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              564140
-            ]
-          },
-          "tcgplayer": {
-            "name": "Uta - ST05-004 (Premium Card Collection -Uta-)",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "retail_product",
-              "category": "retail"
-            }
-          ],
-          "block": "1",
-          "isReprint": true
         }
       ]
     },
@@ -711,8 +711,8 @@
       "names": {
         "en": "Carina",
         "ja": "カリーナ",
-        "ko": "카리나",
-        "zh-cn": "卡丽娜"
+        "zh-cn": "卡丽娜",
+        "ko": "카리나"
       },
       "category": "Character",
       "cost": 2,
@@ -735,11 +735,11 @@
         "ja": {
           "effect": "【起動メイン】【ターン1回】このキャラをレストにする，自分の手札の特徴《FILM》を持つカード1枚をトラッシュに置くことができる：相手の場のドン‼の枚数が自分の場のドン‼の枚数より多い場合、ドン‼デッキからドン‼2枚をレストで追加する。"
         },
-        "ko": {
-          "effect": "【기동: 메인】【턴 1회】이 캐릭터를 레스트 하고, 자신의 패에서 《FILM》 특징을 가진 카드 1장을 트래시로 보낼 수 있다: 상대 필드의 두웅!! 수가 자신 필드의 두웅!! 수보다 많을 경우, 두웅!! 덱에서 두웅!!을 2장까지 레스트 상태로 추가한다."
-        },
         "zh-cn": {
           "effect": "【启动主要】【每回合1次】将此角色转为休息状态，可以将我方手牌中1张拥有《FILM》特征的卡牌放到废弃区：对方场上咚!!的张数多于我方场上咚!!的张数的场合，从咚!!卡组中追加2张休息状态的咚!!。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】이 캐릭터를 레스트 하고, 자신의 패에서 《FILM》 특징을 가진 카드 1장을 트래시로 보낼 수 있다: 상대 필드의 두웅!! 수가 자신 필드의 두웅!! 수보다 많을 경우, 두웅!! 덱에서 두웅!!을 2장까지 레스트 상태로 추가한다."
         }
       },
       "keywords": [
@@ -759,10 +759,10 @@
           "cardSet": "ONE PIECE FILM edition [ST-05]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 695248,
             "tcgplayerProductIds": [
               477318
-            ]
+            ],
+            "cardmarketProductId": 695248
           },
           "finishes": [
             "nonfoil"
@@ -774,16 +774,16 @@
           }
         },
         {
-          "id": "ST05-005_c1803~zh-cn",
-          "uuid": "958ded25-067f-5a69-9b14-71bd87f10d88",
+          "id": "ST05-005~ja",
+          "uuid": "61911559-22d5-598b-9ab7-3ca923031320",
           "versionId": "5fdfbe07-8ae6-5c5e-81de-1a09ad37280a",
           "illustrationId": "f5e86fb7-9aaa-585b-bb29-a8df196df34a",
-          "language": "zh-cn",
+          "language": "ja",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722113ST05-005.png",
-          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-005.png",
+          "cardSet": "ONE PIECE FILM edition【ST-05】",
           "source": "bandai",
           "twinOf": "ST05-005",
           "finishes": [
@@ -808,16 +808,16 @@
           "isReprint": true
         },
         {
-          "id": "ST05-005~ja",
-          "uuid": "61911559-22d5-598b-9ab7-3ca923031320",
+          "id": "ST05-005_c1803~zh-cn",
+          "uuid": "958ded25-067f-5a69-9b14-71bd87f10d88",
           "versionId": "5fdfbe07-8ae6-5c5e-81de-1a09ad37280a",
           "illustrationId": "f5e86fb7-9aaa-585b-bb29-a8df196df34a",
-          "language": "ja",
+          "language": "zh-cn",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-005.png",
-          "cardSet": "ONE PIECE FILM edition【ST-05】",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722113ST05-005.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
           "source": "bandai",
           "twinOf": "ST05-005",
           "finishes": [
@@ -851,8 +851,8 @@
       "names": {
         "en": "Gild Tesoro",
         "ja": "ギルド・テゾーロ",
-        "ko": "길드 테소로",
-        "zh-cn": "吉尔德·德索罗"
+        "zh-cn": "吉尔德·德索罗",
+        "ko": "길드 테소로"
       },
       "category": "Character",
       "cost": 5,
@@ -874,11 +874,11 @@
         "ja": {
           "effect": "【アタック時】ドン‼-2(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：カード2枚を引く。"
         },
-        "ko": {
-          "effect": "【어택 시】두웅!!-2(자신 필드의 두웅!!을 지정된 수 만큼 두웅!! 덱으로 되돌릴 수 있다): 카드를 2장 뽑는다."
-        },
         "zh-cn": {
           "effect": "【攻击时】咚!!-2（可以将我方场上指定数量的咚‼放回咚‼卡组）：抽取2张卡牌。"
+        },
+        "ko": {
+          "effect": "【어택 시】두웅!!-2(자신 필드의 두웅!!을 지정된 수 만큼 두웅!! 덱으로 되돌릴 수 있다): 카드를 2장 뽑는다."
         }
       },
       "keywords": [
@@ -898,10 +898,10 @@
           "cardSet": "ONE PIECE FILM edition [ST-05]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 695249,
             "tcgplayerProductIds": [
               477320
-            ]
+            ],
+            "cardmarketProductId": 695249
           },
           "finishes": [
             "nonfoil"
@@ -913,16 +913,16 @@
           }
         },
         {
-          "id": "ST05-006_c1804~zh-cn",
-          "uuid": "ea4c62fd-a8fd-5f85-8bdc-b0b92b5f14fa",
+          "id": "ST05-006~ja",
+          "uuid": "4e58c4f2-d967-53e4-82e6-94716cac7af2",
           "versionId": "2fca9634-20b0-5efe-8320-67857fd71853",
           "illustrationId": "29668939-fe72-5388-81b4-e451e08aafef",
-          "language": "zh-cn",
+          "language": "ja",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722113ST05-006.png",
-          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-006.png",
+          "cardSet": "ONE PIECE FILM edition【ST-05】",
           "source": "bandai",
           "twinOf": "ST05-006",
           "finishes": [
@@ -947,16 +947,16 @@
           "isReprint": true
         },
         {
-          "id": "ST05-006~ja",
-          "uuid": "4e58c4f2-d967-53e4-82e6-94716cac7af2",
+          "id": "ST05-006_c1804~zh-cn",
+          "uuid": "ea4c62fd-a8fd-5f85-8bdc-b0b92b5f14fa",
           "versionId": "2fca9634-20b0-5efe-8320-67857fd71853",
           "illustrationId": "29668939-fe72-5388-81b4-e451e08aafef",
-          "language": "ja",
+          "language": "zh-cn",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-006.png",
-          "cardSet": "ONE PIECE FILM edition【ST-05】",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722113ST05-006.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
           "source": "bandai",
           "twinOf": "ST05-006",
           "finishes": [
@@ -990,8 +990,8 @@
       "names": {
         "en": "Gordon",
         "ja": "ゴードン",
-        "ko": "고든",
-        "zh-cn": "哥顿"
+        "zh-cn": "哥顿",
+        "ko": "고든"
       },
       "category": "Character",
       "cost": 1,
@@ -1019,10 +1019,10 @@
           "cardSet": "ONE PIECE FILM edition [ST-05]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 695250,
             "tcgplayerProductIds": [
               479846
-            ]
+            ],
+            "cardmarketProductId": 695250
           },
           "finishes": [
             "nonfoil"
@@ -1034,16 +1034,16 @@
           }
         },
         {
-          "id": "ST05-007_c1805~zh-cn",
-          "uuid": "08ff5b80-ffe0-5a92-b634-6a1f310c7dfd",
+          "id": "ST05-007~ja",
+          "uuid": "911ace08-7246-54e4-95bd-894afbc40b5e",
           "versionId": "26000d04-36e9-5df5-825a-c68d321fa0e2",
           "illustrationId": "7b7975ba-b5fb-5501-9f85-83f5558633b2",
-          "language": "zh-cn",
+          "language": "ja",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722114ST05-007.png",
-          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-007.png",
+          "cardSet": "ONE PIECE FILM edition【ST-05】",
           "source": "bandai",
           "twinOf": "ST05-007",
           "finishes": [
@@ -1068,16 +1068,16 @@
           "isReprint": true
         },
         {
-          "id": "ST05-007~ja",
-          "uuid": "911ace08-7246-54e4-95bd-894afbc40b5e",
+          "id": "ST05-007_c1805~zh-cn",
+          "uuid": "08ff5b80-ffe0-5a92-b634-6a1f310c7dfd",
           "versionId": "26000d04-36e9-5df5-825a-c68d321fa0e2",
           "illustrationId": "7b7975ba-b5fb-5501-9f85-83f5558633b2",
-          "language": "ja",
+          "language": "zh-cn",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-007.png",
-          "cardSet": "ONE PIECE FILM edition【ST-05】",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722114ST05-007.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
           "source": "bandai",
           "twinOf": "ST05-007",
           "finishes": [
@@ -1111,8 +1111,8 @@
       "names": {
         "en": "Shiki",
         "ja": "シキ",
-        "ko": "시키",
-        "zh-cn": "西奇"
+        "zh-cn": "西奇",
+        "ko": "시키"
       },
       "category": "Character",
       "cost": 6,
@@ -1135,11 +1135,11 @@
         "ja": {
           "effect": "自分の場にドン‼が8枚以上ある場合、このキャラはバトルでKOされない。"
         },
-        "ko": {
-          "effect": "자신의 필드에 두웅!!이 8장 이상인 경우, 이 캐릭터는 배틀에서는 KO 당하지 않는다."
-        },
         "zh-cn": {
           "effect": "我方场上存在8张或更多咚!!的场合，此角色在战斗中不会被KO。"
+        },
+        "ko": {
+          "effect": "자신의 필드에 두웅!!이 8장 이상인 경우, 이 캐릭터는 배틀에서는 KO 당하지 않는다."
         }
       },
       "printings": [
@@ -1155,10 +1155,10 @@
           "cardSet": "ONE PIECE FILM edition [ST-05]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 695251,
             "tcgplayerProductIds": [
               477321
-            ]
+            ],
+            "cardmarketProductId": 695251
           },
           "finishes": [
             "nonfoil"
@@ -1168,74 +1168,6 @@
             "match": "image-only-candidate",
             "distance": 3
           }
-        },
-        {
-          "id": "ST05-008_c1806~zh-cn",
-          "uuid": "aae3b228-4fa5-5f7d-8091-3662e51ad7c9",
-          "versionId": "d8fc26e5-ae42-583b-a85e-c511957f2496",
-          "illustrationId": "e80cef3e-08d7-5157-941c-344dcacfad13",
-          "language": "zh-cn",
-          "set": "ST05",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722114ST05-008.png",
-          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
-          "source": "bandai",
-          "twinOf": "ST05-008",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST05-008_r1~ja",
-          "uuid": "9e2b03dc-2449-5190-ac49-12ea9b15e7a6",
-          "versionId": "cde49342-8770-5d03-b0d4-988623f67702",
-          "illustrationId": "d6fb8adc-bcc6-5d08-88bb-d45732db15a5",
-          "language": "ja",
-          "set": "FAMILY",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-008_r1.png",
-          "cardSet": "ファミリーデッキセット",
-          "source": "bandai",
-          "finishes": [
-            "nonfoil"
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST05-008~ja",
-          "uuid": "94853002-02e1-563a-9e3a-fb37ca28e4c3",
-          "versionId": "d8fc26e5-ae42-583b-a85e-c511957f2496",
-          "illustrationId": "e80cef3e-08d7-5157-941c-344dcacfad13",
-          "language": "ja",
-          "set": "ST05",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-008.png",
-          "cardSet": "ONE PIECE FILM edition【ST-05】",
-          "source": "bandai",
-          "twinOf": "ST05-008",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST05-008~ko",
-          "uuid": "f40f50dc-50f0-5bbb-ae36-8d24c455c89f",
-          "versionId": "d8fc26e5-ae42-583b-a85e-c511957f2496",
-          "illustrationId": "e80cef3e-08d7-5157-941c-344dcacfad13",
-          "language": "ko",
-          "set": "ST05",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202405171238208119",
-          "cardSet": "[STK-05] 스타트 덱 ONE PIECE FILM edition",
-          "source": "bandai",
-          "twinOf": "ST05-008",
-          "finishes": [
-            "nonfoil"
-          ]
         },
         {
           "id": "ST05-008~tcg510728",
@@ -1269,9 +1201,77 @@
               "category": "event"
             }
           ],
-          "block": "1",
           "stamp": "Championship",
+          "isReprint": true,
+          "block": "1"
+        },
+        {
+          "id": "ST05-008~ja",
+          "uuid": "94853002-02e1-563a-9e3a-fb37ca28e4c3",
+          "versionId": "d8fc26e5-ae42-583b-a85e-c511957f2496",
+          "illustrationId": "e80cef3e-08d7-5157-941c-344dcacfad13",
+          "language": "ja",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-008.png",
+          "cardSet": "ONE PIECE FILM edition【ST-05】",
+          "source": "bandai",
+          "twinOf": "ST05-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST05-008_r1~ja",
+          "uuid": "9e2b03dc-2449-5190-ac49-12ea9b15e7a6",
+          "versionId": "cde49342-8770-5d03-b0d4-988623f67702",
+          "illustrationId": "d6fb8adc-bcc6-5d08-88bb-d45732db15a5",
+          "language": "ja",
+          "set": "FAMILY",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-008_r1.png",
+          "cardSet": "ファミリーデッキセット",
+          "source": "bandai",
+          "finishes": [
+            "nonfoil"
+          ],
           "isReprint": true
+        },
+        {
+          "id": "ST05-008_c1806~zh-cn",
+          "uuid": "aae3b228-4fa5-5f7d-8091-3662e51ad7c9",
+          "versionId": "d8fc26e5-ae42-583b-a85e-c511957f2496",
+          "illustrationId": "e80cef3e-08d7-5157-941c-344dcacfad13",
+          "language": "zh-cn",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722114ST05-008.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "source": "bandai",
+          "twinOf": "ST05-008",
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST05-008~ko",
+          "uuid": "f40f50dc-50f0-5bbb-ae36-8d24c455c89f",
+          "versionId": "d8fc26e5-ae42-583b-a85e-c511957f2496",
+          "illustrationId": "e80cef3e-08d7-5157-941c-344dcacfad13",
+          "language": "ko",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202405171238208119",
+          "cardSet": "[STK-05] 스타트 덱 ONE PIECE FILM edition",
+          "source": "bandai",
+          "twinOf": "ST05-008",
+          "finishes": [
+            "nonfoil"
+          ]
         }
       ]
     },
@@ -1283,8 +1283,8 @@
       "names": {
         "en": "Scarlet",
         "ja": "スカーレット",
-        "ko": "스칼렛",
-        "zh-cn": "斯嘉丽"
+        "zh-cn": "斯嘉丽",
+        "ko": "스칼렛"
       },
       "category": "Character",
       "cost": 2,
@@ -1308,11 +1308,11 @@
         "ja": {
           "trigger": "【トリガー】このカードを登場させる。"
         },
-        "ko": {
-          "trigger": "이 카드를 등장 시킨다."
-        },
         "zh-cn": {
           "trigger": "【触发】此卡牌登场。"
+        },
+        "ko": {
+          "trigger": "이 카드를 등장 시킨다."
         }
       },
       "keywords": [
@@ -1331,10 +1331,10 @@
           "cardSet": "ONE PIECE FILM edition [ST-05]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 695252,
             "tcgplayerProductIds": [
               479847
-            ]
+            ],
+            "cardmarketProductId": 695252
           },
           "finishes": [
             "nonfoil"
@@ -1346,16 +1346,16 @@
           }
         },
         {
-          "id": "ST05-009_c1807~zh-cn",
-          "uuid": "5d2f18d6-a7ab-517e-bd77-ad7dbded2cdd",
+          "id": "ST05-009~ja",
+          "uuid": "9720f466-1ea3-5e58-bc64-e2c7a599f470",
           "versionId": "bdea964b-b260-5f0b-87d0-55e40af9df9a",
           "illustrationId": "95ea61bf-18d2-585c-a63b-aada0b3f14d7",
-          "language": "zh-cn",
+          "language": "ja",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722114ST05-009.png",
-          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-009.png",
+          "cardSet": "ONE PIECE FILM edition【ST-05】",
           "source": "bandai",
           "twinOf": "ST05-009",
           "finishes": [
@@ -1380,16 +1380,16 @@
           "isReprint": true
         },
         {
-          "id": "ST05-009~ja",
-          "uuid": "9720f466-1ea3-5e58-bc64-e2c7a599f470",
+          "id": "ST05-009_c1807~zh-cn",
+          "uuid": "5d2f18d6-a7ab-517e-bd77-ad7dbded2cdd",
           "versionId": "bdea964b-b260-5f0b-87d0-55e40af9df9a",
           "illustrationId": "95ea61bf-18d2-585c-a63b-aada0b3f14d7",
-          "language": "ja",
+          "language": "zh-cn",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-009.png",
-          "cardSet": "ONE PIECE FILM edition【ST-05】",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722114ST05-009.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
           "source": "bandai",
           "twinOf": "ST05-009",
           "finishes": [
@@ -1423,8 +1423,8 @@
       "names": {
         "en": "Zephyr",
         "ja": "ゼット",
-        "ko": "제트",
-        "zh-cn": "泽法"
+        "zh-cn": "泽法",
+        "ko": "제트"
       },
       "category": "Character",
       "cost": 7,
@@ -1446,11 +1446,11 @@
         "ja": {
           "effect": "このキャラが属性(打)を持つキャラとバトルする時、このキャラは、このターン中、パワー+3000。\n【起動メイン】【ターン1回】ドン‼-1(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：このキャラは、このターン中、パワー+2000。"
         },
-        "ko": {
-          "effect": "이 캐릭터가 <타격> 속성을 가진 캐릭터와 배틀 할 때, 이번 턴 동안, 이 캐릭터의 파워 +3000.\n【기동: 메인】【턴 1회】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 이번 턴 동안, 이 캐릭터의 파워 +2000."
-        },
         "zh-cn": {
           "effect": "当此角色与拥有属性(打)的角色战斗时，本回合中，此角色力量+3000。\n【启动主要】【每回合1次】咚!!-1（可以将我方场上指定数量的咚‼放回咚‼卡组）：本回合中，此角色力量+2000。"
+        },
+        "ko": {
+          "effect": "이 캐릭터가 <타격> 속성을 가진 캐릭터와 배틀 할 때, 이번 턴 동안, 이 캐릭터의 파워 +3000.\n【기동: 메인】【턴 1회】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 이번 턴 동안, 이 캐릭터의 파워 +2000."
         }
       },
       "keywords": [
@@ -1471,10 +1471,10 @@
           "cardSet": "ONE PIECE FILM edition [ST-05]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 695253,
             "tcgplayerProductIds": [
               477323
-            ]
+            ],
+            "cardmarketProductId": 695253
           },
           "finishes": [
             "nonfoil"
@@ -1486,16 +1486,16 @@
           }
         },
         {
-          "id": "ST05-010_c1808~zh-cn",
-          "uuid": "33183468-ced0-5aba-90ca-f3fe5393b8ca",
+          "id": "ST05-010~ja",
+          "uuid": "8fc5048f-1d0e-5285-93ba-9a881dc4904e",
           "versionId": "829a2647-c434-59c4-bf03-7590d5878972",
           "illustrationId": "a2699ac3-6a3d-5e93-8c2e-fe099d3ee913",
-          "language": "zh-cn",
+          "language": "ja",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722115ST05-010.png",
-          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-010.png",
+          "cardSet": "ONE PIECE FILM edition【ST-05】",
           "source": "bandai",
           "twinOf": "ST05-010",
           "finishes": [
@@ -1520,16 +1520,16 @@
           "isReprint": true
         },
         {
-          "id": "ST05-010~ja",
-          "uuid": "8fc5048f-1d0e-5285-93ba-9a881dc4904e",
+          "id": "ST05-010_c1808~zh-cn",
+          "uuid": "33183468-ced0-5aba-90ca-f3fe5393b8ca",
           "versionId": "829a2647-c434-59c4-bf03-7590d5878972",
           "illustrationId": "a2699ac3-6a3d-5e93-8c2e-fe099d3ee913",
-          "language": "ja",
+          "language": "zh-cn",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-010.png",
-          "cardSet": "ONE PIECE FILM edition【ST-05】",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722115ST05-010.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
           "source": "bandai",
           "twinOf": "ST05-010",
           "finishes": [
@@ -1563,8 +1563,8 @@
       "names": {
         "en": "Douglas Bullet",
         "ja": "ダグラス・バレット",
-        "ko": "더글라스 불릿",
-        "zh-cn": "道格拉斯·巴雷特"
+        "zh-cn": "道格拉斯·巴雷特",
+        "ko": "더글라스 불릿"
       },
       "category": "Character",
       "cost": 8,
@@ -1586,11 +1586,11 @@
         "ja": {
           "effect": "【起動メイン】【ターン1回】ドン‼-4(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手のコスト6以下のキャラ2枚までを、レストにする。その後、このキャラは、このターン中、【ダブルアタック】を得る。\n(このカードが与えるダメージは2になる)"
         },
-        "ko": {
-          "effect": "【기동: 메인】【턴 1회】두웅!!-4(자신 필드의 두웅!!을 지정된 수 만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 코스트 6 이하인 캐릭터를 2장까지 레스트로 한다. 그 후, 이번 턴 동안, 이 캐릭터는 【더블 어택】을 얻는다.\n(이 카드가 주는 대미지는 2가 된다)"
-        },
         "zh-cn": {
           "effect": "【启动主要】【每回合1次】咚!!-4（可以将我方场上指定数量的咚‼放回咚‼卡组）：将对方最多2张费用不高于6的角色转为休息状态，且本回合中，此角色获得【双重攻击】效果。\n（此卡牌给予的伤害变为2）"
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】두웅!!-4(자신 필드의 두웅!!을 지정된 수 만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 코스트 6 이하인 캐릭터를 2장까지 레스트로 한다. 그 후, 이번 턴 동안, 이 캐릭터는 【더블 어택】을 얻는다.\n(이 카드가 주는 대미지는 2가 된다)"
         }
       },
       "keywords": [
@@ -1612,10 +1612,10 @@
           "cardSet": "ONE PIECE FILM edition [ST-05]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 695254,
             "tcgplayerProductIds": [
               477324
-            ]
+            ],
+            "cardmarketProductId": 695254
           },
           "finishes": [
             "foil"
@@ -1627,16 +1627,16 @@
           }
         },
         {
-          "id": "ST05-011_c1809~zh-cn",
-          "uuid": "d9f9bbbd-00d4-5981-ac64-ee35fa228dfb",
+          "id": "ST05-011~ja",
+          "uuid": "5c40ea7a-c1b7-5f1d-90bc-8e352e2aac36",
           "versionId": "20ed2915-36e4-5ab1-a59b-8aefe33401d2",
           "illustrationId": "c34d2a0c-cbbf-5e5d-9c5e-79b1ffd0dbb3",
-          "language": "zh-cn",
+          "language": "ja",
           "set": "ST05",
           "rarity": "SR",
           "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722115ST05-011.png",
-          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-011.png",
+          "cardSet": "ONE PIECE FILM edition【ST-05】",
           "source": "bandai",
           "twinOf": "ST05-011",
           "finishes": [
@@ -1658,16 +1658,16 @@
           "isReprint": true
         },
         {
-          "id": "ST05-011~ja",
-          "uuid": "5c40ea7a-c1b7-5f1d-90bc-8e352e2aac36",
+          "id": "ST05-011_c1809~zh-cn",
+          "uuid": "d9f9bbbd-00d4-5981-ac64-ee35fa228dfb",
           "versionId": "20ed2915-36e4-5ab1-a59b-8aefe33401d2",
           "illustrationId": "c34d2a0c-cbbf-5e5d-9c5e-79b1ffd0dbb3",
-          "language": "ja",
+          "language": "zh-cn",
           "set": "ST05",
           "rarity": "SR",
           "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-011.png",
-          "cardSet": "ONE PIECE FILM edition【ST-05】",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722115ST05-011.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
           "source": "bandai",
           "twinOf": "ST05-011",
           "finishes": [
@@ -1701,8 +1701,8 @@
       "names": {
         "en": "Baccarat",
         "ja": "バカラ",
-        "ko": "바카라",
-        "zh-cn": "芭卡拉"
+        "zh-cn": "芭卡拉",
+        "ko": "바카라"
       },
       "category": "Character",
       "cost": 3,
@@ -1731,10 +1731,10 @@
           "cardSet": "ONE PIECE FILM edition [ST-05]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 695255,
             "tcgplayerProductIds": [
               479848
-            ]
+            ],
+            "cardmarketProductId": 695255
           },
           "finishes": [
             "nonfoil"
@@ -1746,16 +1746,16 @@
           }
         },
         {
-          "id": "ST05-012_c1810~zh-cn",
-          "uuid": "bb4a5635-1d8d-52fc-bd84-391000f7afbc",
+          "id": "ST05-012~ja",
+          "uuid": "4817f2b3-8fb2-5958-bf9e-29a6c3a3eb25",
           "versionId": "b0bf3da0-5d2e-5446-9b81-803bda4b7bd1",
           "illustrationId": "4254ffa2-fe05-5054-8998-9be789985244",
-          "language": "zh-cn",
+          "language": "ja",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722115ST05-012.png",
-          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-012.png",
+          "cardSet": "ONE PIECE FILM edition【ST-05】",
           "source": "bandai",
           "twinOf": "ST05-012",
           "finishes": [
@@ -1780,16 +1780,16 @@
           "isReprint": true
         },
         {
-          "id": "ST05-012~ja",
-          "uuid": "4817f2b3-8fb2-5958-bf9e-29a6c3a3eb25",
+          "id": "ST05-012_c1810~zh-cn",
+          "uuid": "bb4a5635-1d8d-52fc-bd84-391000f7afbc",
           "versionId": "b0bf3da0-5d2e-5446-9b81-803bda4b7bd1",
           "illustrationId": "4254ffa2-fe05-5054-8998-9be789985244",
-          "language": "ja",
+          "language": "zh-cn",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-012.png",
-          "cardSet": "ONE PIECE FILM edition【ST-05】",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722115ST05-012.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
           "source": "bandai",
           "twinOf": "ST05-012",
           "finishes": [
@@ -1823,8 +1823,8 @@
       "names": {
         "en": "Bins",
         "ja": "ビンズ",
-        "ko": "빈즈",
-        "zh-cn": "宾斯"
+        "zh-cn": "宾斯",
+        "ko": "빈즈"
       },
       "category": "Character",
       "cost": 4,
@@ -1853,10 +1853,10 @@
           "cardSet": "ONE PIECE FILM edition [ST-05]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 695256,
             "tcgplayerProductIds": [
               479849
-            ]
+            ],
+            "cardmarketProductId": 695256
           },
           "finishes": [
             "nonfoil"
@@ -1868,16 +1868,16 @@
           }
         },
         {
-          "id": "ST05-013_c1811~zh-cn",
-          "uuid": "41891e0c-35df-5974-99f2-34f0a899a17b",
+          "id": "ST05-013~ja",
+          "uuid": "196138dd-bac8-54f4-8715-ab27eb8077f5",
           "versionId": "d40ce672-24a5-59f9-87e6-c42be851204e",
           "illustrationId": "e0d78f0d-82e8-5d4a-b76c-e0b2322abed0",
-          "language": "zh-cn",
+          "language": "ja",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722116ST05-013.png",
-          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-013.png",
+          "cardSet": "ONE PIECE FILM edition【ST-05】",
           "source": "bandai",
           "twinOf": "ST05-013",
           "finishes": [
@@ -1902,16 +1902,16 @@
           "isReprint": true
         },
         {
-          "id": "ST05-013~ja",
-          "uuid": "196138dd-bac8-54f4-8715-ab27eb8077f5",
+          "id": "ST05-013_c1811~zh-cn",
+          "uuid": "41891e0c-35df-5974-99f2-34f0a899a17b",
           "versionId": "d40ce672-24a5-59f9-87e6-c42be851204e",
           "illustrationId": "e0d78f0d-82e8-5d4a-b76c-e0b2322abed0",
-          "language": "ja",
+          "language": "zh-cn",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-013.png",
-          "cardSet": "ONE PIECE FILM edition【ST-05】",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722116ST05-013.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
           "source": "bandai",
           "twinOf": "ST05-013",
           "finishes": [
@@ -1945,8 +1945,8 @@
       "names": {
         "en": "Buena Festa",
         "ja": "ブエナ・フェスタ",
-        "ko": "부에나 페스타",
-        "zh-cn": "布埃纳·费斯塔"
+        "zh-cn": "布埃纳·费斯塔",
+        "ko": "부에나 페스타"
       },
       "category": "Character",
       "cost": 1,
@@ -1968,11 +1968,11 @@
         "ja": {
           "effect": "【登場時】自分のデッキの上から5枚を見て、「ブエナ・フェスタ」以外の特徴《FILM》を持つカード1枚までを公開し、手札に加える。その後、残りを好きな順番でデッキの下に置く。"
         },
-        "ko": {
-          "effect": "【등장 시】자신의 덱 위에서 5장을 보고, 「부에나 페스타」이외의 《FILM》 특징을 가진 카드를 1장까지 공개하고 패에 더한다. 그 후, 남은 카드를 원하는 순서대로 덱 맨 아래로 되돌린다."
-        },
         "zh-cn": {
           "effect": "【登场时】确认我方卡组最上方的5张卡牌，公开其中最多1张“布埃纳・费斯塔”以外拥有《FILM》特征的卡牌并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 덱 위에서 5장을 보고, 「부에나 페스타」이외의 《FILM》 특징을 가진 카드를 1장까지 공개하고 패에 더한다. 그 후, 남은 카드를 원하는 순서대로 덱 맨 아래로 되돌린다."
         }
       },
       "keywords": [
@@ -1991,10 +1991,10 @@
           "cardSet": "ONE PIECE FILM edition [ST-05]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 695257,
             "tcgplayerProductIds": [
               477325
-            ]
+            ],
+            "cardmarketProductId": 695257
           },
           "finishes": [
             "nonfoil"
@@ -2004,37 +2004,6 @@
             "match": "image-only-candidate",
             "distance": 6
           }
-        },
-        {
-          "id": "ST05-014_c1812~zh-cn",
-          "uuid": "ee6c13da-ce68-5de0-957c-91a0669c372d",
-          "versionId": "a186230c-0ee7-518b-8b31-786859444d40",
-          "illustrationId": "9f798d81-ac41-565a-bd07-e6ea2f5bf57f",
-          "language": "zh-cn",
-          "set": "ST05",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722116ST05-014.png",
-          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
-          "source": "bandai",
-          "twinOf": "ST05-014",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST05-014_c2887~zh-cn",
-          "uuid": "735475ca-e343-5885-a363-1ed0a2950ce2",
-          "versionId": "0d2fb4e0-0995-5115-9789-480d35166427",
-          "illustrationId": "3ad861b8-27fc-5130-a4e6-64c297ece1dc",
-          "language": "zh-cn",
-          "set": "OTHER",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1709193877076ST05-014.png",
-          "cardSet": "豪华卡牌收藏 精选套装 Vol.1",
-          "source": "bandai",
-          "isReprint": true
         },
         {
           "id": "ST05-014_p1",
@@ -2048,7 +2017,6 @@
           "cardSet": "Premium Card Collection -Best Selection-",
           "source": "bandai",
           "artist": "ASAKI KURODA",
-          "isReprint": true,
           "identifiers": {
             "tcgplayerProductIds": [
               546675
@@ -2067,6 +2035,24 @@
               "type": "retail_product",
               "category": "retail"
             }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST05-014~ja",
+          "uuid": "6ff8fe8c-0fc1-5930-a4fa-f9ba381e6ef7",
+          "versionId": "a186230c-0ee7-518b-8b31-786859444d40",
+          "illustrationId": "9f798d81-ac41-565a-bd07-e6ea2f5bf57f",
+          "language": "ja",
+          "set": "ST05",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-014.png",
+          "cardSet": "ONE PIECE FILM edition【ST-05】",
+          "source": "bandai",
+          "twinOf": "ST05-014",
+          "finishes": [
+            "nonfoil"
           ]
         },
         {
@@ -2101,21 +2087,35 @@
           "isReprint": true
         },
         {
-          "id": "ST05-014~ja",
-          "uuid": "6ff8fe8c-0fc1-5930-a4fa-f9ba381e6ef7",
+          "id": "ST05-014_c1812~zh-cn",
+          "uuid": "ee6c13da-ce68-5de0-957c-91a0669c372d",
           "versionId": "a186230c-0ee7-518b-8b31-786859444d40",
           "illustrationId": "9f798d81-ac41-565a-bd07-e6ea2f5bf57f",
-          "language": "ja",
+          "language": "zh-cn",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-014.png",
-          "cardSet": "ONE PIECE FILM edition【ST-05】",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722116ST05-014.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
           "source": "bandai",
           "twinOf": "ST05-014",
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST05-014_c2887~zh-cn",
+          "uuid": "735475ca-e343-5885-a363-1ed0a2950ce2",
+          "versionId": "0d2fb4e0-0995-5115-9789-480d35166427",
+          "illustrationId": "3ad861b8-27fc-5130-a4e6-64c297ece1dc",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1709193877076ST05-014.png",
+          "cardSet": "豪华卡牌收藏 精选套装 Vol.1",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST05-014~ko",
@@ -2144,8 +2144,8 @@
       "names": {
         "en": "Dr. Indigo",
         "ja": "Dr.インディゴ",
-        "ko": "Dr. 인디고",
-        "zh-cn": "Dr.安迪戈"
+        "zh-cn": "Dr.安迪戈",
+        "ko": "Dr. 인디고"
       },
       "category": "Character",
       "cost": 2,
@@ -2175,10 +2175,10 @@
           "cardSet": "ONE PIECE FILM edition [ST-05]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 695258,
             "tcgplayerProductIds": [
               479850
-            ]
+            ],
+            "cardmarketProductId": 695258
           },
           "finishes": [
             "nonfoil"
@@ -2190,16 +2190,16 @@
           }
         },
         {
-          "id": "ST05-015_c1813~zh-cn",
-          "uuid": "cdeeacf1-9f50-5889-8dea-6d30a3dbe358",
+          "id": "ST05-015~ja",
+          "uuid": "1b7b4d37-15ec-58ff-aed6-368e287d851b",
           "versionId": "dca1bf12-8842-56c5-9352-0440e4b47073",
           "illustrationId": "e5304756-0b93-526f-bbeb-ec52102408e2",
-          "language": "zh-cn",
+          "language": "ja",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722116ST05-015.png",
-          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-015.png",
+          "cardSet": "ONE PIECE FILM edition【ST-05】",
           "source": "bandai",
           "twinOf": "ST05-015",
           "finishes": [
@@ -2224,16 +2224,16 @@
           "isReprint": true
         },
         {
-          "id": "ST05-015~ja",
-          "uuid": "1b7b4d37-15ec-58ff-aed6-368e287d851b",
+          "id": "ST05-015_c1813~zh-cn",
+          "uuid": "cdeeacf1-9f50-5889-8dea-6d30a3dbe358",
           "versionId": "dca1bf12-8842-56c5-9352-0440e4b47073",
           "illustrationId": "e5304756-0b93-526f-bbeb-ec52102408e2",
-          "language": "ja",
+          "language": "zh-cn",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-015.png",
-          "cardSet": "ONE PIECE FILM edition【ST-05】",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722116ST05-015.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
           "source": "bandai",
           "twinOf": "ST05-015",
           "finishes": [
@@ -2267,8 +2267,8 @@
       "names": {
         "en": "Lion's Threat Imperial Earth Bind",
         "ja": "獅子威し御所地巻き",
-        "ko": "사자의 위협 회오리 흙",
-        "zh-cn": "狮子威\"御所地卷\""
+        "zh-cn": "狮子威\"御所地卷\"",
+        "ko": "사자의 위협 회오리 흙"
       },
       "category": "Event",
       "cost": 3,
@@ -2288,13 +2288,13 @@
           "effect": "【メイン】ドン‼-2(自分の場のドン‼を指定の数ドン‼デッキに戻すことができる)：相手のコスト5以下のキャラ1枚までを、KOする。",
           "trigger": "【トリガー】ドン‼デッキからドン‼1枚までをアクティブで追加する。"
         },
-        "ko": {
-          "effect": "【메인】두웅!!-2(자신 필드의 두웅!!을 지정된 수 만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 코스트 5 이하인 캐릭터를 1장까지 KO 시킨다.",
-          "trigger": "두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다."
-        },
         "zh-cn": {
           "effect": "【主要】咚!!-2（可以将我方场上指定数量的咚‼放回咚‼卡组）：将对方最多1张费用不高于5的角色KO。",
           "trigger": "【触发】从咚!!卡组中追加最多1张活跃状态的咚!!。"
+        },
+        "ko": {
+          "effect": "【메인】두웅!!-2(자신 필드의 두웅!!을 지정된 수 만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 코스트 5 이하인 캐릭터를 1장까지 KO 시킨다.",
+          "trigger": "두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다."
         }
       },
       "keywords": [
@@ -2315,10 +2315,10 @@
           "cardSet": "ONE PIECE FILM edition [ST-05]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 695259,
             "tcgplayerProductIds": [
               479851
-            ]
+            ],
+            "cardmarketProductId": 695259
           },
           "finishes": [
             "nonfoil"
@@ -2330,16 +2330,16 @@
           }
         },
         {
-          "id": "ST05-016_c1814~zh-cn",
-          "uuid": "2c055e77-2565-54ac-b470-421b5513820b",
+          "id": "ST05-016~ja",
+          "uuid": "db3eb9b4-beef-5a27-92c0-c2465a5e6591",
           "versionId": "7c4ce56f-d91c-53f5-b6b1-0e4a08d4057f",
           "illustrationId": "43b4c216-c3a4-5116-aca5-15b0ebd2866f",
-          "language": "zh-cn",
+          "language": "ja",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722117ST05-016.png",
-          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-016.png",
+          "cardSet": "ONE PIECE FILM edition【ST-05】",
           "source": "bandai",
           "twinOf": "ST05-016",
           "finishes": [
@@ -2364,16 +2364,16 @@
           "isReprint": true
         },
         {
-          "id": "ST05-016~ja",
-          "uuid": "db3eb9b4-beef-5a27-92c0-c2465a5e6591",
+          "id": "ST05-016_c1814~zh-cn",
+          "uuid": "2c055e77-2565-54ac-b470-421b5513820b",
           "versionId": "7c4ce56f-d91c-53f5-b6b1-0e4a08d4057f",
           "illustrationId": "43b4c216-c3a4-5116-aca5-15b0ebd2866f",
-          "language": "ja",
+          "language": "zh-cn",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-016.png",
-          "cardSet": "ONE PIECE FILM edition【ST-05】",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722117ST05-016.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
           "source": "bandai",
           "twinOf": "ST05-016",
           "finishes": [
@@ -2407,8 +2407,8 @@
       "names": {
         "en": "Union Armada",
         "ja": "鎧合体",
-        "ko": "유니온 아르마다",
-        "zh-cn": "铠甲合体"
+        "zh-cn": "铠甲合体",
+        "ko": "유니온 아르마다"
       },
       "category": "Event",
       "cost": 2,
@@ -2428,13 +2428,13 @@
           "effect": "【カウンター】自分の特徴《FILM》を持つ、リーダーかキャラ1枚までを、このバトル中、パワー+4000。そのカードがキャラの場合、そのキャラは、このターン中、KOされない。",
           "trigger": "【トリガー】ドン‼デッキからドン‼1枚までをアクティブで追加する。"
         },
-        "ko": {
-          "effect": "【카운터】이번 배틀 중, 자신의 《FILM》 특징을 가진 리더 또는 캐릭터 1장까지의 파워 +4000. 그 카드가 캐릭터인 경우, 이번 턴 동안 그 캐릭터는 KO 당하지 않는다.",
-          "trigger": "두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다."
-        },
         "zh-cn": {
           "effect": "【反击】本次战斗中，我方最多1张拥有《FILM》特征的领袖或角色力量+4000，且该卡牌为角色的场合，本回合中，该角色不会被KO",
           "trigger": "【触发】从咚!!卡组中追加最多1张活跃状态的咚!!。"
+        },
+        "ko": {
+          "effect": "【카운터】이번 배틀 중, 자신의 《FILM》 특징을 가진 리더 또는 캐릭터 1장까지의 파워 +4000. 그 카드가 캐릭터인 경우, 이번 턴 동안 그 캐릭터는 KO 당하지 않는다.",
+          "trigger": "두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다."
         }
       },
       "keywords": [
@@ -2454,10 +2454,10 @@
           "cardSet": "ONE PIECE FILM edition [ST-05]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 695260,
             "tcgplayerProductIds": [
               477326
-            ]
+            ],
+            "cardmarketProductId": 695260
           },
           "finishes": [
             "nonfoil"
@@ -2469,16 +2469,16 @@
           }
         },
         {
-          "id": "ST05-017_c1815~zh-cn",
-          "uuid": "c1c7ef8b-ef42-51b7-937f-39e36f25026d",
+          "id": "ST05-017~ja",
+          "uuid": "cc439653-2883-5b90-ac9c-bda9c8629939",
           "versionId": "e7ed2e00-8065-5fda-ba63-baa17d8c12b9",
           "illustrationId": "63f356a6-8a2d-52c1-9b40-55f90d8bb2d4",
-          "language": "zh-cn",
+          "language": "ja",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722117ST05-017.png",
-          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-017.png",
+          "cardSet": "ONE PIECE FILM edition【ST-05】",
           "source": "bandai",
           "twinOf": "ST05-017",
           "finishes": [
@@ -2503,16 +2503,16 @@
           "isReprint": true
         },
         {
-          "id": "ST05-017~ja",
-          "uuid": "cc439653-2883-5b90-ac9c-bda9c8629939",
+          "id": "ST05-017_c1815~zh-cn",
+          "uuid": "c1c7ef8b-ef42-51b7-937f-39e36f25026d",
           "versionId": "e7ed2e00-8065-5fda-ba63-baa17d8c12b9",
           "illustrationId": "63f356a6-8a2d-52c1-9b40-55f90d8bb2d4",
-          "language": "ja",
+          "language": "zh-cn",
           "set": "ST05",
           "rarity": "C",
           "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST05-017.png",
-          "cardSet": "ONE PIECE FILM edition【ST-05】",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1670310722117ST05-017.png",
+          "cardSet": "基本卡组 ONE PIECE FILM edition【STC-05】",
           "source": "bandai",
           "twinOf": "ST05-017",
           "finishes": [

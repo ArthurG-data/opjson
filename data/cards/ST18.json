@@ -9,8 +9,8 @@
         "en": "Uso-Hachi",
         "ja": "ウソ八",
         "fr": "Usohachi",
-        "ko": "우소하치",
-        "zh-cn": "撒谎八"
+        "zh-cn": "撒谎八",
+        "ko": "우소하치"
       },
       "category": "Character",
       "cost": 3,
@@ -35,11 +35,11 @@
         "fr": {
           "effect": "[Jouée] Si vous avez 8 cartes DON!! ou plus sur votre terrain, épuisez jusqu'à 1 Personnage adverse ayant un coût de 5 ou moins."
         },
-        "ko": {
-          "effect": "【등장 시】자신 필드의 두웅!!이 8장 이상인 경우, 상대의 코스트 5 이하인 캐릭터를 1장까지 레스트로 한다."
-        },
         "zh-cn": {
           "effect": "【登场时】我方场上存在8张或更多咚!!的场合，将对方最多1张费用不高于5的角色转为休息状态。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신 필드의 두웅!!이 8장 이상인 경우, 상대의 코스트 5 이하인 캐릭터를 1장까지 레스트로 한다."
         }
       },
       "keywords": [
@@ -57,13 +57,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-001.png",
           "cardSet": "-Purple Monkey.D.Luffy- [ST-18]",
           "source": "bandai",
+          "artist": "Yasushi Yamaguchi",
           "identifiers": {
-            "cardmarketProductId": 794660,
             "tcgplayerProductIds": [
               581031
-            ]
+            ],
+            "cardmarketProductId": 794660
           },
-          "artist": "Yasushi Yamaguchi",
           "finishes": [
             "nonfoil"
           ],
@@ -72,6 +72,362 @@
             "match": "image-only-candidate",
             "distance": 8
           }
+        },
+        {
+          "id": "ST18-001_p1",
+          "uuid": "aea6c8c1-cb01-5d1e-aa1d-cd5b25e6b547",
+          "versionId": "09e1e715-9aab-55b4-a5a1-7352be2317b0",
+          "illustrationId": "547462bc-7eed-5e4d-8824-4a77bdbe0dc6",
+          "set": "OP10",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-001_p1.png",
+          "cardSet": "-ROYAL BLOOD- [OP-10]",
+          "source": "bandai",
+          "artist": "Hashimoto Q",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              617177
+            ],
+            "cardmarketProductId": 817150
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Uso-Hachi (SP)",
+            "match": "image-only-candidate",
+            "distance": 2
+          },
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST18-001_p2",
+          "uuid": "d92d60bb-0031-51c8-a5b5-5346abd1cc87",
+          "versionId": "c81d9cfa-9142-535c-8a43-7aa7be6b6037",
+          "illustrationId": "f16fc531-be03-5beb-b303-61fb6ce23269",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-001_p2.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Yasushi Yamaguchi",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656032
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Uso-Hachi (Pirate Foil)",
+            "match": "image+name",
+            "distance": 8
+          },
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "artOf": "ST18-001",
+          "isReprint": true
+        },
+        {
+          "id": "ST18-001_p3",
+          "uuid": "22bda047-749b-51e9-bc1f-8b29311a7139",
+          "versionId": "ffee7468-00b1-5a4d-b296-8a3391c03f6f",
+          "illustrationId": "7ddb0ec7-338a-5cc5-a6bb-d643337bd209",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-001_p3.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Misa Matoki",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656031
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Uso-Hachi (Alternate Art)",
+            "match": "image",
+            "distance": 2
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST18-001_r1",
+          "uuid": "a171d03a-c2ab-57b4-9eaf-85c5ed340d10",
+          "versionId": "fed5c5b6-2abe-5b00-9c2d-9d020d892056",
+          "illustrationId": "f16fc531-be03-5beb-b303-61fb6ce23269",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-001_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Yasushi Yamaguchi",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656030
+            ]
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "tcgplayer": {
+            "name": "Uso-Hachi (Reprint)",
+            "match": "image+name",
+            "distance": 2
+          },
+          "treatments": [
+            "reprint"
+          ],
+          "artOf": "ST18-001",
+          "isReprint": true
+        },
+        {
+          "id": "ST18-001~ja",
+          "uuid": "d99acb15-be3c-5ad1-af3b-a8f5a70e772a",
+          "versionId": "279c9754-e27e-5d22-918a-0b70150a4389",
+          "illustrationId": "f16fc531-be03-5beb-b303-61fb6ce23269",
+          "language": "ja",
+          "set": "ST18",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-001.png",
+          "cardSet": "スタートデッキ 紫 モンキー・D・ルフィ【ST-18】",
+          "source": "bandai",
+          "twinOf": "ST18-001",
+          "finishes": [
+            "nonfoil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802115
+          },
+          "artist": "Yasushi Yamaguchi"
+        },
+        {
+          "id": "ST18-001_p1~ja",
+          "uuid": "717b4b9f-a843-5774-8a0d-50620aa6fe9a",
+          "versionId": "09e1e715-9aab-55b4-a5a1-7352be2317b0",
+          "illustrationId": "547462bc-7eed-5e4d-8824-4a77bdbe0dc6",
+          "language": "ja",
+          "set": "OP10",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-001_p1.png",
+          "cardSet": "ブースターパック 王族の血統【OP-10】",
+          "source": "bandai",
+          "twinOf": "ST18-001_p1",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802343
+          },
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST18-001_p2~ja",
+          "uuid": "faaa5499-cc82-56ed-aa96-7906d29a353f",
+          "versionId": "c81d9cfa-9142-535c-8a43-7aa7be6b6037",
+          "illustrationId": "f16fc531-be03-5beb-b303-61fb6ce23269",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-001_p2.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST18-001_p2",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Yasushi Yamaguchi",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST18-001_p3~ja",
+          "uuid": "a47be6ac-5273-5c4d-a94f-6a2df126bf11",
+          "versionId": "ffee7468-00b1-5a4d-b296-8a3391c03f6f",
+          "illustrationId": "7ddb0ec7-338a-5cc5-a6bb-d643337bd209",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-001_p3.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST18-001_p3",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Misa Matoki",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST18-001_r1~ja",
+          "uuid": "2704ddeb-87f7-51be-a57b-c319848baecc",
+          "versionId": "fed5c5b6-2abe-5b00-9c2d-9d020d892056",
+          "illustrationId": "f16fc531-be03-5beb-b303-61fb6ce23269",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-001_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST18-001_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Yasushi Yamaguchi",
+          "isReprint": true
+        },
+        {
+          "id": "ST18-001~fr",
+          "uuid": "03df1633-c358-5458-9c3b-af9759ffccac",
+          "versionId": "279c9754-e27e-5d22-918a-0b70150a4389",
+          "illustrationId": "f16fc531-be03-5beb-b303-61fb6ce23269",
+          "language": "fr",
+          "set": "ST18",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-001.webp",
+          "cardSet": "-VIOLET Monkey D. Luffy- [ST-18]",
+          "source": "bandai",
+          "twinOf": "ST18-001",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Yasushi Yamaguchi"
+        },
+        {
+          "id": "ST18-001_p1~fr",
+          "uuid": "b2fb054c-6996-518b-ac58-6264bf0ac0ca",
+          "versionId": "09e1e715-9aab-55b4-a5a1-7352be2317b0",
+          "illustrationId": "547462bc-7eed-5e4d-8824-4a77bdbe0dc6",
+          "language": "fr",
+          "set": "OP10",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-001_p1.webp",
+          "cardSet": "-SANG ROYAL- [OP-10]",
+          "source": "bandai",
+          "twinOf": "ST18-001_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST18-001_p2~fr",
+          "uuid": "01941ae7-16e9-55e5-bae5-c012a2237778",
+          "versionId": "c81d9cfa-9142-535c-8a43-7aa7be6b6037",
+          "illustrationId": "f16fc531-be03-5beb-b303-61fb6ce23269",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-001_p2.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST18-001_p2",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Yasushi Yamaguchi",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST18-001_p3~fr",
+          "uuid": "e7528ebf-16e9-5219-a67a-4dc9b5e9d963",
+          "versionId": "ffee7468-00b1-5a4d-b296-8a3391c03f6f",
+          "illustrationId": "7ddb0ec7-338a-5cc5-a6bb-d643337bd209",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-001_p3.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST18-001_p3",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Misa Matoki",
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST18-001_r1~fr",
+          "uuid": "0c27fa03-2475-51bf-a3ab-e6162cad4ccf",
+          "versionId": "fed5c5b6-2abe-5b00-9c2d-9d020d892056",
+          "illustrationId": "f16fc531-be03-5beb-b303-61fb6ce23269",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-001_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST18-001_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Yasushi Yamaguchi",
+          "isReprint": true
         },
         {
           "id": "ST18-001_c4109~zh-cn",
@@ -99,15 +455,15 @@
           "image": "https://source.windoent.com/OnePiecePc/Picture/1735798276561ST18-005_01.png",
           "cardSet": "补充包 王之血脉【OPC-10】",
           "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
           "treatments": [
             "sp"
           ],
           "hasParallelStar": true,
           "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
+          "isReprint": true
         },
         {
           "id": "ST18-001_c5215~zh-cn",
@@ -152,87 +508,17 @@
           "isReprint": true
         },
         {
-          "id": "ST18-001_p1",
-          "uuid": "aea6c8c1-cb01-5d1e-aa1d-cd5b25e6b547",
-          "versionId": "09e1e715-9aab-55b4-a5a1-7352be2317b0",
-          "illustrationId": "547462bc-7eed-5e4d-8824-4a77bdbe0dc6",
-          "set": "OP10",
-          "rarity": "SP",
+          "id": "ST18-001~ko",
+          "uuid": "f962fc71-ee06-57a7-9f55-0e410cdd79e7",
+          "versionId": "7a61c279-8afa-549f-bbed-5f623e4f6b45",
+          "illustrationId": "747ac808-3c8d-530f-81ed-46caa45ba926",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
           "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-001_p1.png",
-          "cardSet": "-ROYAL BLOOD- [OP-10]",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102430_1b3372e8ca",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
           "source": "bandai",
-          "identifiers": {
-            "cardmarketProductId": 817150,
-            "tcgplayerProductIds": [
-              617177
-            ]
-          },
-          "artist": "Hashimoto Q",
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Uso-Hachi (SP)",
-            "match": "image-only-candidate",
-            "distance": 2
-          },
-          "treatments": [
-            "sp"
-          ]
-        },
-        {
-          "id": "ST18-001_p1~fr",
-          "uuid": "b2fb054c-6996-518b-ac58-6264bf0ac0ca",
-          "versionId": "09e1e715-9aab-55b4-a5a1-7352be2317b0",
-          "illustrationId": "547462bc-7eed-5e4d-8824-4a77bdbe0dc6",
-          "language": "fr",
-          "set": "OP10",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-001_p1.webp",
-          "cardSet": "-SANG ROYAL- [OP-10]",
-          "source": "bandai",
-          "twinOf": "ST18-001_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Hashimoto Q",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST18-001_p1~ja",
-          "uuid": "717b4b9f-a843-5774-8a0d-50620aa6fe9a",
-          "versionId": "09e1e715-9aab-55b4-a5a1-7352be2317b0",
-          "illustrationId": "547462bc-7eed-5e4d-8824-4a77bdbe0dc6",
-          "language": "ja",
-          "set": "OP10",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-001_p1.png",
-          "cardSet": "ブースターパック 王族の血統【OP-10】",
-          "source": "bandai",
-          "twinOf": "ST18-001_p1",
-          "finishes": [
-            "foil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 802343
-          },
-          "artist": "Hashimoto Q",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
           "isReprint": true
         },
         {
@@ -258,292 +544,6 @@
           "hasParallelStar": true,
           "isFullArt": true,
           "isReprint": true
-        },
-        {
-          "id": "ST18-001_p2",
-          "uuid": "d92d60bb-0031-51c8-a5b5-5346abd1cc87",
-          "versionId": "c81d9cfa-9142-535c-8a43-7aa7be6b6037",
-          "illustrationId": "f16fc531-be03-5beb-b303-61fb6ce23269",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-001_p2.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "Yasushi Yamaguchi",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656032
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Uso-Hachi (Pirate Foil)",
-            "match": "image+name",
-            "distance": 8
-          },
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "artOf": "ST18-001"
-        },
-        {
-          "id": "ST18-001_p2~fr",
-          "uuid": "01941ae7-16e9-55e5-bae5-c012a2237778",
-          "versionId": "c81d9cfa-9142-535c-8a43-7aa7be6b6037",
-          "illustrationId": "f16fc531-be03-5beb-b303-61fb6ce23269",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-001_p2.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST18-001_p2",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Yasushi Yamaguchi",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST18-001_p2~ja",
-          "uuid": "faaa5499-cc82-56ed-aa96-7906d29a353f",
-          "versionId": "c81d9cfa-9142-535c-8a43-7aa7be6b6037",
-          "illustrationId": "f16fc531-be03-5beb-b303-61fb6ce23269",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-001_p2.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST18-001_p2",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Yasushi Yamaguchi",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST18-001_p3",
-          "uuid": "22bda047-749b-51e9-bc1f-8b29311a7139",
-          "versionId": "ffee7468-00b1-5a4d-b296-8a3391c03f6f",
-          "illustrationId": "7ddb0ec7-338a-5cc5-a6bb-d643337bd209",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-001_p3.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "Misa Matoki",
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656031
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Uso-Hachi (Alternate Art)",
-            "match": "image",
-            "distance": 2
-          },
-          "treatments": [
-            "alternate_art"
-          ]
-        },
-        {
-          "id": "ST18-001_p3~fr",
-          "uuid": "e7528ebf-16e9-5219-a67a-4dc9b5e9d963",
-          "versionId": "ffee7468-00b1-5a4d-b296-8a3391c03f6f",
-          "illustrationId": "7ddb0ec7-338a-5cc5-a6bb-d643337bd209",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-001_p3.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST18-001_p3",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Misa Matoki",
-          "treatments": [
-            "alternate_art"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST18-001_p3~ja",
-          "uuid": "a47be6ac-5273-5c4d-a94f-6a2df126bf11",
-          "versionId": "ffee7468-00b1-5a4d-b296-8a3391c03f6f",
-          "illustrationId": "7ddb0ec7-338a-5cc5-a6bb-d643337bd209",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-001_p3.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST18-001_p3",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Misa Matoki",
-          "treatments": [
-            "alternate_art"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST18-001_r1",
-          "uuid": "a171d03a-c2ab-57b4-9eaf-85c5ed340d10",
-          "versionId": "fed5c5b6-2abe-5b00-9c2d-9d020d892056",
-          "illustrationId": "f16fc531-be03-5beb-b303-61fb6ce23269",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-001_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "Yasushi Yamaguchi",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656030
-            ]
-          },
-          "finishes": [
-            "nonfoil"
-          ],
-          "tcgplayer": {
-            "name": "Uso-Hachi (Reprint)",
-            "match": "image+name",
-            "distance": 2
-          },
-          "treatments": [
-            "reprint"
-          ],
-          "artOf": "ST18-001"
-        },
-        {
-          "id": "ST18-001_r1~fr",
-          "uuid": "0c27fa03-2475-51bf-a3ab-e6162cad4ccf",
-          "versionId": "fed5c5b6-2abe-5b00-9c2d-9d020d892056",
-          "illustrationId": "f16fc531-be03-5beb-b303-61fb6ce23269",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-001_r1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST18-001_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Yasushi Yamaguchi",
-          "isReprint": true
-        },
-        {
-          "id": "ST18-001_r1~ja",
-          "uuid": "2704ddeb-87f7-51be-a57b-c319848baecc",
-          "versionId": "fed5c5b6-2abe-5b00-9c2d-9d020d892056",
-          "illustrationId": "f16fc531-be03-5beb-b303-61fb6ce23269",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-001_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST18-001_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Yasushi Yamaguchi",
-          "isReprint": true
-        },
-        {
-          "id": "ST18-001~fr",
-          "uuid": "03df1633-c358-5458-9c3b-af9759ffccac",
-          "versionId": "279c9754-e27e-5d22-918a-0b70150a4389",
-          "illustrationId": "f16fc531-be03-5beb-b303-61fb6ce23269",
-          "language": "fr",
-          "set": "ST18",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-001.webp",
-          "cardSet": "-VIOLET Monkey D. Luffy- [ST-18]",
-          "source": "bandai",
-          "twinOf": "ST18-001",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Yasushi Yamaguchi"
-        },
-        {
-          "id": "ST18-001~ja",
-          "uuid": "d99acb15-be3c-5ad1-af3b-a8f5a70e772a",
-          "versionId": "279c9754-e27e-5d22-918a-0b70150a4389",
-          "illustrationId": "f16fc531-be03-5beb-b303-61fb6ce23269",
-          "language": "ja",
-          "set": "ST18",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-001.png",
-          "cardSet": "スタートデッキ 紫 モンキー・D・ルフィ【ST-18】",
-          "source": "bandai",
-          "twinOf": "ST18-001",
-          "finishes": [
-            "nonfoil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 802115
-          },
-          "artist": "Yasushi Yamaguchi"
-        },
-        {
-          "id": "ST18-001~ko",
-          "uuid": "f962fc71-ee06-57a7-9f55-0e410cdd79e7",
-          "versionId": "7a61c279-8afa-549f-bbed-5f623e4f6b45",
-          "illustrationId": "747ac808-3c8d-530f-81ed-46caa45ba926",
-          "language": "ko",
-          "set": "P",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102430_1b3372e8ca",
-          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai",
-          "isReprint": true
         }
       ]
     },
@@ -556,8 +556,8 @@
         "en": "O-Nami",
         "ja": "おナミ",
         "fr": "O-Nami",
-        "ko": "오나미",
-        "zh-cn": "阿奈美"
+        "zh-cn": "阿奈美",
+        "ko": "오나미"
       },
       "category": "Character",
       "cost": 4,
@@ -582,11 +582,11 @@
         "fr": {
           "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Jouée] Si vous avez 8 cartes DON!! ou plus sur votre terrain, défaussez 1 carte de votre main et piochez 2 cartes."
         },
-        "ko": {
-          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【등장 시】자신 필드의 두웅!!이 8장 이상인 경우, 자신의 패 1장을 버리고 카드를 2장 뽑는다."
-        },
         "zh-cn": {
           "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】我方场上存在8张或更多咚!!的场合，丢弃我方的1张手牌，抽取2张卡牌。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【등장 시】자신 필드의 두웅!!이 8장 이상인 경우, 자신의 패 1장을 버리고 카드를 2장 뽑는다."
         }
       },
       "keywords": [
@@ -605,13 +605,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-002.png",
           "cardSet": "-Purple Monkey.D.Luffy- [ST-18]",
           "source": "bandai",
+          "artist": "Nekobayashi",
           "identifiers": {
-            "cardmarketProductId": 794661,
             "tcgplayerProductIds": [
               581032
-            ]
+            ],
+            "cardmarketProductId": 794661
           },
-          "artist": "Nekobayashi",
           "finishes": [
             "nonfoil"
           ],
@@ -620,6 +620,256 @@
             "match": "image-only-candidate",
             "distance": 1
           }
+        },
+        {
+          "id": "ST18-002_p1",
+          "uuid": "d8d09de2-128e-5b57-8c9b-d31a525b0441",
+          "versionId": "3d9a575e-6a91-5444-9db8-4f89a143a6b6",
+          "illustrationId": "736347c0-4778-59c2-9b65-25180183142c",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-002_p1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Nekobayashi",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656028
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "O-Nami (Pirate Foil)",
+            "match": "image",
+            "distance": 3
+          },
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "artOf": "ST18-002",
+          "isReprint": true
+        },
+        {
+          "id": "ST18-002_p2",
+          "uuid": "baa3740e-e5f8-54b4-a347-d7b7d1edc802",
+          "versionId": "a2812a14-5687-5551-81a6-ddc6b2e28062",
+          "illustrationId": "b33c646a-5954-5eaf-a51b-be3f9f9e5597",
+          "set": "P",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-002_p2.png",
+          "cardSet": "ONE PIECE HEROINES CAMPAIGN Dash Pack",
+          "source": "bandai",
+          "artist": "Naruse Uroko",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              675748
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "O-Nami - ST18-002 (Dash Pack)",
+            "match": "image-other-set",
+            "distance": 3
+          },
+          "promoTypes": [
+            {
+              "type": "retail_product",
+              "category": "retail"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST18-002_r1",
+          "uuid": "38d1706d-c90b-5d7a-b0ac-a84069d1fe78",
+          "versionId": "99adc68f-676b-54a8-959f-2cb337ab48c8",
+          "illustrationId": "736347c0-4778-59c2-9b65-25180183142c",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-002_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Nekobayashi",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656023
+            ]
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "tcgplayer": {
+            "name": "O-Nami (Reprint)",
+            "match": "image",
+            "distance": 2
+          },
+          "treatments": [
+            "reprint"
+          ],
+          "artOf": "ST18-002",
+          "isReprint": true
+        },
+        {
+          "id": "ST18-002~ja",
+          "uuid": "bb305751-dcbb-574b-9f95-1fd14514628f",
+          "versionId": "196fc232-58b0-5a94-b9ca-4b6fe3c29cda",
+          "illustrationId": "736347c0-4778-59c2-9b65-25180183142c",
+          "language": "ja",
+          "set": "ST18",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-002.png",
+          "cardSet": "スタートデッキ 紫 モンキー・D・ルフィ【ST-18】",
+          "source": "bandai",
+          "twinOf": "ST18-002",
+          "finishes": [
+            "nonfoil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802116
+          },
+          "artist": "Nekobayashi"
+        },
+        {
+          "id": "ST18-002_p1~ja",
+          "uuid": "585a8ef7-ca33-51ad-8eb0-764ee381d708",
+          "versionId": "4996506a-767d-5d0a-9112-e9d5f7119102",
+          "illustrationId": "e6a499f3-2344-5db4-a40c-94f8b392306e",
+          "language": "ja",
+          "set": "P",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-002_p1.png",
+          "cardSet": "8パックバトル 2025年優勝記念品",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST18-002_p2~ja",
+          "uuid": "2f9f1053-33b4-54dc-b199-446da6c5e045",
+          "versionId": "e8cd90a1-c648-5488-a022-76a58dd005fa",
+          "illustrationId": "651d55b4-f748-5a3d-beb6-53cb5eac3607",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-002_p2.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST18-002_r1~ja",
+          "uuid": "896d0b1c-940f-5be9-a8a2-a01ca41963ae",
+          "versionId": "99adc68f-676b-54a8-959f-2cb337ab48c8",
+          "illustrationId": "736347c0-4778-59c2-9b65-25180183142c",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-002_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST18-002_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Nekobayashi",
+          "isReprint": true
+        },
+        {
+          "id": "ST18-002~fr",
+          "uuid": "feaca5ff-89f8-53c8-a856-48eaaf6d3018",
+          "versionId": "196fc232-58b0-5a94-b9ca-4b6fe3c29cda",
+          "illustrationId": "736347c0-4778-59c2-9b65-25180183142c",
+          "language": "fr",
+          "set": "ST18",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-002.webp",
+          "cardSet": "-VIOLET Monkey D. Luffy- [ST-18]",
+          "source": "bandai",
+          "twinOf": "ST18-002",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Nekobayashi"
+        },
+        {
+          "id": "ST18-002_p1~fr",
+          "uuid": "f7e9c635-c78d-5596-803a-22aa34f1c183",
+          "versionId": "3d9a575e-6a91-5444-9db8-4f89a143a6b6",
+          "illustrationId": "736347c0-4778-59c2-9b65-25180183142c",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-002_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST18-002_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Nekobayashi",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST18-002_p2~fr",
+          "uuid": "7360f91f-60a7-58ff-980a-12387fd102d3",
+          "versionId": "a2812a14-5687-5551-81a6-ddc6b2e28062",
+          "illustrationId": "b33c646a-5954-5eaf-a51b-be3f9f9e5597",
+          "language": "fr",
+          "set": "P",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-002_p2.webp",
+          "cardSet": "DASH PACK ONE PIECE HEROINES CAMPAIGN",
+          "source": "bandai",
+          "twinOf": "ST18-002_p2",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Naruse Uroko",
+          "isReprint": true
+        },
+        {
+          "id": "ST18-002_r1~fr",
+          "uuid": "eed0f460-7eef-5dd0-910a-e2f58055c082",
+          "versionId": "99adc68f-676b-54a8-959f-2cb337ab48c8",
+          "illustrationId": "736347c0-4778-59c2-9b65-25180183142c",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-002_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST18-002_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Nekobayashi",
+          "isReprint": true
         },
         {
           "id": "ST18-002_c4110~zh-cn",
@@ -678,75 +928,16 @@
           "isReprint": true
         },
         {
-          "id": "ST18-002_p1",
-          "uuid": "d8d09de2-128e-5b57-8c9b-d31a525b0441",
-          "versionId": "3d9a575e-6a91-5444-9db8-4f89a143a6b6",
-          "illustrationId": "736347c0-4778-59c2-9b65-25180183142c",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-002_p1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "Nekobayashi",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656028
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "O-Nami (Pirate Foil)",
-            "match": "image",
-            "distance": 3
-          },
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "artOf": "ST18-002"
-        },
-        {
-          "id": "ST18-002_p1~fr",
-          "uuid": "f7e9c635-c78d-5596-803a-22aa34f1c183",
-          "versionId": "3d9a575e-6a91-5444-9db8-4f89a143a6b6",
-          "illustrationId": "736347c0-4778-59c2-9b65-25180183142c",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-002_p1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST18-002_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Nekobayashi",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST18-002_p1~ja",
-          "uuid": "585a8ef7-ca33-51ad-8eb0-764ee381d708",
-          "versionId": "4996506a-767d-5d0a-9112-e9d5f7119102",
-          "illustrationId": "e6a499f3-2344-5db4-a40c-94f8b392306e",
-          "language": "ja",
+          "id": "ST18-002~ko",
+          "uuid": "a0f9c679-95f2-5609-911e-f2865a0ff49b",
+          "versionId": "6734380c-f4e2-562b-86f6-25d7b72091f6",
+          "illustrationId": "b1a6b1e5-f9c2-5381-9cfd-2be6f196f43d",
+          "language": "ko",
           "set": "P",
           "rarity": "C",
           "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-002_p1.png",
-          "cardSet": "8パックバトル 2025年優勝記念品",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102448_98cb5ff779",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
           "source": "bandai",
           "isReprint": true
         },
@@ -763,197 +954,6 @@
           "cardSet": "【프로모션】 발매기념대회 우승 기념품",
           "source": "bandai",
           "isReprint": true
-        },
-        {
-          "id": "ST18-002_p2",
-          "uuid": "baa3740e-e5f8-54b4-a347-d7b7d1edc802",
-          "versionId": "a2812a14-5687-5551-81a6-ddc6b2e28062",
-          "illustrationId": "b33c646a-5954-5eaf-a51b-be3f9f9e5597",
-          "set": "P",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-002_p2.png",
-          "cardSet": "ONE PIECE HEROINES CAMPAIGN Dash Pack",
-          "source": "bandai",
-          "artist": "Naruse Uroko",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              675748
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "O-Nami - ST18-002 (Dash Pack)",
-            "match": "image-other-set",
-            "distance": 3
-          },
-          "promoTypes": [
-            {
-              "type": "retail_product",
-              "category": "retail"
-            }
-          ]
-        },
-        {
-          "id": "ST18-002_p2~fr",
-          "uuid": "7360f91f-60a7-58ff-980a-12387fd102d3",
-          "versionId": "a2812a14-5687-5551-81a6-ddc6b2e28062",
-          "illustrationId": "b33c646a-5954-5eaf-a51b-be3f9f9e5597",
-          "language": "fr",
-          "set": "P",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-002_p2.webp",
-          "cardSet": "DASH PACK ONE PIECE HEROINES CAMPAIGN",
-          "source": "bandai",
-          "twinOf": "ST18-002_p2",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Naruse Uroko",
-          "isReprint": true
-        },
-        {
-          "id": "ST18-002_p2~ja",
-          "uuid": "2f9f1053-33b4-54dc-b199-446da6c5e045",
-          "versionId": "e8cd90a1-c648-5488-a022-76a58dd005fa",
-          "illustrationId": "651d55b4-f748-5a3d-beb6-53cb5eac3607",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-002_p2.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST18-002_r1",
-          "uuid": "38d1706d-c90b-5d7a-b0ac-a84069d1fe78",
-          "versionId": "99adc68f-676b-54a8-959f-2cb337ab48c8",
-          "illustrationId": "736347c0-4778-59c2-9b65-25180183142c",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-002_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "Nekobayashi",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656023
-            ]
-          },
-          "finishes": [
-            "nonfoil"
-          ],
-          "tcgplayer": {
-            "name": "O-Nami (Reprint)",
-            "match": "image",
-            "distance": 2
-          },
-          "treatments": [
-            "reprint"
-          ],
-          "artOf": "ST18-002"
-        },
-        {
-          "id": "ST18-002_r1~fr",
-          "uuid": "eed0f460-7eef-5dd0-910a-e2f58055c082",
-          "versionId": "99adc68f-676b-54a8-959f-2cb337ab48c8",
-          "illustrationId": "736347c0-4778-59c2-9b65-25180183142c",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-002_r1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST18-002_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Nekobayashi",
-          "isReprint": true
-        },
-        {
-          "id": "ST18-002_r1~ja",
-          "uuid": "896d0b1c-940f-5be9-a8a2-a01ca41963ae",
-          "versionId": "99adc68f-676b-54a8-959f-2cb337ab48c8",
-          "illustrationId": "736347c0-4778-59c2-9b65-25180183142c",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-002_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST18-002_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Nekobayashi",
-          "isReprint": true
-        },
-        {
-          "id": "ST18-002~fr",
-          "uuid": "feaca5ff-89f8-53c8-a856-48eaaf6d3018",
-          "versionId": "196fc232-58b0-5a94-b9ca-4b6fe3c29cda",
-          "illustrationId": "736347c0-4778-59c2-9b65-25180183142c",
-          "language": "fr",
-          "set": "ST18",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-002.webp",
-          "cardSet": "-VIOLET Monkey D. Luffy- [ST-18]",
-          "source": "bandai",
-          "twinOf": "ST18-002",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Nekobayashi"
-        },
-        {
-          "id": "ST18-002~ja",
-          "uuid": "bb305751-dcbb-574b-9f95-1fd14514628f",
-          "versionId": "196fc232-58b0-5a94-b9ca-4b6fe3c29cda",
-          "illustrationId": "736347c0-4778-59c2-9b65-25180183142c",
-          "language": "ja",
-          "set": "ST18",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-002.png",
-          "cardSet": "スタートデッキ 紫 モンキー・D・ルフィ【ST-18】",
-          "source": "bandai",
-          "twinOf": "ST18-002",
-          "finishes": [
-            "nonfoil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 802116
-          },
-          "artist": "Nekobayashi"
-        },
-        {
-          "id": "ST18-002~ko",
-          "uuid": "a0f9c679-95f2-5609-911e-f2865a0ff49b",
-          "versionId": "6734380c-f4e2-562b-86f6-25d7b72091f6",
-          "illustrationId": "b1a6b1e5-f9c2-5381-9cfd-2be6f196f43d",
-          "language": "ko",
-          "set": "P",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102448_98cb5ff779",
-          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai",
-          "isReprint": true
         }
       ]
     },
@@ -966,8 +966,8 @@
         "en": "San-Gorou",
         "ja": "サン五郎",
         "fr": "Sangoro",
-        "ko": "상고로",
-        "zh-cn": "山五郎"
+        "zh-cn": "山五郎",
+        "ko": "상고로"
       },
       "category": "Character",
       "cost": 5,
@@ -992,11 +992,11 @@
         "fr": {
           "effect": "[En attaquant] [Une fois par tour] Si vous avez 8 cartes DON!! ou plus sur votre terrain, piochez 1 carte."
         },
-        "ko": {
-          "effect": "【어택 시】【턴 1회】자신의 필드의 두웅!!이 8장 이상인 경우, 카드를 1장 뽑는다."
-        },
         "zh-cn": {
           "effect": "【攻击时】【每回合1次】我方场上存在8张或更多咚!!的场合，抽取1张卡牌。"
+        },
+        "ko": {
+          "effect": "【어택 시】【턴 1회】자신의 필드의 두웅!!이 8장 이상인 경우, 카드를 1장 뽑는다."
         }
       },
       "keywords": [
@@ -1015,13 +1015,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-003.png",
           "cardSet": "-Purple Monkey.D.Luffy- [ST-18]",
           "source": "bandai",
+          "artist": "Koushi Rokushiro",
           "identifiers": {
-            "cardmarketProductId": 794662,
             "tcgplayerProductIds": [
               581033
-            ]
+            ],
+            "cardmarketProductId": 794662
           },
-          "artist": "Koushi Rokushiro",
           "finishes": [
             "nonfoil"
           ],
@@ -1030,6 +1030,224 @@
             "match": "image-only-candidate",
             "distance": 0
           }
+        },
+        {
+          "id": "ST18-003_p1",
+          "uuid": "f4e9fd04-231b-53b0-8a1e-3ba685ae3a54",
+          "versionId": "f47625d4-dfa4-5881-b722-59e42c0c055f",
+          "illustrationId": "600cc195-24fa-53f6-a3da-59514f9d7e2b",
+          "set": "P",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-003_p1.png",
+          "cardSet": "Treasure Cup February 2025",
+          "source": "bandai",
+          "artist": "Koushi Rokushiro",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              615308
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "San-Gorou (Treasure Cup 2025)",
+            "match": "image",
+            "distance": 1
+          },
+          "promoTypes": [
+            {
+              "type": "treasure_cup",
+              "category": "championship"
+            }
+          ],
+          "stamp": "Treasure Cup",
+          "isReprint": true
+        },
+        {
+          "id": "ST18-003_p2",
+          "uuid": "aa6d88ef-9db5-5c71-b3be-404e26df8448",
+          "versionId": "b6b3c844-1d3f-59b8-91a4-d201302ec04f",
+          "illustrationId": "83315e6f-25aa-5b7a-99ef-72a1f0803839",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-003_p2.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Koushi Rokushiro",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656017
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "San-Gorou (Pirate Foil)",
+            "match": "image+name",
+            "distance": 2
+          },
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "artOf": "ST18-003",
+          "isReprint": true
+        },
+        {
+          "id": "ST18-003_r1",
+          "uuid": "c775e09a-9088-57c2-b1a7-766cc1afd715",
+          "versionId": "e7d9c494-18cf-5338-be68-957ebb463ed6",
+          "illustrationId": "83315e6f-25aa-5b7a-99ef-72a1f0803839",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-003_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Koushi Rokushiro",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656015
+            ]
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "tcgplayer": {
+            "name": "San-Gorou (Reprint)",
+            "match": "image+name",
+            "distance": 2
+          },
+          "treatments": [
+            "reprint"
+          ],
+          "artOf": "ST18-003",
+          "isReprint": true
+        },
+        {
+          "id": "ST18-003~ja",
+          "uuid": "cabe05c8-ec7c-5f8e-abbe-e390204074fa",
+          "versionId": "18fb8bc3-3f47-54cc-aa20-27b956abdf4a",
+          "illustrationId": "83315e6f-25aa-5b7a-99ef-72a1f0803839",
+          "language": "ja",
+          "set": "ST18",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-003.png",
+          "cardSet": "スタートデッキ 紫 モンキー・D・ルフィ【ST-18】",
+          "source": "bandai",
+          "twinOf": "ST18-003",
+          "finishes": [
+            "nonfoil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802117
+          },
+          "artist": "Koushi Rokushiro"
+        },
+        {
+          "id": "ST18-003_p1~ja",
+          "uuid": "5e737c0d-4f4a-5f74-a19e-af5a5e1b31ac",
+          "versionId": "b6b3c844-1d3f-59b8-91a4-d201302ec04f",
+          "illustrationId": "83315e6f-25aa-5b7a-99ef-72a1f0803839",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-003_p1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST18-003_p2",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Koushi Rokushiro",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST18-003_r1~ja",
+          "uuid": "fd368d06-f942-507a-9371-edff3387542c",
+          "versionId": "e7d9c494-18cf-5338-be68-957ebb463ed6",
+          "illustrationId": "83315e6f-25aa-5b7a-99ef-72a1f0803839",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-003_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST18-003_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Koushi Rokushiro",
+          "isReprint": true
+        },
+        {
+          "id": "ST18-003~fr",
+          "uuid": "c9634c57-d688-5c0d-9a85-4c56f713e9b7",
+          "versionId": "18fb8bc3-3f47-54cc-aa20-27b956abdf4a",
+          "illustrationId": "83315e6f-25aa-5b7a-99ef-72a1f0803839",
+          "language": "fr",
+          "set": "ST18",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-003.webp",
+          "cardSet": "-VIOLET Monkey D. Luffy- [ST-18]",
+          "source": "bandai",
+          "twinOf": "ST18-003",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Koushi Rokushiro"
+        },
+        {
+          "id": "ST18-003_p1~fr",
+          "uuid": "b0e227a0-a3bd-5d1a-8a0a-8a5085d298f8",
+          "versionId": "5085fffe-5ce9-5c18-a9ff-9d4cf866dbc4",
+          "illustrationId": "995e3ad4-0f69-50be-9df6-b23e65ff7c20",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-003_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST18-003_r1~fr",
+          "uuid": "bb9e38fe-1345-5ef9-8d83-8c57ebfc4ffc",
+          "versionId": "e7d9c494-18cf-5338-be68-957ebb463ed6",
+          "illustrationId": "83315e6f-25aa-5b7a-99ef-72a1f0803839",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-003_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST18-003_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Koushi Rokushiro",
+          "isReprint": true
         },
         {
           "id": "ST18-003_c4111~zh-cn",
@@ -1074,224 +1292,6 @@
           "isReprint": true
         },
         {
-          "id": "ST18-003_p1",
-          "uuid": "f4e9fd04-231b-53b0-8a1e-3ba685ae3a54",
-          "versionId": "f47625d4-dfa4-5881-b722-59e42c0c055f",
-          "illustrationId": "600cc195-24fa-53f6-a3da-59514f9d7e2b",
-          "set": "P",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-003_p1.png",
-          "cardSet": "Treasure Cup February 2025",
-          "source": "bandai",
-          "artist": "Koushi Rokushiro",
-          "stamp": "Treasure Cup",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              615308
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "San-Gorou (Treasure Cup 2025)",
-            "match": "image",
-            "distance": 1
-          },
-          "promoTypes": [
-            {
-              "type": "treasure_cup",
-              "category": "championship"
-            }
-          ]
-        },
-        {
-          "id": "ST18-003_p1~fr",
-          "uuid": "b0e227a0-a3bd-5d1a-8a0a-8a5085d298f8",
-          "versionId": "5085fffe-5ce9-5c18-a9ff-9d4cf866dbc4",
-          "illustrationId": "995e3ad4-0f69-50be-9df6-b23e65ff7c20",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-003_p1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST18-003_p1~ja",
-          "uuid": "5e737c0d-4f4a-5f74-a19e-af5a5e1b31ac",
-          "versionId": "b6b3c844-1d3f-59b8-91a4-d201302ec04f",
-          "illustrationId": "83315e6f-25aa-5b7a-99ef-72a1f0803839",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-003_p1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST18-003_p2",
-          "artist": "Koushi Rokushiro",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "finishes": [
-            "foil"
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST18-003_p2",
-          "uuid": "aa6d88ef-9db5-5c71-b3be-404e26df8448",
-          "versionId": "b6b3c844-1d3f-59b8-91a4-d201302ec04f",
-          "illustrationId": "83315e6f-25aa-5b7a-99ef-72a1f0803839",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-003_p2.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "Koushi Rokushiro",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656017
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "San-Gorou (Pirate Foil)",
-            "match": "image+name",
-            "distance": 2
-          },
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "artOf": "ST18-003"
-        },
-        {
-          "id": "ST18-003_r1",
-          "uuid": "c775e09a-9088-57c2-b1a7-766cc1afd715",
-          "versionId": "e7d9c494-18cf-5338-be68-957ebb463ed6",
-          "illustrationId": "83315e6f-25aa-5b7a-99ef-72a1f0803839",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-003_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "Koushi Rokushiro",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656015
-            ]
-          },
-          "finishes": [
-            "nonfoil"
-          ],
-          "tcgplayer": {
-            "name": "San-Gorou (Reprint)",
-            "match": "image+name",
-            "distance": 2
-          },
-          "treatments": [
-            "reprint"
-          ],
-          "artOf": "ST18-003"
-        },
-        {
-          "id": "ST18-003_r1~fr",
-          "uuid": "bb9e38fe-1345-5ef9-8d83-8c57ebfc4ffc",
-          "versionId": "e7d9c494-18cf-5338-be68-957ebb463ed6",
-          "illustrationId": "83315e6f-25aa-5b7a-99ef-72a1f0803839",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-003_r1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST18-003_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Koushi Rokushiro",
-          "isReprint": true
-        },
-        {
-          "id": "ST18-003_r1~ja",
-          "uuid": "fd368d06-f942-507a-9371-edff3387542c",
-          "versionId": "e7d9c494-18cf-5338-be68-957ebb463ed6",
-          "illustrationId": "83315e6f-25aa-5b7a-99ef-72a1f0803839",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-003_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST18-003_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Koushi Rokushiro",
-          "isReprint": true
-        },
-        {
-          "id": "ST18-003~fr",
-          "uuid": "c9634c57-d688-5c0d-9a85-4c56f713e9b7",
-          "versionId": "18fb8bc3-3f47-54cc-aa20-27b956abdf4a",
-          "illustrationId": "83315e6f-25aa-5b7a-99ef-72a1f0803839",
-          "language": "fr",
-          "set": "ST18",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-003.webp",
-          "cardSet": "-VIOLET Monkey D. Luffy- [ST-18]",
-          "source": "bandai",
-          "twinOf": "ST18-003",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Koushi Rokushiro"
-        },
-        {
-          "id": "ST18-003~ja",
-          "uuid": "cabe05c8-ec7c-5f8e-abbe-e390204074fa",
-          "versionId": "18fb8bc3-3f47-54cc-aa20-27b956abdf4a",
-          "illustrationId": "83315e6f-25aa-5b7a-99ef-72a1f0803839",
-          "language": "ja",
-          "set": "ST18",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-003.png",
-          "cardSet": "スタートデッキ 紫 モンキー・D・ルフィ【ST-18】",
-          "source": "bandai",
-          "twinOf": "ST18-003",
-          "finishes": [
-            "nonfoil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 802117
-          },
-          "artist": "Koushi Rokushiro"
-        },
-        {
           "id": "ST18-003~ko",
           "uuid": "9f01b8ff-a5e2-55cd-bcf9-74a728a0b03f",
           "versionId": "64ac902a-732c-5627-b422-a89070da0fe8",
@@ -1316,8 +1316,8 @@
         "en": "Zoro-Juurou",
         "ja": "ゾロ十郎",
         "fr": "Zorojuro",
-        "ko": "조로주로",
-        "zh-cn": "佐罗十郎"
+        "zh-cn": "佐罗十郎",
+        "ko": "조로주로"
       },
       "category": "Character",
       "cost": 4,
@@ -1341,11 +1341,11 @@
         "fr": {
           "effect": "[Jouée] Regardez 5 cartes du dessus de votre deck, révélez jusqu'à 1 carte de type {Équipage de Chapeau de paille} violette et ajoutez-la à votre main. Puis, placez les cartes restantes au-dessous de votre deck dans l'ordre de votre choix."
         },
-        "ko": {
-          "effect": "【등장 시】자신의 덱 위에서 5장을 보고, 자색인 《밀짚모자 일당》 특징을 가진 카드를 1장까지 공개하고 패에 더한다. 그 후, 남은 카드를 원하는 순서대로 덱 맨 아래로 되돌린다."
-        },
         "zh-cn": {
           "effect": "【登场时】确认我方卡组最上方的5张卡牌，公开其中最多1张拥有《草帽一伙》特征的紫色卡牌并加入手牌。之后，将剩余的卡牌自选顺序放回卡组最下方。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 덱 위에서 5장을 보고, 자색인 《밀짚모자 일당》 특징을 가진 카드를 1장까지 공개하고 패에 더한다. 그 후, 남은 카드를 원하는 순서대로 덱 맨 아래로 되돌린다."
         }
       },
       "keywords": [
@@ -1363,13 +1363,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-004.png",
           "cardSet": "-Purple Monkey.D.Luffy- [ST-18]",
           "source": "bandai",
+          "artist": "eiji kaneda",
           "identifiers": {
-            "cardmarketProductId": 794663,
             "tcgplayerProductIds": [
               581034
-            ]
+            ],
+            "cardmarketProductId": 794663
           },
-          "artist": "eiji kaneda",
           "finishes": [
             "foil"
           ],
@@ -1378,6 +1378,160 @@
             "match": "image-only-candidate",
             "distance": 1
           }
+        },
+        {
+          "id": "ST18-004_p1",
+          "uuid": "237da925-daa0-566b-a603-f433ef5a2546",
+          "versionId": "98b5dba5-5d27-55eb-b080-b5cbd7ace92c",
+          "illustrationId": "fecffe28-1f59-5057-b0e5-9e49043c6ac1",
+          "set": "OP09",
+          "rarity": "TR",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-004_p1.png",
+          "cardSet": "-EMPERORS IN THE NEW WORLD- [OP-09]",
+          "source": "bandai",
+          "artist": "Midori Matsuda",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              600658
+            ],
+            "cardmarketProductId": 803009
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Zoro-Juurou (ST18-004)",
+            "match": "image-only-candidate",
+            "distance": 7
+          },
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST18-004_p2",
+          "uuid": "a860f078-be3f-5524-9813-815018aae6c9",
+          "versionId": "c21592e3-89ff-51a6-a64e-0b66bd0db2c3",
+          "illustrationId": "a3791a4a-3b02-531d-9049-1147bf07ef3f",
+          "set": "OP12",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-004_p2.png",
+          "cardSet": "-LEGACY OF THE MASTER- [OP-12]",
+          "source": "bandai",
+          "artist": "Hashimoto Q",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              646566
+            ],
+            "cardmarketProductId": 843041
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Zoro-Juurou (SP)",
+            "match": "image-only-candidate",
+            "distance": 3
+          },
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST18-004~ja",
+          "uuid": "04ab30b3-635f-5c74-936e-194b6d72a540",
+          "versionId": "9c060434-fd36-5a89-849c-fa330078e539",
+          "illustrationId": "8f6f9f57-355f-5fbb-8b4c-fe217ec0aa0c",
+          "language": "ja",
+          "set": "ST18",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-004.png",
+          "cardSet": "スタートデッキ 紫 モンキー・D・ルフィ【ST-18】",
+          "source": "bandai",
+          "twinOf": "ST18-004",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802118
+          },
+          "artist": "eiji kaneda"
+        },
+        {
+          "id": "ST18-004_p1~ja",
+          "uuid": "59c43f16-5c04-5496-94d3-7edca3dc1550",
+          "versionId": "c21592e3-89ff-51a6-a64e-0b66bd0db2c3",
+          "illustrationId": "a3791a4a-3b02-531d-9049-1147bf07ef3f",
+          "language": "ja",
+          "set": "OP12",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-004_p1.png",
+          "cardSet": "師弟の絆【OP-12】",
+          "source": "bandai",
+          "twinOf": "ST18-004_p2",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 830376
+          },
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST18-004~fr",
+          "uuid": "6b9c7ff3-5acc-592b-9d2c-95cf05bb4be5",
+          "versionId": "9c060434-fd36-5a89-849c-fa330078e539",
+          "illustrationId": "8f6f9f57-355f-5fbb-8b4c-fe217ec0aa0c",
+          "language": "fr",
+          "set": "ST18",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-004.webp",
+          "cardSet": "-VIOLET Monkey D. Luffy- [ST-18]",
+          "source": "bandai",
+          "twinOf": "ST18-004",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "eiji kaneda"
+        },
+        {
+          "id": "ST18-004_p1~fr",
+          "uuid": "5258e2ac-03c7-5101-b137-8ad51a767d20",
+          "versionId": "7bc85abd-186e-51ab-b7f4-ef2afc7f2089",
+          "illustrationId": "9b1eccf4-0dcb-5bfd-b1c0-fa97fb94e238",
+          "language": "fr",
+          "set": "OP12",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-004_p1.webp",
+          "cardSet": "-L'HÉRITAGE DU MAÎTRE- [OP-12]",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST18-004_c4112~zh-cn",
@@ -1405,191 +1559,15 @@
           "image": "https://source.windoent.com/OnePiecePc/Picture/1752456502782ST18-004_01.png",
           "cardSet": "补充包 师徒之绊【OPC-12】",
           "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
           "treatments": [
             "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST18-004_p1",
-          "uuid": "237da925-daa0-566b-a603-f433ef5a2546",
-          "versionId": "98b5dba5-5d27-55eb-b080-b5cbd7ace92c",
-          "illustrationId": "fecffe28-1f59-5057-b0e5-9e49043c6ac1",
-          "set": "OP09",
-          "rarity": "TR",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-004_p1.png",
-          "cardSet": "-EMPERORS IN THE NEW WORLD- [OP-09]",
-          "source": "bandai",
-          "identifiers": {
-            "cardmarketProductId": 803009,
-            "tcgplayerProductIds": [
-              600658
-            ]
-          },
-          "artist": "Midori Matsuda",
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Zoro-Juurou (ST18-004)",
-            "match": "image-only-candidate",
-            "distance": 7
-          },
-          "treatments": [
-            "parallel"
-          ]
-        },
-        {
-          "id": "ST18-004_p1~fr",
-          "uuid": "5258e2ac-03c7-5101-b137-8ad51a767d20",
-          "versionId": "7bc85abd-186e-51ab-b7f4-ef2afc7f2089",
-          "illustrationId": "9b1eccf4-0dcb-5bfd-b1c0-fa97fb94e238",
-          "language": "fr",
-          "set": "OP12",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-004_p1.webp",
-          "cardSet": "-L'HÉRITAGE DU MAÎTRE- [OP-12]",
-          "source": "bandai",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST18-004_p1~ja",
-          "uuid": "59c43f16-5c04-5496-94d3-7edca3dc1550",
-          "versionId": "c21592e3-89ff-51a6-a64e-0b66bd0db2c3",
-          "illustrationId": "a3791a4a-3b02-531d-9049-1147bf07ef3f",
-          "language": "ja",
-          "set": "OP12",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-004_p1.png",
-          "cardSet": "師弟の絆【OP-12】",
-          "source": "bandai",
-          "twinOf": "ST18-004_p2",
-          "identifiers": {
-            "cardmarketProductId": 830376
-          },
-          "artist": "Hashimoto Q",
-          "treatments": [
-            "sp"
-          ],
-          "finishes": [
-            "foil"
           ],
           "hasParallelStar": true,
           "isFullArt": true,
           "isReprint": true
-        },
-        {
-          "id": "ST18-004_p1~ko",
-          "uuid": "484131af-1062-594f-9e3f-67fd28695ca2",
-          "versionId": "d2f68746-cab9-576b-aee1-3ffea4f2b106",
-          "illustrationId": "86fb88ba-ddfa-5acc-b437-20e430b4aaf6",
-          "language": "ko",
-          "set": "OP12",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170135_fa3bb8faab",
-          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
-          "source": "bandai",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST18-004_p2",
-          "uuid": "a860f078-be3f-5524-9813-815018aae6c9",
-          "versionId": "c21592e3-89ff-51a6-a64e-0b66bd0db2c3",
-          "illustrationId": "a3791a4a-3b02-531d-9049-1147bf07ef3f",
-          "set": "OP12",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-004_p2.png",
-          "cardSet": "-LEGACY OF THE MASTER- [OP-12]",
-          "source": "bandai",
-          "identifiers": {
-            "cardmarketProductId": 843041,
-            "tcgplayerProductIds": [
-              646566
-            ]
-          },
-          "artist": "Hashimoto Q",
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Zoro-Juurou (SP)",
-            "match": "image-only-candidate",
-            "distance": 3
-          },
-          "treatments": [
-            "sp"
-          ]
-        },
-        {
-          "id": "ST18-004~fr",
-          "uuid": "6b9c7ff3-5acc-592b-9d2c-95cf05bb4be5",
-          "versionId": "9c060434-fd36-5a89-849c-fa330078e539",
-          "illustrationId": "8f6f9f57-355f-5fbb-8b4c-fe217ec0aa0c",
-          "language": "fr",
-          "set": "ST18",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-004.webp",
-          "cardSet": "-VIOLET Monkey D. Luffy- [ST-18]",
-          "source": "bandai",
-          "twinOf": "ST18-004",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "eiji kaneda"
-        },
-        {
-          "id": "ST18-004~ja",
-          "uuid": "04ab30b3-635f-5c74-936e-194b6d72a540",
-          "versionId": "9c060434-fd36-5a89-849c-fa330078e539",
-          "illustrationId": "8f6f9f57-355f-5fbb-8b4c-fe217ec0aa0c",
-          "language": "ja",
-          "set": "ST18",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-004.png",
-          "cardSet": "スタートデッキ 紫 モンキー・D・ルフィ【ST-18】",
-          "source": "bandai",
-          "twinOf": "ST18-004",
-          "finishes": [
-            "foil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 802118
-          },
-          "artist": "eiji kaneda"
         },
         {
           "id": "ST18-004~ko",
@@ -1604,6 +1582,28 @@
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
           "source": "bandai",
           "isReprint": true
+        },
+        {
+          "id": "ST18-004_p1~ko",
+          "uuid": "484131af-1062-594f-9e3f-67fd28695ca2",
+          "versionId": "d2f68746-cab9-576b-aee1-3ffea4f2b106",
+          "illustrationId": "86fb88ba-ddfa-5acc-b437-20e430b4aaf6",
+          "language": "ko",
+          "set": "OP12",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260417_170135_fa3bb8faab",
+          "cardSet": "[OPK-12] 부스터 팩 사제의 연",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         }
       ]
     },
@@ -1616,8 +1616,8 @@
         "en": "Luffy-Tarou",
         "ja": "ルフィ太郎",
         "fr": "Luffytaro",
-        "ko": "루피타로",
-        "zh-cn": "路飞太郎"
+        "zh-cn": "路飞太郎",
+        "ko": "루피타로"
       },
       "category": "Character",
       "cost": 7,
@@ -1641,11 +1641,11 @@
         "fr": {
           "effect": "[Jouée] DON!! -1 (Vous pouvez renvoyer à votre deck DON!! le nombre indiqué de cartes DON!! de votre terrain.) : Jouez jusqu'à 1 carte Personnage de type {Équipage de Chapeau de paille} violette de votre main ayant un coût de 5 ou moins."
         },
-        "ko": {
-          "effect": "【등장 시】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 자신의 패에서 코스트 5 이하이고 자색인 《밀짚모자 일당》 특징을 가진 캐릭터 카드를 1장까지 등장시킨다."
-        },
         "zh-cn": {
           "effect": "【登场时】咚!!-1（可以将我方场上指定数量的咚‼放回咚‼卡组）：将我方手牌中最多1张费用不高于5且拥有《草帽一伙》特征的紫色角色卡牌登场。"
+        },
+        "ko": {
+          "effect": "【등장 시】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 자신의 패에서 코스트 5 이하이고 자색인 《밀짚모자 일당》 특징을 가진 캐릭터 카드를 1장까지 등장시킨다."
         }
       },
       "keywords": [
@@ -1664,13 +1664,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-005.png",
           "cardSet": "-Purple Monkey.D.Luffy- [ST-18]",
           "source": "bandai",
+          "artist": "Yamada Rokkaku.",
           "identifiers": {
-            "cardmarketProductId": 794664,
             "tcgplayerProductIds": [
               581035
-            ]
+            ],
+            "cardmarketProductId": 794664
           },
-          "artist": "Yamada Rokkaku.",
           "finishes": [
             "foil"
           ],
@@ -1679,42 +1679,6 @@
             "match": "image-only-candidate",
             "distance": 3
           }
-        },
-        {
-          "id": "ST18-005_c4113~zh-cn",
-          "uuid": "183c3e06-5790-59c5-a4d6-92aa1e9beb51",
-          "versionId": "5971718c-f7cd-53a8-a87f-5c29f4a37d1a",
-          "illustrationId": "a0ded1fd-cfab-5a76-bdbc-fe9daa756480",
-          "language": "zh-cn",
-          "set": "CN-TRAINING",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887424ST18-005.png",
-          "cardSet": "豪华训练套装",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST18-005_c4640~zh-cn",
-          "uuid": "c02e8fac-0caa-5362-b8b4-e236618d99b0",
-          "versionId": "aea7927d-0f6e-5a75-b56c-b1fce0eadd5e",
-          "illustrationId": "7220a8bc-013c-56ef-94d6-b64047ec6620",
-          "language": "zh-cn",
-          "set": "OP11",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1743991893675ST18-005_01.png",
-          "cardSet": "补充包 神速之拳【OPC-11】",
-          "source": "bandai",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
         },
         {
           "id": "ST18-005_p1",
@@ -1727,16 +1691,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST18-005_p1.png",
           "cardSet": "-A FIST OF DIVINE SPEED- [OP-11]",
           "source": "bandai",
+          "artist": "otton",
           "identifiers": {
-            "cardmarketProductId": 827267,
             "tcgplayerProductIds": [
               632509
-            ]
+            ],
+            "cardmarketProductId": 827267
           },
-          "artist": "otton",
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
           "finishes": [
             "foil"
           ],
@@ -1747,21 +1708,31 @@
           },
           "treatments": [
             "sp"
-          ]
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
-          "id": "ST18-005_p1~fr",
-          "uuid": "21c2f3c8-dcaf-5531-bca2-cf0c99256a74",
-          "versionId": "b2b7a36e-5a56-5e05-81a8-31af7c9fa1a4",
-          "illustrationId": "292e2ccd-1d2a-5232-a9f9-0103039b03ac",
-          "language": "fr",
-          "set": "P",
+          "id": "ST18-005~ja",
+          "uuid": "aead0752-4463-5314-bbee-b7ffeb467fdd",
+          "versionId": "b6cb2311-e352-5107-8b4d-652698a0d745",
+          "illustrationId": "b505ec9e-b3c0-5ee4-9613-0fa0ab1e7919",
+          "language": "ja",
+          "set": "ST18",
           "rarity": "SR",
           "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-005_p1.webp",
-          "cardSet": "Promo Pack Vol.0",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-005.png",
+          "cardSet": "スタートデッキ 紫 モンキー・D・ルフィ【ST-18】",
           "source": "bandai",
-          "isReprint": true
+          "twinOf": "ST18-005",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802119
+          },
+          "artist": "Yamada Rokkaku."
         },
         {
           "id": "ST18-005_p1~ja",
@@ -1791,27 +1762,35 @@
           "isReprint": true
         },
         {
-          "id": "ST18-005_p1~ko",
-          "uuid": "639e2383-4330-5926-aec9-14ceddaf5204",
-          "versionId": "493647fe-72db-5991-9827-faf027d99d0d",
-          "illustrationId": "ff68c5cb-b463-5778-92dd-05003fe47d99",
-          "language": "ko",
-          "set": "OP11",
-          "rarity": "SP",
+          "id": "ST18-005~fr",
+          "uuid": "284e40b4-a40d-5fdf-8d12-95c74076ed2d",
+          "versionId": "b6cb2311-e352-5107-8b4d-652698a0d745",
+          "illustrationId": "b505ec9e-b3c0-5ee4-9613-0fa0ab1e7919",
+          "language": "fr",
+          "set": "ST18",
+          "rarity": "SR",
           "block": "3",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260320_171630_40fb7eb430",
-          "cardSet": "[OPK-11] 부스터 팩 신속의 권",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-005.webp",
+          "cardSet": "-VIOLET Monkey D. Luffy- [ST-18]",
           "source": "bandai",
-          "twinOf": "ST18-005_p1",
+          "twinOf": "ST18-005",
           "finishes": [
             "foil"
           ],
-          "artist": "otton",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
+          "artist": "Yamada Rokkaku."
+        },
+        {
+          "id": "ST18-005_p1~fr",
+          "uuid": "21c2f3c8-dcaf-5531-bca2-cf0c99256a74",
+          "versionId": "b2b7a36e-5a56-5e05-81a8-31af7c9fa1a4",
+          "illustrationId": "292e2ccd-1d2a-5232-a9f9-0103039b03ac",
+          "language": "fr",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-005_p1.webp",
+          "cardSet": "Promo Pack Vol.0",
+          "source": "bandai",
           "isReprint": true
         },
         {
@@ -1840,54 +1819,51 @@
           "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-005_p3.webp",
           "cardSet": "-DES POINGS VIFS COMME L'ÉCLAIR- [OP-11]",
           "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
           "treatments": [
             "sp"
           ],
           "hasParallelStar": true,
           "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
+          "isReprint": true
         },
         {
-          "id": "ST18-005~fr",
-          "uuid": "284e40b4-a40d-5fdf-8d12-95c74076ed2d",
-          "versionId": "b6cb2311-e352-5107-8b4d-652698a0d745",
-          "illustrationId": "b505ec9e-b3c0-5ee4-9613-0fa0ab1e7919",
-          "language": "fr",
-          "set": "ST18",
+          "id": "ST18-005_c4113~zh-cn",
+          "uuid": "183c3e06-5790-59c5-a4d6-92aa1e9beb51",
+          "versionId": "5971718c-f7cd-53a8-a87f-5c29f4a37d1a",
+          "illustrationId": "a0ded1fd-cfab-5a76-bdbc-fe9daa756480",
+          "language": "zh-cn",
+          "set": "CN-TRAINING",
           "rarity": "SR",
           "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST18-005.webp",
-          "cardSet": "-VIOLET Monkey D. Luffy- [ST-18]",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887424ST18-005.png",
+          "cardSet": "豪华训练套装",
           "source": "bandai",
-          "twinOf": "ST18-005",
+          "isReprint": true
+        },
+        {
+          "id": "ST18-005_c4640~zh-cn",
+          "uuid": "c02e8fac-0caa-5362-b8b4-e236618d99b0",
+          "versionId": "aea7927d-0f6e-5a75-b56c-b1fce0eadd5e",
+          "illustrationId": "7220a8bc-013c-56ef-94d6-b64047ec6620",
+          "language": "zh-cn",
+          "set": "OP11",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1743991893675ST18-005_01.png",
+          "cardSet": "补充包 神速之拳【OPC-11】",
+          "source": "bandai",
           "finishes": [
             "foil"
           ],
-          "artist": "Yamada Rokkaku."
-        },
-        {
-          "id": "ST18-005~ja",
-          "uuid": "aead0752-4463-5314-bbee-b7ffeb467fdd",
-          "versionId": "b6cb2311-e352-5107-8b4d-652698a0d745",
-          "illustrationId": "b505ec9e-b3c0-5ee4-9613-0fa0ab1e7919",
-          "language": "ja",
-          "set": "ST18",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST18-005.png",
-          "cardSet": "スタートデッキ 紫 モンキー・D・ルフィ【ST-18】",
-          "source": "bandai",
-          "twinOf": "ST18-005",
-          "finishes": [
-            "foil"
+          "treatments": [
+            "sp"
           ],
-          "identifiers": {
-            "cardmarketProductId": 802119
-          },
-          "artist": "Yamada Rokkaku."
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST18-005~ko",
@@ -1901,6 +1877,30 @@
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_102523_c994c26d05",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
           "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST18-005_p1~ko",
+          "uuid": "639e2383-4330-5926-aec9-14ceddaf5204",
+          "versionId": "493647fe-72db-5991-9827-faf027d99d0d",
+          "illustrationId": "ff68c5cb-b463-5778-92dd-05003fe47d99",
+          "language": "ko",
+          "set": "OP11",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260320_171630_40fb7eb430",
+          "cardSet": "[OPK-11] 부스터 팩 신속의 권",
+          "source": "bandai",
+          "twinOf": "ST18-005_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "otton",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
           "isReprint": true
         }
       ]

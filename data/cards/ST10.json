@@ -8,8 +8,8 @@
       "names": {
         "en": "Trafalgar Law",
         "ja": "トラファルガー・ロー",
-        "ko": "트라팔가 로",
-        "zh-cn": "特拉法尔加·罗"
+        "zh-cn": "特拉法尔加·罗",
+        "ko": "트라팔가 로"
       },
       "category": "Leader",
       "power": 5000,
@@ -31,11 +31,11 @@
         "ja": {
           "effect": "【起動メイン】【ターン1回】ドン!!-3(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：相手のパワー3000以下のキャラ1枚までを、持ち主のデッキの下に置き、自分の手札からコスト4以下のキャラカード1枚までを、登場させる。"
         },
-        "ko": {
-          "effect": "【기동: 메인】【턴 1회】두웅!!-3(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 파워 3000 이하인 캐릭터를 1장까지 주인의 덱 맨 아래로 되돌리고, 자신의 패에서 코스트 4 이하인 캐릭터 카드를 1장까지 등장시킨다."
-        },
         "zh-cn": {
           "effect": "【启动主要】【每回合1次】咚!!-3（可以将我方场上指定数量的咚!!放回咚!!卡组）：将对方最多1张力量不高于3000的角色放回其持有者的卡组最下方，将我方手牌中最多1张费用不高于4的角色卡牌登场。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】두웅!!-3(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 파워 3000 이하인 캐릭터를 1장까지 주인의 덱 맨 아래로 되돌리고, 자신의 패에서 코스트 4 이하인 캐릭터 카드를 1장까지 등장시킨다."
         }
       },
       "keywords": [
@@ -55,13 +55,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-001.png",
           "cardSet": "-The Three Captains-[ST-10]",
           "source": "bandai",
+          "artist": "Makitoshi",
           "identifiers": {
-            "cardmarketProductId": 744747,
             "tcgplayerProductIds": [
               525044
-            ]
+            ],
+            "cardmarketProductId": 744747
           },
-          "artist": "Makitoshi",
           "finishes": [
             "foil"
           ],
@@ -70,24 +70,6 @@
             "match": "image-only-candidate",
             "distance": 0
           }
-        },
-        {
-          "id": "ST10-001_c2613~zh-cn",
-          "uuid": "5903e200-ed05-54f5-96a9-786eec596fe3",
-          "versionId": "d24590dd-83f9-5d56-bb90-95e93aa53f30",
-          "illustrationId": "6c890a81-aa95-5747-9a57-61903a59942b",
-          "language": "zh-cn",
-          "set": "ST10",
-          "rarity": "L",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966833ST10-001.png",
-          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
-          "source": "bandai",
-          "twinOf": "ST10-001",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Makitoshi"
         },
         {
           "id": "ST10-001~ja",
@@ -108,6 +90,24 @@
           "identifiers": {
             "cardmarketProductId": 747208
           },
+          "artist": "Makitoshi"
+        },
+        {
+          "id": "ST10-001_c2613~zh-cn",
+          "uuid": "5903e200-ed05-54f5-96a9-786eec596fe3",
+          "versionId": "d24590dd-83f9-5d56-bb90-95e93aa53f30",
+          "illustrationId": "6c890a81-aa95-5747-9a57-61903a59942b",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966833ST10-001.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-001",
+          "finishes": [
+            "foil"
+          ],
           "artist": "Makitoshi"
         },
         {
@@ -138,8 +138,8 @@
       "names": {
         "en": "Monkey.D.Luffy",
         "ja": "モンキー・D・ルフィ",
-        "ko": "몽키 D. 루피",
-        "zh-cn": "蒙奇·D·路飞"
+        "zh-cn": "蒙奇·D·路飞",
+        "ko": "몽키 D. 루피"
       },
       "category": "Leader",
       "power": 6000,
@@ -161,11 +161,11 @@
         "ja": {
           "effect": "【起動メイン】【ターン1回】自分の場のドン!!が0枚、または自分の場のドン!!が8枚以上ある場合、ドン!!デッキからドン!!1枚までを、アクティブで追加する。"
         },
-        "ko": {
-          "effect": "【기동: 메인】【턴 1회】자신 필드의 두웅!!이 0장이거나 자신 필드의 두웅!!이 8장 이상인 경우, 두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다."
-        },
         "zh-cn": {
           "effect": "【启动主要】【每回合1次】我方场上不存在咚!!，或我方场上存在8张或更多咚!!的场合，从咚!!卡组中追加最多1张活跃状态的咚!!。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】【턴 1회】자신 필드의 두웅!!이 0장이거나 자신 필드의 두웅!!이 8장 이상인 경우, 두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다."
         }
       },
       "keywords": [
@@ -184,13 +184,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-002.png",
           "cardSet": "-The Three Captains-[ST-10]",
           "source": "bandai",
+          "artist": "Makitoshi",
           "identifiers": {
-            "cardmarketProductId": 744748,
             "tcgplayerProductIds": [
               525045
-            ]
+            ],
+            "cardmarketProductId": 744748
           },
-          "artist": "Makitoshi",
           "finishes": [
             "foil"
           ],
@@ -199,24 +199,6 @@
             "match": "image-only-candidate",
             "distance": 4
           }
-        },
-        {
-          "id": "ST10-002_c2614~zh-cn",
-          "uuid": "3b89d3c0-ddd6-51b8-ba82-fc5581f1d3a9",
-          "versionId": "f0303bdc-f25f-57fb-820b-f6d67e6c72b3",
-          "illustrationId": "8de39d1e-49ff-5168-83bf-a75e66f967be",
-          "language": "zh-cn",
-          "set": "ST10",
-          "rarity": "L",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966835ST10-002.png",
-          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
-          "source": "bandai",
-          "twinOf": "ST10-002",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Makitoshi"
         },
         {
           "id": "ST10-002~ja",
@@ -237,6 +219,24 @@
           "identifiers": {
             "cardmarketProductId": 747209
           },
+          "artist": "Makitoshi"
+        },
+        {
+          "id": "ST10-002_c2614~zh-cn",
+          "uuid": "3b89d3c0-ddd6-51b8-ba82-fc5581f1d3a9",
+          "versionId": "f0303bdc-f25f-57fb-820b-f6d67e6c72b3",
+          "illustrationId": "8de39d1e-49ff-5168-83bf-a75e66f967be",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966835ST10-002.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-002",
+          "finishes": [
+            "foil"
+          ],
           "artist": "Makitoshi"
         },
         {
@@ -267,8 +267,8 @@
       "names": {
         "en": "Eustass\"Captain\"Kid",
         "ja": "ユースタス・キッド",
-        "ko": "유스타스 키드",
-        "zh-cn": "尤斯塔斯·基德"
+        "zh-cn": "尤斯塔斯·基德",
+        "ko": "유스타스 키드"
       },
       "category": "Leader",
       "power": 5000,
@@ -290,11 +290,11 @@
         "ja": {
           "effect": "【自分のターン中】自分のライフが4枚以上の場合、このリーダーはパワー-1000。\n【アタック時】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：このリーダーは、このターン中、パワー+2000。"
         },
-        "ko": {
-          "effect": "【자신의 턴 동안】자신의 라이프가 4장 이상인 경우, 이 리더의 파워 -1000.\n【어택 시】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 이번 턴 동안, 이 리더의 파워 +2000."
-        },
         "zh-cn": {
           "effect": "【我方的回合中】我方生命卡牌为4张或更多的场合，此领袖的力量-1000。\n【攻击时】咚!!-1（可以将我方场上指定数量的咚!!放回咚!!卡组）：本回合中，此领袖的力量+2000。"
+        },
+        "ko": {
+          "effect": "【자신의 턴 동안】자신의 라이프가 4장 이상인 경우, 이 리더의 파워 -1000.\n【어택 시】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 이번 턴 동안, 이 리더의 파워 +2000."
         }
       },
       "keywords": [
@@ -314,13 +314,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-003.png",
           "cardSet": "-The Three Captains-[ST-10]",
           "source": "bandai",
+          "artist": "Makitoshi",
           "identifiers": {
-            "cardmarketProductId": 744749,
             "tcgplayerProductIds": [
               525046
-            ]
+            ],
+            "cardmarketProductId": 744749
           },
-          "artist": "Makitoshi",
           "finishes": [
             "foil"
           ],
@@ -329,24 +329,6 @@
             "match": "image-only-candidate",
             "distance": 3
           }
-        },
-        {
-          "id": "ST10-003_c2615~zh-cn",
-          "uuid": "09c3218c-6296-5bdc-aba0-83510e6d4c7d",
-          "versionId": "8a798efb-6ed7-54e9-93e3-cabe5ded0496",
-          "illustrationId": "1f47c7ae-0285-594a-939f-4bd583b20318",
-          "language": "zh-cn",
-          "set": "ST10",
-          "rarity": "L",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966835ST10-003.png",
-          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
-          "source": "bandai",
-          "twinOf": "ST10-003",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Makitoshi"
         },
         {
           "id": "ST10-003~ja",
@@ -367,6 +349,24 @@
           "identifiers": {
             "cardmarketProductId": 747210
           },
+          "artist": "Makitoshi"
+        },
+        {
+          "id": "ST10-003_c2615~zh-cn",
+          "uuid": "09c3218c-6296-5bdc-aba0-83510e6d4c7d",
+          "versionId": "8a798efb-6ed7-54e9-93e3-cabe5ded0496",
+          "illustrationId": "1f47c7ae-0285-594a-939f-4bd583b20318",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966835ST10-003.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-003",
+          "finishes": [
+            "foil"
+          ],
           "artist": "Makitoshi"
         },
         {
@@ -397,8 +397,8 @@
       "names": {
         "en": "Sanji",
         "ja": "サンジ",
-        "ko": "상디",
-        "zh-cn": "山智"
+        "zh-cn": "山智",
+        "ko": "상디"
       },
       "category": "Character",
       "cost": 6,
@@ -420,11 +420,11 @@
         "ja": {
           "effect": "【登場時】相手のパワー5000以上のキャラがいる場合、このキャラは、このターン中、【速攻】を得る。\n(このカードは登場したターンにアタックできる)"
         },
-        "ko": {
-          "effect": "【등장 시】상대의 파워 5000 이상인 캐릭터가 있을 경우, 이번 턴 동안, 이 캐릭터는 【속공】을 얻는다.\n(이 카드는 등장한 턴에 어택할 수 있다)"
-        },
         "zh-cn": {
           "effect": "【登场时】对方场上存在力量5000或更高的角色的场合，本回合中，此角色获得【速攻】效果。\n（此卡牌在登场的回合中可以进行攻击）"
+        },
+        "ko": {
+          "effect": "【등장 시】상대의 파워 5000 이상인 캐릭터가 있을 경우, 이번 턴 동안, 이 캐릭터는 【속공】을 얻는다.\n(이 카드는 등장한 턴에 어택할 수 있다)"
         }
       },
       "keywords": [
@@ -443,13 +443,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-004.png",
           "cardSet": "-The Three Captains-[ST-10]",
           "source": "bandai",
+          "artist": "S-KINOKO",
           "identifiers": {
-            "cardmarketProductId": 744750,
             "tcgplayerProductIds": [
               525047
-            ]
+            ],
+            "cardmarketProductId": 744750
           },
-          "artist": "S-KINOKO",
           "finishes": [
             "foil"
           ],
@@ -458,6 +458,67 @@
             "match": "image-only-candidate",
             "distance": 5
           }
+        },
+        {
+          "id": "ST10-004~tcg659233",
+          "uuid": "03b7c500-e231-56dc-9ea1-3d0e68c87305",
+          "versionId": "f0d69beb-3c67-5ede-ab05-1669e0c2302a",
+          "illustrationId": "4104c5ec-306f-5cf0-9d1d-4bae82d3ee3e",
+          "set": "LT01",
+          "rarity": "C",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/659233_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              659233
+            ],
+            "cardmarketProductId": 852831
+          },
+          "tcgplayer": {
+            "name": "Sanji - ST10-004",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "isReprint": true,
+          "block": "2"
+        },
+        {
+          "id": "ST10-004~ja",
+          "uuid": "171ab1a2-dc24-5211-a6a0-3220cfe5abe4",
+          "versionId": "63438ae1-3ef7-5768-a5b5-b820d53b5b7f",
+          "illustrationId": "df4cca19-8719-513b-b39d-90ad8b097acb",
+          "language": "ja",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-004.png",
+          "cardSet": "“三船長”集結【ST-10】",
+          "source": "bandai",
+          "twinOf": "ST10-004",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 747211
+          },
+          "artist": "S-KINOKO"
+        },
+        {
+          "id": "ST10-004_p1~ja",
+          "uuid": "1f8a8264-48b3-512a-a3cb-6e386137923f",
+          "versionId": "144f4bfe-d85e-5ae5-8065-56a461111bb0",
+          "illustrationId": "d1d557b6-f485-5d42-9d43-e3200d1206f1",
+          "language": "ja",
+          "set": "P",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-004_p1.png",
+          "cardSet": "8パックバトル 2024年優勝記念品",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST10-004_c2616~zh-cn",
@@ -492,55 +553,6 @@
           "isReprint": true
         },
         {
-          "id": "ST10-004_p1~ja",
-          "uuid": "1f8a8264-48b3-512a-a3cb-6e386137923f",
-          "versionId": "144f4bfe-d85e-5ae5-8065-56a461111bb0",
-          "illustrationId": "d1d557b6-f485-5d42-9d43-e3200d1206f1",
-          "language": "ja",
-          "set": "P",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-004_p1.png",
-          "cardSet": "8パックバトル 2024年優勝記念品",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-004_p1~ko",
-          "uuid": "fcdf1716-ce26-5a45-85dd-a0fb3bff5b4d",
-          "versionId": "0a157c0d-3cee-5bd2-b8b6-597d83187182",
-          "illustrationId": "bd72de02-6a2a-5548-aae6-f6e73a10bba3",
-          "language": "ko",
-          "set": "P",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20251209_122202_b6b31055aa",
-          "cardSet": "【프로모션】 8팩 배틀 우승 기념품",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-004~ja",
-          "uuid": "171ab1a2-dc24-5211-a6a0-3220cfe5abe4",
-          "versionId": "63438ae1-3ef7-5768-a5b5-b820d53b5b7f",
-          "illustrationId": "df4cca19-8719-513b-b39d-90ad8b097acb",
-          "language": "ja",
-          "set": "ST10",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-004.png",
-          "cardSet": "“三船長”集結【ST-10】",
-          "source": "bandai",
-          "twinOf": "ST10-004",
-          "finishes": [
-            "foil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 747211
-          },
-          "artist": "S-KINOKO"
-        },
-        {
           "id": "ST10-004~ko",
           "uuid": "361c7cc5-9e11-5ab3-8bf3-24f2a95f096d",
           "versionId": "63438ae1-3ef7-5768-a5b5-b820d53b5b7f",
@@ -559,29 +571,17 @@
           "artist": "S-KINOKO"
         },
         {
-          "id": "ST10-004~tcg659233",
-          "uuid": "03b7c500-e231-56dc-9ea1-3d0e68c87305",
-          "versionId": "f0d69beb-3c67-5ede-ab05-1669e0c2302a",
-          "illustrationId": "4104c5ec-306f-5cf0-9d1d-4bae82d3ee3e",
-          "set": "LT01",
+          "id": "ST10-004_p1~ko",
+          "uuid": "fcdf1716-ce26-5a45-85dd-a0fb3bff5b4d",
+          "versionId": "0a157c0d-3cee-5bd2-b8b6-597d83187182",
+          "illustrationId": "bd72de02-6a2a-5548-aae6-f6e73a10bba3",
+          "language": "ko",
+          "set": "P",
           "rarity": "C",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/659233_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              659233
-            ],
-            "cardmarketProductId": 852831
-          },
-          "tcgplayer": {
-            "name": "Sanji - ST10-004",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "nonfoil"
-          ],
           "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20251209_122202_b6b31055aa",
+          "cardSet": "【프로모션】 8팩 배틀 우승 기념품",
+          "source": "bandai",
           "isReprint": true
         }
       ]
@@ -595,8 +595,8 @@
         "en": "Jinbe",
         "ja": "ジンベエ",
         "fr": "Jinbe",
-        "ko": "징베",
-        "zh-cn": "甚平"
+        "zh-cn": "甚平",
+        "ko": "징베"
       },
       "category": "Character",
       "cost": 2,
@@ -622,11 +622,11 @@
         "fr": {
           "effect": "[DON!! x1] [En attaquant] Jusqu'à 1 Personnage adverse perd −2000 de puissance pour tout le tour."
         },
-        "ko": {
-          "effect": "【두웅!!×1】【어택 시】이번 턴 동안, 상대의 캐릭터 1장까지의 파워 -2000."
-        },
         "zh-cn": {
           "effect": "【咚!!×1】【攻击时】本回合中，对方最多1张角色力量-2000。"
+        },
+        "ko": {
+          "effect": "【두웅!!×1】【어택 시】이번 턴 동안, 상대의 캐릭터 1장까지의 파워 -2000."
         }
       },
       "keywords": [
@@ -645,13 +645,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-005.png",
           "cardSet": "-The Three Captains-[ST-10]",
           "source": "bandai",
+          "artist": "S-KINOKO",
           "identifiers": {
-            "cardmarketProductId": 744751,
             "tcgplayerProductIds": [
               525048
-            ]
+            ],
+            "cardmarketProductId": 744751
           },
-          "artist": "S-KINOKO",
           "finishes": [
             "foil"
           ],
@@ -660,6 +660,202 @@
             "match": "image-only-candidate",
             "distance": 3
           }
+        },
+        {
+          "id": "ST10-005_p1",
+          "uuid": "82fdb6a6-daa0-52fb-b5aa-c8084adccaf3",
+          "versionId": "9abb4ff0-287b-5ba6-8908-a21cffa7aade",
+          "illustrationId": "7562707e-6ff7-5596-9bfd-474c20819506",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-005_p1.png",
+          "cardSet": "English Version 1st Anniversary Set",
+          "source": "bandai",
+          "artist": "Ono Tako",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              557290
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Jinbe (English Version 1st Anniversary Set)",
+            "match": "image",
+            "distance": 20
+          },
+          "promoTypes": [
+            {
+              "type": "anniversary",
+              "category": "anniversary"
+            },
+            {
+              "type": "retail_product",
+              "category": "retail"
+            }
+          ],
+          "stamp": "1st Anniversary",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-005_p2",
+          "uuid": "54402094-2810-5c19-a18e-b6448aceb11d",
+          "versionId": "f5284697-2394-5167-aa9a-926312401257",
+          "illustrationId": "af225935-c725-5c13-8ca0-2a7a7f862e55",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-005_p2.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "S-KINOKO",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656180
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Jinbe - ST10-005 (Pirate Foil)",
+            "match": "image",
+            "distance": 4
+          },
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "artOf": "ST10-005",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-005_r1",
+          "uuid": "59a06e4f-0922-5278-a185-a74fdbcb2411",
+          "versionId": "f2ec3a89-c40b-5d16-b255-cf09c1cad326",
+          "illustrationId": "af225935-c725-5c13-8ca0-2a7a7f862e55",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-005_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "S-KINOKO",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656178
+            ]
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "tcgplayer": {
+            "name": "Jinbe - ST10-005 (Reprint)",
+            "match": "image",
+            "distance": 4
+          },
+          "treatments": [
+            "reprint"
+          ],
+          "artOf": "ST10-005",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-005~ja",
+          "uuid": "42c65102-6ba5-5352-ab97-ae096ef63922",
+          "versionId": "ddd0fef5-0553-5b1e-8d4f-d5646644cf50",
+          "illustrationId": "af225935-c725-5c13-8ca0-2a7a7f862e55",
+          "language": "ja",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-005.png",
+          "cardSet": "“三船長”集結【ST-10】",
+          "source": "bandai",
+          "twinOf": "ST10-005",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 747212
+          },
+          "artist": "S-KINOKO"
+        },
+        {
+          "id": "ST10-005_p1~ja",
+          "uuid": "3b8234e4-e00e-515d-9905-98d23255fdd5",
+          "versionId": "b539e1c1-f81f-57bd-8b3a-536c7767d99e",
+          "illustrationId": "79e1eddf-7158-5ac9-b610-c397851a645c",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-005_p1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST10-005_r1~ja",
+          "uuid": "8fe8b3ce-dca6-5d8f-bf63-9882605a4630",
+          "versionId": "f2ec3a89-c40b-5d16-b255-cf09c1cad326",
+          "illustrationId": "af225935-c725-5c13-8ca0-2a7a7f862e55",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-005_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST10-005_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "S-KINOKO",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-005_p1~fr",
+          "uuid": "da87b19d-eb56-5189-a0ec-d9ab84df0055",
+          "versionId": "55031b66-3e97-571e-92c1-db689bf6ef47",
+          "illustrationId": "7faada8b-f5ac-539c-b9cc-c7470b0e6d1a",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-005_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST10-005_r1~fr",
+          "uuid": "fd1e50e1-676b-5675-bc6e-0d9415de8e34",
+          "versionId": "f2ec3a89-c40b-5d16-b255-cf09c1cad326",
+          "illustrationId": "af225935-c725-5c13-8ca0-2a7a7f862e55",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-005_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST10-005_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "S-KINOKO",
+          "isReprint": true
         },
         {
           "id": "ST10-005_c2617~zh-cn",
@@ -708,202 +904,6 @@
           "isReprint": true
         },
         {
-          "id": "ST10-005_p1",
-          "uuid": "82fdb6a6-daa0-52fb-b5aa-c8084adccaf3",
-          "versionId": "9abb4ff0-287b-5ba6-8908-a21cffa7aade",
-          "illustrationId": "7562707e-6ff7-5596-9bfd-474c20819506",
-          "set": "OTHER",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-005_p1.png",
-          "cardSet": "English Version 1st Anniversary Set",
-          "source": "bandai",
-          "artist": "Ono Tako",
-          "stamp": "1st Anniversary",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              557290
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Jinbe (English Version 1st Anniversary Set)",
-            "match": "image",
-            "distance": 20
-          },
-          "promoTypes": [
-            {
-              "type": "anniversary",
-              "category": "anniversary"
-            },
-            {
-              "type": "retail_product",
-              "category": "retail"
-            }
-          ]
-        },
-        {
-          "id": "ST10-005_p1~fr",
-          "uuid": "da87b19d-eb56-5189-a0ec-d9ab84df0055",
-          "versionId": "55031b66-3e97-571e-92c1-db689bf6ef47",
-          "illustrationId": "7faada8b-f5ac-539c-b9cc-c7470b0e6d1a",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-005_p1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST10-005_p1~ja",
-          "uuid": "3b8234e4-e00e-515d-9905-98d23255fdd5",
-          "versionId": "b539e1c1-f81f-57bd-8b3a-536c7767d99e",
-          "illustrationId": "79e1eddf-7158-5ac9-b610-c397851a645c",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-005_p1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST10-005_p2",
-          "uuid": "54402094-2810-5c19-a18e-b6448aceb11d",
-          "versionId": "f5284697-2394-5167-aa9a-926312401257",
-          "illustrationId": "af225935-c725-5c13-8ca0-2a7a7f862e55",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-005_p2.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "S-KINOKO",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656180
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Jinbe - ST10-005 (Pirate Foil)",
-            "match": "image",
-            "distance": 4
-          },
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "artOf": "ST10-005"
-        },
-        {
-          "id": "ST10-005_r1",
-          "uuid": "59a06e4f-0922-5278-a185-a74fdbcb2411",
-          "versionId": "f2ec3a89-c40b-5d16-b255-cf09c1cad326",
-          "illustrationId": "af225935-c725-5c13-8ca0-2a7a7f862e55",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-005_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "S-KINOKO",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656178
-            ]
-          },
-          "finishes": [
-            "nonfoil"
-          ],
-          "tcgplayer": {
-            "name": "Jinbe - ST10-005 (Reprint)",
-            "match": "image",
-            "distance": 4
-          },
-          "treatments": [
-            "reprint"
-          ],
-          "artOf": "ST10-005"
-        },
-        {
-          "id": "ST10-005_r1~fr",
-          "uuid": "fd1e50e1-676b-5675-bc6e-0d9415de8e34",
-          "versionId": "f2ec3a89-c40b-5d16-b255-cf09c1cad326",
-          "illustrationId": "af225935-c725-5c13-8ca0-2a7a7f862e55",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-005_r1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST10-005_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "S-KINOKO",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-005_r1~ja",
-          "uuid": "8fe8b3ce-dca6-5d8f-bf63-9882605a4630",
-          "versionId": "f2ec3a89-c40b-5d16-b255-cf09c1cad326",
-          "illustrationId": "af225935-c725-5c13-8ca0-2a7a7f862e55",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-005_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST10-005_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "S-KINOKO",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-005~ja",
-          "uuid": "42c65102-6ba5-5352-ab97-ae096ef63922",
-          "versionId": "ddd0fef5-0553-5b1e-8d4f-d5646644cf50",
-          "illustrationId": "af225935-c725-5c13-8ca0-2a7a7f862e55",
-          "language": "ja",
-          "set": "ST10",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-005.png",
-          "cardSet": "“三船長”集結【ST-10】",
-          "source": "bandai",
-          "twinOf": "ST10-005",
-          "finishes": [
-            "foil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 747212
-          },
-          "artist": "S-KINOKO"
-        },
-        {
           "id": "ST10-005~ko",
           "uuid": "b56d57ca-45c4-5a1f-b966-f6c59d521b0f",
           "versionId": "ddd0fef5-0553-5b1e-8d4f-d5646644cf50",
@@ -931,8 +931,8 @@
       "names": {
         "en": "Monkey.D.Luffy",
         "ja": "モンキー・D・ルフィ",
-        "ko": "몽키 D. 루피",
-        "zh-cn": "蒙奇·D·路飞"
+        "zh-cn": "蒙奇·D·路飞",
+        "ko": "몽키 D. 루피"
       },
       "category": "Character",
       "cost": 10,
@@ -953,11 +953,11 @@
         "ja": {
           "effect": "【速攻】(このカードは登場したターンにアタックできる)\n【ターン1回】相手が【ブロッカー】を発動した時、相手のパワー8000以下のキャラ1枚までを、KOする。"
         },
-        "ko": {
-          "effect": "【속공】(이 카드는 등장한 턴에 어택할 수 있다)\n【턴 1회】상대가 【블로커】를 발동했을 때, 상대의 파워 8000 이하인 캐릭터를 1장까지 KO 시킨다."
-        },
         "zh-cn": {
           "effect": "【速攻】（此卡牌在登场的回合中可以进行攻击）\n【每回合1次】当对方发动【阻挡者】效果时，将对方最多1张力量不高于8000的角色KO。"
+        },
+        "ko": {
+          "effect": "【속공】(이 카드는 등장한 턴에 어택할 수 있다)\n【턴 1회】상대가 【블로커】를 발동했을 때, 상대의 파워 8000 이하인 캐릭터를 1장까지 KO 시킨다."
         }
       },
       "keywords": [
@@ -977,13 +977,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-006.png",
           "cardSet": "-The Three Captains-[ST-10]",
           "source": "bandai",
+          "artist": "phima",
           "identifiers": {
-            "cardmarketProductId": 744752,
             "tcgplayerProductIds": [
               525049
-            ]
+            ],
+            "cardmarketProductId": 744752
           },
-          "artist": "phima",
           "finishes": [
             "foil"
           ],
@@ -992,6 +992,248 @@
             "match": "image-only-candidate",
             "distance": 2
           }
+        },
+        {
+          "id": "ST10-006_p1",
+          "uuid": "af267211-f098-55a4-944e-82ed7888bc5d",
+          "versionId": "d27108c2-2b14-5354-9e35-042db56413a0",
+          "illustrationId": "9f63698f-d3f1-5968-9489-f9f2593d7b37",
+          "set": "P",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-006_p1.png",
+          "cardSet": "Regional 2024 wave1",
+          "source": "bandai",
+          "artist": "Studio Vigor Co. Ltd",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              539206
+            ]
+          },
+          "tcgplayer": {
+            "name": "Monkey.D.Luffy - ST10-006",
+            "match": "image",
+            "distance": 6
+          },
+          "isReprint": true
+        },
+        {
+          "id": "ST10-006_p2",
+          "uuid": "14a41c34-ee26-5a02-9521-7e4eb0b364fe",
+          "versionId": "c63e977f-db43-50da-bac2-0dfb8e8b5631",
+          "illustrationId": "240276bc-f235-5b1a-9f7b-848d779f6c3f",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-006_p2.png",
+          "cardSet": "English Version 1st Anniversary Set",
+          "source": "bandai",
+          "artist": "Ono Tako",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-006_p4",
+          "uuid": "b1822603-288b-54b6-927f-e5b7a03b1a99",
+          "versionId": "e6405947-ab7c-57b4-a7a1-34ee1282825a",
+          "illustrationId": "6d72f15a-6413-55fa-bac3-1ec36450a799",
+          "set": "P",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-006_p4.png",
+          "cardSet": "ONE PIECE DAY Dallas -Card Game Celebration-",
+          "source": "bandai",
+          "artist": "DAI-XT.",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              620095
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Monkey.D.Luffy (One Piece Day Dallas 2025)",
+            "match": "image",
+            "distance": 3
+          },
+          "promoTypes": [
+            {
+              "type": "convention",
+              "category": "event"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST10-006~tcg557283",
+          "uuid": "5b51e8ac-da61-5894-9f4d-944a9823752c",
+          "versionId": "72571d6a-d020-5b0c-8e84-405efe4d055b",
+          "illustrationId": "80c4e1d2-5576-5ac9-99b8-838d11ed0a1c",
+          "set": "P",
+          "rarity": "SR",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/557283_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              557283
+            ]
+          },
+          "tcgplayer": {
+            "name": "Monkey.D.Luffy (English Version 1st Anniversary Set)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "anniversary",
+              "category": "anniversary"
+            },
+            {
+              "type": "retail_product",
+              "category": "retail"
+            }
+          ],
+          "stamp": "1st Anniversary",
+          "isReprint": true,
+          "block": "2"
+        },
+        {
+          "id": "ST10-006~tcg565288",
+          "uuid": "f353bc68-bc8d-52cb-a5af-5a895010dfa2",
+          "versionId": "6d4607c2-0975-55da-b297-3a00c18bcec1",
+          "illustrationId": "f4dab2a2-babc-5b2e-8b9a-aed95a466dd8",
+          "set": "P",
+          "rarity": "SR",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/565288_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              565288
+            ]
+          },
+          "tcgplayer": {
+            "name": "Monkey.D.Luffy (Treasure Booster Set)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "retail_product",
+              "category": "retail"
+            }
+          ],
+          "isReprint": true,
+          "block": "2"
+        },
+        {
+          "id": "ST10-006~tcg661694",
+          "uuid": "322850e4-f957-5f2d-9262-521cdaa35bc9",
+          "versionId": "51c4aa52-65d7-5176-a378-4a7884246fe9",
+          "illustrationId": "6b840b46-32e4-5f8d-ba27-53ed4684d9e7",
+          "set": "P",
+          "rarity": "C",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/661694_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              661694
+            ]
+          },
+          "tcgplayer": {
+            "name": "Monkey.D.Luffy - ST10-006 (3rd Anniversary Treasure Campaign Pack)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "anniversary",
+              "category": "anniversary"
+            },
+            {
+              "type": "retail_product",
+              "category": "retail"
+            }
+          ],
+          "stamp": "3rd Anniversary",
+          "isReprint": true,
+          "block": "2"
+        },
+        {
+          "id": "ST10-006~ja",
+          "uuid": "87c27447-e1b8-5e81-a5d6-9caa5c57bb5a",
+          "versionId": "fa82e3b1-432a-55d2-b0f9-9f13955f8ae4",
+          "illustrationId": "2622b500-a975-5ad4-a9fb-4721a0eefb3c",
+          "language": "ja",
+          "set": "ST10",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-006.png",
+          "cardSet": "“三船長”集結【ST-10】",
+          "source": "bandai",
+          "twinOf": "ST10-006",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 747213
+          },
+          "artist": "phima"
+        },
+        {
+          "id": "ST10-006_p2~ja",
+          "uuid": "17df1c38-1bb1-52d1-92d3-5c5a86127572",
+          "versionId": "2c6b143c-d25e-537f-af77-dc888dd96c55",
+          "illustrationId": "c6d8b631-9ffd-57e5-abe6-9d42befa0eb6",
+          "language": "ja",
+          "set": "P",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-006_p2.png",
+          "cardSet": "チャンピオンシップ2023 2次予選決勝大会 ベスト16記念品",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-006_p3~ja",
+          "uuid": "0c2edb2d-4643-543d-9e1a-f854ca3dc367",
+          "versionId": "3d45d3d0-7dfe-545b-8248-a752a4401adf",
+          "illustrationId": "096b8136-fb66-57da-9364-6afa207580d0",
+          "language": "ja",
+          "set": "P",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-006_p3.png",
+          "cardSet": "ONE PIECE DAY’24 来場者特典",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-006_p4~ja",
+          "uuid": "9b6006d5-e43a-5757-b9bc-2f3f1ef2c150",
+          "versionId": "e6405947-ab7c-57b4-a7a1-34ee1282825a",
+          "illustrationId": "6d72f15a-6413-55fa-bac3-1ec36450a799",
+          "language": "ja",
+          "set": "P",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-006_p4.png",
+          "cardSet": "3周年！ワンピースカードトレジャーキャンペーンパック",
+          "source": "bandai",
+          "twinOf": "ST10-006_p4",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "DAI-XT.",
+          "isReprint": true
         },
         {
           "id": "ST10-006_c2618~zh-cn",
@@ -1068,175 +1310,6 @@
           "isReprint": true
         },
         {
-          "id": "ST10-006_p1",
-          "uuid": "af267211-f098-55a4-944e-82ed7888bc5d",
-          "versionId": "d27108c2-2b14-5354-9e35-042db56413a0",
-          "illustrationId": "9f63698f-d3f1-5968-9489-f9f2593d7b37",
-          "set": "P",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-006_p1.png",
-          "cardSet": "Regional 2024 wave1",
-          "source": "bandai",
-          "artist": "Studio Vigor Co. Ltd",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              539206
-            ]
-          },
-          "tcgplayer": {
-            "name": "Monkey.D.Luffy - ST10-006",
-            "match": "image",
-            "distance": 6
-          }
-        },
-        {
-          "id": "ST10-006_p1~ko",
-          "uuid": "e42eeaef-b507-51b8-8da6-b12a291d6137",
-          "versionId": "d27108c2-2b14-5354-9e35-042db56413a0",
-          "illustrationId": "9f63698f-d3f1-5968-9489-f9f2593d7b37",
-          "language": "ko",
-          "set": "P",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20251209_120516_fe3b65f05e",
-          "cardSet": "【프로모션】 한국 챔피언십 25-26 시즌 2 기념품",
-          "source": "bandai",
-          "twinOf": "ST10-006_p1",
-          "artist": "Studio Vigor Co. Ltd",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-006_p2",
-          "uuid": "14a41c34-ee26-5a02-9521-7e4eb0b364fe",
-          "versionId": "c63e977f-db43-50da-bac2-0dfb8e8b5631",
-          "illustrationId": "240276bc-f235-5b1a-9f7b-848d779f6c3f",
-          "set": "OTHER",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-006_p2.png",
-          "cardSet": "English Version 1st Anniversary Set",
-          "source": "bandai",
-          "artist": "Ono Tako",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-006_p2~ja",
-          "uuid": "17df1c38-1bb1-52d1-92d3-5c5a86127572",
-          "versionId": "2c6b143c-d25e-537f-af77-dc888dd96c55",
-          "illustrationId": "c6d8b631-9ffd-57e5-abe6-9d42befa0eb6",
-          "language": "ja",
-          "set": "P",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-006_p2.png",
-          "cardSet": "チャンピオンシップ2023 2次予選決勝大会 ベスト16記念品",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-006_p2~ko",
-          "uuid": "1f03f95e-edfa-582b-9bc5-585479ce6890",
-          "versionId": "9f586ea8-d815-53cb-8e57-2eef94798357",
-          "illustrationId": "e2e8bf1c-d340-5ca6-b657-4ee3d8654ba3",
-          "language": "ko",
-          "set": "P",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20261030_142554_724dc87365f3433dbea666fb00f1d149",
-          "cardSet": "【프로모션】 프로모션 팩 EX Vol.3",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-006_p3~ja",
-          "uuid": "0c2edb2d-4643-543d-9e1a-f854ca3dc367",
-          "versionId": "3d45d3d0-7dfe-545b-8248-a752a4401adf",
-          "illustrationId": "096b8136-fb66-57da-9364-6afa207580d0",
-          "language": "ja",
-          "set": "P",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-006_p3.png",
-          "cardSet": "ONE PIECE DAY’24 来場者特典",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-006_p4",
-          "uuid": "b1822603-288b-54b6-927f-e5b7a03b1a99",
-          "versionId": "e6405947-ab7c-57b4-a7a1-34ee1282825a",
-          "illustrationId": "6d72f15a-6413-55fa-bac3-1ec36450a799",
-          "set": "P",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-006_p4.png",
-          "cardSet": "ONE PIECE DAY Dallas -Card Game Celebration-",
-          "source": "bandai",
-          "artist": "DAI-XT.",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              620095
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Monkey.D.Luffy (One Piece Day Dallas 2025)",
-            "match": "image",
-            "distance": 3
-          },
-          "promoTypes": [
-            {
-              "type": "convention",
-              "category": "event"
-            }
-          ]
-        },
-        {
-          "id": "ST10-006_p4~ja",
-          "uuid": "9b6006d5-e43a-5757-b9bc-2f3f1ef2c150",
-          "versionId": "e6405947-ab7c-57b4-a7a1-34ee1282825a",
-          "illustrationId": "6d72f15a-6413-55fa-bac3-1ec36450a799",
-          "language": "ja",
-          "set": "P",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-006_p4.png",
-          "cardSet": "3周年！ワンピースカードトレジャーキャンペーンパック",
-          "source": "bandai",
-          "twinOf": "ST10-006_p4",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "DAI-XT.",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-006~ja",
-          "uuid": "87c27447-e1b8-5e81-a5d6-9caa5c57bb5a",
-          "versionId": "fa82e3b1-432a-55d2-b0f9-9f13955f8ae4",
-          "illustrationId": "2622b500-a975-5ad4-a9fb-4721a0eefb3c",
-          "language": "ja",
-          "set": "ST10",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-006.png",
-          "cardSet": "“三船長”集結【ST-10】",
-          "source": "bandai",
-          "twinOf": "ST10-006",
-          "finishes": [
-            "foil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 747213
-          },
-          "artist": "phima"
-        },
-        {
           "id": "ST10-006~ko",
           "uuid": "0faa50d8-3358-5798-88e0-e38bca724975",
           "versionId": "fa82e3b1-432a-55d2-b0f9-9f13955f8ae4",
@@ -1255,106 +1328,33 @@
           "artist": "phima"
         },
         {
-          "id": "ST10-006~tcg557283",
-          "uuid": "5b51e8ac-da61-5894-9f4d-944a9823752c",
-          "versionId": "72571d6a-d020-5b0c-8e84-405efe4d055b",
-          "illustrationId": "80c4e1d2-5576-5ac9-99b8-838d11ed0a1c",
+          "id": "ST10-006_p1~ko",
+          "uuid": "e42eeaef-b507-51b8-8da6-b12a291d6137",
+          "versionId": "d27108c2-2b14-5354-9e35-042db56413a0",
+          "illustrationId": "9f63698f-d3f1-5968-9489-f9f2593d7b37",
+          "language": "ko",
           "set": "P",
           "rarity": "SR",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/557283_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              557283
-            ]
-          },
-          "tcgplayer": {
-            "name": "Monkey.D.Luffy (English Version 1st Anniversary Set)",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "anniversary",
-              "category": "anniversary"
-            },
-            {
-              "type": "retail_product",
-              "category": "retail"
-            }
-          ],
           "block": "2",
-          "stamp": "1st Anniversary",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20251209_120516_fe3b65f05e",
+          "cardSet": "【프로모션】 한국 챔피언십 25-26 시즌 2 기념품",
+          "source": "bandai",
+          "twinOf": "ST10-006_p1",
+          "artist": "Studio Vigor Co. Ltd",
           "isReprint": true
         },
         {
-          "id": "ST10-006~tcg565288",
-          "uuid": "f353bc68-bc8d-52cb-a5af-5a895010dfa2",
-          "versionId": "6d4607c2-0975-55da-b297-3a00c18bcec1",
-          "illustrationId": "f4dab2a2-babc-5b2e-8b9a-aed95a466dd8",
+          "id": "ST10-006_p2~ko",
+          "uuid": "1f03f95e-edfa-582b-9bc5-585479ce6890",
+          "versionId": "9f586ea8-d815-53cb-8e57-2eef94798357",
+          "illustrationId": "e2e8bf1c-d340-5ca6-b657-4ee3d8654ba3",
+          "language": "ko",
           "set": "P",
           "rarity": "SR",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/565288_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              565288
-            ]
-          },
-          "tcgplayer": {
-            "name": "Monkey.D.Luffy (Treasure Booster Set)",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "retail_product",
-              "category": "retail"
-            }
-          ],
           "block": "2",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-006~tcg661694",
-          "uuid": "322850e4-f957-5f2d-9262-521cdaa35bc9",
-          "versionId": "51c4aa52-65d7-5176-a378-4a7884246fe9",
-          "illustrationId": "6b840b46-32e4-5f8d-ba27-53ed4684d9e7",
-          "set": "P",
-          "rarity": "C",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/661694_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              661694
-            ]
-          },
-          "tcgplayer": {
-            "name": "Monkey.D.Luffy - ST10-006 (3rd Anniversary Treasure Campaign Pack)",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "anniversary",
-              "category": "anniversary"
-            },
-            {
-              "type": "retail_product",
-              "category": "retail"
-            }
-          ],
-          "block": "2",
-          "stamp": "3rd Anniversary",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20261030_142554_724dc87365f3433dbea666fb00f1d149",
+          "cardSet": "【프로모션】 프로모션 팩 EX Vol.3",
+          "source": "bandai",
           "isReprint": true
         }
       ]
@@ -1367,8 +1367,8 @@
       "names": {
         "en": "Killer",
         "ja": "キラー",
-        "ko": "킬러",
-        "zh-cn": "基拉"
+        "zh-cn": "基拉",
+        "ko": "킬러"
       },
       "category": "Character",
       "cost": 5,
@@ -1390,11 +1390,11 @@
         "ja": {
           "effect": "【自分のターン中】【ターン1回】自分の場のドン!!がドン!!デッキに戻された時、相手のレストのコスト3以下のキャラ1枚までを、KOする。"
         },
-        "ko": {
-          "effect": "【자신의 턴 동안】【턴 1회】자신 필드의 두웅!!이 두웅!! 덱으로 되돌려졌을 때, 상대의 레스트 상태이고 코스트 3 이하인 캐릭터를 1장까지 KO 시킨다."
-        },
         "zh-cn": {
           "effect": "【我方的回合中】【每回合1次】当我方场上的咚!!放回咚!!卡组时，将对方最多1张处于休息状态且费用不高于3的角色KO。"
+        },
+        "ko": {
+          "effect": "【자신의 턴 동안】【턴 1회】자신 필드의 두웅!!이 두웅!! 덱으로 되돌려졌을 때, 상대의 레스트 상태이고 코스트 3 이하인 캐릭터를 1장까지 KO 시킨다."
         }
       },
       "keywords": [
@@ -1413,13 +1413,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-007.png",
           "cardSet": "-The Three Captains-[ST-10]",
           "source": "bandai",
+          "artist": "Studio Vigor Co. Ltd",
           "identifiers": {
-            "cardmarketProductId": 744753,
             "tcgplayerProductIds": [
               525050
-            ]
+            ],
+            "cardmarketProductId": 744753
           },
-          "artist": "Studio Vigor Co. Ltd",
           "finishes": [
             "foil"
           ],
@@ -1428,24 +1428,6 @@
             "match": "image-only-candidate",
             "distance": 0
           }
-        },
-        {
-          "id": "ST10-007_c2619~zh-cn",
-          "uuid": "122989ca-e5e0-55ff-a51f-db0518330fdc",
-          "versionId": "cab32327-245b-5d7d-9a9e-d66a16ae348a",
-          "illustrationId": "a1437aa0-72e5-5e94-95fb-e30e81a26daf",
-          "language": "zh-cn",
-          "set": "ST10",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966836ST10-007.png",
-          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
-          "source": "bandai",
-          "twinOf": "ST10-007",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Studio Vigor Co. Ltd"
         },
         {
           "id": "ST10-007~ja",
@@ -1466,6 +1448,24 @@
           "identifiers": {
             "cardmarketProductId": 747214
           },
+          "artist": "Studio Vigor Co. Ltd"
+        },
+        {
+          "id": "ST10-007_c2619~zh-cn",
+          "uuid": "122989ca-e5e0-55ff-a51f-db0518330fdc",
+          "versionId": "cab32327-245b-5d7d-9a9e-d66a16ae348a",
+          "illustrationId": "a1437aa0-72e5-5e94-95fb-e30e81a26daf",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966836ST10-007.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-007",
+          "finishes": [
+            "foil"
+          ],
           "artist": "Studio Vigor Co. Ltd"
         },
         {
@@ -1497,8 +1497,8 @@
         "en": "Shachi & Penguin",
         "ja": "シャチ＆ペンギン",
         "fr": "Shachi et Pingouin",
-        "ko": "샤치 & 펭귄",
-        "zh-cn": "夏齐＆佩金"
+        "zh-cn": "夏齐＆佩金",
+        "ko": "샤치 & 펭귄"
       },
       "category": "Character",
       "cost": 4,
@@ -1523,11 +1523,11 @@
         "fr": {
           "effect": "[Jouée] Si vous avez 3 cartes DON!! ou moins sur votre terrain, ajoutez jusqu'à 2 cartes DON!! épuisées de votre deck DON!!."
         },
-        "ko": {
-          "effect": "【등장 시】자신 필드의 두웅!!이 3장 이하인 경우, 두웅!! 덱에서 두웅!!을 2장까지 레스트 상태로 추가한다."
-        },
         "zh-cn": {
           "effect": "【登场时】我方场上存在的咚!!不多于3张的场合，从咚!!卡组中追加最多2张休息状态的咚!!。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신 필드의 두웅!!이 3장 이하인 경우, 두웅!! 덱에서 두웅!!을 2장까지 레스트 상태로 추가한다."
         }
       },
       "keywords": [
@@ -1545,13 +1545,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-008.png",
           "cardSet": "-The Three Captains-[ST-10]",
           "source": "bandai",
+          "artist": "Studio Vigor Co. Ltd",
           "identifiers": {
-            "cardmarketProductId": 744754,
             "tcgplayerProductIds": [
               525051
-            ]
+            ],
+            "cardmarketProductId": 744754
           },
-          "artist": "Studio Vigor Co. Ltd",
           "finishes": [
             "foil"
           ],
@@ -1560,6 +1560,340 @@
             "match": "image-only-candidate",
             "distance": 1
           }
+        },
+        {
+          "id": "ST10-008_p1",
+          "uuid": "38ce008a-935a-5f94-bd74-c82b58ea759f",
+          "versionId": "f0d2b94c-d116-572d-8e17-a5883c455d34",
+          "illustrationId": "5790fbfd-fe43-57aa-95ee-9fd6fb9397a3",
+          "set": "P",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-008_p1.png",
+          "cardSet": "Tournament Pack 2025 Vol. 4",
+          "source": "bandai",
+          "artist": "Studio Vigor Co. Ltd",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              655969
+            ]
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "tcgplayer": {
+            "name": "Shachi & Penguin (Tournament Pack 2025 Vol. 4)",
+            "match": "image",
+            "distance": 8
+          },
+          "promoTypes": [
+            {
+              "type": "event_pack",
+              "category": "event"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST10-008_p2",
+          "uuid": "2de4060d-2ed0-5590-adfb-d63a1160560f",
+          "versionId": "303e2c29-e378-571a-9eff-2a178247082a",
+          "illustrationId": "b5d0c8a6-cdea-559a-bed9-541333bf7ad8",
+          "set": "P",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-008_p2.png",
+          "cardSet": "Winner Pack 2025 Vol. 4",
+          "source": "bandai",
+          "artist": "Bashikou",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              655974
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Shachi & Penguin (Winner Pack 2025 Vol. 4)",
+            "match": "image",
+            "distance": 5
+          },
+          "promoTypes": [
+            {
+              "type": "placement",
+              "category": "placement"
+            }
+          ],
+          "stamp": "Winner",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-008_p3",
+          "uuid": "ffd5eb8f-8302-5bf7-870f-43521c9928ec",
+          "versionId": "d17ad4e9-a1d6-5edc-8d2f-c18af224cc60",
+          "illustrationId": "98b5b56b-bd2b-544d-ac80-44480e375b46",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-008_p3.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Bashikou",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656171
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Shachi & Penguin (Pirate Foil)",
+            "match": "image+name",
+            "distance": 3
+          },
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "artOf": "ST10-008",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-008_r1",
+          "uuid": "45762b76-dee3-51a4-b5e7-2cb0751ee7c9",
+          "versionId": "57c2b669-0f68-5b26-ad04-c5f357646626",
+          "illustrationId": "98b5b56b-bd2b-544d-ac80-44480e375b46",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-008_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Studio Vigor Co. Ltd",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656167
+            ]
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "tcgplayer": {
+            "name": "Shachi & Penguin (Reprint)",
+            "match": "image+name",
+            "distance": 3
+          },
+          "treatments": [
+            "reprint"
+          ],
+          "artOf": "ST10-008",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-008~tcg710245",
+          "uuid": "9fac841a-bc62-5851-be65-82989d40cb81",
+          "versionId": "78e675e8-71d6-545f-a4e0-4f02ee69ff2e",
+          "illustrationId": "0a2d0247-b556-55e0-a683-fb38b7393da0",
+          "set": "P",
+          "rarity": "C",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/710245_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              710245
+            ]
+          },
+          "tcgplayer": {
+            "name": "Shachi & Penguin (CS 26-27 Celebration Pack)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "championship",
+              "category": "championship"
+            },
+            {
+              "type": "event_pack",
+              "category": "event"
+            }
+          ],
+          "stamp": "Championship",
+          "isReprint": true,
+          "block": "2"
+        },
+        {
+          "id": "ST10-008~ja",
+          "uuid": "9210bbe6-2d13-5f33-9658-9b003f542c8d",
+          "versionId": "f7d8dea6-e260-5388-b334-7ee8fe0d8b50",
+          "illustrationId": "98b5b56b-bd2b-544d-ac80-44480e375b46",
+          "language": "ja",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-008.png",
+          "cardSet": "“三船長”集結【ST-10】",
+          "source": "bandai",
+          "twinOf": "ST10-008",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 747215
+          },
+          "artist": "Studio Vigor Co. Ltd"
+        },
+        {
+          "id": "ST10-008_p1~ja",
+          "uuid": "e73c1620-2a0e-53bc-8ad8-26035af8361e",
+          "versionId": "f0d2b94c-d116-572d-8e17-a5883c455d34",
+          "illustrationId": "5790fbfd-fe43-57aa-95ee-9fd6fb9397a3",
+          "language": "ja",
+          "set": "P",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-008_p1.png",
+          "cardSet": "スタンダードバトルパックVol.12",
+          "source": "bandai",
+          "twinOf": "ST10-008_p1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Studio Vigor Co. Ltd",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-008_p2~ja",
+          "uuid": "c7858b8d-d03e-5073-962d-bd2aaf81ffa6",
+          "versionId": "d17ad4e9-a1d6-5edc-8d2f-c18af224cc60",
+          "illustrationId": "98b5b56b-bd2b-544d-ac80-44480e375b46",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-008_p2.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST10-008_p3",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Bashikou",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST10-008_r1~ja",
+          "uuid": "2aa29211-1b21-5498-8cf3-4c70ec31dc6b",
+          "versionId": "57c2b669-0f68-5b26-ad04-c5f357646626",
+          "illustrationId": "98b5b56b-bd2b-544d-ac80-44480e375b46",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-008_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST10-008_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Studio Vigor Co. Ltd",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-008_p1~fr",
+          "uuid": "de4fc0d8-1e59-59be-93e3-75a6dd1d617b",
+          "versionId": "f0d2b94c-d116-572d-8e17-a5883c455d34",
+          "illustrationId": "5790fbfd-fe43-57aa-95ee-9fd6fb9397a3",
+          "language": "fr",
+          "set": "P",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-008_p1.webp",
+          "cardSet": "Pack de Tournoi 2025 Vol.4",
+          "source": "bandai",
+          "twinOf": "ST10-008_p1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Studio Vigor Co. Ltd",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-008_p2~fr",
+          "uuid": "350ffde2-46e6-527e-ae01-7ae9c122bac9",
+          "versionId": "303e2c29-e378-571a-9eff-2a178247082a",
+          "illustrationId": "b5d0c8a6-cdea-559a-bed9-541333bf7ad8",
+          "language": "fr",
+          "set": "P",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-008_p2.webp",
+          "cardSet": "Pack Winner 2025 Vol.4",
+          "source": "bandai",
+          "twinOf": "ST10-008_p2",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Bashikou",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-008_p3~fr",
+          "uuid": "fc61f4aa-96db-5f6f-abea-65b2b44ed5b4",
+          "versionId": "d17ad4e9-a1d6-5edc-8d2f-c18af224cc60",
+          "illustrationId": "98b5b56b-bd2b-544d-ac80-44480e375b46",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-008_p3.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST10-008_p3",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Bashikou",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST10-008_r1~fr",
+          "uuid": "0bb50931-eb17-56e8-af6b-2979165ac88c",
+          "versionId": "57c2b669-0f68-5b26-ad04-c5f357646626",
+          "illustrationId": "98b5b56b-bd2b-544d-ac80-44480e375b46",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-008_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST10-008_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Studio Vigor Co. Ltd",
+          "isReprint": true
         },
         {
           "id": "ST10-008_c2620~zh-cn",
@@ -1622,75 +1956,22 @@
           "isReprint": true
         },
         {
-          "id": "ST10-008_p1",
-          "uuid": "38ce008a-935a-5f94-bd74-c82b58ea759f",
-          "versionId": "f0d2b94c-d116-572d-8e17-a5883c455d34",
-          "illustrationId": "5790fbfd-fe43-57aa-95ee-9fd6fb9397a3",
-          "set": "P",
+          "id": "ST10-008~ko",
+          "uuid": "fcf1eed4-0bec-5989-ba56-f2e3eacb2e02",
+          "versionId": "f7d8dea6-e260-5388-b334-7ee8fe0d8b50",
+          "illustrationId": "98b5b56b-bd2b-544d-ac80-44480e375b46",
+          "language": "ko",
+          "set": "ST10",
           "rarity": "C",
           "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-008_p1.png",
-          "cardSet": "Tournament Pack 2025 Vol. 4",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151147323956",
+          "cardSet": "[STK-10] 얼티밋 덱 \"삼선장\" 집결",
           "source": "bandai",
-          "artist": "Studio Vigor Co. Ltd",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              655969
-            ]
-          },
+          "twinOf": "ST10-008",
           "finishes": [
-            "nonfoil"
+            "foil"
           ],
-          "tcgplayer": {
-            "name": "Shachi & Penguin (Tournament Pack 2025 Vol. 4)",
-            "match": "image",
-            "distance": 8
-          },
-          "promoTypes": [
-            {
-              "type": "event_pack",
-              "category": "event"
-            }
-          ]
-        },
-        {
-          "id": "ST10-008_p1~fr",
-          "uuid": "de4fc0d8-1e59-59be-93e3-75a6dd1d617b",
-          "versionId": "f0d2b94c-d116-572d-8e17-a5883c455d34",
-          "illustrationId": "5790fbfd-fe43-57aa-95ee-9fd6fb9397a3",
-          "language": "fr",
-          "set": "P",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-008_p1.webp",
-          "cardSet": "Pack de Tournoi 2025 Vol.4",
-          "source": "bandai",
-          "twinOf": "ST10-008_p1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Studio Vigor Co. Ltd",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-008_p1~ja",
-          "uuid": "e73c1620-2a0e-53bc-8ad8-26035af8361e",
-          "versionId": "f0d2b94c-d116-572d-8e17-a5883c455d34",
-          "illustrationId": "5790fbfd-fe43-57aa-95ee-9fd6fb9397a3",
-          "language": "ja",
-          "set": "P",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-008_p1.png",
-          "cardSet": "スタンダードバトルパックVol.12",
-          "source": "bandai",
-          "twinOf": "ST10-008_p1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Studio Vigor Co. Ltd",
-          "isReprint": true
+          "artist": "Studio Vigor Co. Ltd"
         },
         {
           "id": "ST10-008_p1~ko",
@@ -1710,287 +1991,6 @@
           ],
           "artist": "Studio Vigor Co. Ltd",
           "isReprint": true
-        },
-        {
-          "id": "ST10-008_p2",
-          "uuid": "2de4060d-2ed0-5590-adfb-d63a1160560f",
-          "versionId": "303e2c29-e378-571a-9eff-2a178247082a",
-          "illustrationId": "b5d0c8a6-cdea-559a-bed9-541333bf7ad8",
-          "set": "P",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-008_p2.png",
-          "cardSet": "Winner Pack 2025 Vol. 4",
-          "source": "bandai",
-          "artist": "Bashikou",
-          "stamp": "Winner",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              655974
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Shachi & Penguin (Winner Pack 2025 Vol. 4)",
-            "match": "image",
-            "distance": 5
-          },
-          "promoTypes": [
-            {
-              "type": "placement",
-              "category": "placement"
-            }
-          ]
-        },
-        {
-          "id": "ST10-008_p2~fr",
-          "uuid": "350ffde2-46e6-527e-ae01-7ae9c122bac9",
-          "versionId": "303e2c29-e378-571a-9eff-2a178247082a",
-          "illustrationId": "b5d0c8a6-cdea-559a-bed9-541333bf7ad8",
-          "language": "fr",
-          "set": "P",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-008_p2.webp",
-          "cardSet": "Pack Winner 2025 Vol.4",
-          "source": "bandai",
-          "twinOf": "ST10-008_p2",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Bashikou",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-008_p2~ja",
-          "uuid": "c7858b8d-d03e-5073-962d-bd2aaf81ffa6",
-          "versionId": "d17ad4e9-a1d6-5edc-8d2f-c18af224cc60",
-          "illustrationId": "98b5b56b-bd2b-544d-ac80-44480e375b46",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-008_p2.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST10-008_p3",
-          "artist": "Bashikou",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "finishes": [
-            "foil"
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST10-008_p3",
-          "uuid": "ffd5eb8f-8302-5bf7-870f-43521c9928ec",
-          "versionId": "d17ad4e9-a1d6-5edc-8d2f-c18af224cc60",
-          "illustrationId": "98b5b56b-bd2b-544d-ac80-44480e375b46",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-008_p3.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "Bashikou",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656171
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Shachi & Penguin (Pirate Foil)",
-            "match": "image+name",
-            "distance": 3
-          },
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "artOf": "ST10-008"
-        },
-        {
-          "id": "ST10-008_p3~fr",
-          "uuid": "fc61f4aa-96db-5f6f-abea-65b2b44ed5b4",
-          "versionId": "d17ad4e9-a1d6-5edc-8d2f-c18af224cc60",
-          "illustrationId": "98b5b56b-bd2b-544d-ac80-44480e375b46",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-008_p3.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST10-008_p3",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Bashikou",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST10-008_r1",
-          "uuid": "45762b76-dee3-51a4-b5e7-2cb0751ee7c9",
-          "versionId": "57c2b669-0f68-5b26-ad04-c5f357646626",
-          "illustrationId": "98b5b56b-bd2b-544d-ac80-44480e375b46",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-008_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "Studio Vigor Co. Ltd",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656167
-            ]
-          },
-          "finishes": [
-            "nonfoil"
-          ],
-          "tcgplayer": {
-            "name": "Shachi & Penguin (Reprint)",
-            "match": "image+name",
-            "distance": 3
-          },
-          "treatments": [
-            "reprint"
-          ],
-          "artOf": "ST10-008"
-        },
-        {
-          "id": "ST10-008_r1~fr",
-          "uuid": "0bb50931-eb17-56e8-af6b-2979165ac88c",
-          "versionId": "57c2b669-0f68-5b26-ad04-c5f357646626",
-          "illustrationId": "98b5b56b-bd2b-544d-ac80-44480e375b46",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-008_r1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST10-008_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Studio Vigor Co. Ltd",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-008_r1~ja",
-          "uuid": "2aa29211-1b21-5498-8cf3-4c70ec31dc6b",
-          "versionId": "57c2b669-0f68-5b26-ad04-c5f357646626",
-          "illustrationId": "98b5b56b-bd2b-544d-ac80-44480e375b46",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-008_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST10-008_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Studio Vigor Co. Ltd",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-008~ja",
-          "uuid": "9210bbe6-2d13-5f33-9658-9b003f542c8d",
-          "versionId": "f7d8dea6-e260-5388-b334-7ee8fe0d8b50",
-          "illustrationId": "98b5b56b-bd2b-544d-ac80-44480e375b46",
-          "language": "ja",
-          "set": "ST10",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-008.png",
-          "cardSet": "“三船長”集結【ST-10】",
-          "source": "bandai",
-          "twinOf": "ST10-008",
-          "finishes": [
-            "foil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 747215
-          },
-          "artist": "Studio Vigor Co. Ltd"
-        },
-        {
-          "id": "ST10-008~ko",
-          "uuid": "fcf1eed4-0bec-5989-ba56-f2e3eacb2e02",
-          "versionId": "f7d8dea6-e260-5388-b334-7ee8fe0d8b50",
-          "illustrationId": "98b5b56b-bd2b-544d-ac80-44480e375b46",
-          "language": "ko",
-          "set": "ST10",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151147323956",
-          "cardSet": "[STK-10] 얼티밋 덱 \"삼선장\" 집결",
-          "source": "bandai",
-          "twinOf": "ST10-008",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Studio Vigor Co. Ltd"
-        },
-        {
-          "id": "ST10-008~tcg710245",
-          "uuid": "9fac841a-bc62-5851-be65-82989d40cb81",
-          "versionId": "78e675e8-71d6-545f-a4e0-4f02ee69ff2e",
-          "illustrationId": "0a2d0247-b556-55e0-a683-fb38b7393da0",
-          "set": "P",
-          "rarity": "C",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/710245_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              710245
-            ]
-          },
-          "tcgplayer": {
-            "name": "Shachi & Penguin (CS 26-27 Celebration Pack)",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "championship",
-              "category": "championship"
-            },
-            {
-              "type": "event_pack",
-              "category": "event"
-            }
-          ],
-          "block": "2",
-          "stamp": "Championship",
-          "isReprint": true
         }
       ]
     },
@@ -2002,8 +2002,8 @@
       "names": {
         "en": "Jean Bart",
         "ja": "ジャンバール",
-        "ko": "잠발",
-        "zh-cn": "江波尔"
+        "zh-cn": "江波尔",
+        "ko": "잠발"
       },
       "category": "Character",
       "cost": 4,
@@ -2025,11 +2025,11 @@
         "ja": {
           "effect": "【登場時】➀(コストエリアのドン!!を指定の数レストにできる)：ドン!!デッキからドン!!1枚までを、アクティブで追加する。"
         },
-        "ko": {
-          "effect": "【등장 시】①(코스트 에리어의 두웅!!을 지정된 수만큼 레스트할 수 있다): 두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다."
-        },
         "zh-cn": {
           "effect": "【登场时】①（可以将费用区中指定数量的咚!!转为休息状态）：从咚!!卡组中追加最多1张活跃状态的咚!!。"
+        },
+        "ko": {
+          "effect": "【등장 시】①(코스트 에리어의 두웅!!을 지정된 수만큼 레스트할 수 있다): 두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다."
         }
       },
       "keywords": [
@@ -2047,13 +2047,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-009.png",
           "cardSet": "-The Three Captains-[ST-10]",
           "source": "bandai",
+          "artist": "tatsuya",
           "identifiers": {
-            "cardmarketProductId": 744755,
             "tcgplayerProductIds": [
               525052
-            ]
+            ],
+            "cardmarketProductId": 744755
           },
-          "artist": "tatsuya",
           "finishes": [
             "foil"
           ],
@@ -2062,24 +2062,6 @@
             "match": "image-only-candidate",
             "distance": 4
           }
-        },
-        {
-          "id": "ST10-009_c2621~zh-cn",
-          "uuid": "405ebc24-4e06-581f-a8db-f27a6d33cfdc",
-          "versionId": "3fccb326-a5d1-52bf-af9f-314115443af3",
-          "illustrationId": "6f5344ae-7b1d-5c5f-9e55-ee0cdff1112d",
-          "language": "zh-cn",
-          "set": "ST10",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966837ST10-009.png",
-          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
-          "source": "bandai",
-          "twinOf": "ST10-009",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "tatsuya"
         },
         {
           "id": "ST10-009~ja",
@@ -2100,6 +2082,24 @@
           "identifiers": {
             "cardmarketProductId": 747216
           },
+          "artist": "tatsuya"
+        },
+        {
+          "id": "ST10-009_c2621~zh-cn",
+          "uuid": "405ebc24-4e06-581f-a8db-f27a6d33cfdc",
+          "versionId": "3fccb326-a5d1-52bf-af9f-314115443af3",
+          "illustrationId": "6f5344ae-7b1d-5c5f-9e55-ee0cdff1112d",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966837ST10-009.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-009",
+          "finishes": [
+            "foil"
+          ],
           "artist": "tatsuya"
         },
         {
@@ -2131,8 +2131,8 @@
         "en": "Trafalgar Law",
         "ja": "トラファルガー・ロー",
         "fr": "Trafalgar Law",
-        "ko": "트라팔가 로",
-        "zh-cn": "特拉法尔加·罗"
+        "zh-cn": "特拉法尔加·罗",
+        "ko": "트라팔가 로"
       },
       "category": "Character",
       "cost": 4,
@@ -2157,11 +2157,11 @@
         "fr": {
           "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Jouée] DON!! -1 (Vous pouvez renvoyer à votre deck DON!! le nombre indiqué de cartes DON!! de votre terrain.) : Si votre adversaire a 7 cartes ou plus dans sa main, défaussez 2 cartes de sa main."
         },
-        "ko": {
-          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【등장 시】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 패가 7장 이상인 경우, 상대의 패 2장을 버린다."
-        },
         "zh-cn": {
           "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】咚!!-1（可以将我方场上指定数量的咚!!放回咚!!卡组）：对方持有7张或更多手牌的场合，丢弃对方的2张手牌。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【등장 시】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 상대의 패가 7장 이상인 경우, 상대의 패 2장을 버린다."
         }
       },
       "keywords": [
@@ -2181,13 +2181,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-010.png",
           "cardSet": "-The Three Captains-[ST-10]",
           "source": "bandai",
+          "artist": "Minato Sashima",
           "identifiers": {
-            "cardmarketProductId": 744756,
             "tcgplayerProductIds": [
               525053
-            ]
+            ],
+            "cardmarketProductId": 744756
           },
-          "artist": "Minato Sashima",
           "finishes": [
             "foil"
           ],
@@ -2196,6 +2196,249 @@
             "match": "image-only-candidate",
             "distance": 1
           }
+        },
+        {
+          "id": "ST10-010_p1",
+          "uuid": "e5031860-2840-52e3-9f8f-2294d4c65416",
+          "versionId": "b2c75c26-dfb9-5f23-88e7-1f50f1711526",
+          "illustrationId": "0db6eaa7-946b-5d26-a12b-94982707a25c",
+          "set": "P",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-010_p1.png",
+          "cardSet": "Regional 2024 wave1",
+          "source": "bandai",
+          "artist": "Bashikou",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              539207
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Trafalgar Law - ST10-010",
+            "match": "image",
+            "distance": 10
+          },
+          "isReprint": true
+        },
+        {
+          "id": "ST10-010_p2",
+          "uuid": "88c782fd-9add-5f39-bdea-821742438c46",
+          "versionId": "f3e49ee3-b357-5052-b11f-bbf7286f6a95",
+          "illustrationId": "6feaa228-59c2-596e-aed3-9fae5eecd36b",
+          "set": "OP07",
+          "rarity": "TR",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-010_p2.png",
+          "cardSet": "-500 YEARS IN THE FUTURE- [OP-07]",
+          "source": "bandai",
+          "artist": "Peach Momoko",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              555691
+            ],
+            "cardmarketProductId": 775644
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Trafalgar Law (010) (TR)",
+            "match": "image-only-candidate",
+            "distance": 4
+          },
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST10-010_p4",
+          "uuid": "368259c3-1771-5a3b-b715-4bd3a165450b",
+          "versionId": "d2995bdf-9f6f-544c-bf7f-5424566c20f8",
+          "illustrationId": "27149588-3e40-5568-aba0-f594fb3be083",
+          "set": "PRB01",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-010_p4.png",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              587398
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Trafalgar Law (ST10-010) (Alternate Art)",
+            "match": "image",
+            "distance": 2
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST10-010_r1",
+          "uuid": "3eb491c8-ea53-5ee1-b1c1-c566993aba80",
+          "versionId": "bd19c98c-fa3b-5023-8fb2-d7ded0cf33c2",
+          "illustrationId": "b3507b5b-0e48-5429-8e8c-9811f74e61cd",
+          "set": "PRB01",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-010_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "artist": "Minato Sashima",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              594320
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Trafalgar Law (ST10-010) (Reprint)",
+            "match": "image",
+            "distance": 1
+          },
+          "treatments": [
+            "reprint"
+          ],
+          "artOf": "ST10-010",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-010~ja",
+          "uuid": "e12cede7-3f31-5416-a696-fd4272ec8677",
+          "versionId": "b4960851-4c02-593c-9c31-36dfbaf157ee",
+          "illustrationId": "b3507b5b-0e48-5429-8e8c-9811f74e61cd",
+          "language": "ja",
+          "set": "ST10",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-010.png",
+          "cardSet": "“三船長”集結【ST-10】",
+          "source": "bandai",
+          "twinOf": "ST10-010",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 747217
+          },
+          "artist": "Minato Sashima"
+        },
+        {
+          "id": "ST10-010_p2~ja",
+          "uuid": "31b914d5-0569-558b-9671-839e583cb607",
+          "versionId": "8324b632-9708-5300-84cb-43ddc8c17fb4",
+          "illustrationId": "f92da0cf-4fad-5c44-87ec-af11acbb54ce",
+          "language": "ja",
+          "set": "P",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-010_p2.png",
+          "cardSet": "チャンピオンシップ2023 2次予選エリア大会 ベスト8記念品",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-010_p3~ja",
+          "uuid": "670fd548-84f3-55a3-bca5-4e6daf77958f",
+          "versionId": "d2995bdf-9f6f-544c-bf7f-5424566c20f8",
+          "illustrationId": "27149588-3e40-5568-aba0-f594fb3be083",
+          "language": "ja",
+          "set": "PRB01",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-010_p3.png",
+          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
+          "source": "bandai",
+          "twinOf": "ST10-010_p4",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST10-010_r1~ja",
+          "uuid": "89377e6e-df27-5400-80ce-fff9a2ae206e",
+          "versionId": "bd19c98c-fa3b-5023-8fb2-d7ded0cf33c2",
+          "illustrationId": "b3507b5b-0e48-5429-8e8c-9811f74e61cd",
+          "language": "ja",
+          "set": "PRB01",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-010_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
+          "source": "bandai",
+          "twinOf": "ST10-010_r1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Minato Sashima",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-010_p1~fr",
+          "uuid": "47209c03-9633-5c19-9c96-0d69862875ee",
+          "versionId": "7f9c6ca2-277d-5b71-92c8-59ae925da075",
+          "illustrationId": "bd8c87e7-eb24-59ce-b561-eca83e3d78ab",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-010_p1.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST10-010_p2~fr",
+          "uuid": "f366b26d-b026-59e1-a053-fad0e9663cc1",
+          "versionId": "f6ace9c9-faeb-5524-9b0d-3c7974048261",
+          "illustrationId": "19b72779-a9a4-5f30-b236-2b887d286664",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-010_p2.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST10-010_c2622~zh-cn",
@@ -2241,10 +2484,10 @@
           "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190586ST10-010_05.png",
           "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
           "source": "bandai",
-          "isReprint": true,
           "finishes": [
             "foil"
-          ]
+          ],
+          "isReprint": true
         },
         {
           "id": "ST10-010_c3724~zh-cn",
@@ -2258,59 +2501,28 @@
           "image": "https://source.windoent.com/OnePiecePc/Picture/1726626190586ST10-010_06.png",
           "cardSet": "豪华补充包 历代典藏合集【PRBC-01】",
           "source": "bandai",
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST10-010_p1",
-          "uuid": "e5031860-2840-52e3-9f8f-2294d4c65416",
-          "versionId": "b2c75c26-dfb9-5f23-88e7-1f50f1711526",
-          "illustrationId": "0db6eaa7-946b-5d26-a12b-94982707a25c",
-          "set": "P",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-010_p1.png",
-          "cardSet": "Regional 2024 wave1",
-          "source": "bandai",
-          "artist": "Bashikou",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              539207
-            ]
-          },
           "finishes": [
             "foil"
           ],
-          "tcgplayer": {
-            "name": "Trafalgar Law - ST10-010",
-            "match": "image",
-            "distance": 10
-          }
+          "isReprint": true
         },
         {
-          "id": "ST10-010_p1~fr",
-          "uuid": "47209c03-9633-5c19-9c96-0d69862875ee",
-          "versionId": "7f9c6ca2-277d-5b71-92c8-59ae925da075",
-          "illustrationId": "bd8c87e7-eb24-59ce-b561-eca83e3d78ab",
-          "language": "fr",
-          "set": "PRB01",
+          "id": "ST10-010~ko",
+          "uuid": "ded8d0c9-474c-5826-8cef-ba555b3182fb",
+          "versionId": "b4960851-4c02-593c-9c31-36dfbaf157ee",
+          "illustrationId": "b3507b5b-0e48-5429-8e8c-9811f74e61cd",
+          "language": "ko",
+          "set": "ST10",
           "rarity": "SR",
           "block": "2",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-010_p1.webp",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151143092529",
+          "cardSet": "[STK-10] 얼티밋 덱",
           "source": "bandai",
-          "treatments": [
-            "parallel"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
+          "twinOf": "ST10-010",
           "finishes": [
             "foil"
-          ]
+          ],
+          "artist": "Minato Sashima"
         },
         {
           "id": "ST10-010_p1~ko",
@@ -2330,218 +2542,6 @@
           ],
           "artist": "Bashikou",
           "isReprint": true
-        },
-        {
-          "id": "ST10-010_p2",
-          "uuid": "88c782fd-9add-5f39-bdea-821742438c46",
-          "versionId": "f3e49ee3-b357-5052-b11f-bbf7286f6a95",
-          "illustrationId": "6feaa228-59c2-596e-aed3-9fae5eecd36b",
-          "set": "OP07",
-          "rarity": "TR",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-010_p2.png",
-          "cardSet": "-500 YEARS IN THE FUTURE- [OP-07]",
-          "source": "bandai",
-          "identifiers": {
-            "cardmarketProductId": 775644,
-            "tcgplayerProductIds": [
-              555691
-            ]
-          },
-          "artist": "Peach Momoko",
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Trafalgar Law (010) (TR)",
-            "match": "image-only-candidate",
-            "distance": 4
-          },
-          "treatments": [
-            "parallel"
-          ]
-        },
-        {
-          "id": "ST10-010_p2~fr",
-          "uuid": "f366b26d-b026-59e1-a053-fad0e9663cc1",
-          "versionId": "f6ace9c9-faeb-5524-9b0d-3c7974048261",
-          "illustrationId": "19b72779-a9a4-5f30-b236-2b887d286664",
-          "language": "fr",
-          "set": "PRB01",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST10-010_p2.webp",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "treatments": [
-            "parallel"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST10-010_p2~ja",
-          "uuid": "31b914d5-0569-558b-9671-839e583cb607",
-          "versionId": "8324b632-9708-5300-84cb-43ddc8c17fb4",
-          "illustrationId": "f92da0cf-4fad-5c44-87ec-af11acbb54ce",
-          "language": "ja",
-          "set": "P",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-010_p2.png",
-          "cardSet": "チャンピオンシップ2023 2次予選エリア大会 ベスト8記念品",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-010_p3~ja",
-          "uuid": "670fd548-84f3-55a3-bca5-4e6daf77958f",
-          "versionId": "d2995bdf-9f6f-544c-bf7f-5424566c20f8",
-          "illustrationId": "27149588-3e40-5568-aba0-f594fb3be083",
-          "language": "ja",
-          "set": "PRB01",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-010_p3.png",
-          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
-          "source": "bandai",
-          "twinOf": "ST10-010_p4",
-          "treatments": [
-            "alternate_art"
-          ],
-          "finishes": [
-            "foil"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST10-010_p4",
-          "uuid": "368259c3-1771-5a3b-b715-4bd3a165450b",
-          "versionId": "d2995bdf-9f6f-544c-bf7f-5424566c20f8",
-          "illustrationId": "27149588-3e40-5568-aba0-f594fb3be083",
-          "set": "PRB01",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-010_p4.png",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              587398
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Trafalgar Law (ST10-010) (Alternate Art)",
-            "match": "image",
-            "distance": 2
-          },
-          "treatments": [
-            "alternate_art"
-          ]
-        },
-        {
-          "id": "ST10-010_r1",
-          "uuid": "3eb491c8-ea53-5ee1-b1c1-c566993aba80",
-          "versionId": "bd19c98c-fa3b-5023-8fb2-d7ded0cf33c2",
-          "illustrationId": "b3507b5b-0e48-5429-8e8c-9811f74e61cd",
-          "set": "PRB01",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-010_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "artist": "Minato Sashima",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              594320
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Trafalgar Law (ST10-010) (Reprint)",
-            "match": "image",
-            "distance": 1
-          },
-          "treatments": [
-            "reprint"
-          ],
-          "artOf": "ST10-010"
-        },
-        {
-          "id": "ST10-010_r1~ja",
-          "uuid": "89377e6e-df27-5400-80ce-fff9a2ae206e",
-          "versionId": "bd19c98c-fa3b-5023-8fb2-d7ded0cf33c2",
-          "illustrationId": "b3507b5b-0e48-5429-8e8c-9811f74e61cd",
-          "language": "ja",
-          "set": "PRB01",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-010_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
-          "source": "bandai",
-          "twinOf": "ST10-010_r1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Minato Sashima",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-010~ja",
-          "uuid": "e12cede7-3f31-5416-a696-fd4272ec8677",
-          "versionId": "b4960851-4c02-593c-9c31-36dfbaf157ee",
-          "illustrationId": "b3507b5b-0e48-5429-8e8c-9811f74e61cd",
-          "language": "ja",
-          "set": "ST10",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-010.png",
-          "cardSet": "“三船長”集結【ST-10】",
-          "source": "bandai",
-          "twinOf": "ST10-010",
-          "finishes": [
-            "foil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 747217
-          },
-          "artist": "Minato Sashima"
-        },
-        {
-          "id": "ST10-010~ko",
-          "uuid": "ded8d0c9-474c-5826-8cef-ba555b3182fb",
-          "versionId": "b4960851-4c02-593c-9c31-36dfbaf157ee",
-          "illustrationId": "b3507b5b-0e48-5429-8e8c-9811f74e61cd",
-          "language": "ko",
-          "set": "ST10",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151143092529",
-          "cardSet": "[STK-10] 얼티밋 덱",
-          "source": "bandai",
-          "twinOf": "ST10-010",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Minato Sashima"
         }
       ]
     },
@@ -2553,8 +2553,8 @@
       "names": {
         "en": "Heat",
         "ja": "ヒート",
-        "ko": "히트",
-        "zh-cn": "火特"
+        "zh-cn": "火特",
+        "ko": "히트"
       },
       "category": "Character",
       "cost": 3,
@@ -2576,11 +2576,11 @@
         "ja": {
           "effect": "【自分のターン中】【ターン1回】自分の場のドン!!がドン!!デッキに戻された時、このキャラは、次の自分のターン開始時まで、パワー+2000。"
         },
-        "ko": {
-          "effect": "【자신의 턴 동안】【턴 1회】자신 필드의 두웅!!이 두웅!! 덱으로 되돌려졌을 때, 다음 자신의 턴 개시 시까지, 이 캐릭터의 파워 +2000."
-        },
         "zh-cn": {
           "effect": "【我方的回合中】【每回合1次】当我方场上的咚!!放回咚!!卡组时，直到下个我方的回合开始时为止，此角色的力量+2000。"
+        },
+        "ko": {
+          "effect": "【자신의 턴 동안】【턴 1회】자신 필드의 두웅!!이 두웅!! 덱으로 되돌려졌을 때, 다음 자신의 턴 개시 시까지, 이 캐릭터의 파워 +2000."
         }
       },
       "keywords": [
@@ -2599,13 +2599,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-011.png",
           "cardSet": "-The Three Captains-[ST-10]",
           "source": "bandai",
+          "artist": "ASAKI KURODA",
           "identifiers": {
-            "cardmarketProductId": 744757,
             "tcgplayerProductIds": [
               525054
-            ]
+            ],
+            "cardmarketProductId": 744757
           },
-          "artist": "ASAKI KURODA",
           "finishes": [
             "foil"
           ],
@@ -2614,24 +2614,6 @@
             "match": "image-only-candidate",
             "distance": 2
           }
-        },
-        {
-          "id": "ST10-011_c2623~zh-cn",
-          "uuid": "10571bde-95f4-55a7-8871-764e1dcf9225",
-          "versionId": "304162db-d355-5bc1-ac14-603e4dcc9eb2",
-          "illustrationId": "bc71fe3f-be26-5e67-95cd-c4241608655d",
-          "language": "zh-cn",
-          "set": "ST10",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966838ST10-011.png",
-          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
-          "source": "bandai",
-          "twinOf": "ST10-011",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "ASAKI KURODA"
         },
         {
           "id": "ST10-011~ja",
@@ -2652,6 +2634,24 @@
           "identifiers": {
             "cardmarketProductId": 747218
           },
+          "artist": "ASAKI KURODA"
+        },
+        {
+          "id": "ST10-011_c2623~zh-cn",
+          "uuid": "10571bde-95f4-55a7-8871-764e1dcf9225",
+          "versionId": "304162db-d355-5bc1-ac14-603e4dcc9eb2",
+          "illustrationId": "bc71fe3f-be26-5e67-95cd-c4241608655d",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966838ST10-011.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-011",
+          "finishes": [
+            "foil"
+          ],
           "artist": "ASAKI KURODA"
         },
         {
@@ -2682,8 +2682,8 @@
       "names": {
         "en": "Bepo",
         "ja": "ベポ",
-        "ko": "베포",
-        "zh-cn": "贝宝"
+        "zh-cn": "贝宝",
+        "ko": "베포"
       },
       "category": "Character",
       "cost": 4,
@@ -2706,11 +2706,11 @@
         "ja": {
           "effect": "【登場時】/【アタック時】相手の場のドン!!の枚数が自分の場のドン!!の枚数より多い場合、ドン!!デッキからドン!!1枚までを、レストで追加する。"
         },
-        "ko": {
-          "effect": "【등장 시】/【어택 시】상대 필드의 두웅!! 수가 자신 필드의 두웅!! 수보다 많을 경우, 두웅!! 덱에서 두웅!!을 1장까지 레스트 상태로 추가한다."
-        },
         "zh-cn": {
           "effect": "【登场时】,【攻击时】对方场上咚!!的张数多于我方场上咚!!的张数的场合，从咚!!卡组中追加最多1张休息状态的咚!!。"
+        },
+        "ko": {
+          "effect": "【등장 시】/【어택 시】상대 필드의 두웅!! 수가 자신 필드의 두웅!! 수보다 많을 경우, 두웅!! 덱에서 두웅!!을 1장까지 레스트 상태로 추가한다."
         }
       },
       "keywords": [
@@ -2729,13 +2729,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-012.png",
           "cardSet": "-The Three Captains-[ST-10]",
           "source": "bandai",
+          "artist": "COGA",
           "identifiers": {
-            "cardmarketProductId": 744758,
             "tcgplayerProductIds": [
               525055
-            ]
+            ],
+            "cardmarketProductId": 744758
           },
-          "artist": "COGA",
           "finishes": [
             "foil"
           ],
@@ -2744,24 +2744,6 @@
             "match": "image-only-candidate",
             "distance": 3
           }
-        },
-        {
-          "id": "ST10-012_c2624~zh-cn",
-          "uuid": "b93160c4-2228-547c-a333-0beccb167485",
-          "versionId": "5c765b47-bdb0-5a2e-b5ae-1d1e8ab8befd",
-          "illustrationId": "97fb0c5a-98a7-514e-a5ed-4fcccf81c181",
-          "language": "zh-cn",
-          "set": "ST10",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966838ST10-012.png",
-          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
-          "source": "bandai",
-          "twinOf": "ST10-012",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "COGA"
         },
         {
           "id": "ST10-012~ja",
@@ -2782,6 +2764,24 @@
           "identifiers": {
             "cardmarketProductId": 747219
           },
+          "artist": "COGA"
+        },
+        {
+          "id": "ST10-012_c2624~zh-cn",
+          "uuid": "b93160c4-2228-547c-a333-0beccb167485",
+          "versionId": "5c765b47-bdb0-5a2e-b5ae-1d1e8ab8befd",
+          "illustrationId": "97fb0c5a-98a7-514e-a5ed-4fcccf81c181",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966838ST10-012.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-012",
+          "finishes": [
+            "foil"
+          ],
           "artist": "COGA"
         },
         {
@@ -2812,8 +2812,8 @@
       "names": {
         "en": "Eustass\"Captain\"Kid",
         "ja": "ユースタス・キッド",
-        "ko": "유스타스 키드",
-        "zh-cn": "尤斯塔斯·基德"
+        "zh-cn": "尤斯塔斯·基德",
+        "ko": "유스타스 키드"
       },
       "category": "Character",
       "cost": 7,
@@ -2834,11 +2834,11 @@
         "ja": {
           "effect": "【登場時】/【アタック時】ドン!!-1(自分の場のドン!!を指定の数ドン!!デッキに戻すことができる)：自分のリーダー1枚までを、次の自分のターン開始時まで、パワー+1000。"
         },
-        "ko": {
-          "effect": "【등장 시】/【어택 시】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 다음 자신의 턴 개시 시까지, 자신의 리더 1장까지의 파워 +1000."
-        },
         "zh-cn": {
           "effect": "【登场时】,【攻击时】咚!!-1（可以将我方场上指定数量的咚!!放回咚!!卡组）：直到下个我方的回合开始时为止，我方最多1张领袖力量+1000。"
+        },
+        "ko": {
+          "effect": "【등장 시】/【어택 시】두웅!!-1(자신 필드의 두웅!!을 지정된 수만큼 두웅!! 덱으로 되돌릴 수 있다): 다음 자신의 턴 개시 시까지, 자신의 리더 1장까지의 파워 +1000."
         }
       },
       "keywords": [
@@ -2858,13 +2858,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-013.png",
           "cardSet": "-The Three Captains-[ST-10]",
           "source": "bandai",
+          "artist": "SENNSU",
           "identifiers": {
-            "cardmarketProductId": 744759,
             "tcgplayerProductIds": [
               525057
-            ]
+            ],
+            "cardmarketProductId": 744759
           },
-          "artist": "SENNSU",
           "finishes": [
             "foil"
           ],
@@ -2873,6 +2873,214 @@
             "match": "image-only-candidate",
             "distance": 3
           }
+        },
+        {
+          "id": "ST10-013_p1",
+          "uuid": "18d68d0c-53ed-51c5-974b-1787ffc390c8",
+          "versionId": "055d0b13-eec1-57de-a432-b19fdd0f7176",
+          "illustrationId": "ec37f546-8d69-55bb-ba24-5c463bf9ff24",
+          "set": "P",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-013_p1.png",
+          "cardSet": "Regional 2024 wave1",
+          "source": "bandai",
+          "artist": "shosuke",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              539209
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Eustass\"Captain\"Kid - ST10-013",
+            "match": "image",
+            "distance": 6
+          },
+          "isReprint": true
+        },
+        {
+          "id": "ST10-013~tcg525689",
+          "uuid": "e8c515db-0b14-5ea4-b5c7-aeb0d334f66c",
+          "versionId": "a1aa1091-48ab-540c-8802-7f2785da0d32",
+          "illustrationId": "21e5121f-285d-542d-ae60-47ad80460277",
+          "set": "P",
+          "rarity": "SR",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/525689_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              525689
+            ]
+          },
+          "tcgplayer": {
+            "name": "Eustass\"Captain\"Kid (CS 2023 Top Players Pack)",
+            "match": "minted",
+            "distance": null
+          },
+          "promoTypes": [
+            {
+              "type": "championship",
+              "category": "championship"
+            },
+            {
+              "type": "placement",
+              "category": "placement"
+            }
+          ],
+          "stamp": "Championship",
+          "isReprint": true,
+          "block": "2"
+        },
+        {
+          "id": "ST10-013~tcg525690",
+          "uuid": "57f0e962-613b-5f4c-a88e-a0751516b4ad",
+          "versionId": "b8d07268-2fbf-5014-a904-7b2ec36dfb2a",
+          "illustrationId": "d095fe50-5dc2-5bac-a1fe-ec2bc5a73586",
+          "set": "P",
+          "rarity": "SR",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/525690_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              525690
+            ]
+          },
+          "tcgplayer": {
+            "name": "Eustass\"Captain\"Kid (CS 2023 Top Players Pack) [Finalist]",
+            "match": "minted",
+            "distance": null
+          },
+          "promoTypes": [
+            {
+              "type": "championship",
+              "category": "championship"
+            },
+            {
+              "type": "placement",
+              "category": "placement"
+            }
+          ],
+          "stamp": "Championship",
+          "isReprint": true,
+          "block": "2"
+        },
+        {
+          "id": "ST10-013~tcg525691",
+          "uuid": "78a0f42a-76cc-5a40-8ccb-d92fb81362ea",
+          "versionId": "dd1d0fc3-48ee-551b-b19e-1ec3b667442f",
+          "illustrationId": "dc2be9af-c4b8-5230-90b5-fb2f9d9890f2",
+          "set": "P",
+          "rarity": "SR",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/525691_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              525691
+            ]
+          },
+          "tcgplayer": {
+            "name": "Eustass\"Captain\"Kid (CS 2023 Top Players Pack) [Winner]",
+            "match": "minted",
+            "distance": null
+          },
+          "promoTypes": [
+            {
+              "type": "championship",
+              "category": "championship"
+            },
+            {
+              "type": "placement",
+              "category": "placement"
+            }
+          ],
+          "stamp": "Championship",
+          "isReprint": true,
+          "block": "2"
+        },
+        {
+          "id": "ST10-013~ja",
+          "uuid": "901d2e81-58b1-5e68-8d90-163ad1cdd6af",
+          "versionId": "d3405f8e-c3f6-572f-a99a-33600ad77619",
+          "illustrationId": "6b13b3b8-e7d0-573d-b6ca-535f9780f282",
+          "language": "ja",
+          "set": "ST10",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-013.png",
+          "cardSet": "“三船長”集結【ST-10】",
+          "source": "bandai",
+          "twinOf": "ST10-013",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 747220
+          },
+          "artist": "SENNSU"
+        },
+        {
+          "id": "ST10-013_p1~ja",
+          "uuid": "2c7a614d-9c28-5629-ba54-1caa4a2f12ee",
+          "versionId": "055d0b13-eec1-57de-a432-b19fdd0f7176",
+          "illustrationId": "ec37f546-8d69-55bb-ba24-5c463bf9ff24",
+          "language": "ja",
+          "set": "P",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-013_p1.png",
+          "cardSet": "プロモーションパックEX Vol.1",
+          "source": "bandai",
+          "twinOf": "ST10-013_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "shosuke",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-013_p2~ja",
+          "uuid": "c91cf28f-45c1-5219-bf37-85b917ca9773",
+          "versionId": "d4625118-b0a7-5a99-8dab-51cb1401dec0",
+          "illustrationId": "8ade1f17-9b0e-5ee8-a53a-1b505d7a4763",
+          "language": "ja",
+          "set": "P",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-013_p2.png",
+          "cardSet": "チャンピオンシップ2023 2次予選エリア大会 ベスト16記念品",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-013_p3~ja",
+          "uuid": "5c38126f-596b-52e9-9c7a-1434e4a2f39a",
+          "versionId": "bb3fd6e2-c1f0-55f0-918e-67ac40283a46",
+          "illustrationId": "84466f58-cd9f-59b0-bdd1-61bd226f0151",
+          "language": "ja",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-013_p3.png",
+          "cardSet": "プレミアムブースター ONE PIECE CARD THE BEST ストレージボックスセット",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST10-013_p4~ja",
+          "uuid": "636e6868-b196-51c2-b5ab-2ac93026d40e",
+          "versionId": "411a8269-f450-5333-b90e-91e601f10c6f",
+          "illustrationId": "1bfef60c-f14c-5b84-aaf0-88996c902f49",
+          "language": "ja",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-013_p4.png",
+          "cardSet": "プレミアムブースター ONE PIECE CARD THE BEST ストレージボックスセット",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST10-013_c2625~zh-cn",
@@ -2949,50 +3157,22 @@
           "isReprint": true
         },
         {
-          "id": "ST10-013_p1",
-          "uuid": "18d68d0c-53ed-51c5-974b-1787ffc390c8",
-          "versionId": "055d0b13-eec1-57de-a432-b19fdd0f7176",
-          "illustrationId": "ec37f546-8d69-55bb-ba24-5c463bf9ff24",
-          "set": "P",
+          "id": "ST10-013~ko",
+          "uuid": "e1893072-eb23-5713-bdd5-785f4b9f3a9c",
+          "versionId": "d3405f8e-c3f6-572f-a99a-33600ad77619",
+          "illustrationId": "6b13b3b8-e7d0-573d-b6ca-535f9780f282",
+          "language": "ko",
+          "set": "ST10",
           "rarity": "SR",
           "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-013_p1.png",
-          "cardSet": "Regional 2024 wave1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151142111927",
+          "cardSet": "[STK-10] 얼티밋 덱 \"삼선장\" 집결",
           "source": "bandai",
-          "artist": "shosuke",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              539209
-            ]
-          },
+          "twinOf": "ST10-013",
           "finishes": [
             "foil"
           ],
-          "tcgplayer": {
-            "name": "Eustass\"Captain\"Kid - ST10-013",
-            "match": "image",
-            "distance": 6
-          }
-        },
-        {
-          "id": "ST10-013_p1~ja",
-          "uuid": "2c7a614d-9c28-5629-ba54-1caa4a2f12ee",
-          "versionId": "055d0b13-eec1-57de-a432-b19fdd0f7176",
-          "illustrationId": "ec37f546-8d69-55bb-ba24-5c463bf9ff24",
-          "language": "ja",
-          "set": "P",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-013_p1.png",
-          "cardSet": "プロモーションパックEX Vol.1",
-          "source": "bandai",
-          "twinOf": "ST10-013_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "shosuke",
-          "isReprint": true
+          "artist": "SENNSU"
         },
         {
           "id": "ST10-013_p1~ko",
@@ -3014,20 +3194,6 @@
           "isReprint": true
         },
         {
-          "id": "ST10-013_p2~ja",
-          "uuid": "c91cf28f-45c1-5219-bf37-85b917ca9773",
-          "versionId": "d4625118-b0a7-5a99-8dab-51cb1401dec0",
-          "illustrationId": "8ade1f17-9b0e-5ee8-a53a-1b505d7a4763",
-          "language": "ja",
-          "set": "P",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-013_p2.png",
-          "cardSet": "チャンピオンシップ2023 2次予選エリア大会 ベスト16記念品",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
           "id": "ST10-013_p2~ko",
           "uuid": "0f3e273f-b951-57b4-b732-83b45683a222",
           "versionId": "1cf67efe-4c32-50b8-8ed6-5e23b0da12ca",
@@ -3040,172 +3206,6 @@
           "cardSet": "【프로모션】 한국 챔피언십 25-26 시즌 2 기념품",
           "source": "bandai",
           "isReprint": true
-        },
-        {
-          "id": "ST10-013_p3~ja",
-          "uuid": "5c38126f-596b-52e9-9c7a-1434e4a2f39a",
-          "versionId": "bb3fd6e2-c1f0-55f0-918e-67ac40283a46",
-          "illustrationId": "84466f58-cd9f-59b0-bdd1-61bd226f0151",
-          "language": "ja",
-          "set": "OTHER",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-013_p3.png",
-          "cardSet": "プレミアムブースター ONE PIECE CARD THE BEST ストレージボックスセット",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-013_p4~ja",
-          "uuid": "636e6868-b196-51c2-b5ab-2ac93026d40e",
-          "versionId": "411a8269-f450-5333-b90e-91e601f10c6f",
-          "illustrationId": "1bfef60c-f14c-5b84-aaf0-88996c902f49",
-          "language": "ja",
-          "set": "OTHER",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-013_p4.png",
-          "cardSet": "プレミアムブースター ONE PIECE CARD THE BEST ストレージボックスセット",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-013~ja",
-          "uuid": "901d2e81-58b1-5e68-8d90-163ad1cdd6af",
-          "versionId": "d3405f8e-c3f6-572f-a99a-33600ad77619",
-          "illustrationId": "6b13b3b8-e7d0-573d-b6ca-535f9780f282",
-          "language": "ja",
-          "set": "ST10",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST10-013.png",
-          "cardSet": "“三船長”集結【ST-10】",
-          "source": "bandai",
-          "twinOf": "ST10-013",
-          "finishes": [
-            "foil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 747220
-          },
-          "artist": "SENNSU"
-        },
-        {
-          "id": "ST10-013~ko",
-          "uuid": "e1893072-eb23-5713-bdd5-785f4b9f3a9c",
-          "versionId": "d3405f8e-c3f6-572f-a99a-33600ad77619",
-          "illustrationId": "6b13b3b8-e7d0-573d-b6ca-535f9780f282",
-          "language": "ko",
-          "set": "ST10",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202501151142111927",
-          "cardSet": "[STK-10] 얼티밋 덱 \"삼선장\" 집결",
-          "source": "bandai",
-          "twinOf": "ST10-013",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "SENNSU"
-        },
-        {
-          "id": "ST10-013~tcg525689",
-          "uuid": "e8c515db-0b14-5ea4-b5c7-aeb0d334f66c",
-          "versionId": "a1aa1091-48ab-540c-8802-7f2785da0d32",
-          "illustrationId": "21e5121f-285d-542d-ae60-47ad80460277",
-          "set": "P",
-          "rarity": "SR",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/525689_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              525689
-            ]
-          },
-          "tcgplayer": {
-            "name": "Eustass\"Captain\"Kid (CS 2023 Top Players Pack)",
-            "match": "minted",
-            "distance": null
-          },
-          "promoTypes": [
-            {
-              "type": "championship",
-              "category": "championship"
-            },
-            {
-              "type": "placement",
-              "category": "placement"
-            }
-          ],
-          "block": "2",
-          "stamp": "Championship",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-013~tcg525690",
-          "uuid": "57f0e962-613b-5f4c-a88e-a0751516b4ad",
-          "versionId": "b8d07268-2fbf-5014-a904-7b2ec36dfb2a",
-          "illustrationId": "d095fe50-5dc2-5bac-a1fe-ec2bc5a73586",
-          "set": "P",
-          "rarity": "SR",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/525690_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              525690
-            ]
-          },
-          "tcgplayer": {
-            "name": "Eustass\"Captain\"Kid (CS 2023 Top Players Pack) [Finalist]",
-            "match": "minted",
-            "distance": null
-          },
-          "promoTypes": [
-            {
-              "type": "championship",
-              "category": "championship"
-            },
-            {
-              "type": "placement",
-              "category": "placement"
-            }
-          ],
-          "block": "2",
-          "stamp": "Championship",
-          "isReprint": true
-        },
-        {
-          "id": "ST10-013~tcg525691",
-          "uuid": "78a0f42a-76cc-5a40-8ccb-d92fb81362ea",
-          "versionId": "dd1d0fc3-48ee-551b-b19e-1ec3b667442f",
-          "illustrationId": "dc2be9af-c4b8-5230-90b5-fb2f9d9890f2",
-          "set": "P",
-          "rarity": "SR",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/525691_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              525691
-            ]
-          },
-          "tcgplayer": {
-            "name": "Eustass\"Captain\"Kid (CS 2023 Top Players Pack) [Winner]",
-            "match": "minted",
-            "distance": null
-          },
-          "promoTypes": [
-            {
-              "type": "championship",
-              "category": "championship"
-            },
-            {
-              "type": "placement",
-              "category": "placement"
-            }
-          ],
-          "block": "2",
-          "stamp": "Championship",
-          "isReprint": true
         }
       ]
     },
@@ -3217,8 +3217,8 @@
       "names": {
         "en": "Wire",
         "ja": "ワイヤー",
-        "ko": "와이어",
-        "zh-cn": "瓦亚"
+        "zh-cn": "瓦亚",
+        "ko": "와이어"
       },
       "category": "Character",
       "cost": 3,
@@ -3240,11 +3240,11 @@
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【ターン1回】自分の場のドン!!がドン!!デッキに戻された時、カード1枚を引き、手札1枚を捨てる。"
         },
-        "ko": {
-          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【턴 1회】자신 필드의 두웅!!이 두웅!! 덱으로 되돌려졌을 때, 카드 1장을 뽑고 패 1장을 버린다."
-        },
         "zh-cn": {
           "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【每回合1次】当我方场上的咚!!放回咚!!卡组时，抽取1张卡牌，丢弃1张手牌。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【턴 1회】자신 필드의 두웅!!이 두웅!! 덱으로 되돌려졌을 때, 카드 1장을 뽑고 패 1장을 버린다."
         }
       },
       "keywords": [
@@ -3263,13 +3263,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST10-014.png",
           "cardSet": "-The Three Captains-[ST-10]",
           "source": "bandai",
+          "artist": "ASAKI KURODA",
           "identifiers": {
-            "cardmarketProductId": 744760,
             "tcgplayerProductIds": [
               525058
-            ]
+            ],
+            "cardmarketProductId": 744760
           },
-          "artist": "ASAKI KURODA",
           "finishes": [
             "foil"
           ],
@@ -3278,24 +3278,6 @@
             "match": "image-only-candidate",
             "distance": 5
           }
-        },
-        {
-          "id": "ST10-014_c2626~zh-cn",
-          "uuid": "145a4561-beb7-5c9b-86ee-26186aefaf58",
-          "versionId": "283c621d-3b03-5cd9-951f-1e13ac862444",
-          "illustrationId": "94ce2ade-74a9-5ad7-b526-fe00825578c3",
-          "language": "zh-cn",
-          "set": "ST10",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966839ST10-014.png",
-          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
-          "source": "bandai",
-          "twinOf": "ST10-014",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "ASAKI KURODA"
         },
         {
           "id": "ST10-014~ja",
@@ -3316,6 +3298,24 @@
           "identifiers": {
             "cardmarketProductId": 747221
           },
+          "artist": "ASAKI KURODA"
+        },
+        {
+          "id": "ST10-014_c2626~zh-cn",
+          "uuid": "145a4561-beb7-5c9b-86ee-26186aefaf58",
+          "versionId": "283c621d-3b03-5cd9-951f-1e13ac862444",
+          "illustrationId": "94ce2ade-74a9-5ad7-b526-fe00825578c3",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966839ST10-014.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-014",
+          "finishes": [
+            "foil"
+          ],
           "artist": "ASAKI KURODA"
         },
         {
@@ -3346,8 +3346,8 @@
       "names": {
         "en": "Gum-Gum Giant Sumo Slap",
         "ja": "ゴムゴムの巨人つっぱり",
-        "ko": "고무고무 기간트 밀쳐내기",
-        "zh-cn": "橡皮橡皮巨人推掌"
+        "zh-cn": "橡皮橡皮巨人推掌",
+        "ko": "고무고무 기간트 밀쳐내기"
       },
       "category": "Event",
       "cost": 1,
@@ -3364,11 +3364,11 @@
         "ja": {
           "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+2000し、相手のパワー2000以下のキャラ1枚までを、KOする。"
         },
-        "ko": {
-          "effect": "【카운터】이번 배틀 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +2000 하고, 상대의 파워 2000 이하인 캐릭터를 1장까지 KO 시킨다."
-        },
         "zh-cn": {
           "trigger": "【反击】本次战斗中，我方最多1张领袖或角色力量+2000，并将对方最多1张力量不高于2000的角色KO。"
+        },
+        "ko": {
+          "effect": "【카운터】이번 배틀 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +2000 하고, 상대의 파워 2000 이하인 캐릭터를 1장까지 KO 시킨다."
         }
       },
       "keywords": [
@@ -3387,10 +3387,10 @@
           "cardSet": "-The Three Captains-[ST-10]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 744761,
             "tcgplayerProductIds": [
               525059
-            ]
+            ],
+            "cardmarketProductId": 744761
           },
           "finishes": [
             "foil"
@@ -3400,23 +3400,6 @@
             "match": "image-only-candidate",
             "distance": 2
           }
-        },
-        {
-          "id": "ST10-015_c2627~zh-cn",
-          "uuid": "92d96fdc-884f-52e8-8ea7-45303d1c5ce7",
-          "versionId": "354d65e6-6385-5834-a88e-ffe139b50009",
-          "illustrationId": "3c92b667-ea25-53d7-9cb0-4f8a4067e239",
-          "language": "zh-cn",
-          "set": "ST10",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966839ST10-015.png",
-          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
-          "source": "bandai",
-          "twinOf": "ST10-015",
-          "finishes": [
-            "foil"
-          ]
         },
         {
           "id": "ST10-015~ja",
@@ -3437,6 +3420,23 @@
           "identifiers": {
             "cardmarketProductId": 747222
           }
+        },
+        {
+          "id": "ST10-015_c2627~zh-cn",
+          "uuid": "92d96fdc-884f-52e8-8ea7-45303d1c5ce7",
+          "versionId": "354d65e6-6385-5834-a88e-ffe139b50009",
+          "illustrationId": "3c92b667-ea25-53d7-9cb0-4f8a4067e239",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966839ST10-015.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-015",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST10-015~ko",
@@ -3465,8 +3465,8 @@
       "names": {
         "en": "Gum-Gum Kong Gatling",
         "ja": "ゴムゴムの猿王銃乱打",
-        "ko": "고무고무 콩 개틀링",
-        "zh-cn": "橡皮橡皮猿王枪乱打"
+        "zh-cn": "橡皮橡皮猿王枪乱打",
+        "ko": "고무고무 콩 개틀링"
       },
       "category": "Event",
       "cost": 5,
@@ -3485,12 +3485,12 @@
           "effect": "【メイン】相手のパワー7000以下のキャラ1枚までを、KOする。",
           "trigger": "【トリガー】自分のリーダー1枚までを、次の自分のターン終了時まで、パワー+1000。"
         },
+        "zh-cn": {
+          "effect": "【主要】将对方最多1张力量不高于7000的角色KO。"
+        },
         "ko": {
           "effect": "【메인】상대의 파워 7000 이하인 캐릭터를 1장까지 KO 시킨다.",
           "trigger": "다음 자신의 턴 종료 시까지, 자신의 리더 1장까지의 파워 +1000."
-        },
-        "zh-cn": {
-          "effect": "【主要】将对方最多1张力量不高于7000的角色KO。"
         }
       },
       "keywords": [
@@ -3510,10 +3510,10 @@
           "cardSet": "-The Three Captains-[ST-10]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 744762,
             "tcgplayerProductIds": [
               525061
-            ]
+            ],
+            "cardmarketProductId": 744762
           },
           "finishes": [
             "foil"
@@ -3523,23 +3523,6 @@
             "match": "image-only-candidate",
             "distance": 4
           }
-        },
-        {
-          "id": "ST10-016_c2628~zh-cn",
-          "uuid": "ad35f28a-4367-5b3b-8507-3d8f0732f523",
-          "versionId": "815152be-f779-5730-89fa-c1433c11e692",
-          "illustrationId": "28cd694e-19a8-5361-8091-2bd34aad4e27",
-          "language": "zh-cn",
-          "set": "ST10",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966840ST10-016.png",
-          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
-          "source": "bandai",
-          "twinOf": "ST10-016",
-          "finishes": [
-            "foil"
-          ]
         },
         {
           "id": "ST10-016~ja",
@@ -3560,6 +3543,23 @@
           "identifiers": {
             "cardmarketProductId": 747223
           }
+        },
+        {
+          "id": "ST10-016_c2628~zh-cn",
+          "uuid": "ad35f28a-4367-5b3b-8507-3d8f0732f523",
+          "versionId": "815152be-f779-5730-89fa-c1433c11e692",
+          "illustrationId": "28cd694e-19a8-5361-8091-2bd34aad4e27",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966840ST10-016.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-016",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST10-016~ko",
@@ -3588,8 +3588,8 @@
       "names": {
         "en": "Punk Vise",
         "ja": "磁気万力",
-        "ko": "펑크 바이스",
-        "zh-cn": "磁气虎钳"
+        "zh-cn": "磁气虎钳",
+        "ko": "펑크 바이스"
       },
       "category": "Event",
       "cost": 3,
@@ -3608,12 +3608,12 @@
           "effect": "【メイン】相手のコスト2以下のキャラ1枚までを、レストにし、ドン!!デッキからドン!!1枚までを、レストで追加する。",
           "trigger": "【トリガー】ドン‼デッキからドン‼1枚までを、アクティブで追加する。"
         },
+        "zh-cn": {
+          "effect": "【主要】将对方最多1张费用不高于2的角色转为休息状态，并从咚!!卡组中追加最多1张休息状态的咚!!。"
+        },
         "ko": {
           "effect": "【메인】상대의 코스트 2 이하인 캐릭터를 1장까지 레스트로 하고, 두웅!! 덱에서 두웅!!을 1장까지 레스트 상태로 추가한다.",
           "trigger": "두웅!! 덱에서 두웅!!을 1장까지 액티브 상태로 추가한다."
-        },
-        "zh-cn": {
-          "effect": "【主要】将对方最多1张费用不高于2的角色转为休息状态，并从咚!!卡组中追加最多1张休息状态的咚!!。"
         }
       },
       "keywords": [
@@ -3633,10 +3633,10 @@
           "cardSet": "-The Three Captains-[ST-10]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 744763,
             "tcgplayerProductIds": [
               525064
-            ]
+            ],
+            "cardmarketProductId": 744763
           },
           "finishes": [
             "foil"
@@ -3646,23 +3646,6 @@
             "match": "image-only-candidate",
             "distance": 1
           }
-        },
-        {
-          "id": "ST10-017_c2629~zh-cn",
-          "uuid": "086e5599-91cc-5f49-bb0d-9e6acadf92ae",
-          "versionId": "aca5167f-a54f-568b-b45b-f91ae685a23c",
-          "illustrationId": "5f3e7f22-fe2f-5fc6-8f7a-afa90d81bdd5",
-          "language": "zh-cn",
-          "set": "ST10",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966841ST10-017.png",
-          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
-          "source": "bandai",
-          "twinOf": "ST10-017",
-          "finishes": [
-            "foil"
-          ]
         },
         {
           "id": "ST10-017~ja",
@@ -3683,6 +3666,23 @@
           "identifiers": {
             "cardmarketProductId": 747224
           }
+        },
+        {
+          "id": "ST10-017_c2629~zh-cn",
+          "uuid": "086e5599-91cc-5f49-bb0d-9e6acadf92ae",
+          "versionId": "aca5167f-a54f-568b-b45b-f91ae685a23c",
+          "illustrationId": "5f3e7f22-fe2f-5fc6-8f7a-afa90d81bdd5",
+          "language": "zh-cn",
+          "set": "ST10",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1698374966841ST10-017.png",
+          "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
+          "source": "bandai",
+          "twinOf": "ST10-017",
+          "finishes": [
+            "foil"
+          ]
         },
         {
           "id": "ST10-017~ko",

@@ -26,6 +26,12 @@
         "Baroque Works"
       ],
       "texts": {
+        "en": {
+          "effect": "[When Attacking] You may trash 1 card from your hand: Draw 1 card.\n[Activate: Main] [Once Per Turn] You may K.O. 1 of your Characters with a type including \"Baroque Works\" and a base cost of 3 or more: Draw 1 card."
+        },
+        "ja": {
+          "effect": "【アタック時】自分の手札1枚を捨てることができる：カード1枚を引く。\n【起動メイン】【ターン1回】自分の元々のコスト3以上の『B・W』を含む特徴を持つキャラ1枚をKOできる：カード1枚を引く。"
+        },
         "fr": {
           "effect": "[En attaquant] Vous pouvez défausser 1 carte de votre main : Piochez 1 carte.\n[Activation : Principale] [Une fois par tour] Vous pouvez mettre KO 1 de vos Personnages incluant «Baroque Works» dans son type et ayant un coût de base de 3 ou plus : Piochez 1 carte."
         },
@@ -33,6 +39,11 @@
           "effect": "【攻击时】可以丢弃我方的1张手牌：抽取1张卡牌。\n【启动主要】【每回合1次】可以将我方1张原本的费用为3或更高且拥有的特征中包含〈巴洛克工作室〉的角色KO：抽取1张卡牌。"
         }
       },
+      "keywords": [
+        "Activate: Main",
+        "Once Per Turn",
+        "When Attacking"
+      ],
       "printings": [
         {
           "id": "ST38-001",
@@ -50,31 +61,83 @@
               738552
             ]
           },
-          "tcgplayer": {
-            "name": "Mr.0(Crocodile)",
-            "match": "image-only-candidate",
-            "distance": 2
-          },
           "finishes": [
             "foil"
-          ]
+          ],
+          "tcgplayer": {
+            "name": "Mr.0(Crocodile) (001)",
+            "match": "image",
+            "distance": 2
+          }
         },
         {
-          "id": "ST38-001_c7375~zh-cn",
-          "uuid": "444fc289-f3fc-5b7e-9d77-5fbd582348b3",
-          "versionId": "e2591e73-22c7-5da5-9d04-09ff2497b2be",
-          "illustrationId": "e4ab5b69-3722-5ea2-995c-58b5455d6a52",
-          "language": "zh-cn",
+          "id": "ST38-001_p1",
+          "uuid": "4426c32a-b04e-580a-8ad8-eb1f27df0ebc",
+          "versionId": "10f7a001-3675-592f-9f72-3341b1d2bfd7",
+          "illustrationId": "b8abdb4d-2797-5451-b1fa-1a719539b951",
           "set": "ST38",
           "rarity": "L",
           "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/f7892ebff3644c369d49eef0d6a424f1/ST38-001.png",
-          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-001_p1.png",
+          "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739374
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Mr.0(Crocodile) (001) (Alternate Art)",
+            "match": "image",
+            "distance": 4
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-001~ja",
+          "uuid": "76edf506-b9cd-5f18-a9f9-45bd0d16f05a",
+          "versionId": "e2591e73-22c7-5da5-9d04-09ff2497b2be",
+          "illustrationId": "e4ab5b69-3722-5ea2-995c-58b5455d6a52",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-001.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
           "source": "bandai",
           "twinOf": "ST38-001",
           "finishes": [
             "foil"
           ]
+        },
+        {
+          "id": "ST38-001_p1~ja",
+          "uuid": "c46b60c7-564d-5a78-ad41-878eb12c03b1",
+          "versionId": "10f7a001-3675-592f-9f72-3341b1d2bfd7",
+          "illustrationId": "b8abdb4d-2797-5451-b1fa-1a719539b951",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-001_p1.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-001_p1",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST38-001~fr",
@@ -94,18 +157,56 @@
           ]
         },
         {
-          "id": "ST38-001~ja",
-          "uuid": "76edf506-b9cd-5f18-a9f9-45bd0d16f05a",
-          "versionId": "e2591e73-22c7-5da5-9d04-09ff2497b2be",
-          "illustrationId": "e4ab5b69-3722-5ea2-995c-58b5455d6a52",
-          "language": "ja",
+          "id": "ST38-001_p1~fr",
+          "uuid": "cdc91f4c-1d85-5fb5-8a23-d61d91784ae1",
+          "versionId": "10f7a001-3675-592f-9f72-3341b1d2bfd7",
+          "illustrationId": "b8abdb4d-2797-5451-b1fa-1a719539b951",
+          "language": "fr",
           "set": "ST38",
           "rarity": "L",
           "block": "5",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-001.png",
-          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-001_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-001_p1",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-001_c7375~zh-cn",
+          "uuid": "444fc289-f3fc-5b7e-9d77-5fbd582348b3",
+          "versionId": "e2591e73-22c7-5da5-9d04-09ff2497b2be",
+          "illustrationId": "e4ab5b69-3722-5ea2-995c-58b5455d6a52",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/f7892ebff3644c369d49eef0d6a424f1/ST38-001.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
           "source": "bandai",
           "twinOf": "ST38-001",
+          "finishes": [
+            "foil"
+          ]
+        },
+        {
+          "id": "ST38-001_c7409~zh-cn",
+          "uuid": "53abc387-0728-55e8-a856-e81baa88a71a",
+          "versionId": "71fa6499-1b99-52c5-8470-261c9071d2c1",
+          "illustrationId": "725721e8-fb11-5901-853f-b5c3f16da17e",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "L",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/cc93fa156871438e8beca9609c2340bb/ST38-001_01.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai",
           "finishes": [
             "foil"
           ]
@@ -148,53 +249,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-002.png",
           "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
           "source": "bandai",
+          "artist": "BISAI",
           "identifiers": {
             "tcgplayerProductIds": [
               738553
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Ms. Wednesday",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 3
+          }
+        },
+        {
+          "id": "ST38-002_p1",
+          "uuid": "4ad006ff-85b2-5ad3-b615-ef9ec47e739c",
+          "versionId": "9c35cc71-3714-592e-8834-026588fe820c",
+          "illustrationId": "65e4d5c0-4bf4-578a-a0a2-af842e985cfe",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-002_p1.png",
+          "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "artist": "BISAI",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739375
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-002_c7376~zh-cn",
-          "uuid": "7a5938de-c0af-5440-860c-5004a971194e",
-          "versionId": "f9093dd0-2c04-5beb-847f-31707893c29f",
-          "illustrationId": "453c860d-28a4-535d-9f92-e3a67943cfcb",
-          "language": "zh-cn",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/97d0a6c89f6145e1ad14c688fd358b3d/ST38-002.png",
-          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
-          "source": "bandai",
-          "twinOf": "ST38-002",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-002~fr",
-          "uuid": "412d41d7-440c-5d28-9137-a9eb12256189",
-          "versionId": "f9093dd0-2c04-5beb-847f-31707893c29f",
-          "illustrationId": "453c860d-28a4-535d-9f92-e3a67943cfcb",
-          "language": "fr",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-002.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
-          "source": "bandai",
-          "twinOf": "ST38-002",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Ms. Wednesday (Full Art)",
+            "match": "image",
+            "distance": 5
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST38-002~ja",
@@ -211,7 +309,101 @@
           "twinOf": "ST38-002",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "BISAI"
+        },
+        {
+          "id": "ST38-002_p1~ja",
+          "uuid": "33febef2-77ce-538d-b831-d845c591dd16",
+          "versionId": "9c35cc71-3714-592e-8834-026588fe820c",
+          "illustrationId": "65e4d5c0-4bf4-578a-a0a2-af842e985cfe",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-002_p1.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-002_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "BISAI",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-002~fr",
+          "uuid": "412d41d7-440c-5d28-9137-a9eb12256189",
+          "versionId": "f9093dd0-2c04-5beb-847f-31707893c29f",
+          "illustrationId": "453c860d-28a4-535d-9f92-e3a67943cfcb",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-002.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-002",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "BISAI"
+        },
+        {
+          "id": "ST38-002_p1~fr",
+          "uuid": "864c0c37-32d8-5f90-8b1f-1ce932e65cd5",
+          "versionId": "9c35cc71-3714-592e-8834-026588fe820c",
+          "illustrationId": "65e4d5c0-4bf4-578a-a0a2-af842e985cfe",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-002_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-002_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "BISAI",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-002_c7376~zh-cn",
+          "uuid": "7a5938de-c0af-5440-860c-5004a971194e",
+          "versionId": "f9093dd0-2c04-5beb-847f-31707893c29f",
+          "illustrationId": "453c860d-28a4-535d-9f92-e3a67943cfcb",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/97d0a6c89f6145e1ad14c688fd358b3d/ST38-002.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-002",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "BISAI"
+        },
+        {
+          "id": "ST38-002_c7410~zh-cn",
+          "uuid": "c0c5640b-b115-512d-bcb3-9d9fb795f384",
+          "versionId": "5784cb42-acba-53e1-9066-87e226fac316",
+          "illustrationId": "c8ab960a-634f-5c83-bdf5-48395f3abc1c",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/717781d0dd3046fcbdfef3a390b4c33d/ST38-002_01.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai"
         }
       ]
     },
@@ -239,6 +431,12 @@
         "Baroque Works"
       ],
       "texts": {
+        "en": {
+          "effect": "[On Play] Your opponent trashes 1 card from their hand.\n[On K.O.] Play up to 1 Character card with a type including \"Baroque Works\" and a cost of 5 or less other than [Ms. All Sunday] from your hand. Then, give up to 1 of your opponent's Characters −2000 power during this turn."
+        },
+        "ja": {
+          "effect": "【登場時】相手は自身の手札1枚を捨てる。\n【KO時】自分の手札から「ミス・オールサンデー」以外のコスト5以下の『B・W』を含む特徴を持つキャラカード1枚までを、登場させる。その後、相手のキャラ1枚までを、このターン中、パワー-2000。"
+        },
         "fr": {
           "effect": "[Jouée] Votre adversaire défausse 1 carte de sa main.\n[En cas de KO] Jouez jusqu'à 1 carte Personnage de votre main incluant «Baroque Works» dans son type et ayant un coût de 5 ou moins autre que [Miss Allsunday]. Puis, jusqu'à 1 Personnage adverse reçoit −2000 de puissance pour tout le tour."
         },
@@ -246,6 +444,10 @@
           "effect": "【登场时】对方丢弃其1张手牌。\n【KO时】将我方手牌中最多1张“Miss.全周日”以外费用不高于5且拥有的特征中包含〈巴洛克工作室〉的角色卡牌登场。之后，本回合中，对方最多1张角色力量-2000。"
         }
       },
+      "keywords": [
+        "On K.O.",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST38-003",
@@ -258,44 +460,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-003.png",
           "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
           "source": "bandai",
+          "artist": "Suzuri Matsuda",
           "identifiers": {
             "tcgplayerProductIds": [
               738554
             ]
           },
+          "finishes": [
+            "foil"
+          ],
           "tcgplayer": {
             "name": "Ms. All Sunday",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 6
           }
         },
         {
-          "id": "ST38-003_c7377~zh-cn",
-          "uuid": "867381ff-57d7-5dc2-9b5e-19dcf6d3593c",
-          "versionId": "42328ced-a231-5abb-97eb-4df60a280b04",
-          "illustrationId": "bf929684-efe8-5e1a-b2f1-a9142569562c",
-          "language": "zh-cn",
+          "id": "ST38-003_p1",
+          "uuid": "bab85272-37d7-5668-85a0-9fb8d99b6415",
+          "versionId": "3420260a-5415-5c2c-af69-dc460d544860",
+          "illustrationId": "2eb062af-681f-53c7-b18b-f3162e7fad80",
           "set": "ST38",
           "rarity": "SR",
           "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/29395cc4942c430f8b43461342cebcb6/ST38-003.png",
-          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-003_p1.png",
+          "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
           "source": "bandai",
-          "twinOf": "ST38-003"
-        },
-        {
-          "id": "ST38-003~fr",
-          "uuid": "1e8df841-7dc3-5143-9754-76597cb40594",
-          "versionId": "42328ced-a231-5abb-97eb-4df60a280b04",
-          "illustrationId": "bf929684-efe8-5e1a-b2f1-a9142569562c",
-          "language": "fr",
-          "set": "ST38",
-          "rarity": "SR",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-003.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
-          "source": "bandai",
-          "twinOf": "ST38-003"
+          "artist": "Suzuri Matsuda",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739376
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Ms. All Sunday (Full Art)",
+            "match": "image",
+            "distance": 5
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST38-003~ja",
@@ -309,7 +517,104 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-003.png",
           "cardSet": "スタートデッキ バロックワークス【ST-38】",
           "source": "bandai",
-          "twinOf": "ST38-003"
+          "twinOf": "ST38-003",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Suzuri Matsuda"
+        },
+        {
+          "id": "ST38-003_p1~ja",
+          "uuid": "8a5dbb6c-0aa7-53bf-842d-b9597ffc66cb",
+          "versionId": "3420260a-5415-5c2c-af69-dc460d544860",
+          "illustrationId": "2eb062af-681f-53c7-b18b-f3162e7fad80",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-003_p1.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-003_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Suzuri Matsuda",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-003~fr",
+          "uuid": "1e8df841-7dc3-5143-9754-76597cb40594",
+          "versionId": "42328ced-a231-5abb-97eb-4df60a280b04",
+          "illustrationId": "bf929684-efe8-5e1a-b2f1-a9142569562c",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-003.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-003",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Suzuri Matsuda"
+        },
+        {
+          "id": "ST38-003_p1~fr",
+          "uuid": "d93fdff7-8db6-5985-9319-d15c2b5909c1",
+          "versionId": "3420260a-5415-5c2c-af69-dc460d544860",
+          "illustrationId": "2eb062af-681f-53c7-b18b-f3162e7fad80",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-003_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-003_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Suzuri Matsuda",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-003_c7377~zh-cn",
+          "uuid": "867381ff-57d7-5dc2-9b5e-19dcf6d3593c",
+          "versionId": "42328ced-a231-5abb-97eb-4df60a280b04",
+          "illustrationId": "bf929684-efe8-5e1a-b2f1-a9142569562c",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/29395cc4942c430f8b43461342cebcb6/ST38-003.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-003",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Suzuri Matsuda"
+        },
+        {
+          "id": "ST38-003_c7411~zh-cn",
+          "uuid": "565f7a34-b6a2-5ccf-89f8-67777c586c94",
+          "versionId": "28062045-3e81-589d-a3ec-c29031edd650",
+          "illustrationId": "b97f2985-bb95-514d-b864-b0636d5a336c",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/dcdad397df2d4966a5503e992c5f2a16/ST38-003_01.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai"
         }
       ]
     },
@@ -338,6 +643,12 @@
         "Baroque Works"
       ],
       "texts": {
+        "en": {
+          "effect": "[On Play]/[On K.O.] Return up to 1 Character with a cost of 2 or less to the owner's hand."
+        },
+        "ja": {
+          "effect": "【登場時】/【KO時】コスト2以下のキャラ1枚までを、持ち主の手札に戻す。"
+        },
         "fr": {
           "effect": "[Jouée]/[En cas de KO] Renvoyez à la main de son propriétaire jusqu'à 1 Personnage ayant un coût de 2 ou moins."
         },
@@ -345,6 +656,10 @@
           "effect": "【登场时】/【KO时】将最多1张费用不高于2的角色放回其持有者的手牌。"
         }
       },
+      "keywords": [
+        "On K.O.",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST38-004",
@@ -357,53 +672,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-004.png",
           "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
           "source": "bandai",
+          "artist": "Koushi Rokushiro",
           "identifiers": {
             "tcgplayerProductIds": [
               738555
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Miss.Goldenweek(Marianne)",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 7
+          }
+        },
+        {
+          "id": "ST38-004_p1",
+          "uuid": "34d9064b-0aa4-559d-9a71-b49a8bd278a9",
+          "versionId": "eacd5c32-06dc-5e17-bd87-da88c58b19fc",
+          "illustrationId": "8e6b5971-f9ac-5857-b81a-86f886958fe3",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-004_p1.png",
+          "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "artist": "Koushi Rokushiro",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739377
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-004_c7378~zh-cn",
-          "uuid": "78bbde6f-c872-5d48-b657-a77fec337b5f",
-          "versionId": "ae308340-6633-5272-bebc-73f1fa30eef5",
-          "illustrationId": "b89bc197-166a-5762-8b14-3dfe71cc8cec",
-          "language": "zh-cn",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/3a17e70e6a6c47989b9b15bc9b1cda5e/ST38-004.png",
-          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
-          "source": "bandai",
-          "twinOf": "ST38-004",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-004~fr",
-          "uuid": "1e526750-b73b-576e-95e7-5840a5c2be54",
-          "versionId": "ae308340-6633-5272-bebc-73f1fa30eef5",
-          "illustrationId": "b89bc197-166a-5762-8b14-3dfe71cc8cec",
-          "language": "fr",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-004.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
-          "source": "bandai",
-          "twinOf": "ST38-004",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Miss.Goldenweek(Marianne) (Full Art)",
+            "match": "image",
+            "distance": 5
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST38-004~ja",
@@ -420,7 +732,101 @@
           "twinOf": "ST38-004",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Koushi Rokushiro"
+        },
+        {
+          "id": "ST38-004_p1~ja",
+          "uuid": "868829f8-bba1-5a1a-bc13-f1b7fb1a9dee",
+          "versionId": "eacd5c32-06dc-5e17-bd87-da88c58b19fc",
+          "illustrationId": "8e6b5971-f9ac-5857-b81a-86f886958fe3",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-004_p1.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-004_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Koushi Rokushiro",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-004~fr",
+          "uuid": "1e526750-b73b-576e-95e7-5840a5c2be54",
+          "versionId": "ae308340-6633-5272-bebc-73f1fa30eef5",
+          "illustrationId": "b89bc197-166a-5762-8b14-3dfe71cc8cec",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-004.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-004",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Koushi Rokushiro"
+        },
+        {
+          "id": "ST38-004_p1~fr",
+          "uuid": "b3b1752a-3a74-53db-8151-89bbc4474416",
+          "versionId": "eacd5c32-06dc-5e17-bd87-da88c58b19fc",
+          "illustrationId": "8e6b5971-f9ac-5857-b81a-86f886958fe3",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-004_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-004_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Koushi Rokushiro",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-004_c7378~zh-cn",
+          "uuid": "78bbde6f-c872-5d48-b657-a77fec337b5f",
+          "versionId": "ae308340-6633-5272-bebc-73f1fa30eef5",
+          "illustrationId": "b89bc197-166a-5762-8b14-3dfe71cc8cec",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/3a17e70e6a6c47989b9b15bc9b1cda5e/ST38-004.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-004",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Koushi Rokushiro"
+        },
+        {
+          "id": "ST38-004_c7412~zh-cn",
+          "uuid": "add09c51-bead-545f-832d-4b2dca5016ec",
+          "versionId": "8d959e61-a048-5a4a-a331-0eaab64f361b",
+          "illustrationId": "a67913b6-4300-5574-ba25-d21f8c70d508",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1c2c1500d58f414b85744f4f395031dd/ST38-004_01.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai"
         }
       ]
     },
@@ -448,6 +854,12 @@
         "Baroque Works"
       ],
       "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On Play]/[On K.O.] Look at 3 cards from the top of your deck and place them at the top or bottom of the deck in any order. Then, draw 1 card and trash 1 card from your hand."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【登場時】/【KO時】自分のデッキの上から3枚を見て、好きな順番に並び替え、デッキの上か下に置く。その後、カード1枚を引き、自分の手札1枚を捨てる。"
+        },
         "fr": {
           "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Jouée]/[En cas de KO] Regardez 3 cartes du dessus de votre deck, réorganisez-les dans l'ordre de votre choix et placez-les au-dessus ou au-dessous de votre deck. Puis, piochez 1 carte et défaussez 1 carte de votre main."
         },
@@ -455,6 +867,11 @@
           "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】/【KO时】确认我方卡组最上方的3张卡牌，将其自选顺序排列并放置到卡组最上方或最下方。之后，抽取1张卡牌，丢弃我方的1张手牌。"
         }
       },
+      "keywords": [
+        "Blocker",
+        "On K.O.",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST38-005",
@@ -467,53 +884,52 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-005.png",
           "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
           "source": "bandai",
+          "artist": "phima",
           "identifiers": {
             "tcgplayerProductIds": [
               738556
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Miss Doublefinger(Zala)",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 4
+          }
+        },
+        {
+          "id": "ST38-005_p1",
+          "uuid": "5cbec33d-0cfc-5318-b364-94121f024166",
+          "versionId": "46cf81d7-f7d4-5cfe-8623-0de3276bdfbc",
+          "illustrationId": "176128a1-f1cb-5650-926d-0bffba38b17c",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-005_p1.png",
+          "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "artist": "phima",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739378
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-005_c7379~zh-cn",
-          "uuid": "9ebb9e2c-300a-596b-a0cd-76159954b38e",
-          "versionId": "64f6e602-6cd8-58ad-ad8d-149c7f9b5e2f",
-          "illustrationId": "176128a1-f1cb-5650-926d-0bffba38b17c",
-          "language": "zh-cn",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/81f15e6fa7d243959d19182cb73cf1c9/ST38-005.png",
-          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
-          "source": "bandai",
-          "twinOf": "ST38-005",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-005~fr",
-          "uuid": "2f56b2c6-729e-5ffc-a28b-febd6938afe9",
-          "versionId": "64f6e602-6cd8-58ad-ad8d-149c7f9b5e2f",
-          "illustrationId": "176128a1-f1cb-5650-926d-0bffba38b17c",
-          "language": "fr",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-005.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
-          "source": "bandai",
-          "twinOf": "ST38-005",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Miss Doublefinger(Zala) (Full Art)",
+            "match": "image",
+            "distance": 6
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "artOf": "ST38-005",
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST38-005~ja",
@@ -530,7 +946,101 @@
           "twinOf": "ST38-005",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "phima"
+        },
+        {
+          "id": "ST38-005_p1~ja",
+          "uuid": "fc4d7566-f3cb-5ede-a3a4-9ed8dabab576",
+          "versionId": "46cf81d7-f7d4-5cfe-8623-0de3276bdfbc",
+          "illustrationId": "176128a1-f1cb-5650-926d-0bffba38b17c",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-005_p1.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-005_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "phima",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-005~fr",
+          "uuid": "2f56b2c6-729e-5ffc-a28b-febd6938afe9",
+          "versionId": "64f6e602-6cd8-58ad-ad8d-149c7f9b5e2f",
+          "illustrationId": "176128a1-f1cb-5650-926d-0bffba38b17c",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-005.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-005",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "phima"
+        },
+        {
+          "id": "ST38-005_p1~fr",
+          "uuid": "30340388-4a45-5163-a9dd-68dd9c6d282f",
+          "versionId": "46cf81d7-f7d4-5cfe-8623-0de3276bdfbc",
+          "illustrationId": "176128a1-f1cb-5650-926d-0bffba38b17c",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-005_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-005_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "phima",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-005_c7379~zh-cn",
+          "uuid": "9ebb9e2c-300a-596b-a0cd-76159954b38e",
+          "versionId": "64f6e602-6cd8-58ad-ad8d-149c7f9b5e2f",
+          "illustrationId": "176128a1-f1cb-5650-926d-0bffba38b17c",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/81f15e6fa7d243959d19182cb73cf1c9/ST38-005.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-005",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "phima"
+        },
+        {
+          "id": "ST38-005_c7413~zh-cn",
+          "uuid": "2dff1841-749f-598e-aba8-27c1a7216df2",
+          "versionId": "df75c6ca-d5ce-5b6c-ba00-55ac4c9c08fe",
+          "illustrationId": "25878651-8ef5-5a9b-85d5-ebb323ddbe4d",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/8f760ea975ac486787097345e215c8a9/ST38-005_01.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai"
         }
       ]
     },
@@ -559,6 +1069,12 @@
         "Baroque Works"
       ],
       "texts": {
+        "en": {
+          "effect": "[On K.O.] If your Leader's type includes \"Baroque Works\", draw 2 cards."
+        },
+        "ja": {
+          "effect": "【KO時】自分のリーダーが『B・W』を含む特徴を持つ場合、カード2枚を引く。"
+        },
         "fr": {
           "effect": "[En cas de KO] Si votre Leader inclut «Baroque Works» dans son type, piochez 2 cartes."
         },
@@ -566,6 +1082,9 @@
           "effect": "【KO时】我方领袖拥有的特征中包含〈巴洛克工作室〉的场合，抽取2张卡牌。"
         }
       },
+      "keywords": [
+        "On K.O."
+      ],
       "printings": [
         {
           "id": "ST38-006",
@@ -578,53 +1097,52 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-006.png",
           "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
           "source": "bandai",
+          "artist": "Yosuke Adachi",
           "identifiers": {
             "tcgplayerProductIds": [
               738557
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Miss.Valentine(Mikita)",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 6
+          }
+        },
+        {
+          "id": "ST38-006_p1",
+          "uuid": "c0b84be4-77ec-59a4-9b0d-af0c369f9338",
+          "versionId": "3b811b59-36d9-5fbc-a429-3b7ccd941335",
+          "illustrationId": "d3d93cd0-7ba4-5d4f-ac65-9244e6bed890",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-006_p1.png",
+          "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "artist": "Yosuke Adachi",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739379
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-006_c7380~zh-cn",
-          "uuid": "5f200cbf-9680-56a8-83ea-5a984f006412",
-          "versionId": "70e73629-4e32-5517-9b4a-892452dfc925",
-          "illustrationId": "d3d93cd0-7ba4-5d4f-ac65-9244e6bed890",
-          "language": "zh-cn",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/2623725794084015b0d84145947ab4c4/ST38-006.png",
-          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
-          "source": "bandai",
-          "twinOf": "ST38-006",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-006~fr",
-          "uuid": "eb357660-8d5d-50d6-beaf-427de5ac6c77",
-          "versionId": "70e73629-4e32-5517-9b4a-892452dfc925",
-          "illustrationId": "d3d93cd0-7ba4-5d4f-ac65-9244e6bed890",
-          "language": "fr",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-006.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
-          "source": "bandai",
-          "twinOf": "ST38-006",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Miss.Valentine(Mikita) (Full Art)",
+            "match": "image",
+            "distance": 2
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "artOf": "ST38-006",
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST38-006~ja",
@@ -641,7 +1159,101 @@
           "twinOf": "ST38-006",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Yosuke Adachi"
+        },
+        {
+          "id": "ST38-006_p1~ja",
+          "uuid": "83f2eff6-6cbb-5713-8473-9511ac752f95",
+          "versionId": "3b811b59-36d9-5fbc-a429-3b7ccd941335",
+          "illustrationId": "d3d93cd0-7ba4-5d4f-ac65-9244e6bed890",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-006_p1.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-006_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Yosuke Adachi",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-006~fr",
+          "uuid": "eb357660-8d5d-50d6-beaf-427de5ac6c77",
+          "versionId": "70e73629-4e32-5517-9b4a-892452dfc925",
+          "illustrationId": "d3d93cd0-7ba4-5d4f-ac65-9244e6bed890",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-006.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-006",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Yosuke Adachi"
+        },
+        {
+          "id": "ST38-006_p1~fr",
+          "uuid": "30c85bf8-a2d2-5e56-93b7-9e8c2cae7214",
+          "versionId": "3b811b59-36d9-5fbc-a429-3b7ccd941335",
+          "illustrationId": "d3d93cd0-7ba4-5d4f-ac65-9244e6bed890",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-006_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-006_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Yosuke Adachi",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-006_c7380~zh-cn",
+          "uuid": "5f200cbf-9680-56a8-83ea-5a984f006412",
+          "versionId": "70e73629-4e32-5517-9b4a-892452dfc925",
+          "illustrationId": "d3d93cd0-7ba4-5d4f-ac65-9244e6bed890",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/2623725794084015b0d84145947ab4c4/ST38-006.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-006",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Yosuke Adachi"
+        },
+        {
+          "id": "ST38-006_c7414~zh-cn",
+          "uuid": "dbd14b80-1008-5f30-84d4-67a3256ecb43",
+          "versionId": "4ab8c30f-69c6-59ff-b02b-ce3156f36cf9",
+          "illustrationId": "5cd77849-91a3-5396-8b60-5334917b50e3",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/17e516872efb46fa9f74c3d3eaabc940/ST38-006_01.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai"
         }
       ]
     },
@@ -670,6 +1282,12 @@
         "Baroque Works"
       ],
       "texts": {
+        "en": {
+          "effect": "[Blocker] (After your opponent declares an attack, you may rest this card to make it the new target of the attack.)\n[On K.O.] If you have 4 or less cards in your hand, draw 1 card."
+        },
+        "ja": {
+          "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【KO時】自分の手札が4枚以下の場合、カード1枚を引く。"
+        },
         "fr": {
           "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[En cas de KO] Si vous avez 4 cartes ou moins dans votre main, piochez 1 carte."
         },
@@ -677,6 +1295,10 @@
           "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【KO时】我方手牌不多于4张的场合，抽取1张卡牌。"
         }
       },
+      "keywords": [
+        "Blocker",
+        "On K.O."
+      ],
       "printings": [
         {
           "id": "ST38-007",
@@ -689,53 +1311,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-007.png",
           "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
           "source": "bandai",
+          "artist": "HISASHI HUJIWARA",
           "identifiers": {
             "tcgplayerProductIds": [
               738558
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Miss.MerryChristmas(Drophy)",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 8
+          }
+        },
+        {
+          "id": "ST38-007_p1",
+          "uuid": "d526d34b-7a30-574e-a200-a504d5f46246",
+          "versionId": "23684435-ef94-594a-8d43-8c93b997efa1",
+          "illustrationId": "0f679288-5a85-51a0-a746-8bbde301ac96",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-007_p1.png",
+          "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "artist": "HISASHI HUJIWARA",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739380
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-007_c7381~zh-cn",
-          "uuid": "81267ebd-31b1-5a0d-891f-21ce6a7177e5",
-          "versionId": "fba1593e-f021-56b6-9c55-34e185f6d160",
-          "illustrationId": "3e32d004-ae7c-5779-b8be-e7c08968d659",
-          "language": "zh-cn",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/3aa43328cea04e60b0f440e1b19f4df1/ST38-007.png",
-          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
-          "source": "bandai",
-          "twinOf": "ST38-007",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-007~fr",
-          "uuid": "f443142b-7ca6-5e87-9d17-1ebc545be834",
-          "versionId": "fba1593e-f021-56b6-9c55-34e185f6d160",
-          "illustrationId": "3e32d004-ae7c-5779-b8be-e7c08968d659",
-          "language": "fr",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-007.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
-          "source": "bandai",
-          "twinOf": "ST38-007",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Miss.MerryChristmas(Drophy) (Full Art)",
+            "match": "image",
+            "distance": 9
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST38-007~ja",
@@ -752,7 +1371,101 @@
           "twinOf": "ST38-007",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
+        },
+        {
+          "id": "ST38-007_p1~ja",
+          "uuid": "f244e40d-6a2e-542b-854c-4dfd06dd29ec",
+          "versionId": "23684435-ef94-594a-8d43-8c93b997efa1",
+          "illustrationId": "0f679288-5a85-51a0-a746-8bbde301ac96",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-007_p1.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-007_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "HISASHI HUJIWARA",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-007~fr",
+          "uuid": "f443142b-7ca6-5e87-9d17-1ebc545be834",
+          "versionId": "fba1593e-f021-56b6-9c55-34e185f6d160",
+          "illustrationId": "3e32d004-ae7c-5779-b8be-e7c08968d659",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-007.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-007",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "HISASHI HUJIWARA"
+        },
+        {
+          "id": "ST38-007_p1~fr",
+          "uuid": "40cfa8d7-92fc-55d2-8b4a-f536d590c8c4",
+          "versionId": "23684435-ef94-594a-8d43-8c93b997efa1",
+          "illustrationId": "0f679288-5a85-51a0-a746-8bbde301ac96",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-007_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-007_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "HISASHI HUJIWARA",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-007_c7381~zh-cn",
+          "uuid": "81267ebd-31b1-5a0d-891f-21ce6a7177e5",
+          "versionId": "fba1593e-f021-56b6-9c55-34e185f6d160",
+          "illustrationId": "3e32d004-ae7c-5779-b8be-e7c08968d659",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/3aa43328cea04e60b0f440e1b19f4df1/ST38-007.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-007",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "HISASHI HUJIWARA"
+        },
+        {
+          "id": "ST38-007_c7415~zh-cn",
+          "uuid": "5ed8b9ea-573e-514f-8808-11aad43e1364",
+          "versionId": "64a1e2a2-8da9-54c1-bce5-4bdd4e934864",
+          "illustrationId": "77e100b8-bbbe-5d97-94d8-9e6abfab6c76",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/b90e0a86473347c5835812a2f89028c0/ST38-007_01.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai"
         }
       ]
     },
@@ -781,6 +1494,12 @@
         "Baroque Works"
       ],
       "texts": {
+        "en": {
+          "effect": "[On Play]/[On K.O.] Choose one:\n• Play up to 1 Character card with a type including \"Baroque Works\" and a cost of 5 or less from your trash.\n• K.O. up to 1 of your opponent's Characters with a cost of 5 or less."
+        },
+        "ja": {
+          "effect": "【登場時】/【KO時】以下から1つを選ぶ。\n・自分のトラッシュからコスト5以下の『B・W』を含む特徴を持つキャラカード1枚までを、登場させる。\n・相手のコスト5以下のキャラ1枚までを、KOする。"
+        },
         "fr": {
           "effect": "[Jouée]/[En cas de KO] Effectuez l'un des choix suivants :\n• Jouez jusqu'à 1 carte Personnage de votre Défausse incluant «Baroque Works» dans son type et ayant un coût de 5 ou moins.\n• Mettez KO jusqu'à 1 Personnage adverse ayant un coût de 5 ou moins."
         },
@@ -788,6 +1507,10 @@
           "effect": "【登场时】/【KO时】选择以下的1项。\n・将我方废弃区中最多1张费用不高于5且拥有的特征中包含〈巴洛克工作室〉的角色卡牌登场。\n・将对方最多1张费用不高于5的角色KO。"
         }
       },
+      "keywords": [
+        "On K.O.",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST38-008",
@@ -800,44 +1523,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-008.png",
           "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
           "source": "bandai",
+          "artist": "Anderson",
           "identifiers": {
             "tcgplayerProductIds": [
               738559
             ]
           },
+          "finishes": [
+            "foil"
+          ],
           "tcgplayer": {
             "name": "Mr.0(Crocodile) (008)",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 3
           }
         },
         {
-          "id": "ST38-008_c7382~zh-cn",
-          "uuid": "368b2c05-d460-5f0a-9beb-13f2f6a58255",
-          "versionId": "179acae2-97c2-5898-b5e3-b62641bfcf4f",
-          "illustrationId": "f51e3f9b-79f2-59ea-af2d-f37b11377892",
-          "language": "zh-cn",
+          "id": "ST38-008_p1",
+          "uuid": "51f7bfdb-84d6-520a-910a-1ca72742c5ea",
+          "versionId": "e254a200-62ab-56f1-a6ca-997c176be866",
+          "illustrationId": "ae199b11-20c0-59fa-b90e-f56299fa9267",
           "set": "ST38",
           "rarity": "SR",
           "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/60d26d46c9b244c5b3679f8086505c2a/ST38-008.png",
-          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-008_p1.png",
+          "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
           "source": "bandai",
-          "twinOf": "ST38-008"
-        },
-        {
-          "id": "ST38-008~fr",
-          "uuid": "18148f71-37d0-5c90-8c17-282a2b11f835",
-          "versionId": "179acae2-97c2-5898-b5e3-b62641bfcf4f",
-          "illustrationId": "f51e3f9b-79f2-59ea-af2d-f37b11377892",
-          "language": "fr",
-          "set": "ST38",
-          "rarity": "SR",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-008.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
-          "source": "bandai",
-          "twinOf": "ST38-008"
+          "artist": "Anderson",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739381
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Mr.0(Crocodile) (008) (Full Art)",
+            "match": "image",
+            "distance": 1
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST38-008~ja",
@@ -851,7 +1580,104 @@
           "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-008.png",
           "cardSet": "スタートデッキ バロックワークス【ST-38】",
           "source": "bandai",
-          "twinOf": "ST38-008"
+          "twinOf": "ST38-008",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Anderson"
+        },
+        {
+          "id": "ST38-008_p1~ja",
+          "uuid": "3bc81f09-520d-5dff-984f-10b80f7ec191",
+          "versionId": "e254a200-62ab-56f1-a6ca-997c176be866",
+          "illustrationId": "ae199b11-20c0-59fa-b90e-f56299fa9267",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-008_p1.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-008_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Anderson",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-008~fr",
+          "uuid": "18148f71-37d0-5c90-8c17-282a2b11f835",
+          "versionId": "179acae2-97c2-5898-b5e3-b62641bfcf4f",
+          "illustrationId": "f51e3f9b-79f2-59ea-af2d-f37b11377892",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-008.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-008",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Anderson"
+        },
+        {
+          "id": "ST38-008_p1~fr",
+          "uuid": "11ada32c-18ec-5f1e-9ae1-5726357dadad",
+          "versionId": "e254a200-62ab-56f1-a6ca-997c176be866",
+          "illustrationId": "ae199b11-20c0-59fa-b90e-f56299fa9267",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-008_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-008_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Anderson",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-008_c7382~zh-cn",
+          "uuid": "368b2c05-d460-5f0a-9beb-13f2f6a58255",
+          "versionId": "179acae2-97c2-5898-b5e3-b62641bfcf4f",
+          "illustrationId": "f51e3f9b-79f2-59ea-af2d-f37b11377892",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/60d26d46c9b244c5b3679f8086505c2a/ST38-008.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-008",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Anderson"
+        },
+        {
+          "id": "ST38-008_c7416~zh-cn",
+          "uuid": "84c2acb9-805d-5b60-9e9d-ee72491f3c6d",
+          "versionId": "96722fe4-cdf7-5d66-be65-9703baa0d58f",
+          "illustrationId": "c29a60dc-074a-5b9c-a387-7b09423235c3",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "SR",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/053db63f9953443ea5d005fb3ed22303/ST38-008_01.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai"
         }
       ]
     },
@@ -879,6 +1705,12 @@
         "Baroque Works"
       ],
       "texts": {
+        "en": {
+          "effect": "If you have 10 or more cards in your trash, this Character gains [Rush].\n(This card can attack on the turn in which it is played.)"
+        },
+        "ja": {
+          "effect": "自分のトラッシュが10枚以上ある場合、このキャラは【速攻】を得る。\n(このカードは登場したターンにアタックできる)"
+        },
         "fr": {
           "effect": "Si vous avez 10 cartes ou plus dans votre Défausse, ce Personnage gagne [Initiative].\n(Cette carte peut attaquer durant le tour où elle est jouée.)"
         },
@@ -886,6 +1718,9 @@
           "effect": "我方废弃区中有10张或更多卡牌的场合，此角色获得【速攻】效果。\n（此卡牌在登场的回合中可以进行攻击）"
         }
       },
+      "keywords": [
+        "Rush"
+      ],
       "printings": [
         {
           "id": "ST38-009",
@@ -898,53 +1733,52 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-009.png",
           "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
           "source": "bandai",
+          "artist": "Katsuo Tadano",
           "identifiers": {
             "tcgplayerProductIds": [
               738560
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Mr.1(Daz.Bonez)",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 5
+          }
+        },
+        {
+          "id": "ST38-009_p1",
+          "uuid": "ccd845e1-aaf8-54b0-950d-ff64400e26c9",
+          "versionId": "cedab0cb-6e9b-5ec0-834a-60f16632454e",
+          "illustrationId": "2bdb652b-d187-53a7-94d2-9993df535d73",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-009_p1.png",
+          "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "artist": "Katsuo Tadano",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739382
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-009_c7383~zh-cn",
-          "uuid": "9f6bf235-03f8-5a6f-b3d2-7e912da6a136",
-          "versionId": "da9ec3cc-2c9f-5fec-bd7c-faae85073b8c",
-          "illustrationId": "2bdb652b-d187-53a7-94d2-9993df535d73",
-          "language": "zh-cn",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/66ae3ffce4cf41f19e17667784809e21/ST38-009.png",
-          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
-          "source": "bandai",
-          "twinOf": "ST38-009",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-009~fr",
-          "uuid": "655632df-9754-5d48-945b-4cc75cf12ea5",
-          "versionId": "da9ec3cc-2c9f-5fec-bd7c-faae85073b8c",
-          "illustrationId": "2bdb652b-d187-53a7-94d2-9993df535d73",
-          "language": "fr",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-009.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
-          "source": "bandai",
-          "twinOf": "ST38-009",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Mr.1(Daz.Bonez) (Full Art)",
+            "match": "image",
+            "distance": 2
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "artOf": "ST38-009",
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST38-009~ja",
@@ -961,7 +1795,101 @@
           "twinOf": "ST38-009",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Katsuo Tadano"
+        },
+        {
+          "id": "ST38-009_p1~ja",
+          "uuid": "3d724ffd-adc0-5631-bbb8-e022c387bc2b",
+          "versionId": "cedab0cb-6e9b-5ec0-834a-60f16632454e",
+          "illustrationId": "2bdb652b-d187-53a7-94d2-9993df535d73",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-009_p1.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-009_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Katsuo Tadano",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-009~fr",
+          "uuid": "655632df-9754-5d48-945b-4cc75cf12ea5",
+          "versionId": "da9ec3cc-2c9f-5fec-bd7c-faae85073b8c",
+          "illustrationId": "2bdb652b-d187-53a7-94d2-9993df535d73",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-009.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-009",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Katsuo Tadano"
+        },
+        {
+          "id": "ST38-009_p1~fr",
+          "uuid": "729af96e-f25d-5972-9fe5-a7d68570b21f",
+          "versionId": "cedab0cb-6e9b-5ec0-834a-60f16632454e",
+          "illustrationId": "2bdb652b-d187-53a7-94d2-9993df535d73",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-009_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-009_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Katsuo Tadano",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-009_c7383~zh-cn",
+          "uuid": "9f6bf235-03f8-5a6f-b3d2-7e912da6a136",
+          "versionId": "da9ec3cc-2c9f-5fec-bd7c-faae85073b8c",
+          "illustrationId": "2bdb652b-d187-53a7-94d2-9993df535d73",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/66ae3ffce4cf41f19e17667784809e21/ST38-009.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-009",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Katsuo Tadano"
+        },
+        {
+          "id": "ST38-009_c7417~zh-cn",
+          "uuid": "5e3a2c0b-a547-5470-b7db-48de9f8bd780",
+          "versionId": "27a8ec55-c244-540f-8942-609f95f2fb85",
+          "illustrationId": "c62903be-a0a4-50a0-aa91-ca7942b10713",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/876a50a10b5445a4b36c66b3731fdbd0/ST38-009_01.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai"
         }
       ]
     },
@@ -990,6 +1918,12 @@
         "Baroque Works"
       ],
       "texts": {
+        "en": {
+          "effect": "[On K.O.] Play up to 1 Character card with a type including \"Baroque Works\" and a cost of 5 or less from your hand."
+        },
+        "ja": {
+          "effect": "【KO時】自分の手札からコスト5以下の『B・W』を含む特徴を持つキャラカード1枚までを、登場させる。"
+        },
         "fr": {
           "effect": "[En cas de KO] Jouez jusqu'à 1 carte Personnage de votre main incluant «Baroque Works» dans son type et ayant un coût de 5 ou moins."
         },
@@ -997,6 +1931,9 @@
           "effect": "【KO时】将我方手牌中最多1张费用不高于5且拥有的特征中包含〈巴洛克工作室〉的角色卡牌登场。"
         }
       },
+      "keywords": [
+        "On K.O."
+      ],
       "printings": [
         {
           "id": "ST38-010",
@@ -1009,53 +1946,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-010.png",
           "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
           "source": "bandai",
+          "artist": "Hatori Kyoka",
           "identifiers": {
             "tcgplayerProductIds": [
               738561
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Mr.2.Bon.Kurei(Bentham)",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 4
+          }
+        },
+        {
+          "id": "ST38-010_p1",
+          "uuid": "a39f23ba-da8b-5433-90be-fa952e872325",
+          "versionId": "fd0601d7-03f4-567a-be01-4992816c23ec",
+          "illustrationId": "bf2eb55d-62d8-5594-a97e-beeff00d387a",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-010_p1.png",
+          "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "artist": "Hatori Kyoka",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739383
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-010_c7384~zh-cn",
-          "uuid": "fb1d2ad1-5f33-5c9d-9e93-2533af43d2b1",
-          "versionId": "dbe3a81d-a43a-5730-9fc8-b3e6eacb776f",
-          "illustrationId": "d597981d-66da-510f-8128-968d26d84d57",
-          "language": "zh-cn",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/957c46bab14f409cad5ba7228ac88fd2/ST38-010.png",
-          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
-          "source": "bandai",
-          "twinOf": "ST38-010",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-010~fr",
-          "uuid": "7da55675-0556-5eec-a3e9-df498763eec8",
-          "versionId": "dbe3a81d-a43a-5730-9fc8-b3e6eacb776f",
-          "illustrationId": "d597981d-66da-510f-8128-968d26d84d57",
-          "language": "fr",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-010.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
-          "source": "bandai",
-          "twinOf": "ST38-010",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Mr.2.Bon.Kurei(Bentham) (Full Art)",
+            "match": "image",
+            "distance": 5
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST38-010~ja",
@@ -1072,7 +2006,101 @@
           "twinOf": "ST38-010",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Hatori Kyoka"
+        },
+        {
+          "id": "ST38-010_p1~ja",
+          "uuid": "6fd8132d-c8d6-5d66-b529-6e713e9de1a2",
+          "versionId": "fd0601d7-03f4-567a-be01-4992816c23ec",
+          "illustrationId": "bf2eb55d-62d8-5594-a97e-beeff00d387a",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-010_p1.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-010_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Hatori Kyoka",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-010~fr",
+          "uuid": "7da55675-0556-5eec-a3e9-df498763eec8",
+          "versionId": "dbe3a81d-a43a-5730-9fc8-b3e6eacb776f",
+          "illustrationId": "d597981d-66da-510f-8128-968d26d84d57",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-010.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-010",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Hatori Kyoka"
+        },
+        {
+          "id": "ST38-010_p1~fr",
+          "uuid": "02f64f1c-b5a3-56d5-94fc-626e32d22be3",
+          "versionId": "fd0601d7-03f4-567a-be01-4992816c23ec",
+          "illustrationId": "bf2eb55d-62d8-5594-a97e-beeff00d387a",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-010_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-010_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Hatori Kyoka",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-010_c7384~zh-cn",
+          "uuid": "fb1d2ad1-5f33-5c9d-9e93-2533af43d2b1",
+          "versionId": "dbe3a81d-a43a-5730-9fc8-b3e6eacb776f",
+          "illustrationId": "d597981d-66da-510f-8128-968d26d84d57",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/957c46bab14f409cad5ba7228ac88fd2/ST38-010.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-010",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Hatori Kyoka"
+        },
+        {
+          "id": "ST38-010_c7418~zh-cn",
+          "uuid": "b29d898b-57c9-5aa9-a3d7-99b824130a82",
+          "versionId": "5298c659-0aca-5d3c-9751-252e06e7b9a2",
+          "illustrationId": "69cb5c4a-b5a1-5013-99d0-328da15824b2",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/06422fe654d948ea89835f53e25444ac/ST38-010_01.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai"
         }
       ]
     },
@@ -1101,6 +2129,12 @@
         "Baroque Works"
       ],
       "texts": {
+        "en": {
+          "effect": "[On Play] Draw 1 card and trash 1 card from your hand.\n[On K.O.] K.O. up to 1 of your opponent's Characters with a cost of 2 or less."
+        },
+        "ja": {
+          "effect": "【登場時】カード1枚を引き、自分の手札1枚を捨てる。\n【KO時】相手のコスト2以下のキャラ1枚までを、KOする。"
+        },
         "fr": {
           "effect": "[Jouée] Piochez 1 carte et défaussez 1 carte de votre main.\n[En cas de KO] Mettez KO jusqu'à 1 Personnage adverse ayant un coût de 2 ou moins."
         },
@@ -1108,6 +2142,10 @@
           "effect": "【登场时】抽取1张卡牌，丢弃我方的1张手牌。\n【KO时】将对方最多1张费用不高于2的角色KO。"
         }
       },
+      "keywords": [
+        "On K.O.",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST38-011",
@@ -1120,53 +2158,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-011.png",
           "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
           "source": "bandai",
+          "artist": "kankurou",
           "identifiers": {
             "tcgplayerProductIds": [
               738562
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Mr.3(Galdino)",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 3
+          }
+        },
+        {
+          "id": "ST38-011_p1",
+          "uuid": "5f65fe53-622d-506f-9b97-069da20fe196",
+          "versionId": "179f46d4-b00d-5e88-b5b2-8dd20d1c097e",
+          "illustrationId": "4dff8ed6-457b-55d1-9570-e4c0314ae0b3",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-011_p1.png",
+          "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "artist": "kankurou",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739384
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-011_c7385~zh-cn",
-          "uuid": "2ec288b4-e21a-5c55-b451-4d165c2df4bd",
-          "versionId": "f0e1d6c1-a6af-5e71-afda-ef2e9a0996e7",
-          "illustrationId": "ef79b395-aeb3-5116-8219-e4d979039b52",
-          "language": "zh-cn",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/875719ef28ec4865853c436186f8abd9/ST38-011.png",
-          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
-          "source": "bandai",
-          "twinOf": "ST38-011",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-011~fr",
-          "uuid": "f72d1d46-6d8e-52fc-b5be-f8dc50a451de",
-          "versionId": "f0e1d6c1-a6af-5e71-afda-ef2e9a0996e7",
-          "illustrationId": "ef79b395-aeb3-5116-8219-e4d979039b52",
-          "language": "fr",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-011.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
-          "source": "bandai",
-          "twinOf": "ST38-011",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Mr.3(Galdino) (Full Art)",
+            "match": "image",
+            "distance": 4
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST38-011~ja",
@@ -1183,7 +2218,101 @@
           "twinOf": "ST38-011",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "kankurou"
+        },
+        {
+          "id": "ST38-011_p1~ja",
+          "uuid": "97949fc7-0055-5cd6-bf15-c95ffea346b8",
+          "versionId": "179f46d4-b00d-5e88-b5b2-8dd20d1c097e",
+          "illustrationId": "4dff8ed6-457b-55d1-9570-e4c0314ae0b3",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-011_p1.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-011_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "kankurou",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-011~fr",
+          "uuid": "f72d1d46-6d8e-52fc-b5be-f8dc50a451de",
+          "versionId": "f0e1d6c1-a6af-5e71-afda-ef2e9a0996e7",
+          "illustrationId": "ef79b395-aeb3-5116-8219-e4d979039b52",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-011.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-011",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "kankurou"
+        },
+        {
+          "id": "ST38-011_p1~fr",
+          "uuid": "83922a9e-80be-5c49-b07b-b66e403a751b",
+          "versionId": "179f46d4-b00d-5e88-b5b2-8dd20d1c097e",
+          "illustrationId": "4dff8ed6-457b-55d1-9570-e4c0314ae0b3",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-011_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-011_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "kankurou",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-011_c7385~zh-cn",
+          "uuid": "2ec288b4-e21a-5c55-b451-4d165c2df4bd",
+          "versionId": "f0e1d6c1-a6af-5e71-afda-ef2e9a0996e7",
+          "illustrationId": "ef79b395-aeb3-5116-8219-e4d979039b52",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/875719ef28ec4865853c436186f8abd9/ST38-011.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-011",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "kankurou"
+        },
+        {
+          "id": "ST38-011_c7419~zh-cn",
+          "uuid": "de21ced0-ce60-55a4-be54-8e9ac552c255",
+          "versionId": "0a548aad-b2f3-53f6-abb2-e0a5dc8c364d",
+          "illustrationId": "6f411b66-2130-5e55-89ac-fbee2be42c3d",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/c5655db0443e450f97202cb93b592126/ST38-011_01.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai"
         }
       ]
     },
@@ -1212,6 +2341,12 @@
         "Baroque Works"
       ],
       "texts": {
+        "en": {
+          "effect": "[Activate: Main] [Once Per Turn] You may place 2 cards with a type including \"Baroque Works\" from your trash at the bottom of your deck in any order: This Character gains +2000 power until the end of your opponent's next End Phase."
+        },
+        "ja": {
+          "effect": "【起動メイン】【ターン1回】自分のトラッシュから『B・W』を含む特徴を持つカード2枚を好きな順番でデッキの下に置くことができる：このキャラは、次の相手のエンドフェイズ終了時まで、パワー+2000。"
+        },
         "fr": {
           "effect": "[Activation : Principale] [Une fois par tour] Vous pouvez placer 2 cartes de votre Défausse incluant «Baroque Works» dans leur type au-dessous de votre deck dans l'ordre de votre choix : Ce Personnage gagne +2000 de puissance jusqu'à la fin de la prochaine phase de Fin de votre adversaire."
         },
@@ -1219,6 +2354,10 @@
           "effect": "【启动主要】【每回合1次】可以将我方废弃区中2张拥有的特征中包含〈巴洛克工作室〉的卡牌自选顺序放回卡组最下方：直到下个对方的结束阶段结束时为止，此角色的力量+2000。"
         }
       },
+      "keywords": [
+        "Activate: Main",
+        "Once Per Turn"
+      ],
       "printings": [
         {
           "id": "ST38-012",
@@ -1231,53 +2370,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-012.png",
           "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
           "source": "bandai",
+          "artist": "HISASHI HUJIWARA",
           "identifiers": {
             "tcgplayerProductIds": [
               738563
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Mr.4(Babe)",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 3
+          }
+        },
+        {
+          "id": "ST38-012_p1",
+          "uuid": "7a2d0050-acb4-53fc-b202-7f826d1f8bd3",
+          "versionId": "c691fef1-2f2e-59b4-881c-409b36fffdaa",
+          "illustrationId": "1b2cfda2-4ede-525a-aa56-efdfce0333eb",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-012_p1.png",
+          "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "artist": "HISASHI HUJIWARA",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739385
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-012_c7386~zh-cn",
-          "uuid": "94244e9b-d758-512c-8e07-7bb5f1a3fa50",
-          "versionId": "494d9212-5ca1-5a35-9ba0-7c19c64e743e",
-          "illustrationId": "ab9e8a9f-2944-55b9-b907-50e1fdba363a",
-          "language": "zh-cn",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/125265e832414f9394384f91da2b7835/ST38-012.png",
-          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
-          "source": "bandai",
-          "twinOf": "ST38-012",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-012~fr",
-          "uuid": "eef6a876-2406-5b81-9c72-7722f4767b0b",
-          "versionId": "494d9212-5ca1-5a35-9ba0-7c19c64e743e",
-          "illustrationId": "ab9e8a9f-2944-55b9-b907-50e1fdba363a",
-          "language": "fr",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-012.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
-          "source": "bandai",
-          "twinOf": "ST38-012",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Mr.4(Babe) (Full Art)",
+            "match": "image",
+            "distance": 4
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST38-012~ja",
@@ -1294,7 +2430,101 @@
           "twinOf": "ST38-012",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "HISASHI HUJIWARA"
+        },
+        {
+          "id": "ST38-012_p1~ja",
+          "uuid": "2b99cba5-6f6e-55d4-8887-61a368cd1363",
+          "versionId": "c691fef1-2f2e-59b4-881c-409b36fffdaa",
+          "illustrationId": "1b2cfda2-4ede-525a-aa56-efdfce0333eb",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-012_p1.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-012_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "HISASHI HUJIWARA",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-012~fr",
+          "uuid": "eef6a876-2406-5b81-9c72-7722f4767b0b",
+          "versionId": "494d9212-5ca1-5a35-9ba0-7c19c64e743e",
+          "illustrationId": "ab9e8a9f-2944-55b9-b907-50e1fdba363a",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-012.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-012",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "HISASHI HUJIWARA"
+        },
+        {
+          "id": "ST38-012_p1~fr",
+          "uuid": "f1f3473b-5ada-5127-99ad-500ef8536b2f",
+          "versionId": "c691fef1-2f2e-59b4-881c-409b36fffdaa",
+          "illustrationId": "1b2cfda2-4ede-525a-aa56-efdfce0333eb",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-012_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-012_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "HISASHI HUJIWARA",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-012_c7386~zh-cn",
+          "uuid": "94244e9b-d758-512c-8e07-7bb5f1a3fa50",
+          "versionId": "494d9212-5ca1-5a35-9ba0-7c19c64e743e",
+          "illustrationId": "ab9e8a9f-2944-55b9-b907-50e1fdba363a",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/125265e832414f9394384f91da2b7835/ST38-012.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-012",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "HISASHI HUJIWARA"
+        },
+        {
+          "id": "ST38-012_c7420~zh-cn",
+          "uuid": "cbf58081-c6ce-596d-96cc-d895b338d840",
+          "versionId": "c759aee3-852f-5f12-9527-593c59273cd1",
+          "illustrationId": "b26654eb-38d6-50ac-b599-a0f2970e21ba",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/9eaed669e2d1433d86e81637748aefc3/ST38-012_01.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai"
         }
       ]
     },
@@ -1323,6 +2553,12 @@
         "Baroque Works"
       ],
       "texts": {
+        "en": {
+          "effect": "[On Play] If your Leader's type includes \"Baroque Works\" and your opponent has 2 or more Characters with a base cost of 4 or more, K.O. up to 1 of your opponent's Characters with a cost of 5 or less.\n[On K.O.] If your opponent has 6 or more cards in their hand, your opponent trashes 2 cards from their hand."
+        },
+        "ja": {
+          "effect": "【登場時】自分のリーダーが『B・W』を含む特徴を持ち、相手の元々のコスト4以上のキャラが2枚以上いる場合、相手のコスト5以下のキャラ1枚までを、KOする。\n【KO時】相手の手札が6枚以上ある場合、相手は自身の手札2枚を捨てる。"
+        },
         "fr": {
           "effect": "[Jouée] Si votre Leader inclut «Baroque Works» dans son type et qu'il y a 2 Personnages adverses ou plus ayant un coût de base de 4 ou plus, mettez KO jusqu'à 1 Personnage adverse ayant un coût de 5 ou moins.\n[En cas de KO] Si votre adversaire a 6 cartes ou plus dans sa main, il défausse 2 cartes de sa main."
         },
@@ -1330,6 +2566,10 @@
           "effect": "【登场时】我方领袖拥有的特征中包含〈巴洛克工作室〉，且对方场上存在2张或更多原本的费用为4或更高的角色的场合，将对方最多1张费用不高于5的角色KO。\n【KO时】对方持有6张或更多手牌的场合，对方丢弃其2张手牌。"
         }
       },
+      "keywords": [
+        "On K.O.",
+        "On Play"
+      ],
       "printings": [
         {
           "id": "ST38-013",
@@ -1342,53 +2582,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-013.png",
           "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
           "source": "bandai",
+          "artist": "DAI-XT.",
           "identifiers": {
             "tcgplayerProductIds": [
               738564
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Mr.5(Gem)",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 5
+          }
+        },
+        {
+          "id": "ST38-013_p1",
+          "uuid": "a4ad7b71-2f9a-5d03-adc9-4d41fd47e1af",
+          "versionId": "27a870f9-de3b-5495-be6a-94c561c4f58a",
+          "illustrationId": "bf4eb430-194d-5485-aa10-2d965a850a14",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-013_p1.png",
+          "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "artist": "DAI-XT.",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739386
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-013_c7387~zh-cn",
-          "uuid": "d404f9ce-fcde-52d2-adfb-2ecd86437492",
-          "versionId": "3b74a232-3017-5f13-942e-2a7d7719ef41",
-          "illustrationId": "f7aa39cc-5210-5b44-86bd-d0c65bc5f9fb",
-          "language": "zh-cn",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/33fe7ec4bc624d608f695e2e349e7767/ST38-013.png",
-          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
-          "source": "bandai",
-          "twinOf": "ST38-013",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-013~fr",
-          "uuid": "52fe17fb-65fa-5bac-94c0-db7c96e6edca",
-          "versionId": "3b74a232-3017-5f13-942e-2a7d7719ef41",
-          "illustrationId": "f7aa39cc-5210-5b44-86bd-d0c65bc5f9fb",
-          "language": "fr",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-013.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
-          "source": "bandai",
-          "twinOf": "ST38-013",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Mr.5(Gem) (Full Art)",
+            "match": "image",
+            "distance": 7
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST38-013~ja",
@@ -1405,7 +2642,101 @@
           "twinOf": "ST38-013",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "DAI-XT."
+        },
+        {
+          "id": "ST38-013_p1~ja",
+          "uuid": "81a8b1ab-6a31-5305-a4fc-1ecec0077a7a",
+          "versionId": "27a870f9-de3b-5495-be6a-94c561c4f58a",
+          "illustrationId": "bf4eb430-194d-5485-aa10-2d965a850a14",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-013_p1.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-013_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "DAI-XT.",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-013~fr",
+          "uuid": "52fe17fb-65fa-5bac-94c0-db7c96e6edca",
+          "versionId": "3b74a232-3017-5f13-942e-2a7d7719ef41",
+          "illustrationId": "f7aa39cc-5210-5b44-86bd-d0c65bc5f9fb",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-013.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-013",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "DAI-XT."
+        },
+        {
+          "id": "ST38-013_p1~fr",
+          "uuid": "620362bb-d00b-5f4a-92c3-492f7d25145b",
+          "versionId": "27a870f9-de3b-5495-be6a-94c561c4f58a",
+          "illustrationId": "bf4eb430-194d-5485-aa10-2d965a850a14",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-013_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-013_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "DAI-XT.",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-013_c7387~zh-cn",
+          "uuid": "d404f9ce-fcde-52d2-adfb-2ecd86437492",
+          "versionId": "3b74a232-3017-5f13-942e-2a7d7719ef41",
+          "illustrationId": "f7aa39cc-5210-5b44-86bd-d0c65bc5f9fb",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/33fe7ec4bc624d608f695e2e349e7767/ST38-013.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-013",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "DAI-XT."
+        },
+        {
+          "id": "ST38-013_c7421~zh-cn",
+          "uuid": "7f786414-9459-5e03-926a-272dba6a3ee1",
+          "versionId": "901c95e0-073c-5ca0-a289-0b494005e1c0",
+          "illustrationId": "ca694f9b-cef0-57c1-90fb-d09db4bf69d5",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/b32a6f4f6e834b5d8a4cceb64cfe958c/ST38-013_01.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai"
         }
       ]
     },
@@ -1445,53 +2776,50 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-014.png",
           "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
           "source": "bandai",
+          "artist": "Misa Matoki",
           "identifiers": {
             "tcgplayerProductIds": [
               738565
             ]
           },
+          "finishes": [
+            "nonfoil"
+          ],
           "tcgplayer": {
             "name": "Mr.9",
-            "match": "image-only-candidate",
+            "match": "image",
             "distance": 3
+          }
+        },
+        {
+          "id": "ST38-014_p1",
+          "uuid": "07df4408-50cc-5065-a70f-b1103d368f0c",
+          "versionId": "df2dd331-e06d-554c-ac4e-cde940aab171",
+          "illustrationId": "4ebdc687-efa3-592c-89aa-fd0945fe5b8c",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-014_p1.png",
+          "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "artist": "Misa Matoki",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739391
+            ]
           },
           "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-014_c7388~zh-cn",
-          "uuid": "95faee38-0fa9-5812-9e30-7d0dab357b9d",
-          "versionId": "8ce97d95-e409-5f57-9a22-0790ff1e289a",
-          "illustrationId": "80991ea0-2b28-539d-bd88-2d4c2cdc788b",
-          "language": "zh-cn",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/221fc26bb0da4fa7abc8e7f490935cb2/ST38-014.png",
-          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
-          "source": "bandai",
-          "twinOf": "ST38-014",
-          "finishes": [
-            "nonfoil"
-          ]
-        },
-        {
-          "id": "ST38-014~fr",
-          "uuid": "13fefadc-6a7e-5fe1-b06c-3c7a98e72a28",
-          "versionId": "8ce97d95-e409-5f57-9a22-0790ff1e289a",
-          "illustrationId": "80991ea0-2b28-539d-bd88-2d4c2cdc788b",
-          "language": "fr",
-          "set": "ST38",
-          "rarity": "C",
-          "block": "5",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-014.webp",
-          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
-          "source": "bandai",
-          "twinOf": "ST38-014",
-          "finishes": [
-            "nonfoil"
-          ]
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Mr.9 (Full Art)",
+            "match": "image",
+            "distance": 4
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
         },
         {
           "id": "ST38-014~ja",
@@ -1508,7 +2836,101 @@
           "twinOf": "ST38-014",
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "artist": "Misa Matoki"
+        },
+        {
+          "id": "ST38-014_p1~ja",
+          "uuid": "a5d34a8f-15fb-5e4d-8024-ebf69c767e0c",
+          "versionId": "df2dd331-e06d-554c-ac4e-cde940aab171",
+          "illustrationId": "4ebdc687-efa3-592c-89aa-fd0945fe5b8c",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-014_p1.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-014_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Misa Matoki",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-014~fr",
+          "uuid": "13fefadc-6a7e-5fe1-b06c-3c7a98e72a28",
+          "versionId": "8ce97d95-e409-5f57-9a22-0790ff1e289a",
+          "illustrationId": "80991ea0-2b28-539d-bd88-2d4c2cdc788b",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-014.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-014",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Misa Matoki"
+        },
+        {
+          "id": "ST38-014_p1~fr",
+          "uuid": "42154026-a99e-54a5-831d-c412fe6740f7",
+          "versionId": "df2dd331-e06d-554c-ac4e-cde940aab171",
+          "illustrationId": "4ebdc687-efa3-592c-89aa-fd0945fe5b8c",
+          "language": "fr",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-014_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-014_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Misa Matoki",
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-014_c7388~zh-cn",
+          "uuid": "95faee38-0fa9-5812-9e30-7d0dab357b9d",
+          "versionId": "8ce97d95-e409-5f57-9a22-0790ff1e289a",
+          "illustrationId": "80991ea0-2b28-539d-bd88-2d4c2cdc788b",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/221fc26bb0da4fa7abc8e7f490935cb2/ST38-014.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-014",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Misa Matoki"
+        },
+        {
+          "id": "ST38-014_c7422~zh-cn",
+          "uuid": "578ac139-1f87-5bf1-a0b4-211c85dba631",
+          "versionId": "0cef7c03-b5bf-58e1-98e2-df0ab27428c3",
+          "illustrationId": "db5eef0a-bc9e-52b5-9413-ddd1a576c34a",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/61c95bd4fcf84d75b3822d2a0d087b28/ST38-014_01.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai"
         }
       ]
     },
@@ -1533,6 +2955,12 @@
         "Baroque Works"
       ],
       "texts": {
+        "en": {
+          "effect": "[Main] If your Leader's type includes \"Baroque Works\", return up to 1 Character with a cost of 2 or less to the owner's hand or place it at the bottom of the owner's deck.\n[Counter] Your Leader gains +3000 power during this battle."
+        },
+        "ja": {
+          "effect": "【メイン】自分のリーダーが『B・W』を含む特徴を持つ場合、コスト2以下のキャラ1枚までを、持ち主の手札かデッキの下に戻す。\n【カウンター】自分のリーダーを、このバトル中、パワー+3000。"
+        },
         "fr": {
           "effect": "[Principale] Si votre Leader inclut «Baroque Works» dans son type, renvoyez à la main ou au-dessous du deck de son propriétaire jusqu'à 1 Personnage ayant un coût de 2 ou moins.\n[Contre] Votre Leader gagne +3000 de puissance pour tout le combat."
         },
@@ -1540,6 +2968,10 @@
           "effect": "【主要】我方领袖拥有的特征中包含〈巴洛克工作室〉的场合，将最多1张费用不高于2的角色放回其持有者的手牌或卡组最下方。\n【反击】本次战斗中，我方领袖力量+3000。"
         }
       },
+      "keywords": [
+        "Counter",
+        "Main"
+      ],
       "printings": [
         {
           "id": "ST38-015",
@@ -1557,31 +2989,85 @@
               738566
             ]
           },
-          "tcgplayer": {
-            "name": "Don't Be So Full of Yourself. Fish Bait.",
-            "match": "image-only-candidate",
-            "distance": 3
-          },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "tcgplayer": {
+            "name": "Don't Be So Full of Yourself. Fish Bait.",
+            "match": "image-other-set",
+            "distance": 3
+          }
         },
         {
-          "id": "ST38-015_c7389~zh-cn",
-          "uuid": "ef336b30-f555-5de6-9f2a-5189c49f8e34",
-          "versionId": "fb31053e-215b-54e9-92ed-38c86d62ce56",
+          "id": "ST38-015_p1",
+          "uuid": "90def34a-a19b-5f69-a1c7-b8d9dbae9501",
+          "versionId": "7cda8ad5-4b71-5ec6-88a3-b92c7d630ee1",
           "illustrationId": "9857dd79-78af-5051-8377-1199aea14cc3",
-          "language": "zh-cn",
           "set": "ST38",
           "rarity": "C",
           "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/47aefb6880104eb086eb32a88651477f/ST38-015.png",
-          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-015_p1.png",
+          "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739388
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Don't Be So Full of Yourself. Fish Bait. (Parallel)",
+            "match": "image+name",
+            "distance": 6
+          },
+          "treatments": [
+            "parallel"
+          ],
+          "artOf": "ST38-015",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST38-015~ja",
+          "uuid": "e5add01b-e928-507e-bd29-397d82343786",
+          "versionId": "fb31053e-215b-54e9-92ed-38c86d62ce56",
+          "illustrationId": "9857dd79-78af-5051-8377-1199aea14cc3",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-015.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
           "source": "bandai",
           "twinOf": "ST38-015",
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST38-015_p1~ja",
+          "uuid": "ede60257-2e1e-514d-99a4-2e123b53af6b",
+          "versionId": "7cda8ad5-4b71-5ec6-88a3-b92c7d630ee1",
+          "illustrationId": "9857dd79-78af-5051-8377-1199aea14cc3",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-015_p1.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-015_p1",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST38-015~fr",
@@ -1601,21 +3087,56 @@
           ]
         },
         {
-          "id": "ST38-015~ja",
-          "uuid": "e5add01b-e928-507e-bd29-397d82343786",
-          "versionId": "fb31053e-215b-54e9-92ed-38c86d62ce56",
+          "id": "ST38-015_p1~fr",
+          "uuid": "28941502-129d-586c-8087-a0d17f3f4021",
+          "versionId": "7cda8ad5-4b71-5ec6-88a3-b92c7d630ee1",
           "illustrationId": "9857dd79-78af-5051-8377-1199aea14cc3",
-          "language": "ja",
+          "language": "fr",
           "set": "ST38",
           "rarity": "C",
           "block": "5",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-015.png",
-          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-015_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-015_p1",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-015_c7389~zh-cn",
+          "uuid": "ef336b30-f555-5de6-9f2a-5189c49f8e34",
+          "versionId": "fb31053e-215b-54e9-92ed-38c86d62ce56",
+          "illustrationId": "9857dd79-78af-5051-8377-1199aea14cc3",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/47aefb6880104eb086eb32a88651477f/ST38-015.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
           "source": "bandai",
           "twinOf": "ST38-015",
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST38-015_c7423~zh-cn",
+          "uuid": "0df94009-7663-56d5-b8dd-7fbbf008c6c6",
+          "versionId": "b45924fd-0889-5cde-a9c8-63d0498d8c15",
+          "illustrationId": "bd50e292-4bb1-50fe-9791-0022fcffe6a7",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/85e801296fe54ff9b8b511f03eba51e9/ST38-015_01.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai"
         }
       ]
     },
@@ -1640,6 +3161,12 @@
         "Baroque Works"
       ],
       "texts": {
+        "en": {
+          "effect": "[Main] You may rest 1 of your DON!! cards: Add up to 1 card with a type including \"Baroque Works\" from your trash to your hand.\n[Counter] If you have 10 or more cards in your trash, up to 1 of your Leader or Character cards gains +4000 power during this battle."
+        },
+        "ja": {
+          "effect": "【メイン】自分のドン!!1枚をレストにできる：自分のトラッシュから『B・W』を含む特徴を持つカード1枚までを、手札に加える。\n【カウンター】自分のトラッシュが10枚以上ある場合、自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。"
+        },
         "fr": {
           "effect": "[Principale] Vous pouvez épuiser 1 de vos cartes DON!! : Ajoutez à votre main jusqu'à 1 carte de votre Défausse incluant «Baroque Works» dans son type.\n[Contre] Si vous avez 10 cartes ou plus dans votre Défausse, jusqu'à 1 de vos Leaders ou Personnages gagne +4000 de puissance pour tout le combat."
         },
@@ -1647,6 +3174,10 @@
           "effect": "【主要】可以将我方的1张咚!!转为休息状态：将我方废弃区中最多1张拥有的特征中包含〈巴洛克工作室〉的卡牌加入手牌。\n【反击】我方废弃区中有10张或更多卡牌的场合，本次战斗中，我方最多1张领袖或角色力量+4000。"
         }
       },
+      "keywords": [
+        "Counter",
+        "Main"
+      ],
       "printings": [
         {
           "id": "ST38-016",
@@ -1664,31 +3195,85 @@
               738567
             ]
           },
-          "tcgplayer": {
-            "name": "Do You Realize Who I Am?!",
-            "match": "image-only-candidate",
-            "distance": 6
-          },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "tcgplayer": {
+            "name": "Do You Realize Who I Am?!",
+            "match": "image-other-set",
+            "distance": 6
+          }
         },
         {
-          "id": "ST38-016_c7390~zh-cn",
-          "uuid": "e7f02502-ad82-50e4-852d-e3f88193aaa7",
-          "versionId": "9d87c32c-1ed7-53a1-bca1-034681011cd7",
+          "id": "ST38-016_p1",
+          "uuid": "90ff6fad-3692-5fe5-b97a-daa9cd6cdc4b",
+          "versionId": "ec63aed7-fa5f-56a4-8086-d313606e4479",
           "illustrationId": "72ae054f-5ddb-57e6-9d24-c00e0f9ad974",
-          "language": "zh-cn",
           "set": "ST38",
           "rarity": "C",
           "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/c344d4c8e2e34062b1d825742c8752d5/ST38-016.png",
-          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-016_p1.png",
+          "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739389
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Do You Realize Who I Am?! (Parallel)",
+            "match": "image+name",
+            "distance": 8
+          },
+          "treatments": [
+            "parallel"
+          ],
+          "artOf": "ST38-016",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST38-016~ja",
+          "uuid": "53186252-0666-59e6-90f8-da20e4cb3586",
+          "versionId": "9d87c32c-1ed7-53a1-bca1-034681011cd7",
+          "illustrationId": "72ae054f-5ddb-57e6-9d24-c00e0f9ad974",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-016.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
           "source": "bandai",
           "twinOf": "ST38-016",
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST38-016_p1~ja",
+          "uuid": "8842aeda-173d-5cb8-9bf9-6ec072d841fd",
+          "versionId": "ec63aed7-fa5f-56a4-8086-d313606e4479",
+          "illustrationId": "72ae054f-5ddb-57e6-9d24-c00e0f9ad974",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-016_p1.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-016_p1",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST38-016~fr",
@@ -1708,21 +3293,56 @@
           ]
         },
         {
-          "id": "ST38-016~ja",
-          "uuid": "53186252-0666-59e6-90f8-da20e4cb3586",
-          "versionId": "9d87c32c-1ed7-53a1-bca1-034681011cd7",
+          "id": "ST38-016_p1~fr",
+          "uuid": "69225418-e10a-5509-a875-3e2158ea847e",
+          "versionId": "ec63aed7-fa5f-56a4-8086-d313606e4479",
           "illustrationId": "72ae054f-5ddb-57e6-9d24-c00e0f9ad974",
-          "language": "ja",
+          "language": "fr",
           "set": "ST38",
           "rarity": "C",
           "block": "5",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-016.png",
-          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-016_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-016_p1",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-016_c7390~zh-cn",
+          "uuid": "e7f02502-ad82-50e4-852d-e3f88193aaa7",
+          "versionId": "9d87c32c-1ed7-53a1-bca1-034681011cd7",
+          "illustrationId": "72ae054f-5ddb-57e6-9d24-c00e0f9ad974",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/c344d4c8e2e34062b1d825742c8752d5/ST38-016.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
           "source": "bandai",
           "twinOf": "ST38-016",
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST38-016_c7424~zh-cn",
+          "uuid": "a75b6126-732b-5402-9e7e-7f97d09b4bf6",
+          "versionId": "d1b9e7db-053b-57ba-8887-bae34d5e4283",
+          "illustrationId": "7c8a1474-8f7d-56be-8312-5691f457735c",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/8d63620dc49043deb1d7b402c3710c69/ST38-016_01.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai"
         }
       ]
     },
@@ -1747,6 +3367,14 @@
         "Baroque Works"
       ],
       "texts": {
+        "en": {
+          "effect": "[Main] K.O. up to 1 of your opponent's Characters with a cost of 5 or less. Then, K.O. up to 1 of your Characters with a type including \"Baroque Works\".",
+          "trigger": "[Trigger] Activate this card's [Main] effect."
+        },
+        "ja": {
+          "effect": "【メイン】相手のコスト5以下のキャラ1枚までを、KOする。その後、自分の『B・W』を含む特徴を持つキャラ1枚までを、KOする。",
+          "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
+        },
         "fr": {
           "effect": "[Principale] Mettez KO jusqu'à 1 Personnage adverse ayant un coût de 5 ou moins. Puis, mettez KO jusqu'à 1 de vos Personnages incluant «Baroque Works» dans son type.",
           "trigger": "[Déclenchement] Activez l'effet [Principale] de cette carte."
@@ -1756,6 +3384,10 @@
           "trigger": "【触发】发动此卡牌的【主要】效果。"
         }
       },
+      "keywords": [
+        "Main",
+        "Trigger"
+      ],
       "printings": [
         {
           "id": "ST38-017",
@@ -1773,31 +3405,85 @@
               738568
             ]
           },
-          "tcgplayer": {
-            "name": "I've Won. Soon the Poison Will Start to Take Effect.",
-            "match": "image-only-candidate",
-            "distance": 5
-          },
           "finishes": [
             "nonfoil"
-          ]
+          ],
+          "tcgplayer": {
+            "name": "I've Won. Soon the Poison Will Start to Take Effect.",
+            "match": "image-other-set",
+            "distance": 5
+          }
         },
         {
-          "id": "ST38-017_c7391~zh-cn",
-          "uuid": "68d5c5b9-5485-5337-b509-7df579b11bb6",
-          "versionId": "978bbea0-3707-5b52-86c9-0d0daa2f9c18",
+          "id": "ST38-017_p1",
+          "uuid": "9a4c4cfa-4d3b-50d9-9b6c-01cdb8f8de46",
+          "versionId": "f5f50795-62a4-5013-8df3-0bb4f099a53e",
           "illustrationId": "66149e1c-edae-52b1-928d-4ae31a0745ee",
-          "language": "zh-cn",
           "set": "ST38",
           "rarity": "C",
           "block": "5",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/5a9213ee5da64c9580a7f4144006811b/ST38-017.png",
-          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST38-017_p1.png",
+          "cardSet": "STARTER DECK -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              739390
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "I've Won. Soon the Poison Will Start to Take Effect. (Parallel)",
+            "match": "image+name",
+            "distance": 3
+          },
+          "treatments": [
+            "parallel"
+          ],
+          "artOf": "ST38-017",
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST38-017~ja",
+          "uuid": "3e9481f9-abf0-5791-bf83-d72582dae818",
+          "versionId": "978bbea0-3707-5b52-86c9-0d0daa2f9c18",
+          "illustrationId": "66149e1c-edae-52b1-928d-4ae31a0745ee",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-017.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
           "source": "bandai",
           "twinOf": "ST38-017",
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST38-017_p1~ja",
+          "uuid": "d6ddc075-d6c0-5f1c-bcfc-f9f8582d12ed",
+          "versionId": "f5f50795-62a4-5013-8df3-0bb4f099a53e",
+          "illustrationId": "66149e1c-edae-52b1-928d-4ae31a0745ee",
+          "language": "ja",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-017_p1.png",
+          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "source": "bandai",
+          "twinOf": "ST38-017_p1",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
         },
         {
           "id": "ST38-017~fr",
@@ -1817,21 +3503,56 @@
           ]
         },
         {
-          "id": "ST38-017~ja",
-          "uuid": "3e9481f9-abf0-5791-bf83-d72582dae818",
-          "versionId": "978bbea0-3707-5b52-86c9-0d0daa2f9c18",
+          "id": "ST38-017_p1~fr",
+          "uuid": "81aad2bb-2e3f-50be-8010-9c709148633f",
+          "versionId": "f5f50795-62a4-5013-8df3-0bb4f099a53e",
           "illustrationId": "66149e1c-edae-52b1-928d-4ae31a0745ee",
-          "language": "ja",
+          "language": "fr",
           "set": "ST38",
           "rarity": "C",
           "block": "5",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST38-017.png",
-          "cardSet": "スタートデッキ バロックワークス【ST-38】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST38-017_p1.webp",
+          "cardSet": "DECK DE DÉMARRAGE -Baroque Works- [ST-38]",
+          "source": "bandai",
+          "twinOf": "ST38-017_p1",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true
+        },
+        {
+          "id": "ST38-017_c7391~zh-cn",
+          "uuid": "68d5c5b9-5485-5337-b509-7df579b11bb6",
+          "versionId": "978bbea0-3707-5b52-86c9-0d0daa2f9c18",
+          "illustrationId": "66149e1c-edae-52b1-928d-4ae31a0745ee",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/5a9213ee5da64c9580a7f4144006811b/ST38-017.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
           "source": "bandai",
           "twinOf": "ST38-017",
           "finishes": [
             "nonfoil"
           ]
+        },
+        {
+          "id": "ST38-017_c7425~zh-cn",
+          "uuid": "6b5b99b2-0029-554c-b131-bbc41e549d90",
+          "versionId": "2907a04e-c050-599d-a0d2-e5a881ffe813",
+          "illustrationId": "f98b567b-799f-56a6-b6ee-9250b3673b21",
+          "language": "zh-cn",
+          "set": "ST38",
+          "rarity": "C",
+          "block": "5",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/63c64525bf694fdf8a6d874f27e1464b/ST38-017_01.png",
+          "cardSet": "基本卡组 巴洛克工作室【ST-38】",
+          "source": "bandai"
         }
       ]
     }

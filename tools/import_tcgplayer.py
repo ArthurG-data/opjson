@@ -837,6 +837,11 @@ def main() -> None:
 
     write_matches(printings, matcher.matches, finishes, rules)
     write_minted(cards, files, matcher.minted, finishes, rules)
+    finish_overrides = {pid: {"fields": {"finishes": spec["fields"]["finishes"]}}
+                        for pid, spec in decisions.load_print_overrides().items()
+                        if "finishes" in spec.get("fields", {})}
+    if finish_overrides:
+        decisions.apply_print_overrides(files, finish_overrides)
     opjson.restore_japanese(files, japanese)
     _write(files, sets, roles, groups)
     FINISH_RECORD.write_text(finish_record_text(finishes), encoding="utf-8")

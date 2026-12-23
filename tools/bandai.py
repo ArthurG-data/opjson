@@ -251,8 +251,10 @@ def parse_cards(page: str, series_id: str, language: str = "en") -> list[Printin
 
 
 # The product pages come in several templates: 発売日 in a <dt> or an <h4>, then the date as 2025年7月26日 or
-# 2024.07.27, a few times without its 日 (2026年7月11(土)).
+# 2024.07.27, a few times without its 日 (2026年7月11(土)). Newer CMS pages (e.g. st38.html) may omit the spec
+# table and state the release date only in the hero banner (<div class="mvColDate">...2026年12月19日[土]発売).
 _RELEASE_DATE = re.compile(r"発売日</(?:dt|h4)>(?:\s+|<[^>]*>){0,8}(\d{4})[年.](\d{1,2})[月.](\d{1,2})")
+_RELEASE_DATE_BANNER = re.compile(r'class="mvColDate"[^>]*>(?:\s+|<[^>]*>){0,4}(\d{4})[年.](\d{1,2})[月.](\d{1,2})')
 
 _FR_MONTHS = {
     "janvier": 1, "january": 1,
@@ -273,7 +275,7 @@ _FR_DATE = re.compile(r"(\d{1,2})\s+([A-Za-zÀ-ÿ]+)\s+(\d{4})")
 
 def parse_release_date(page: str) -> str | None:
     """The 発売日 (release date) a Japanese product page states, as YYYY-MM-DD."""
-    m = _RELEASE_DATE.search(page)
+    m = _RELEASE_DATE.search(page) or _RELEASE_DATE_BANNER.search(page)
     return f"{int(m.group(1)):04d}-{int(m.group(2)):02d}-{int(m.group(3)):02d}" if m else None
 
 
@@ -310,8 +312,10 @@ CARDLIST_MARKER = 'id="series"'
 # Every English product page lists what the product holds, under a Contents heading or in a block of class
 # prodStatusContents, depending on its template. The products index, the card list and an error page do not.
 PRODUCT_MARKER_EN = "Contents"
-# Every Japanese product page states its 発売日 (release date), which the card list and an error page do not.
+# Every Japanese product page states its 発売日 (release date) or carries a mvColDate hero date banner, which
+# the card list and an error page do not.
 PRODUCT_MARKER_JA = "発売日"
+PRODUCT_MARKERS_JA = (PRODUCT_MARKER_JA, "mvColDate")
 PRODUCT_MARKER_FR = "linkListColBox"
 
 
@@ -324,10 +328,10 @@ def cache_path(url: str, cache: Path) -> Path:
     return cache / (re.sub(r"[^A-Za-z0-9]+", "_", url.split("//", 1)[1]) + ".html")
 
 
-def fetch(url: str, cache: Path, refresh: bool = False, expect: str | None = None) -> str:
-    """The page at url, from cache when present. A fetch waits CRAWL_DELAY_S first. With expect, a fetched page
-    that does not contain it raises UnexpectedPage and is not cached, so a rerun asks again instead of reading an
-    error page as a page with nothing on it."""
+def fetch(url: str, cache: Path, refresh: bool = False, expect: str | tuple[str, ...] | None = None) -> str:
+    """The page at url, from cache when present. A fetch waits CRAWL_DELAY_S first. With expect (a marker string
+    or tuple of accepted markers), a fetched page containing none of them raises UnexpectedPage and is not cached,
+    so a rerun asks again instead of reading an error page as a page with nothing on it."""
     cache.mkdir(parents=True, exist_ok=True)
     path = cache_path(url, cache)
     if path.exists() and not refresh:
@@ -336,7 +340,9 @@ def fetch(url: str, cache: Path, refresh: bool = False, expect: str | None = Non
     req = urllib.request.Request(url, headers={"User-Agent": USER_AGENT})
     with urllib.request.urlopen(req, timeout=60) as resp:
         page = resp.read().decode("utf-8")
-    if expect is not None and expect not in page:
-        raise UnexpectedPage(f"{url}: the page has no {expect!r}; not cached")
+    if expect is not None:
+        markers = (expect,) if isinstance(expect, str) else expect
+        if not any(m in page for m in markers):
+            raise UnexpectedPage(f"{url}: the page has no {expect!r}; not cached")
     opjson.write_atomic(path, page)
     return page

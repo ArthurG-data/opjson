@@ -98,7 +98,7 @@ def release_dates(series: list[bandai.Series], printings: list[bandai.Printing],
     out = {}
     for series_id, url in product_pages(series, printings).items():
         date = bandai.parse_release_date(bandai.fetch(url, crawl_bandai.cache("ja"), refresh,
-                                                      expect=bandai.PRODUCT_MARKER_JA))
+                                                      expect=bandai.PRODUCT_MARKERS_JA))
         if date:
             out[series_id] = date
     return out

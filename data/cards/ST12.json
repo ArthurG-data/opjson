@@ -8,8 +8,8 @@
       "names": {
         "en": "Roronoa Zoro & Sanji",
         "ja": "ロロノア・ゾロ＆サンジ",
-        "ko": "롤로노아 조로 & 상디",
-        "zh-cn": "罗罗诺亚·佐罗&山智"
+        "zh-cn": "罗罗诺亚·佐罗&山智",
+        "ko": "롤로노아 조로 & 상디"
       },
       "category": "Leader",
       "power": 5000,
@@ -32,11 +32,11 @@
         "ja": {
           "effect": "【ドン!!×1】【アタック時】【ターン1回】自分のコスト2以上のキャラ1枚を持ち主の手札に戻すことができる：自分のパワー7000以下のキャラ1枚までを、アクティブにする。"
         },
-        "ko": {
-          "effect": "【두웅!!×1】【어택 시】【턴 1회】자신의 코스트 2 이상인 캐릭터 1장을 주인의 패로 되돌릴 수 있다: 자신의 파워 7000 이하인 캐릭터를 1장까지 액티브로 한다."
-        },
         "zh-cn": {
           "effect": "【咚!!×1】【攻击时】【每回合1次】可以将我方1张费用为2或更高的角色放回其持有者的手牌：将我方最多1张力量不高于7000的角色转为活跃状态。"
+        },
+        "ko": {
+          "effect": "【두웅!!×1】【어택 시】【턴 1회】자신의 코스트 2 이상인 캐릭터 1장을 주인의 패로 되돌릴 수 있다: 자신의 파워 7000 이하인 캐릭터를 1장까지 액티브로 한다."
         }
       },
       "keywords": [
@@ -56,13 +56,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-001.png",
           "cardSet": "-Zoro & Sanji- [ST-12]",
           "source": "bandai",
+          "artist": "S-KINOKO",
           "identifiers": {
-            "cardmarketProductId": 761166,
             "tcgplayerProductIds": [
               539151
-            ]
+            ],
+            "cardmarketProductId": 761166
           },
-          "artist": "S-KINOKO",
           "finishes": [
             "foil"
           ],
@@ -71,24 +71,6 @@
             "match": "image-only-candidate",
             "distance": 4
           }
-        },
-        {
-          "id": "ST12-001_c2686~zh-cn",
-          "uuid": "5c2e4e6f-828b-51ff-bb4d-a864547b732f",
-          "versionId": "6e84d620-973d-594b-b713-9d0f396925cc",
-          "illustrationId": "6517988e-753e-56db-b2b5-99d78b73d97d",
-          "language": "zh-cn",
-          "set": "ST12",
-          "rarity": "L",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448874ST12-001.png",
-          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
-          "source": "bandai",
-          "twinOf": "ST12-001",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "S-KINOKO"
         },
         {
           "id": "ST12-001~ja",
@@ -109,6 +91,24 @@
           "identifiers": {
             "cardmarketProductId": 750532
           },
+          "artist": "S-KINOKO"
+        },
+        {
+          "id": "ST12-001_c2686~zh-cn",
+          "uuid": "5c2e4e6f-828b-51ff-bb4d-a864547b732f",
+          "versionId": "6e84d620-973d-594b-b713-9d0f396925cc",
+          "illustrationId": "6517988e-753e-56db-b2b5-99d78b73d97d",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "L",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448874ST12-001.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-001",
+          "finishes": [
+            "foil"
+          ],
           "artist": "S-KINOKO"
         },
         {
@@ -139,8 +139,8 @@
       "names": {
         "en": "Kuina",
         "ja": "くいな",
-        "ko": "쿠이나",
-        "zh-cn": "古伊娜"
+        "zh-cn": "古伊娜",
+        "ko": "쿠이나"
       },
       "category": "Character",
       "cost": 3,
@@ -164,12 +164,12 @@
           "effect": "【起動メイン】このキャラをレストにできる：相手のコスト4以下のキャラ1枚までを、レストにする。",
           "trigger": "【トリガー】このカードを登場させる。"
         },
+        "zh-cn": {
+          "effect": "【启动主要】可以将此角色转为休息状态：将对方最多1张费用不高于4的角色转为休息状态。"
+        },
         "ko": {
           "effect": "【기동: 메인】이 캐릭터를 레스트할 수 있다: 상대의 코스트 4 이하인 캐릭터를 1장까지 레스트로 한다.",
           "trigger": "이 카드를 등장시킨다."
-        },
-        "zh-cn": {
-          "effect": "【启动主要】可以将此角色转为休息状态：将对方最多1张费用不高于4的角色转为休息状态。"
         }
       },
       "keywords": [
@@ -188,13 +188,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-002.png",
           "cardSet": "-Zoro & Sanji- [ST-12]",
           "source": "bandai",
+          "artist": "SOWSOW",
           "identifiers": {
-            "cardmarketProductId": 761167,
             "tcgplayerProductIds": [
               542108
-            ]
+            ],
+            "cardmarketProductId": 761167
           },
-          "artist": "SOWSOW",
           "finishes": [
             "nonfoil"
           ],
@@ -203,24 +203,6 @@
             "match": "image-only-candidate",
             "distance": 4
           }
-        },
-        {
-          "id": "ST12-002_c2687~zh-cn",
-          "uuid": "c708c550-361f-5e61-9648-ca4ae234ecb1",
-          "versionId": "fc966643-72e6-5bac-9f3a-c3e7ef18afd5",
-          "illustrationId": "71d68df8-70c2-5d42-b361-1807a79dc4ca",
-          "language": "zh-cn",
-          "set": "ST12",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448878ST12-002.png",
-          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
-          "source": "bandai",
-          "twinOf": "ST12-002",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "SOWSOW"
         },
         {
           "id": "ST12-002~ja",
@@ -241,6 +223,24 @@
           "identifiers": {
             "cardmarketProductId": 750533
           },
+          "artist": "SOWSOW"
+        },
+        {
+          "id": "ST12-002_c2687~zh-cn",
+          "uuid": "c708c550-361f-5e61-9648-ca4ae234ecb1",
+          "versionId": "fc966643-72e6-5bac-9f3a-c3e7ef18afd5",
+          "illustrationId": "71d68df8-70c2-5d42-b361-1807a79dc4ca",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448878ST12-002.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-002",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "SOWSOW"
         },
         {
@@ -271,8 +271,8 @@
       "names": {
         "en": "Dracule Mihawk",
         "ja": "ジュラキュール・ミホーク",
-        "ko": "쥬라큘 미호크",
-        "zh-cn": "杰拉基尔·米霍克"
+        "zh-cn": "杰拉基尔·米霍克",
+        "ko": "쥬라큘 미호크"
       },
       "category": "Character",
       "cost": 3,
@@ -295,11 +295,11 @@
         "ja": {
           "effect": "【登場時】自分のキャラが2枚以下の場合、自分の手札から「ジュラキュール・ミホーク」以外で、コスト4以下の、特徴《シッケアール王国》か属性(斬)を持つキャラカード1枚までを、レストで登場させる。"
         },
-        "ko": {
-          "effect": "【등장 시】자신의 캐릭터가 2장 이하인 경우, 자신의 패에서 「쥬라큘 미호크」 이외의 코스트 4 이하인 《스파다우 왕국》 특징이나 <참격> 속성을 가진 캐릭터 카드를 1장까지 레스트 상태로 등장시킨다."
-        },
         "zh-cn": {
           "effect": "【登场时】我方场上的角色不多于2张的场合，将我方手牌中最多1张“杰拉基尔·米霍克”以外的费用不高于4且拥有《阴森王国》特征或拥有属性（斩）的角色卡牌以休息状态登场。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 캐릭터가 2장 이하인 경우, 자신의 패에서 「쥬라큘 미호크」 이외의 코스트 4 이하인 《스파다우 왕국》 특징이나 <참격> 속성을 가진 캐릭터 카드를 1장까지 레스트 상태로 등장시킨다."
         }
       },
       "keywords": [
@@ -317,13 +317,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-003.png",
           "cardSet": "-Zoro & Sanji- [ST-12]",
           "source": "bandai",
+          "artist": "Hashimoto Q",
           "identifiers": {
-            "cardmarketProductId": 761168,
             "tcgplayerProductIds": [
               542109
-            ]
+            ],
+            "cardmarketProductId": 761168
           },
-          "artist": "Hashimoto Q",
           "finishes": [
             "foil"
           ],
@@ -332,6 +332,177 @@
             "match": "image-only-candidate",
             "distance": 4
           }
+        },
+        {
+          "id": "ST12-003~tcg650728",
+          "uuid": "a062f79b-2cf4-54c0-b782-968e3c34b921",
+          "versionId": "3a96e4a3-f623-5a98-94d4-749acacb96f7",
+          "illustrationId": "fda74603-452b-5e8b-9298-c6878df036f2",
+          "set": "P",
+          "rarity": "SR",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/650728_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              650728
+            ]
+          },
+          "tcgplayer": {
+            "name": "Dracule Mihawk (Illustration Box Vol.4)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "retail_product",
+              "category": "retail"
+            }
+          ],
+          "isReprint": true,
+          "block": "2"
+        },
+        {
+          "id": "ST12-003~tcg683986",
+          "uuid": "cffeae21-82a7-564f-a873-05c79cf98689",
+          "versionId": "16e79d46-3a2c-5500-9969-158c5cc491bd",
+          "illustrationId": "49a75c40-9e80-54c6-be92-50708b67079d",
+          "set": "P",
+          "rarity": "P",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/683986_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              683986
+            ]
+          },
+          "tcgplayer": {
+            "name": "Dracule Mihawk (Regionals Finalist Card Set 26-27)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "championship",
+              "category": "championship"
+            },
+            {
+              "type": "placement",
+              "category": "placement"
+            }
+          ],
+          "stamp": "Championship",
+          "isReprint": true,
+          "block": "2"
+        },
+        {
+          "id": "ST12-003~tcg686282",
+          "uuid": "394cbd63-3822-5969-81f7-88c0bf573071",
+          "versionId": "e71b9145-463f-5967-85f5-18c9b80fa12b",
+          "illustrationId": "6653972b-78e4-5de2-b320-f9a37dcd9c84",
+          "set": "P",
+          "rarity": "P",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/686282_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              686282
+            ]
+          },
+          "tcgplayer": {
+            "name": "Dracule Mihawk (Regional Participation Pack 2026 Vol.1)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "championship",
+              "category": "championship"
+            },
+            {
+              "type": "event_pack",
+              "category": "event"
+            }
+          ],
+          "stamp": "Championship",
+          "isReprint": true,
+          "block": "2"
+        },
+        {
+          "id": "ST12-003~tcg686289",
+          "uuid": "0dc1ea5c-7e93-5dc0-81ba-c9a672aa03b6",
+          "versionId": "f182931c-c06e-596b-8fc8-a81cba53189d",
+          "illustrationId": "c0dc1183-5e60-5d42-bbb9-390c3dc42987",
+          "set": "P",
+          "rarity": "P",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/686289_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              686289
+            ]
+          },
+          "tcgplayer": {
+            "name": "Dracule Mihawk (Regionals Champion Card Set 26-27)",
+            "match": "minted",
+            "distance": null
+          },
+          "promoTypes": [
+            {
+              "type": "championship",
+              "category": "championship"
+            },
+            {
+              "type": "placement",
+              "category": "placement"
+            }
+          ],
+          "stamp": "Championship",
+          "isReprint": true,
+          "block": "2"
+        },
+        {
+          "id": "ST12-003~ja",
+          "uuid": "08717df4-07eb-5e6c-a1d4-1896422f4826",
+          "versionId": "1fed2963-6a1f-5990-bb8d-2d3f5bc36aa9",
+          "illustrationId": "7afeff20-511a-5058-a886-25c9d1f68e3e",
+          "language": "ja",
+          "set": "ST12",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-003.png",
+          "cardSet": "ゾロ&サンジ【ST-12】",
+          "source": "bandai",
+          "twinOf": "ST12-003",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 750534
+          },
+          "artist": "Hashimoto Q"
+        },
+        {
+          "id": "ST12-003_p1~ja",
+          "uuid": "d129d355-a04b-5f62-9be3-ca30d7743180",
+          "versionId": "40541280-dd46-5f67-bfc9-11ff0a142280",
+          "illustrationId": "0d266a49-014e-595a-808d-b9b01daf6867",
+          "language": "ja",
+          "set": "P",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-003_p1.png",
+          "cardSet": "Vジャンプ10月特大号 応募者全員サービス",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST12-003_c2688~zh-cn",
@@ -366,41 +537,6 @@
           "isReprint": true
         },
         {
-          "id": "ST12-003_p1~ja",
-          "uuid": "d129d355-a04b-5f62-9be3-ca30d7743180",
-          "versionId": "40541280-dd46-5f67-bfc9-11ff0a142280",
-          "illustrationId": "0d266a49-014e-595a-808d-b9b01daf6867",
-          "language": "ja",
-          "set": "P",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-003_p1.png",
-          "cardSet": "Vジャンプ10月特大号 応募者全員サービス",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST12-003~ja",
-          "uuid": "08717df4-07eb-5e6c-a1d4-1896422f4826",
-          "versionId": "1fed2963-6a1f-5990-bb8d-2d3f5bc36aa9",
-          "illustrationId": "7afeff20-511a-5058-a886-25c9d1f68e3e",
-          "language": "ja",
-          "set": "ST12",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-003.png",
-          "cardSet": "ゾロ&サンジ【ST-12】",
-          "source": "bandai",
-          "twinOf": "ST12-003",
-          "finishes": [
-            "foil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 750534
-          },
-          "artist": "Hashimoto Q"
-        },
-        {
           "id": "ST12-003~ko",
           "uuid": "497ab12f-48ba-53a3-8f12-99ddc6965cb7",
           "versionId": "1fed2963-6a1f-5990-bb8d-2d3f5bc36aa9",
@@ -417,142 +553,6 @@
             "foil"
           ],
           "artist": "Hashimoto Q"
-        },
-        {
-          "id": "ST12-003~tcg650728",
-          "uuid": "a062f79b-2cf4-54c0-b782-968e3c34b921",
-          "versionId": "3a96e4a3-f623-5a98-94d4-749acacb96f7",
-          "illustrationId": "fda74603-452b-5e8b-9298-c6878df036f2",
-          "set": "P",
-          "rarity": "SR",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/650728_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              650728
-            ]
-          },
-          "tcgplayer": {
-            "name": "Dracule Mihawk (Illustration Box Vol.4)",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "retail_product",
-              "category": "retail"
-            }
-          ],
-          "block": "2",
-          "isReprint": true
-        },
-        {
-          "id": "ST12-003~tcg683986",
-          "uuid": "cffeae21-82a7-564f-a873-05c79cf98689",
-          "versionId": "16e79d46-3a2c-5500-9969-158c5cc491bd",
-          "illustrationId": "49a75c40-9e80-54c6-be92-50708b67079d",
-          "set": "P",
-          "rarity": "P",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/683986_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              683986
-            ]
-          },
-          "tcgplayer": {
-            "name": "Dracule Mihawk (Regionals Finalist Card Set 26-27)",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "championship",
-              "category": "championship"
-            },
-            {
-              "type": "placement",
-              "category": "placement"
-            }
-          ],
-          "block": "2",
-          "stamp": "Championship",
-          "isReprint": true
-        },
-        {
-          "id": "ST12-003~tcg686282",
-          "uuid": "394cbd63-3822-5969-81f7-88c0bf573071",
-          "versionId": "e71b9145-463f-5967-85f5-18c9b80fa12b",
-          "illustrationId": "6653972b-78e4-5de2-b320-f9a37dcd9c84",
-          "set": "P",
-          "rarity": "P",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/686282_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              686282
-            ]
-          },
-          "tcgplayer": {
-            "name": "Dracule Mihawk (Regional Participation Pack 2026 Vol.1)",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "championship",
-              "category": "championship"
-            },
-            {
-              "type": "event_pack",
-              "category": "event"
-            }
-          ],
-          "block": "2",
-          "stamp": "Championship",
-          "isReprint": true
-        },
-        {
-          "id": "ST12-003~tcg686289",
-          "uuid": "0dc1ea5c-7e93-5dc0-81ba-c9a672aa03b6",
-          "versionId": "f182931c-c06e-596b-8fc8-a81cba53189d",
-          "illustrationId": "c0dc1183-5e60-5d42-bbb9-390c3dc42987",
-          "set": "P",
-          "rarity": "P",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/686289_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              686289
-            ]
-          },
-          "tcgplayer": {
-            "name": "Dracule Mihawk (Regionals Champion Card Set 26-27)",
-            "match": "minted",
-            "distance": null
-          },
-          "promoTypes": [
-            {
-              "type": "championship",
-              "category": "championship"
-            },
-            {
-              "type": "placement",
-              "category": "placement"
-            }
-          ],
-          "block": "2",
-          "stamp": "Championship",
-          "isReprint": true
         }
       ]
     },
@@ -564,8 +564,8 @@
       "names": {
         "en": "Humandrill",
         "ja": "ヒューマンドリル",
-        "ko": "휴먼드릴",
-        "zh-cn": "人类金刚钻"
+        "zh-cn": "人类金刚钻",
+        "ko": "휴먼드릴"
       },
       "category": "Character",
       "cost": 3,
@@ -593,13 +593,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-004.png",
           "cardSet": "-Zoro & Sanji- [ST-12]",
           "source": "bandai",
+          "artist": "S-KINOKO",
           "identifiers": {
-            "cardmarketProductId": 761169,
             "tcgplayerProductIds": [
               542110
-            ]
+            ],
+            "cardmarketProductId": 761169
           },
-          "artist": "S-KINOKO",
           "finishes": [
             "nonfoil"
           ],
@@ -608,24 +608,6 @@
             "match": "image-only-candidate",
             "distance": 5
           }
-        },
-        {
-          "id": "ST12-004_c2689~zh-cn",
-          "uuid": "454c193f-7bcf-5ea6-86e8-b14365d16525",
-          "versionId": "c8f92fcb-f180-59bf-a9c0-b2a5ffba5536",
-          "illustrationId": "1b3bfc18-c066-55f3-9cad-80e1b986fb13",
-          "language": "zh-cn",
-          "set": "ST12",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448880ST12-004.png",
-          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
-          "source": "bandai",
-          "twinOf": "ST12-004",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "S-KINOKO"
         },
         {
           "id": "ST12-004~ja",
@@ -646,6 +628,24 @@
           "identifiers": {
             "cardmarketProductId": 750535
           },
+          "artist": "S-KINOKO"
+        },
+        {
+          "id": "ST12-004_c2689~zh-cn",
+          "uuid": "454c193f-7bcf-5ea6-86e8-b14365d16525",
+          "versionId": "c8f92fcb-f180-59bf-a9c0-b2a5ffba5536",
+          "illustrationId": "1b3bfc18-c066-55f3-9cad-80e1b986fb13",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448880ST12-004.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-004",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "S-KINOKO"
         },
         {
@@ -677,8 +677,8 @@
         "en": "Perona",
         "ja": "ペローナ",
         "fr": "Perona",
-        "ko": "페로나",
-        "zh-cn": "佩罗娜"
+        "zh-cn": "佩罗娜",
+        "ko": "페로나"
       },
       "category": "Character",
       "cost": 4,
@@ -706,13 +706,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-005.png",
           "cardSet": "-Zoro & Sanji- [ST-12]",
           "source": "bandai",
+          "artist": "Hatori Kyoka",
           "identifiers": {
-            "cardmarketProductId": 761170,
             "tcgplayerProductIds": [
               542112
-            ]
+            ],
+            "cardmarketProductId": 761170
           },
-          "artist": "Hatori Kyoka",
           "finishes": [
             "nonfoil"
           ],
@@ -721,6 +721,180 @@
             "match": "image-only-candidate",
             "distance": 5
           }
+        },
+        {
+          "id": "ST12-005_p1",
+          "uuid": "6c6cadaf-ea9d-5ead-8050-53877260a1f8",
+          "versionId": "0a04248f-e27d-5265-9f2b-6007993fb238",
+          "illustrationId": "993fb496-0331-55f5-81c4-a136971ca87f",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-005_p1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Hatori Kyoka",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656162
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Perona (Pirate Foil)",
+            "match": "image+name",
+            "distance": 4
+          },
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "artOf": "ST12-005",
+          "isReprint": true
+        },
+        {
+          "id": "ST12-005_r1",
+          "uuid": "6893b029-a2e7-5761-849f-e5e3590da0e1",
+          "versionId": "bf800da8-f455-5935-857b-514627922f84",
+          "illustrationId": "993fb496-0331-55f5-81c4-a136971ca87f",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-005_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Hatori Kyoka",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656161
+            ]
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "tcgplayer": {
+            "name": "Perona (Reprint)",
+            "match": "image+name",
+            "distance": 3
+          },
+          "treatments": [
+            "reprint"
+          ],
+          "artOf": "ST12-005",
+          "isReprint": true
+        },
+        {
+          "id": "ST12-005~ja",
+          "uuid": "4e61d746-80db-51b0-812a-c9d93844a8e5",
+          "versionId": "2a194554-190d-5e22-8834-8df5bba26428",
+          "illustrationId": "993fb496-0331-55f5-81c4-a136971ca87f",
+          "language": "ja",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-005.png",
+          "cardSet": "ゾロ&サンジ【ST-12】",
+          "source": "bandai",
+          "twinOf": "ST12-005",
+          "finishes": [
+            "nonfoil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 750536
+          },
+          "artist": "Hatori Kyoka"
+        },
+        {
+          "id": "ST12-005_p1~ja",
+          "uuid": "7022c73e-bf80-5b3f-ac62-d71fcbe3beea",
+          "versionId": "0a04248f-e27d-5265-9f2b-6007993fb238",
+          "illustrationId": "993fb496-0331-55f5-81c4-a136971ca87f",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-005_p1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST12-005_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Hatori Kyoka",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST12-005_r1~ja",
+          "uuid": "904e9ee0-6bbc-5d42-bf2a-85bf43d69bc9",
+          "versionId": "bf800da8-f455-5935-857b-514627922f84",
+          "illustrationId": "993fb496-0331-55f5-81c4-a136971ca87f",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-005_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST12-005_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Hatori Kyoka",
+          "isReprint": true
+        },
+        {
+          "id": "ST12-005_p1~fr",
+          "uuid": "4e9b1b8b-4c6b-5a18-aa45-c70317372780",
+          "versionId": "0a04248f-e27d-5265-9f2b-6007993fb238",
+          "illustrationId": "993fb496-0331-55f5-81c4-a136971ca87f",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-005_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST12-005_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Hatori Kyoka",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST12-005_r1~fr",
+          "uuid": "01cccf8e-7b36-5928-9fd2-6abf581a204e",
+          "versionId": "bf800da8-f455-5935-857b-514627922f84",
+          "illustrationId": "993fb496-0331-55f5-81c4-a136971ca87f",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-005_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST12-005_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Hatori Kyoka",
+          "isReprint": true
         },
         {
           "id": "ST12-005_c2690~zh-cn",
@@ -769,180 +943,6 @@
           "isReprint": true
         },
         {
-          "id": "ST12-005_p1",
-          "uuid": "6c6cadaf-ea9d-5ead-8050-53877260a1f8",
-          "versionId": "0a04248f-e27d-5265-9f2b-6007993fb238",
-          "illustrationId": "993fb496-0331-55f5-81c4-a136971ca87f",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-005_p1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "Hatori Kyoka",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656162
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Perona (Pirate Foil)",
-            "match": "image+name",
-            "distance": 4
-          },
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "artOf": "ST12-005"
-        },
-        {
-          "id": "ST12-005_p1~fr",
-          "uuid": "4e9b1b8b-4c6b-5a18-aa45-c70317372780",
-          "versionId": "0a04248f-e27d-5265-9f2b-6007993fb238",
-          "illustrationId": "993fb496-0331-55f5-81c4-a136971ca87f",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-005_p1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST12-005_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Hatori Kyoka",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST12-005_p1~ja",
-          "uuid": "7022c73e-bf80-5b3f-ac62-d71fcbe3beea",
-          "versionId": "0a04248f-e27d-5265-9f2b-6007993fb238",
-          "illustrationId": "993fb496-0331-55f5-81c4-a136971ca87f",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-005_p1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST12-005_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Hatori Kyoka",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST12-005_r1",
-          "uuid": "6893b029-a2e7-5761-849f-e5e3590da0e1",
-          "versionId": "bf800da8-f455-5935-857b-514627922f84",
-          "illustrationId": "993fb496-0331-55f5-81c4-a136971ca87f",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-005_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "Hatori Kyoka",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656161
-            ]
-          },
-          "finishes": [
-            "nonfoil"
-          ],
-          "tcgplayer": {
-            "name": "Perona (Reprint)",
-            "match": "image+name",
-            "distance": 3
-          },
-          "treatments": [
-            "reprint"
-          ],
-          "artOf": "ST12-005"
-        },
-        {
-          "id": "ST12-005_r1~fr",
-          "uuid": "01cccf8e-7b36-5928-9fd2-6abf581a204e",
-          "versionId": "bf800da8-f455-5935-857b-514627922f84",
-          "illustrationId": "993fb496-0331-55f5-81c4-a136971ca87f",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-005_r1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST12-005_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Hatori Kyoka",
-          "isReprint": true
-        },
-        {
-          "id": "ST12-005_r1~ja",
-          "uuid": "904e9ee0-6bbc-5d42-bf2a-85bf43d69bc9",
-          "versionId": "bf800da8-f455-5935-857b-514627922f84",
-          "illustrationId": "993fb496-0331-55f5-81c4-a136971ca87f",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-005_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST12-005_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Hatori Kyoka",
-          "isReprint": true
-        },
-        {
-          "id": "ST12-005~ja",
-          "uuid": "4e61d746-80db-51b0-812a-c9d93844a8e5",
-          "versionId": "2a194554-190d-5e22-8834-8df5bba26428",
-          "illustrationId": "993fb496-0331-55f5-81c4-a136971ca87f",
-          "language": "ja",
-          "set": "ST12",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-005.png",
-          "cardSet": "ゾロ&サンジ【ST-12】",
-          "source": "bandai",
-          "twinOf": "ST12-005",
-          "finishes": [
-            "nonfoil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 750536
-          },
-          "artist": "Hatori Kyoka"
-        },
-        {
           "id": "ST12-005~ko",
           "uuid": "9e4f0592-aef6-5171-9c57-defd58544147",
           "versionId": "2a194554-190d-5e22-8834-8df5bba26428",
@@ -970,8 +970,8 @@
       "names": {
         "en": "Yosaku & Johnny",
         "ja": "ヨサク＆ジョニー",
-        "ko": "요삭 & 조니",
-        "zh-cn": "约撒&强尼"
+        "zh-cn": "约撒&强尼",
+        "ko": "요삭 & 조니"
       },
       "category": "Character",
       "cost": 2,
@@ -993,11 +993,11 @@
         "ja": {
           "effect": "【ドン!!×1】【アタック時】以下から1つを選ぶ。\n・相手のコスト2以下のキャラ1枚までを、レストにする。\n・相手のレストのコスト2以下のキャラ1枚までを、KOする。"
         },
-        "ko": {
-          "effect": "【두웅!!×1】【어택 시】아래에서 하나를 선택한다.\n・상대의 코스트 2 이하인 캐릭터를 1장까지 레스트로 한다.\n・상대의 레스트 상태이고 코스트 2 이하인 캐릭터를 1장까지 KO 시킨다."
-        },
         "zh-cn": {
           "effect": "【咚!!×1】【攻击时】选择以下的1项。\n・将对方最多1张费用不高于2的角色转为休息状态。\n・将对方最多1张处于休息状态且费用不高于2的角色KO。"
+        },
+        "ko": {
+          "effect": "【두웅!!×1】【어택 시】아래에서 하나를 선택한다.\n・상대의 코스트 2 이하인 캐릭터를 1장까지 레스트로 한다.\n・상대의 레스트 상태이고 코스트 2 이하인 캐릭터를 1장까지 KO 시킨다."
         }
       },
       "keywords": [
@@ -1016,13 +1016,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-006.png",
           "cardSet": "-Zoro & Sanji- [ST-12]",
           "source": "bandai",
+          "artist": "Akihiro MIYANO",
           "identifiers": {
-            "cardmarketProductId": 761171,
             "tcgplayerProductIds": [
               542113
-            ]
+            ],
+            "cardmarketProductId": 761171
           },
-          "artist": "Akihiro MIYANO",
           "finishes": [
             "nonfoil"
           ],
@@ -1031,24 +1031,6 @@
             "match": "image-only-candidate",
             "distance": 3
           }
-        },
-        {
-          "id": "ST12-006_c2691~zh-cn",
-          "uuid": "8fdde10f-3830-5cbf-aef3-96f4854acd23",
-          "versionId": "9d4e7efb-f62a-571a-8d1a-2b1c609d2293",
-          "illustrationId": "dcbb53aa-28b3-59cc-82ed-12b82e2b73de",
-          "language": "zh-cn",
-          "set": "ST12",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448881ST12-006.png",
-          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
-          "source": "bandai",
-          "twinOf": "ST12-006",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Akihiro MIYANO"
         },
         {
           "id": "ST12-006~ja",
@@ -1069,6 +1051,24 @@
           "identifiers": {
             "cardmarketProductId": 750537
           },
+          "artist": "Akihiro MIYANO"
+        },
+        {
+          "id": "ST12-006_c2691~zh-cn",
+          "uuid": "8fdde10f-3830-5cbf-aef3-96f4854acd23",
+          "versionId": "9d4e7efb-f62a-571a-8d1a-2b1c609d2293",
+          "illustrationId": "dcbb53aa-28b3-59cc-82ed-12b82e2b73de",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448881ST12-006.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-006",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "Akihiro MIYANO"
         },
         {
@@ -1099,8 +1099,8 @@
       "names": {
         "en": "Rika",
         "ja": "リカ",
-        "ko": "리카",
-        "zh-cn": "莉香"
+        "zh-cn": "莉香",
+        "ko": "리카"
       },
       "category": "Character",
       "cost": 2,
@@ -1121,11 +1121,11 @@
         "ja": {
           "effect": "【登場時】➁(コストエリアのドン!!を指定の数レストにできる)：相手のライフが3枚以上の場合、自分のコスト4以下の属性(斬)を持つキャラ1枚までを、アクティブにする。"
         },
-        "ko": {
-          "effect": "【등장 시】②(코스트 에리어의 두웅!!을 지정된 수만큼 레스트할 수 있다): 상대의 라이프가 3장 이상인 경우, 자신의 코스트 4 이하인 <참격> 속성을 가진 캐릭터를 1장까지 액티브로 한다."
-        },
         "zh-cn": {
           "effect": "【登场时】②（可以将费用区中指定数量的咚‼转为休息状态）：对方生命卡牌为3张或更多的场合，将我方最多1张费用不高于4且拥有属性（斩）的角色转为活跃状态。"
+        },
+        "ko": {
+          "effect": "【등장 시】②(코스트 에리어의 두웅!!을 지정된 수만큼 레스트할 수 있다): 상대의 라이프가 3장 이상인 경우, 자신의 코스트 4 이하인 <참격> 속성을 가진 캐릭터를 1장까지 액티브로 한다."
         }
       },
       "keywords": [
@@ -1143,13 +1143,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-007.png",
           "cardSet": "-Zoro & Sanji- [ST-12]",
           "source": "bandai",
+          "artist": "SOWSOW",
           "identifiers": {
-            "cardmarketProductId": 761172,
             "tcgplayerProductIds": [
               542114
-            ]
+            ],
+            "cardmarketProductId": 761172
           },
-          "artist": "SOWSOW",
           "finishes": [
             "nonfoil"
           ],
@@ -1158,24 +1158,6 @@
             "match": "image-only-candidate",
             "distance": 7
           }
-        },
-        {
-          "id": "ST12-007_c2692~zh-cn",
-          "uuid": "8c842661-0ab6-503f-8db8-4bc430c2d182",
-          "versionId": "ce258dd1-3910-59e9-9110-de8de1f2aad0",
-          "illustrationId": "1b4562e2-c48b-5bb2-9a37-163147140569",
-          "language": "zh-cn",
-          "set": "ST12",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448881ST12-007.png",
-          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
-          "source": "bandai",
-          "twinOf": "ST12-007",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "SOWSOW"
         },
         {
           "id": "ST12-007~ja",
@@ -1196,6 +1178,24 @@
           "identifiers": {
             "cardmarketProductId": 750538
           },
+          "artist": "SOWSOW"
+        },
+        {
+          "id": "ST12-007_c2692~zh-cn",
+          "uuid": "8c842661-0ab6-503f-8db8-4bc430c2d182",
+          "versionId": "ce258dd1-3910-59e9-9110-de8de1f2aad0",
+          "illustrationId": "1b4562e2-c48b-5bb2-9a37-163147140569",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448881ST12-007.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-007",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "SOWSOW"
         },
         {
@@ -1226,8 +1226,8 @@
       "names": {
         "en": "Roronoa Zoro",
         "ja": "ロロノア・ゾロ",
-        "ko": "롤로노아 조로",
-        "zh-cn": "罗罗诺亚·佐罗"
+        "zh-cn": "罗罗诺亚·佐罗",
+        "ko": "롤로노아 조로"
       },
       "category": "Character",
       "cost": 4,
@@ -1248,11 +1248,11 @@
         "ja": {
           "effect": "【ドン!!×1】【アタック時】相手のコスト6以下のキャラ1枚までを、レストにする。"
         },
-        "ko": {
-          "effect": "【두웅!!×1】【어택 시】상대의 코스트 6 이하인 캐릭터를 1장까지 레스트로 한다."
-        },
         "zh-cn": {
           "effect": "【咚!!×1】【攻击时】将对方最多1张费用不高于6的角色转为休息状态。"
+        },
+        "ko": {
+          "effect": "【두웅!!×1】【어택 시】상대의 코스트 6 이하인 캐릭터를 1장까지 레스트로 한다."
         }
       },
       "keywords": [
@@ -1271,13 +1271,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-008.png",
           "cardSet": "-Zoro & Sanji- [ST-12]",
           "source": "bandai",
+          "artist": "Anderson",
           "identifiers": {
-            "cardmarketProductId": 761173,
             "tcgplayerProductIds": [
               539152
-            ]
+            ],
+            "cardmarketProductId": 761173
           },
-          "artist": "Anderson",
           "finishes": [
             "nonfoil"
           ],
@@ -1286,24 +1286,6 @@
             "match": "image-only-candidate",
             "distance": 4
           }
-        },
-        {
-          "id": "ST12-008_c2693~zh-cn",
-          "uuid": "34b88874-67c4-56e2-afa1-4d6b6c0499f3",
-          "versionId": "cea63ac3-535c-5beb-9d6b-c477e263942f",
-          "illustrationId": "fe53608a-3e3a-5544-9951-8dd43e093498",
-          "language": "zh-cn",
-          "set": "ST12",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448882ST12-008.png",
-          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
-          "source": "bandai",
-          "twinOf": "ST12-008",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Anderson"
         },
         {
           "id": "ST12-008_p1",
@@ -1317,8 +1299,6 @@
           "cardSet": "Treasure Cup August – September",
           "source": "bandai",
           "artist": "Anderson",
-          "stamp": "Treasure Cup",
-          "isReprint": true,
           "identifiers": {
             "tcgplayerProductIds": [
               564531
@@ -1334,46 +1314,9 @@
               "type": "treasure_cup",
               "category": "championship"
             }
-          ]
-        },
-        {
-          "id": "ST12-008~ja",
-          "uuid": "9d26e71c-e865-5bb8-a3ce-0a3e3837a5d3",
-          "versionId": "cea63ac3-535c-5beb-9d6b-c477e263942f",
-          "illustrationId": "fe53608a-3e3a-5544-9951-8dd43e093498",
-          "language": "ja",
-          "set": "ST12",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-008.png",
-          "cardSet": "ゾロ&サンジ【ST-12】",
-          "source": "bandai",
-          "twinOf": "ST12-008",
-          "finishes": [
-            "nonfoil"
           ],
-          "identifiers": {
-            "cardmarketProductId": 750539
-          },
-          "artist": "Anderson"
-        },
-        {
-          "id": "ST12-008~ko",
-          "uuid": "d2e6762b-30b1-5939-a6aa-0dd1f3b1a50f",
-          "versionId": "cea63ac3-535c-5beb-9d6b-c477e263942f",
-          "illustrationId": "fe53608a-3e3a-5544-9951-8dd43e093498",
-          "language": "ko",
-          "set": "ST12",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200622219323",
-          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
-          "source": "bandai",
-          "twinOf": "ST12-008",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Anderson"
+          "stamp": "Treasure Cup",
+          "isReprint": true
         },
         {
           "id": "ST12-008~tcg664049",
@@ -1397,8 +1340,65 @@
           "finishes": [
             "nonfoil"
           ],
+          "isReprint": true,
+          "block": "2"
+        },
+        {
+          "id": "ST12-008~ja",
+          "uuid": "9d26e71c-e865-5bb8-a3ce-0a3e3837a5d3",
+          "versionId": "cea63ac3-535c-5beb-9d6b-c477e263942f",
+          "illustrationId": "fe53608a-3e3a-5544-9951-8dd43e093498",
+          "language": "ja",
+          "set": "ST12",
+          "rarity": "C",
           "block": "2",
-          "isReprint": true
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-008.png",
+          "cardSet": "ゾロ&サンジ【ST-12】",
+          "source": "bandai",
+          "twinOf": "ST12-008",
+          "finishes": [
+            "nonfoil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 750539
+          },
+          "artist": "Anderson"
+        },
+        {
+          "id": "ST12-008_c2693~zh-cn",
+          "uuid": "34b88874-67c4-56e2-afa1-4d6b6c0499f3",
+          "versionId": "cea63ac3-535c-5beb-9d6b-c477e263942f",
+          "illustrationId": "fe53608a-3e3a-5544-9951-8dd43e093498",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448882ST12-008.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-008",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Anderson"
+        },
+        {
+          "id": "ST12-008~ko",
+          "uuid": "d2e6762b-30b1-5939-a6aa-0dd1f3b1a50f",
+          "versionId": "cea63ac3-535c-5beb-9d6b-c477e263942f",
+          "illustrationId": "fe53608a-3e3a-5544-9951-8dd43e093498",
+          "language": "ko",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200622219323",
+          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
+          "source": "bandai",
+          "twinOf": "ST12-008",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Anderson"
         }
       ]
     },
@@ -1410,8 +1410,8 @@
       "names": {
         "en": "Elephant True Bluefin",
         "ja": "エレファント・ホンマグロ",
-        "ko": "엘리펀트 참다랑어",
-        "zh-cn": "象鼻金枪鱼"
+        "zh-cn": "象鼻金枪鱼",
+        "ko": "엘리펀트 참다랑어"
       },
       "category": "Character",
       "cost": 1,
@@ -1438,13 +1438,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-009.png",
           "cardSet": "-Zoro & Sanji- [ST-12]",
           "source": "bandai",
+          "artist": "KISUKE",
           "identifiers": {
-            "cardmarketProductId": 761174,
             "tcgplayerProductIds": [
               542115
-            ]
+            ],
+            "cardmarketProductId": 761174
           },
-          "artist": "KISUKE",
           "finishes": [
             "nonfoil"
           ],
@@ -1453,24 +1453,6 @@
             "match": "image-only-candidate",
             "distance": 3
           }
-        },
-        {
-          "id": "ST12-009_c2694~zh-cn",
-          "uuid": "532ce274-7e5f-5fc7-933d-f2f68ee0ed17",
-          "versionId": "bfc9467d-8926-509f-a18c-3e14a0d5f1ee",
-          "illustrationId": "c341de9c-5c2f-5b95-81a6-4f18ac75ce28",
-          "language": "zh-cn",
-          "set": "ST12",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448882ST12-009.png",
-          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
-          "source": "bandai",
-          "twinOf": "ST12-009",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "KISUKE"
         },
         {
           "id": "ST12-009~ja",
@@ -1491,6 +1473,24 @@
           "identifiers": {
             "cardmarketProductId": 750540
           },
+          "artist": "KISUKE"
+        },
+        {
+          "id": "ST12-009_c2694~zh-cn",
+          "uuid": "532ce274-7e5f-5fc7-933d-f2f68ee0ed17",
+          "versionId": "bfc9467d-8926-509f-a18c-3e14a0d5f1ee",
+          "illustrationId": "c341de9c-5c2f-5b95-81a6-4f18ac75ce28",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448882ST12-009.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-009",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "KISUKE"
         },
         {
@@ -1521,8 +1521,8 @@
       "names": {
         "en": "Emporio.Ivankov",
         "ja": "エンポリオ・イワンコフ",
-        "ko": "엠포리오 이반코프",
-        "zh-cn": "安普里奥·伊万科夫"
+        "zh-cn": "安普里奥·伊万科夫",
+        "ko": "엠포리오 이반코프"
       },
       "category": "Character",
       "cost": 3,
@@ -1545,11 +1545,11 @@
         "ja": {
           "effect": "【登場時】自分のデッキの上から1枚を公開し、コスト2のキャラカード1枚までを、登場させる。その後、残りをデッキの上か下に置く。\n【アタック時】【ターン1回】自分の手札が6枚以下の場合、カード1枚を引く。"
         },
-        "ko": {
-          "effect": "【등장 시】자신의 덱 위에서 1장을 공개하고, 코스트 2인 캐릭터 카드를 1장까지 등장시킨다. 그 후, 남은 카드를 덱 맨 위나 아래로 되돌린다.\n【어택 시】【턴 1회】자신의 패가 6장 이하인 경우, 카드를 1장 뽑는다."
-        },
         "zh-cn": {
           "effect": "【登场时】公开我方卡组最上方的1张卡牌，并将最多1张费用为2的角色卡牌登场。之后，将剩余的卡牌放回卡组最上方或最下方。\n【攻击时】【每回合1次】我方手牌不多于6张的场合，抽取1张卡牌。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 덱 위에서 1장을 공개하고, 코스트 2인 캐릭터 카드를 1장까지 등장시킨다. 그 후, 남은 카드를 덱 맨 위나 아래로 되돌린다.\n【어택 시】【턴 1회】자신의 패가 6장 이하인 경우, 카드를 1장 뽑는다."
         }
       },
       "keywords": [
@@ -1569,13 +1569,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-010.png",
           "cardSet": "-Zoro & Sanji- [ST-12]",
           "source": "bandai",
+          "artist": "Denim2",
           "identifiers": {
-            "cardmarketProductId": 761175,
             "tcgplayerProductIds": [
               542117
-            ]
+            ],
+            "cardmarketProductId": 761175
           },
-          "artist": "Denim2",
           "finishes": [
             "foil"
           ],
@@ -1584,24 +1584,6 @@
             "match": "image-only-candidate",
             "distance": 2
           }
-        },
-        {
-          "id": "ST12-010_c2695~zh-cn",
-          "uuid": "d460797d-9707-5751-b4be-e2a5f9c23e20",
-          "versionId": "7d2aaa92-3eea-51e5-896f-6bb663d72159",
-          "illustrationId": "fab6fd94-0fa3-5f3f-aacd-d063eeedeae1",
-          "language": "zh-cn",
-          "set": "ST12",
-          "rarity": "SR",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448882ST12-010.png",
-          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
-          "source": "bandai",
-          "twinOf": "ST12-010",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Denim2"
         },
         {
           "id": "ST12-010~ja",
@@ -1622,6 +1604,24 @@
           "identifiers": {
             "cardmarketProductId": 750541
           },
+          "artist": "Denim2"
+        },
+        {
+          "id": "ST12-010_c2695~zh-cn",
+          "uuid": "d460797d-9707-5751-b4be-e2a5f9c23e20",
+          "versionId": "7d2aaa92-3eea-51e5-896f-6bb663d72159",
+          "illustrationId": "fab6fd94-0fa3-5f3f-aacd-d063eeedeae1",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "SR",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448882ST12-010.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-010",
+          "finishes": [
+            "foil"
+          ],
           "artist": "Denim2"
         },
         {
@@ -1652,8 +1652,8 @@
       "names": {
         "en": "Sanji",
         "ja": "サンジ",
-        "ko": "상디",
-        "zh-cn": "山智"
+        "zh-cn": "山智",
+        "ko": "상디"
       },
       "category": "Character",
       "cost": 2,
@@ -1674,11 +1674,11 @@
         "ja": {
           "effect": "【ドン!!×1】【アタック時】自分の手札が5枚以下の場合、このキャラは、次の自分のターン開始時まで、パワー+2000。"
         },
-        "ko": {
-          "effect": "【두웅!!×1】【어택 시】자신의 패가 5장 이하인 경우, 다음 자신의 턴 개시 시까지 이 캐릭터의 파워 +2000."
-        },
         "zh-cn": {
           "effect": "【咚!!×1】【攻击时】我方手牌不多于5张的场合，直到下个我方的回合开始时为止，此角色的力量+2000。"
+        },
+        "ko": {
+          "effect": "【두웅!!×1】【어택 시】자신의 패가 5장 이하인 경우, 다음 자신의 턴 개시 시까지 이 캐릭터의 파워 +2000."
         }
       },
       "keywords": [
@@ -1697,13 +1697,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-011.png",
           "cardSet": "-Zoro & Sanji- [ST-12]",
           "source": "bandai",
+          "artist": "Ryuda",
           "identifiers": {
-            "cardmarketProductId": 761176,
             "tcgplayerProductIds": [
               539153
-            ]
+            ],
+            "cardmarketProductId": 761176
           },
-          "artist": "Ryuda",
           "finishes": [
             "nonfoil"
           ],
@@ -1712,24 +1712,6 @@
             "match": "image-only-candidate",
             "distance": 4
           }
-        },
-        {
-          "id": "ST12-011_c2696~zh-cn",
-          "uuid": "d2d90eaa-2596-53ac-8fd0-93540f0bddf0",
-          "versionId": "e72dc4cf-b896-5b75-ab43-1a4a97e987bb",
-          "illustrationId": "51040667-d78d-5584-893c-86c41a13b1bd",
-          "language": "zh-cn",
-          "set": "ST12",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448883ST12-011.png",
-          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
-          "source": "bandai",
-          "twinOf": "ST12-011",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Ryuda"
         },
         {
           "id": "ST12-011~ja",
@@ -1750,6 +1732,24 @@
           "identifiers": {
             "cardmarketProductId": 750542
           },
+          "artist": "Ryuda"
+        },
+        {
+          "id": "ST12-011_c2696~zh-cn",
+          "uuid": "d2d90eaa-2596-53ac-8fd0-93540f0bddf0",
+          "versionId": "e72dc4cf-b896-5b75-ab43-1a4a97e987bb",
+          "illustrationId": "51040667-d78d-5584-893c-86c41a13b1bd",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448883ST12-011.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-011",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "Ryuda"
         },
         {
@@ -1781,8 +1781,8 @@
         "en": "Charlotte Pudding",
         "ja": "シャーロット・プリン",
         "fr": "Charlotte Pudding",
-        "ko": "샬롯 푸딩",
-        "zh-cn": "夏洛特·布玲"
+        "zh-cn": "夏洛特·布玲",
+        "ko": "샬롯 푸딩"
       },
       "category": "Character",
       "cost": 2,
@@ -1807,11 +1807,11 @@
         "fr": {
           "effect": "[Activation : Principale] Renvoyez ce Personnage à la main de son propriétaire."
         },
-        "ko": {
-          "effect": "【기동: 메인】이 캐릭터를 주인의 패로 되돌린다."
-        },
         "zh-cn": {
           "effect": "【启动主要】将此角色放回其持有者的手牌。"
+        },
+        "ko": {
+          "effect": "【기동: 메인】이 캐릭터를 주인의 패로 되돌린다."
         }
       },
       "keywords": [
@@ -1829,13 +1829,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-012.png",
           "cardSet": "-Zoro & Sanji- [ST-12]",
           "source": "bandai",
+          "artist": "otton",
           "identifiers": {
-            "cardmarketProductId": 761177,
             "tcgplayerProductIds": [
               542118
-            ]
+            ],
+            "cardmarketProductId": 761177
           },
-          "artist": "otton",
           "finishes": [
             "nonfoil"
           ],
@@ -1844,6 +1844,111 @@
             "match": "image-only-candidate",
             "distance": 3
           }
+        },
+        {
+          "id": "ST12-012_p1",
+          "uuid": "0c5c02d8-34be-5a2b-bd78-6bca2416d48c",
+          "versionId": "2b90c4df-71de-5826-bf55-00750d333752",
+          "illustrationId": "f7be8ad4-abda-54c6-ac87-2abf7135a410",
+          "set": "OP10",
+          "rarity": "SP",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-012_p1.png",
+          "cardSet": "-ROYAL BLOOD- [OP-10]",
+          "source": "bandai",
+          "artist": "Hashimoto Q",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              617174
+            ],
+            "cardmarketProductId": 817147
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Charlotte Pudding (SP)",
+            "match": "image-only-candidate",
+            "distance": 4
+          },
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST12-012~ja",
+          "uuid": "ecd89fb1-8d93-5092-8331-193a6e160ab3",
+          "versionId": "30f96c18-3dcc-5e2d-adcf-18c0614aed49",
+          "illustrationId": "da775f6e-a807-5bf4-be9c-fb0d045552ea",
+          "language": "ja",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-012.png",
+          "cardSet": "ゾロ&サンジ【ST-12】",
+          "source": "bandai",
+          "twinOf": "ST12-012",
+          "finishes": [
+            "nonfoil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 750543
+          },
+          "artist": "otton"
+        },
+        {
+          "id": "ST12-012_p1~ja",
+          "uuid": "ab31aa70-315d-5313-bd85-9756a6887a34",
+          "versionId": "2b90c4df-71de-5826-bf55-00750d333752",
+          "illustrationId": "f7be8ad4-abda-54c6-ac87-2abf7135a410",
+          "language": "ja",
+          "set": "OP10",
+          "rarity": "SP",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-012_p1.png",
+          "cardSet": "ブースターパック 王族の血統【OP-10】",
+          "source": "bandai",
+          "twinOf": "ST12-012_p1",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802339
+          },
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST12-012_p1~fr",
+          "uuid": "7856ffba-c391-5ff6-8371-790f4c404c7b",
+          "versionId": "2b90c4df-71de-5826-bf55-00750d333752",
+          "illustrationId": "f7be8ad4-abda-54c6-ac87-2abf7135a410",
+          "language": "fr",
+          "set": "OP10",
+          "rarity": "SP",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-012_p1.webp",
+          "cardSet": "-SANG ROYAL- [OP-10]",
+          "source": "bandai",
+          "twinOf": "ST12-012_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Hashimoto Q",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST12-012_c2697~zh-cn",
@@ -1875,66 +1980,9 @@
           "image": "https://source.windoent.com/OnePiecePc/Picture/1735798276557ST12-012_01.png",
           "cardSet": "补充包 王之血脉【OPC-10】",
           "source": "bandai",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST12-012_p1",
-          "uuid": "0c5c02d8-34be-5a2b-bd78-6bca2416d48c",
-          "versionId": "2b90c4df-71de-5826-bf55-00750d333752",
-          "illustrationId": "f7be8ad4-abda-54c6-ac87-2abf7135a410",
-          "set": "OP10",
-          "rarity": "SP",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-012_p1.png",
-          "cardSet": "-ROYAL BLOOD- [OP-10]",
-          "source": "bandai",
-          "identifiers": {
-            "cardmarketProductId": 817147,
-            "tcgplayerProductIds": [
-              617174
-            ]
-          },
-          "artist": "Hashimoto Q",
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
           "finishes": [
             "foil"
           ],
-          "tcgplayer": {
-            "name": "Charlotte Pudding (SP)",
-            "match": "image-only-candidate",
-            "distance": 4
-          },
-          "treatments": [
-            "sp"
-          ]
-        },
-        {
-          "id": "ST12-012_p1~fr",
-          "uuid": "7856ffba-c391-5ff6-8371-790f4c404c7b",
-          "versionId": "2b90c4df-71de-5826-bf55-00750d333752",
-          "illustrationId": "f7be8ad4-abda-54c6-ac87-2abf7135a410",
-          "language": "fr",
-          "set": "OP10",
-          "rarity": "SP",
-          "block": "2",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-012_p1.webp",
-          "cardSet": "-SANG ROYAL- [OP-10]",
-          "source": "bandai",
-          "twinOf": "ST12-012_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Hashimoto Q",
           "treatments": [
             "sp"
           ],
@@ -1943,31 +1991,22 @@
           "isReprint": true
         },
         {
-          "id": "ST12-012_p1~ja",
-          "uuid": "ab31aa70-315d-5313-bd85-9756a6887a34",
-          "versionId": "2b90c4df-71de-5826-bf55-00750d333752",
-          "illustrationId": "f7be8ad4-abda-54c6-ac87-2abf7135a410",
-          "language": "ja",
-          "set": "OP10",
-          "rarity": "SP",
+          "id": "ST12-012~ko",
+          "uuid": "66300c57-779b-5104-be15-c639095ac876",
+          "versionId": "30f96c18-3dcc-5e2d-adcf-18c0614aed49",
+          "illustrationId": "da775f6e-a807-5bf4-be9c-fb0d045552ea",
+          "language": "ko",
+          "set": "ST12",
+          "rarity": "C",
           "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-012_p1.png",
-          "cardSet": "ブースターパック 王族の血統【OP-10】",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200623410033",
+          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
           "source": "bandai",
-          "twinOf": "ST12-012_p1",
+          "twinOf": "ST12-012",
           "finishes": [
-            "foil"
+            "nonfoil"
           ],
-          "identifiers": {
-            "cardmarketProductId": 802339
-          },
-          "artist": "Hashimoto Q",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
+          "artist": "otton"
         },
         {
           "id": "ST12-012_p1~ko",
@@ -1992,45 +2031,6 @@
           "hasParallelStar": true,
           "isFullArt": true,
           "isReprint": true
-        },
-        {
-          "id": "ST12-012~ja",
-          "uuid": "ecd89fb1-8d93-5092-8331-193a6e160ab3",
-          "versionId": "30f96c18-3dcc-5e2d-adcf-18c0614aed49",
-          "illustrationId": "da775f6e-a807-5bf4-be9c-fb0d045552ea",
-          "language": "ja",
-          "set": "ST12",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-012.png",
-          "cardSet": "ゾロ&サンジ【ST-12】",
-          "source": "bandai",
-          "twinOf": "ST12-012",
-          "finishes": [
-            "nonfoil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 750543
-          },
-          "artist": "otton"
-        },
-        {
-          "id": "ST12-012~ko",
-          "uuid": "66300c57-779b-5104-be15-c639095ac876",
-          "versionId": "30f96c18-3dcc-5e2d-adcf-18c0614aed49",
-          "illustrationId": "da775f6e-a807-5bf4-be9c-fb0d045552ea",
-          "language": "ko",
-          "set": "ST12",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=202503200623410033",
-          "cardSet": "[STK-12] 스타트 덱 조로 & 상디",
-          "source": "bandai",
-          "twinOf": "ST12-012",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "otton"
         }
       ]
     },
@@ -2042,8 +2042,8 @@
       "names": {
         "en": "Zeff",
         "ja": "ゼフ",
-        "ko": "제프",
-        "zh-cn": "卓夫"
+        "zh-cn": "卓夫",
+        "ko": "제프"
       },
       "category": "Character",
       "cost": 5,
@@ -2065,11 +2065,11 @@
         "ja": {
           "effect": "【登場時】自分のデッキの上から3枚を見て、好きな順番に並び替え、デッキの上か下に置く。\n【アタック時】自分のデッキの上から1枚を公開し、コスト2のキャラカード1枚までを、レストで登場させる。その後、残りをデッキの上か下に置く。"
         },
-        "ko": {
-          "effect": "【등장 시】자신의 덱 위에서 3장을 보고, 원하는 순서대로 덱 맨 위나 아래로 되돌린다.\n【어택 시】자신의 덱 위에서 1장을 공개하고, 코스트 2인 캐릭터 카드를 1장까지 레스트 상태로 등장시킨다. 그 후, 남은 카드를 덱 맨 위나 아래로 되돌린다."
-        },
         "zh-cn": {
           "effect": "【登场时】确认我方卡组最上方的3张卡牌，将其自选顺序排列并放置到卡组的最上方或最下方。\n【攻击时】公开我方卡组最上方的1张卡牌，并将最多1张费用为2的角色卡牌以休息状态登场。之后，将剩余的卡牌放回卡组最上方或最下方。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 덱 위에서 3장을 보고, 원하는 순서대로 덱 맨 위나 아래로 되돌린다.\n【어택 시】자신의 덱 위에서 1장을 공개하고, 코스트 2인 캐릭터 카드를 1장까지 레스트 상태로 등장시킨다. 그 후, 남은 카드를 덱 맨 위나 아래로 되돌린다."
         }
       },
       "keywords": [
@@ -2088,13 +2088,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-013.png",
           "cardSet": "-Zoro & Sanji- [ST-12]",
           "source": "bandai",
+          "artist": "Studio Vigor Co. Ltd",
           "identifiers": {
-            "cardmarketProductId": 761178,
             "tcgplayerProductIds": [
               542120
-            ]
+            ],
+            "cardmarketProductId": 761178
           },
-          "artist": "Studio Vigor Co. Ltd",
           "finishes": [
             "nonfoil"
           ],
@@ -2103,24 +2103,6 @@
             "match": "image-only-candidate",
             "distance": 5
           }
-        },
-        {
-          "id": "ST12-013_c2698~zh-cn",
-          "uuid": "f8d09668-df13-56b0-9a1d-01ae7db946bc",
-          "versionId": "fb864a0f-8dbf-502a-b170-e60f823f3fff",
-          "illustrationId": "8d0cc7da-0ec6-51cf-9ab4-dc3b9c925934",
-          "language": "zh-cn",
-          "set": "ST12",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448883ST12-013.png",
-          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
-          "source": "bandai",
-          "twinOf": "ST12-013",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Studio Vigor Co. Ltd"
         },
         {
           "id": "ST12-013~ja",
@@ -2141,6 +2123,24 @@
           "identifiers": {
             "cardmarketProductId": 750544
           },
+          "artist": "Studio Vigor Co. Ltd"
+        },
+        {
+          "id": "ST12-013_c2698~zh-cn",
+          "uuid": "f8d09668-df13-56b0-9a1d-01ae7db946bc",
+          "versionId": "fb864a0f-8dbf-502a-b170-e60f823f3fff",
+          "illustrationId": "8d0cc7da-0ec6-51cf-9ab4-dc3b9c925934",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448883ST12-013.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-013",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "Studio Vigor Co. Ltd"
         },
         {
@@ -2172,8 +2172,8 @@
         "en": "Duval",
         "ja": "デュバル",
         "fr": "Duval",
-        "ko": "듀발",
-        "zh-cn": "迪巴鲁"
+        "zh-cn": "迪巴鲁",
+        "ko": "듀발"
       },
       "category": "Character",
       "cost": 2,
@@ -2198,11 +2198,11 @@
         "fr": {
           "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Jouée] Regardez 3 cartes du dessus de votre deck, réorganisez-les dans l'ordre de votre choix et placez-les au-dessus ou au-dessous de votre deck."
         },
-        "ko": {
-          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【등장 시】자신의 덱 위에서 3장을 보고, 원하는 순서대로 덱 맨 위나 아래로 되돌린다."
-        },
         "zh-cn": {
           "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【登场时】确认我方卡组最上方的3张卡牌，将其自选顺序排列并放置到卡组最上方或最下方。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【등장 시】자신의 덱 위에서 3장을 보고, 원하는 순서대로 덱 맨 위나 아래로 되돌린다."
         }
       },
       "keywords": [
@@ -2221,13 +2221,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-014.png",
           "cardSet": "-Zoro & Sanji- [ST-12]",
           "source": "bandai",
+          "artist": "COGA",
           "identifiers": {
-            "cardmarketProductId": 761179,
             "tcgplayerProductIds": [
               542124
-            ]
+            ],
+            "cardmarketProductId": 761179
           },
-          "artist": "COGA",
           "finishes": [
             "nonfoil"
           ],
@@ -2236,6 +2236,234 @@
             "match": "image-only-candidate",
             "distance": 4
           }
+        },
+        {
+          "id": "ST12-014_p2",
+          "uuid": "9fb336bd-cf58-5bb4-ace2-b7f74e3e0fe4",
+          "versionId": "f342923c-751c-5fdc-977f-ffede729015c",
+          "illustrationId": "7e873121-7a7a-5835-967e-f4eef59596f7",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-014_p2.png",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "artist": "COGA",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              593680
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Duval (Jolly Roger Foil)",
+            "match": "image+name",
+            "distance": 0
+          },
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "artOf": "ST12-014",
+          "isReprint": true
+        },
+        {
+          "id": "ST12-014_p3",
+          "uuid": "e6876a06-1a19-52d4-aa47-68039af3e514",
+          "versionId": "31fe076e-555c-5d92-8a5b-17fbc741e006",
+          "illustrationId": "f63f8060-0287-59dc-94b7-59a8b4244bf8",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-014_p3.png",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              593681
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Duval (Full Art)",
+            "match": "image",
+            "distance": 3
+          },
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST12-014_r1",
+          "uuid": "7dbb45d5-f2f1-5681-92e0-48ee70d0a6e2",
+          "versionId": "1a07aefd-b533-5e10-b73c-386f19be3d6b",
+          "illustrationId": "7e873121-7a7a-5835-967e-f4eef59596f7",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-014_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "artist": "COGA",
+          "artOf": "ST12-014",
+          "isReprint": true,
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST12-014~ja",
+          "uuid": "5c01d365-9876-598a-b186-3ca9ae117ea7",
+          "versionId": "723ea3d3-22d8-55a1-b7be-b2ee7c3cd315",
+          "illustrationId": "7e873121-7a7a-5835-967e-f4eef59596f7",
+          "language": "ja",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-014.png",
+          "cardSet": "ゾロ&サンジ【ST-12】",
+          "source": "bandai",
+          "twinOf": "ST12-014",
+          "finishes": [
+            "nonfoil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 750545
+          },
+          "artist": "COGA"
+        },
+        {
+          "id": "ST12-014_p1~ja",
+          "uuid": "38517d3f-b9cb-53b9-9244-d3e65f238dda",
+          "versionId": "5b8cb4d4-2992-5681-ae2c-85ba79f8b70e",
+          "illustrationId": "be98d0c4-41c1-50e4-8857-60736503759d",
+          "language": "ja",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-014_p1.png",
+          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST12-014_p2~ja",
+          "uuid": "a863e4b6-3242-5f64-b147-b29f8ce8a6db",
+          "versionId": "f342923c-751c-5fdc-977f-ffede729015c",
+          "illustrationId": "7e873121-7a7a-5835-967e-f4eef59596f7",
+          "language": "ja",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-014_p2.png",
+          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
+          "source": "bandai",
+          "twinOf": "ST12-014_p2",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "COGA",
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST12-014_r1~ja",
+          "uuid": "6f55ef6d-a14a-5ad3-bf0c-f5799d76dd1b",
+          "versionId": "1a07aefd-b533-5e10-b73c-386f19be3d6b",
+          "illustrationId": "7e873121-7a7a-5835-967e-f4eef59596f7",
+          "language": "ja",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-014_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
+          "source": "bandai",
+          "twinOf": "ST12-014_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "COGA",
+          "isReprint": true
+        },
+        {
+          "id": "ST12-014_p1~fr",
+          "uuid": "3105ea59-574f-50eb-a9e9-b1fd15c3f3ed",
+          "versionId": "b9735eec-af55-57a3-aada-deb215b038ab",
+          "illustrationId": "02e4f632-ed5c-514b-88f7-aaa6a5ec6b26",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-014_p1.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST12-014_p2~fr",
+          "uuid": "03fd7c44-12ed-51f9-af4d-64dc182fb6d4",
+          "versionId": "f342923c-751c-5fdc-977f-ffede729015c",
+          "illustrationId": "7e873121-7a7a-5835-967e-f4eef59596f7",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-014_p2.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST12-014_p2",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "COGA",
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST12-014_p3~fr",
+          "uuid": "614dea16-b445-598f-8e1a-4805952c81e6",
+          "versionId": "31fe076e-555c-5d92-8a5b-17fbc741e006",
+          "illustrationId": "f63f8060-0287-59dc-94b7-59a8b4244bf8",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-014_p3.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST12-014_p3",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "full_art"
+          ],
+          "isFullArt": true,
+          "isReprint": true
         },
         {
           "id": "ST12-014_c2699~zh-cn",
@@ -2298,234 +2526,6 @@
           "isReprint": true
         },
         {
-          "id": "ST12-014_p1~fr",
-          "uuid": "3105ea59-574f-50eb-a9e9-b1fd15c3f3ed",
-          "versionId": "b9735eec-af55-57a3-aada-deb215b038ab",
-          "illustrationId": "02e4f632-ed5c-514b-88f7-aaa6a5ec6b26",
-          "language": "fr",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-014_p1.webp",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST12-014_p1~ja",
-          "uuid": "38517d3f-b9cb-53b9-9244-d3e65f238dda",
-          "versionId": "5b8cb4d4-2992-5681-ae2c-85ba79f8b70e",
-          "illustrationId": "be98d0c4-41c1-50e4-8857-60736503759d",
-          "language": "ja",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-014_p1.png",
-          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
-          "source": "bandai",
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST12-014_p2",
-          "uuid": "9fb336bd-cf58-5bb4-ace2-b7f74e3e0fe4",
-          "versionId": "f342923c-751c-5fdc-977f-ffede729015c",
-          "illustrationId": "7e873121-7a7a-5835-967e-f4eef59596f7",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-014_p2.png",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "artist": "COGA",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              593680
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Duval (Jolly Roger Foil)",
-            "match": "image+name",
-            "distance": 0
-          },
-          "promoTypes": [
-            {
-              "type": "jolly_roger_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "artOf": "ST12-014"
-        },
-        {
-          "id": "ST12-014_p2~fr",
-          "uuid": "03fd7c44-12ed-51f9-af4d-64dc182fb6d4",
-          "versionId": "f342923c-751c-5fdc-977f-ffede729015c",
-          "illustrationId": "7e873121-7a7a-5835-967e-f4eef59596f7",
-          "language": "fr",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-014_p2.webp",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "twinOf": "ST12-014_p2",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "COGA",
-          "promoTypes": [
-            {
-              "type": "jolly_roger_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST12-014_p2~ja",
-          "uuid": "a863e4b6-3242-5f64-b147-b29f8ce8a6db",
-          "versionId": "f342923c-751c-5fdc-977f-ffede729015c",
-          "illustrationId": "7e873121-7a7a-5835-967e-f4eef59596f7",
-          "language": "ja",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-014_p2.png",
-          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
-          "source": "bandai",
-          "twinOf": "ST12-014_p2",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "COGA",
-          "promoTypes": [
-            {
-              "type": "jolly_roger_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST12-014_p3",
-          "uuid": "e6876a06-1a19-52d4-aa47-68039af3e514",
-          "versionId": "31fe076e-555c-5d92-8a5b-17fbc741e006",
-          "illustrationId": "f63f8060-0287-59dc-94b7-59a8b4244bf8",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-014_p3.png",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "isFullArt": true,
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              593681
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Duval (Full Art)",
-            "match": "image",
-            "distance": 3
-          },
-          "treatments": [
-            "full_art"
-          ]
-        },
-        {
-          "id": "ST12-014_p3~fr",
-          "uuid": "614dea16-b445-598f-8e1a-4805952c81e6",
-          "versionId": "31fe076e-555c-5d92-8a5b-17fbc741e006",
-          "illustrationId": "f63f8060-0287-59dc-94b7-59a8b4244bf8",
-          "language": "fr",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-014_p3.webp",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "twinOf": "ST12-014_p3",
-          "finishes": [
-            "foil"
-          ],
-          "treatments": [
-            "full_art"
-          ],
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST12-014_r1",
-          "uuid": "7dbb45d5-f2f1-5681-92e0-48ee70d0a6e2",
-          "versionId": "1a07aefd-b533-5e10-b73c-386f19be3d6b",
-          "illustrationId": "7e873121-7a7a-5835-967e-f4eef59596f7",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-014_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "artist": "COGA",
-          "isReprint": true,
-          "finishes": [
-            "nonfoil"
-          ],
-          "artOf": "ST12-014"
-        },
-        {
-          "id": "ST12-014_r1~ja",
-          "uuid": "6f55ef6d-a14a-5ad3-bf0c-f5799d76dd1b",
-          "versionId": "1a07aefd-b533-5e10-b73c-386f19be3d6b",
-          "illustrationId": "7e873121-7a7a-5835-967e-f4eef59596f7",
-          "language": "ja",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-014_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
-          "source": "bandai",
-          "twinOf": "ST12-014_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "COGA",
-          "isReprint": true
-        },
-        {
-          "id": "ST12-014~ja",
-          "uuid": "5c01d365-9876-598a-b186-3ca9ae117ea7",
-          "versionId": "723ea3d3-22d8-55a1-b7be-b2ee7c3cd315",
-          "illustrationId": "7e873121-7a7a-5835-967e-f4eef59596f7",
-          "language": "ja",
-          "set": "ST12",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-014.png",
-          "cardSet": "ゾロ&サンジ【ST-12】",
-          "source": "bandai",
-          "twinOf": "ST12-014",
-          "finishes": [
-            "nonfoil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 750545
-          },
-          "artist": "COGA"
-        },
-        {
           "id": "ST12-014~ko",
           "uuid": "cd596c8e-48c7-5788-8d09-8910ed419abe",
           "versionId": "723ea3d3-22d8-55a1-b7be-b2ee7c3cd315",
@@ -2553,8 +2553,8 @@
       "names": {
         "en": "Patty & Carne",
         "ja": "パティ＆カルネ",
-        "ko": "파티 & 카르네",
-        "zh-cn": "帕迪&加尔根"
+        "zh-cn": "帕迪&加尔根",
+        "ko": "파티 & 카르네"
       },
       "category": "Character",
       "cost": 2,
@@ -2581,13 +2581,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-015.png",
           "cardSet": "-Zoro & Sanji- [ST-12]",
           "source": "bandai",
+          "artist": "SENNSU",
           "identifiers": {
-            "cardmarketProductId": 761180,
             "tcgplayerProductIds": [
               542125
-            ]
+            ],
+            "cardmarketProductId": 761180
           },
-          "artist": "SENNSU",
           "finishes": [
             "nonfoil"
           ],
@@ -2596,24 +2596,6 @@
             "match": "image-only-candidate",
             "distance": 3
           }
-        },
-        {
-          "id": "ST12-015_c2700~zh-cn",
-          "uuid": "d875e67f-695b-5d19-851f-47e1d4fed393",
-          "versionId": "6978bf88-ad04-5fba-b69f-5fce4d2cce8d",
-          "illustrationId": "c3914231-c631-53a9-a576-5f407bd67820",
-          "language": "zh-cn",
-          "set": "ST12",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448884ST12-015.png",
-          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
-          "source": "bandai",
-          "twinOf": "ST12-015",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "SENNSU"
         },
         {
           "id": "ST12-015~ja",
@@ -2634,6 +2616,24 @@
           "identifiers": {
             "cardmarketProductId": 750546
           },
+          "artist": "SENNSU"
+        },
+        {
+          "id": "ST12-015_c2700~zh-cn",
+          "uuid": "d875e67f-695b-5d19-851f-47e1d4fed393",
+          "versionId": "6978bf88-ad04-5fba-b69f-5fce4d2cce8d",
+          "illustrationId": "c3914231-c631-53a9-a576-5f407bd67820",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448884ST12-015.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-015",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "SENNSU"
         },
         {
@@ -2664,8 +2664,8 @@
       "names": {
         "en": "Lion Strike",
         "ja": "獅子歌歌",
-        "ko": "사자의 노래",
-        "zh-cn": "狮子挽歌"
+        "zh-cn": "狮子挽歌",
+        "ko": "사자의 노래"
       },
       "category": "Event",
       "cost": 2,
@@ -2684,12 +2684,12 @@
           "effect": "【メイン】/【カウンター】相手のリーダーかコスト4以下のキャラ1枚までを、レストにする。",
           "trigger": "【トリガー】このカードの【メイン】効果を発動する。"
         },
+        "zh-cn": {
+          "effect": "【主要】/【反击】将对方最多1张领袖或费用不高于4的角色转为休息状态。"
+        },
         "ko": {
           "effect": "【메인】/【카운터】상대의 리더 또는 코스트 4 이하인 캐릭터를 1장까지 레스트로 한다.",
           "trigger": "이 카드의 【메인】효과를 발동한다."
-        },
-        "zh-cn": {
-          "effect": "【主要】/【反击】将对方最多1张领袖或费用不高于4的角色转为休息状态。"
         }
       },
       "keywords": [
@@ -2709,13 +2709,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-016.png",
           "cardSet": "-Zoro & Sanji- [ST-12]",
           "source": "bandai",
+          "artist": "tatsuya",
           "identifiers": {
-            "cardmarketProductId": 761181,
             "tcgplayerProductIds": [
               539154
-            ]
+            ],
+            "cardmarketProductId": 761181
           },
-          "artist": "tatsuya",
           "finishes": [
             "nonfoil"
           ],
@@ -2724,24 +2724,6 @@
             "match": "image-only-candidate",
             "distance": 8
           }
-        },
-        {
-          "id": "ST12-016_c2701~zh-cn",
-          "uuid": "311b7725-5380-5b13-b2d6-e6cd7ae8399e",
-          "versionId": "8a9c0ce6-8b9d-5b05-8700-9451ee631287",
-          "illustrationId": "ddd29df0-a948-5a2d-8b8a-2c3e6afb3b56",
-          "language": "zh-cn",
-          "set": "ST12",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448884ST12-016.png",
-          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
-          "source": "bandai",
-          "twinOf": "ST12-016",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "tatsuya"
         },
         {
           "id": "ST12-016~ja",
@@ -2762,6 +2744,24 @@
           "identifiers": {
             "cardmarketProductId": 750547
           },
+          "artist": "tatsuya"
+        },
+        {
+          "id": "ST12-016_c2701~zh-cn",
+          "uuid": "311b7725-5380-5b13-b2d6-e6cd7ae8399e",
+          "versionId": "8a9c0ce6-8b9d-5b05-8700-9451ee631287",
+          "illustrationId": "ddd29df0-a948-5a2d-8b8a-2c3e6afb3b56",
+          "language": "zh-cn",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1704855448884ST12-016.png",
+          "cardSet": "基本卡组 佐罗＆山智【STC-12】",
+          "source": "bandai",
+          "twinOf": "ST12-016",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "tatsuya"
         },
         {
@@ -2793,8 +2793,8 @@
         "en": "Plastic Surgery Shot",
         "ja": "整形ショット",
         "fr": "Parage Shoot",
-        "ko": "정형 쇼트",
-        "zh-cn": "整形暴踹"
+        "zh-cn": "整形暴踹",
+        "ko": "정형 쇼트"
       },
       "category": "Event",
       "cost": 1,
@@ -2814,11 +2814,11 @@
         "fr": {
           "effect": "[Contre] Jusqu'à 1 de vos Leaders ou Personnages gagne +2000 de puissance pour tout le combat. Puis, révélez 1 carte du dessus de votre deck et jouez jusqu'à 1 carte Personnage ayant un coût de 2. Puis, placez les cartes restantes au-dessus ou au-dessous de votre deck."
         },
-        "ko": {
-          "effect": "【카운터】이번 배틀 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +2000. 그 후, 자신의 덱 위에서 1장을 공개하고, 코스트 2인 캐릭터 카드를 1장까지 등장시킨다. 그 후, 남은 카드를 덱 맨 위나 아래로 되돌린다."
-        },
         "zh-cn": {
           "trigger": "【反击】本次战斗中，我方最多1张领袖或角色力量+2000。之后，公开我方卡组最上方的1张卡牌，并将最多1张费用为2的角色卡牌登场。之后，将剩余的卡牌放回卡组最上方或最下方。"
+        },
+        "ko": {
+          "effect": "【카운터】이번 배틀 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +2000. 그 후, 자신의 덱 위에서 1장을 공개하고, 코스트 2인 캐릭터 카드를 1장까지 등장시킨다. 그 후, 남은 카드를 덱 맨 위나 아래로 되돌린다."
         }
       },
       "keywords": [
@@ -2836,13 +2836,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-017.png",
           "cardSet": "-Zoro & Sanji- [ST-12]",
           "source": "bandai",
+          "artist": "akagi",
           "identifiers": {
-            "cardmarketProductId": 761182,
             "tcgplayerProductIds": [
               539155
-            ]
+            ],
+            "cardmarketProductId": 761182
           },
-          "artist": "akagi",
           "finishes": [
             "nonfoil"
           ],
@@ -2851,6 +2851,180 @@
             "match": "image-only-candidate",
             "distance": 7
           }
+        },
+        {
+          "id": "ST12-017_p1",
+          "uuid": "9293be06-28f0-5836-a525-7ee4d512ab26",
+          "versionId": "33616601-6983-5fbe-b0e2-68c348e64221",
+          "illustrationId": "22aca353-b284-5835-b5d4-7ae6d2d0470c",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-017_p1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "akagi",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656160
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Plastic Surgery Shot - ST12-017 (Pirate Foil)",
+            "match": "image",
+            "distance": 2
+          },
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "artOf": "ST12-017",
+          "isReprint": true
+        },
+        {
+          "id": "ST12-017_r1",
+          "uuid": "a4642bf4-6265-54f3-b440-7b9b24f73093",
+          "versionId": "295de28d-2be9-545b-a1f8-96cc5a19d458",
+          "illustrationId": "22aca353-b284-5835-b5d4-7ae6d2d0470c",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-017_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "akagi",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656159
+            ]
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "tcgplayer": {
+            "name": "Plastic Surgery Shot - ST12-017 (Reprint)",
+            "match": "image",
+            "distance": 6
+          },
+          "treatments": [
+            "reprint"
+          ],
+          "artOf": "ST12-017",
+          "isReprint": true
+        },
+        {
+          "id": "ST12-017~ja",
+          "uuid": "0a3f108e-c8bf-582f-8ef1-a549a37b5ae4",
+          "versionId": "1e6e570f-af2e-58e7-9e87-b179dfa60d1d",
+          "illustrationId": "22aca353-b284-5835-b5d4-7ae6d2d0470c",
+          "language": "ja",
+          "set": "ST12",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-017.png",
+          "cardSet": "ゾロ&サンジ【ST-12】",
+          "source": "bandai",
+          "twinOf": "ST12-017",
+          "finishes": [
+            "nonfoil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 750548
+          },
+          "artist": "akagi"
+        },
+        {
+          "id": "ST12-017_p1~ja",
+          "uuid": "041ddde8-5ba7-57e7-95c7-3d67e02ff2dc",
+          "versionId": "33616601-6983-5fbe-b0e2-68c348e64221",
+          "illustrationId": "22aca353-b284-5835-b5d4-7ae6d2d0470c",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-017_p1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST12-017_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "akagi",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST12-017_r1~ja",
+          "uuid": "f2ac97ab-3dd8-5e92-87f8-3d2d41ad185a",
+          "versionId": "295de28d-2be9-545b-a1f8-96cc5a19d458",
+          "illustrationId": "22aca353-b284-5835-b5d4-7ae6d2d0470c",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-017_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST12-017_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "akagi",
+          "isReprint": true
+        },
+        {
+          "id": "ST12-017_p1~fr",
+          "uuid": "e56af4d9-13db-5309-b188-5cb485daf84d",
+          "versionId": "33616601-6983-5fbe-b0e2-68c348e64221",
+          "illustrationId": "22aca353-b284-5835-b5d4-7ae6d2d0470c",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-017_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST12-017_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "akagi",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST12-017_r1~fr",
+          "uuid": "94b1d31d-edfd-57f0-aa69-355f7d7ac60d",
+          "versionId": "295de28d-2be9-545b-a1f8-96cc5a19d458",
+          "illustrationId": "22aca353-b284-5835-b5d4-7ae6d2d0470c",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "2",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-017_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST12-017_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "akagi",
+          "isReprint": true
         },
         {
           "id": "ST12-017_c2702~zh-cn",
@@ -2897,180 +3071,6 @@
           "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
           "source": "bandai",
           "isReprint": true
-        },
-        {
-          "id": "ST12-017_p1",
-          "uuid": "9293be06-28f0-5836-a525-7ee4d512ab26",
-          "versionId": "33616601-6983-5fbe-b0e2-68c348e64221",
-          "illustrationId": "22aca353-b284-5835-b5d4-7ae6d2d0470c",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-017_p1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "akagi",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656160
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Plastic Surgery Shot - ST12-017 (Pirate Foil)",
-            "match": "image",
-            "distance": 2
-          },
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "artOf": "ST12-017"
-        },
-        {
-          "id": "ST12-017_p1~fr",
-          "uuid": "e56af4d9-13db-5309-b188-5cb485daf84d",
-          "versionId": "33616601-6983-5fbe-b0e2-68c348e64221",
-          "illustrationId": "22aca353-b284-5835-b5d4-7ae6d2d0470c",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-017_p1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST12-017_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "akagi",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST12-017_p1~ja",
-          "uuid": "041ddde8-5ba7-57e7-95c7-3d67e02ff2dc",
-          "versionId": "33616601-6983-5fbe-b0e2-68c348e64221",
-          "illustrationId": "22aca353-b284-5835-b5d4-7ae6d2d0470c",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-017_p1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST12-017_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "akagi",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST12-017_r1",
-          "uuid": "a4642bf4-6265-54f3-b440-7b9b24f73093",
-          "versionId": "295de28d-2be9-545b-a1f8-96cc5a19d458",
-          "illustrationId": "22aca353-b284-5835-b5d4-7ae6d2d0470c",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST12-017_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "akagi",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656159
-            ]
-          },
-          "finishes": [
-            "nonfoil"
-          ],
-          "tcgplayer": {
-            "name": "Plastic Surgery Shot - ST12-017 (Reprint)",
-            "match": "image",
-            "distance": 6
-          },
-          "treatments": [
-            "reprint"
-          ],
-          "artOf": "ST12-017"
-        },
-        {
-          "id": "ST12-017_r1~fr",
-          "uuid": "94b1d31d-edfd-57f0-aa69-355f7d7ac60d",
-          "versionId": "295de28d-2be9-545b-a1f8-96cc5a19d458",
-          "illustrationId": "22aca353-b284-5835-b5d4-7ae6d2d0470c",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST12-017_r1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST12-017_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "akagi",
-          "isReprint": true
-        },
-        {
-          "id": "ST12-017_r1~ja",
-          "uuid": "f2ac97ab-3dd8-5e92-87f8-3d2d41ad185a",
-          "versionId": "295de28d-2be9-545b-a1f8-96cc5a19d458",
-          "illustrationId": "22aca353-b284-5835-b5d4-7ae6d2d0470c",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-017_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST12-017_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "akagi",
-          "isReprint": true
-        },
-        {
-          "id": "ST12-017~ja",
-          "uuid": "0a3f108e-c8bf-582f-8ef1-a549a37b5ae4",
-          "versionId": "1e6e570f-af2e-58e7-9e87-b179dfa60d1d",
-          "illustrationId": "22aca353-b284-5835-b5d4-7ae6d2d0470c",
-          "language": "ja",
-          "set": "ST12",
-          "rarity": "C",
-          "block": "2",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST12-017.png",
-          "cardSet": "ゾロ&サンジ【ST-12】",
-          "source": "bandai",
-          "twinOf": "ST12-017",
-          "finishes": [
-            "nonfoil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 750548
-          },
-          "artist": "akagi"
         },
         {
           "id": "ST12-017~ko",

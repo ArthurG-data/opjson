@@ -9,8 +9,8 @@
         "en": "Charlotte Katakuri",
         "ja": "シャーロット・カタクリ",
         "fr": "Charlotte Katakuri",
-        "ko": "샬롯 카타쿠리",
-        "zh-cn": "夏洛特·卡塔库栗"
+        "zh-cn": "夏洛特·卡塔库栗",
+        "ko": "샬롯 카타쿠리"
       },
       "category": "Character",
       "cost": 5,
@@ -35,11 +35,11 @@
         "fr": {
           "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Activation : Principale] [Une fois par tour] Vous pouvez retourner 1 carte du dessus de votre Vie face visible : Donnez jusqu'à 1 carte DON!! épuisée à votre Leader ou à 1 de vos Personnages."
         },
-        "ko": {
-          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【기동: 메인】【턴 1회】자신의 라이프의 위에서 1장을 앞면으로 할 수 있다: 자신의 리더 또는 캐릭터 1장에게 레스트 상태인 두웅!!을 1장까지 부여한다."
-        },
         "zh-cn": {
           "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【启动主要】【每回合1次】可以将我方生命区最上方的1张卡牌翻至正面朝上：赋予我方1张领袖或角色最多1张休息状态的咚!!。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【기동: 메인】【턴 1회】자신의 라이프의 위에서 1장을 앞면으로 할 수 있다: 자신의 리더 또는 캐릭터 1장에게 레스트 상태인 두웅!!을 1장까지 부여한다."
         }
       },
       "keywords": [
@@ -59,13 +59,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST20-001.png",
           "cardSet": "-Yellow Charlotte Katakuri- [ST-20]",
           "source": "bandai",
+          "artist": "Koushi Rokushiro",
           "identifiers": {
-            "cardmarketProductId": 794677,
             "tcgplayerProductIds": [
               581061
-            ]
+            ],
+            "cardmarketProductId": 794677
           },
-          "artist": "Koushi Rokushiro",
           "finishes": [
             "foil"
           ],
@@ -74,38 +74,6 @@
             "match": "image-only-candidate",
             "distance": 2
           }
-        },
-        {
-          "id": "ST20-001_c4119~zh-cn",
-          "uuid": "e91276c5-894f-5579-9fee-4562c8677a86",
-          "versionId": "f666e9ad-f789-5bdf-8a0c-72813bf7558a",
-          "illustrationId": "fe838070-0084-5b92-af14-eb64dfd94c50",
-          "language": "zh-cn",
-          "set": "CN-TRAINING",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887435ST20-001.png",
-          "cardSet": "豪华训练套装",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST20-001~fr",
-          "uuid": "177cb9f7-b40a-5263-bd01-7fecd19770c4",
-          "versionId": "672aeae1-41c9-52b1-a6d8-17ca30e6b6c7",
-          "illustrationId": "e70d049a-5173-5fcb-9c90-d03cf9dd3daa",
-          "language": "fr",
-          "set": "ST20",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST20-001.webp",
-          "cardSet": "-JAUNE Charlotte Katakuri- [ST-20]",
-          "source": "bandai",
-          "twinOf": "ST20-001",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST20-001~ja",
@@ -127,6 +95,38 @@
             "cardmarketProductId": 802140
           },
           "artist": "Koushi Rokushiro"
+        },
+        {
+          "id": "ST20-001~fr",
+          "uuid": "177cb9f7-b40a-5263-bd01-7fecd19770c4",
+          "versionId": "672aeae1-41c9-52b1-a6d8-17ca30e6b6c7",
+          "illustrationId": "e70d049a-5173-5fcb-9c90-d03cf9dd3daa",
+          "language": "fr",
+          "set": "ST20",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST20-001.webp",
+          "cardSet": "-JAUNE Charlotte Katakuri- [ST-20]",
+          "source": "bandai",
+          "twinOf": "ST20-001",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Koushi Rokushiro"
+        },
+        {
+          "id": "ST20-001_c4119~zh-cn",
+          "uuid": "e91276c5-894f-5579-9fee-4562c8677a86",
+          "versionId": "f666e9ad-f789-5bdf-8a0c-72813bf7558a",
+          "illustrationId": "fe838070-0084-5b92-af14-eb64dfd94c50",
+          "language": "zh-cn",
+          "set": "CN-TRAINING",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887435ST20-001.png",
+          "cardSet": "豪华训练套装",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST20-001~ko",
@@ -153,8 +153,8 @@
         "en": "Charlotte Cracker",
         "ja": "シャーロット・クラッカー",
         "fr": "Charlotte Cracker",
-        "ko": "샬롯 크래커",
-        "zh-cn": "夏洛特·克力架"
+        "zh-cn": "夏洛特·克力架",
+        "ko": "샬롯 크래커"
       },
       "category": "Character",
       "cost": 4,
@@ -182,13 +182,13 @@
           "effect": "[Une fois par tour] Si ce Personnage est mis KO par un effet, vous pouvez placer dans votre Défausse 1 carte du dessus de votre Vie à la place.",
           "trigger": "[Déclenchement] Vous pouvez défausser 1 carte de votre main : Jouez cette carte."
         },
-        "ko": {
-          "effect": "【턴 1회】이 캐릭터가 효과로 KO 당할 경우, 대신 자신의 라이프 위에서 1장을 트래시에 놓을 수 있다.",
-          "trigger": "【트리거】자신의 패 1장을 버릴 수 있다: 이 카드를 등장시킨다."
-        },
         "zh-cn": {
           "effect": "【每回合1次】此角色因效果将要被KO的场合，可以改为将我方生命区最上方的1张卡牌放置到废弃区，使此角色不会被KO。",
           "trigger": "【触发】可以丢弃我方的1张手牌：此卡牌登场。"
+        },
+        "ko": {
+          "effect": "【턴 1회】이 캐릭터가 효과로 KO 당할 경우, 대신 자신의 라이프 위에서 1장을 트래시에 놓을 수 있다.",
+          "trigger": "【트리거】자신의 패 1장을 버릴 수 있다: 이 카드를 등장시킨다."
         }
       },
       "keywords": [
@@ -207,13 +207,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST20-002.png",
           "cardSet": "-Yellow Charlotte Katakuri- [ST-20]",
           "source": "bandai",
+          "artist": "Yamada Rokkaku.",
           "identifiers": {
-            "cardmarketProductId": 794678,
             "tcgplayerProductIds": [
               581062
-            ]
+            ],
+            "cardmarketProductId": 794678
           },
-          "artist": "Yamada Rokkaku.",
           "finishes": [
             "nonfoil"
           ],
@@ -222,38 +222,6 @@
             "match": "image-only-candidate",
             "distance": 0
           }
-        },
-        {
-          "id": "ST20-002_c4120~zh-cn",
-          "uuid": "36329d41-639d-501b-932b-800d314d448f",
-          "versionId": "f042f668-f931-5084-9fac-cee7b4195166",
-          "illustrationId": "185c78ef-352d-5717-97f2-61c664603c07",
-          "language": "zh-cn",
-          "set": "CN-TRAINING",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887436ST20-002.png",
-          "cardSet": "豪华训练套装",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST20-002~fr",
-          "uuid": "0d73a6a6-1cfd-53fd-80ca-1264f27b0aad",
-          "versionId": "92ea9b40-db61-5a2a-be6a-2b22c61aa34c",
-          "illustrationId": "dca803f5-18be-5c86-9825-17d4231e3e22",
-          "language": "fr",
-          "set": "ST20",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST20-002.webp",
-          "cardSet": "-JAUNE Charlotte Katakuri- [ST-20]",
-          "source": "bandai",
-          "twinOf": "ST20-002",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Yamada Rokkaku."
         },
         {
           "id": "ST20-002~ja",
@@ -275,6 +243,38 @@
             "cardmarketProductId": 802141
           },
           "artist": "Yamada Rokkaku."
+        },
+        {
+          "id": "ST20-002~fr",
+          "uuid": "0d73a6a6-1cfd-53fd-80ca-1264f27b0aad",
+          "versionId": "92ea9b40-db61-5a2a-be6a-2b22c61aa34c",
+          "illustrationId": "dca803f5-18be-5c86-9825-17d4231e3e22",
+          "language": "fr",
+          "set": "ST20",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST20-002.webp",
+          "cardSet": "-JAUNE Charlotte Katakuri- [ST-20]",
+          "source": "bandai",
+          "twinOf": "ST20-002",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Yamada Rokkaku."
+        },
+        {
+          "id": "ST20-002_c4120~zh-cn",
+          "uuid": "36329d41-639d-501b-932b-800d314d448f",
+          "versionId": "f042f668-f931-5084-9fac-cee7b4195166",
+          "illustrationId": "185c78ef-352d-5717-97f2-61c664603c07",
+          "language": "zh-cn",
+          "set": "CN-TRAINING",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887436ST20-002.png",
+          "cardSet": "豪华训练套装",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST20-002~ko",
@@ -301,8 +301,8 @@
         "en": "Charlotte Brulee",
         "ja": "シャーロット・ブリュレ",
         "fr": "Charlotte Brûlée",
-        "ko": "샬롯 브륄레",
-        "zh-cn": "夏洛特·布蕾"
+        "zh-cn": "夏洛特·布蕾",
+        "ko": "샬롯 브륄레"
       },
       "category": "Character",
       "cost": 3,
@@ -327,11 +327,11 @@
         "fr": {
           "trigger": "[Déclenchement] Regardez jusqu'à 1 carte du dessus de votre Vie ou de celle de votre adversaire et placez-la au-dessus ou au-dessous de la Vie. Puis, ajoutez cette carte à votre main."
         },
-        "ko": {
-          "trigger": "【트리거】자신 또는 상대의 라이프 위에서 1장까지를 보고, 라이프 맨 위나 아래로 되돌린다. 그 후, 이 카드를 패에 더한다."
-        },
         "zh-cn": {
           "trigger": "【触发】确认我方或对方生命区最上方的最多1张卡牌，将其放置到生命区最上方或最下方。之后，将此卡牌加入手牌。"
+        },
+        "ko": {
+          "trigger": "【트리거】자신 또는 상대의 라이프 위에서 1장까지를 보고, 라이프 맨 위나 아래로 되돌린다. 그 후, 이 카드를 패에 더한다."
         }
       },
       "keywords": [
@@ -349,13 +349,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST20-003.png",
           "cardSet": "-Yellow Charlotte Katakuri- [ST-20]",
           "source": "bandai",
+          "artist": "Nekobayashi",
           "identifiers": {
-            "cardmarketProductId": 794679,
             "tcgplayerProductIds": [
               581063
-            ]
+            ],
+            "cardmarketProductId": 794679
           },
-          "artist": "Nekobayashi",
           "finishes": [
             "nonfoil"
           ],
@@ -364,6 +364,179 @@
             "match": "image-only-candidate",
             "distance": 2
           }
+        },
+        {
+          "id": "ST20-003_p1",
+          "uuid": "21c06076-8eee-5b87-ac3a-48c2a1eb7f31",
+          "versionId": "fa108d94-95c2-5b4f-b797-4440fcc0b116",
+          "illustrationId": "29334b2d-af41-5080-8b9e-ce32b3e30c2f",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST20-003_p1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Nekobayashi",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656008
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Charlotte Brulee (Pirate Foil)",
+            "match": "image+name",
+            "distance": 3
+          },
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "artOf": "ST20-003",
+          "isReprint": true
+        },
+        {
+          "id": "ST20-003_r1",
+          "uuid": "8b799d00-f126-5492-a37b-dfbf39102013",
+          "versionId": "f1685971-a14b-56a8-aaae-e20f26cb0e22",
+          "illustrationId": "29334b2d-af41-5080-8b9e-ce32b3e30c2f",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST20-003_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Nekobayashi",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656007
+            ]
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "tcgplayer": {
+            "name": "Charlotte Brulee (Reprint)",
+            "match": "image+name",
+            "distance": 2
+          },
+          "treatments": [
+            "reprint"
+          ],
+          "artOf": "ST20-003",
+          "isReprint": true
+        },
+        {
+          "id": "ST20-003~ja",
+          "uuid": "9f33f98c-65ac-51e8-8125-5907c9f65033",
+          "versionId": "c40756fa-e900-59bd-9e9d-aacc7c4cbab5",
+          "illustrationId": "29334b2d-af41-5080-8b9e-ce32b3e30c2f",
+          "language": "ja",
+          "set": "ST20",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST20-003.png",
+          "cardSet": "スタートデッキ 黄 シャーロット・カタクリ【ST-20】",
+          "source": "bandai",
+          "twinOf": "ST20-003",
+          "finishes": [
+            "nonfoil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802142
+          },
+          "artist": "Nekobayashi"
+        },
+        {
+          "id": "ST20-003_p1~ja",
+          "uuid": "406e95bf-4c1c-5e4e-ac55-cb36c27bae83",
+          "versionId": "fa108d94-95c2-5b4f-b797-4440fcc0b116",
+          "illustrationId": "29334b2d-af41-5080-8b9e-ce32b3e30c2f",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST20-003_p1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST20-003_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Nekobayashi",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST20-003_r1~ja",
+          "uuid": "2eaf4269-b4f2-51e3-86d4-31d30c91ea17",
+          "versionId": "f1685971-a14b-56a8-aaae-e20f26cb0e22",
+          "illustrationId": "29334b2d-af41-5080-8b9e-ce32b3e30c2f",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST20-003_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST20-003_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Nekobayashi",
+          "isReprint": true
+        },
+        {
+          "id": "ST20-003~fr",
+          "uuid": "61a097d6-2e43-511c-bde6-12f02d1f95de",
+          "versionId": "c40756fa-e900-59bd-9e9d-aacc7c4cbab5",
+          "illustrationId": "29334b2d-af41-5080-8b9e-ce32b3e30c2f",
+          "language": "fr",
+          "set": "ST20",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST20-003.webp",
+          "cardSet": "-JAUNE Charlotte Katakuri- [ST-20]",
+          "source": "bandai",
+          "twinOf": "ST20-003",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Nekobayashi"
+        },
+        {
+          "id": "ST20-003_p1~fr",
+          "uuid": "f3a976a5-e662-52e7-9783-01f7e3ef059e",
+          "versionId": "fa108d94-95c2-5b4f-b797-4440fcc0b116",
+          "illustrationId": "29334b2d-af41-5080-8b9e-ce32b3e30c2f",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST20-003_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST20-003_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Nekobayashi",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST20-003_c4121~zh-cn",
@@ -408,179 +581,6 @@
           "isReprint": true
         },
         {
-          "id": "ST20-003_p1",
-          "uuid": "21c06076-8eee-5b87-ac3a-48c2a1eb7f31",
-          "versionId": "fa108d94-95c2-5b4f-b797-4440fcc0b116",
-          "illustrationId": "29334b2d-af41-5080-8b9e-ce32b3e30c2f",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST20-003_p1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "Nekobayashi",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656008
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Charlotte Brulee (Pirate Foil)",
-            "match": "image+name",
-            "distance": 3
-          },
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "artOf": "ST20-003"
-        },
-        {
-          "id": "ST20-003_p1~fr",
-          "uuid": "f3a976a5-e662-52e7-9783-01f7e3ef059e",
-          "versionId": "fa108d94-95c2-5b4f-b797-4440fcc0b116",
-          "illustrationId": "29334b2d-af41-5080-8b9e-ce32b3e30c2f",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST20-003_p1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST20-003_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Nekobayashi",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST20-003_p1~ja",
-          "uuid": "406e95bf-4c1c-5e4e-ac55-cb36c27bae83",
-          "versionId": "fa108d94-95c2-5b4f-b797-4440fcc0b116",
-          "illustrationId": "29334b2d-af41-5080-8b9e-ce32b3e30c2f",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST20-003_p1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST20-003_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Nekobayashi",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST20-003_r1",
-          "uuid": "8b799d00-f126-5492-a37b-dfbf39102013",
-          "versionId": "f1685971-a14b-56a8-aaae-e20f26cb0e22",
-          "illustrationId": "29334b2d-af41-5080-8b9e-ce32b3e30c2f",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST20-003_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "Nekobayashi",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656007
-            ]
-          },
-          "finishes": [
-            "nonfoil"
-          ],
-          "tcgplayer": {
-            "name": "Charlotte Brulee (Reprint)",
-            "match": "image+name",
-            "distance": 2
-          },
-          "treatments": [
-            "reprint"
-          ],
-          "artOf": "ST20-003"
-        },
-        {
-          "id": "ST20-003_r1~ja",
-          "uuid": "2eaf4269-b4f2-51e3-86d4-31d30c91ea17",
-          "versionId": "f1685971-a14b-56a8-aaae-e20f26cb0e22",
-          "illustrationId": "29334b2d-af41-5080-8b9e-ce32b3e30c2f",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST20-003_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST20-003_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Nekobayashi",
-          "isReprint": true
-        },
-        {
-          "id": "ST20-003~fr",
-          "uuid": "61a097d6-2e43-511c-bde6-12f02d1f95de",
-          "versionId": "c40756fa-e900-59bd-9e9d-aacc7c4cbab5",
-          "illustrationId": "29334b2d-af41-5080-8b9e-ce32b3e30c2f",
-          "language": "fr",
-          "set": "ST20",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST20-003.webp",
-          "cardSet": "-JAUNE Charlotte Katakuri- [ST-20]",
-          "source": "bandai",
-          "twinOf": "ST20-003",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Nekobayashi"
-        },
-        {
-          "id": "ST20-003~ja",
-          "uuid": "9f33f98c-65ac-51e8-8125-5907c9f65033",
-          "versionId": "c40756fa-e900-59bd-9e9d-aacc7c4cbab5",
-          "illustrationId": "29334b2d-af41-5080-8b9e-ce32b3e30c2f",
-          "language": "ja",
-          "set": "ST20",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST20-003.png",
-          "cardSet": "スタートデッキ 黄 シャーロット・カタクリ【ST-20】",
-          "source": "bandai",
-          "twinOf": "ST20-003",
-          "finishes": [
-            "nonfoil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 802142
-          },
-          "artist": "Nekobayashi"
-        },
-        {
           "id": "ST20-003~ko",
           "uuid": "524ca721-b1a7-5493-a1ae-b55a9d7bc869",
           "versionId": "3e6d15b1-015f-5ffd-aa5c-a7c678f1dd1e",
@@ -605,8 +605,8 @@
         "en": "Charlotte Pudding",
         "ja": "シャーロット・プリン",
         "fr": "Charlotte Pudding",
-        "ko": "샬롯 푸딩",
-        "zh-cn": "夏洛特·布玲"
+        "zh-cn": "夏洛特·布玲",
+        "ko": "샬롯 푸딩"
       },
       "category": "Character",
       "cost": 3,
@@ -634,13 +634,13 @@
           "effect": "[Jouée] Vous pouvez ajouter à votre main 1 carte du dessus de votre Vie : Redressez jusqu'à 1 de vos Personnages de type {Équipage de Big Mom} ayant un coût de 3 ou moins.",
           "trigger": "[Déclenchement] Épuisez jusqu'à 1 Personnage adverse ayant un coût de 3 ou moins."
         },
-        "ko": {
-          "effect": "【등장 시】자신의 라이프 위에서 1장을 패에 더할 수 있다: 자신의 코스트 3 이하인 《빅 맘 해적단》 특징을 가진 캐릭터를 1장까지 액티브로 한다.",
-          "trigger": "【트리거】상대의 코스트 3 이하인 캐릭터를 1장까지 레스트로 한다."
-        },
         "zh-cn": {
           "effect": "【登场时】可以将我方生命区最上方的1张卡牌加入手牌：将我方最多1张费用不高于3且拥有《大妈海盗团》特征的角色转为活跃状态。",
           "trigger": "【触发】将对方最多1张费用不高于3的角色转为休息状态。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 라이프 위에서 1장을 패에 더할 수 있다: 자신의 코스트 3 이하인 《빅 맘 해적단》 특징을 가진 캐릭터를 1장까지 액티브로 한다.",
+          "trigger": "【트리거】상대의 코스트 3 이하인 캐릭터를 1장까지 레스트로 한다."
         }
       },
       "keywords": [
@@ -659,13 +659,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST20-004.png",
           "cardSet": "-Yellow Charlotte Katakuri- [ST-20]",
           "source": "bandai",
+          "artist": "Koushi Rokushiro",
           "identifiers": {
-            "cardmarketProductId": 794680,
             "tcgplayerProductIds": [
               581064
-            ]
+            ],
+            "cardmarketProductId": 794680
           },
-          "artist": "Koushi Rokushiro",
           "finishes": [
             "nonfoil"
           ],
@@ -674,38 +674,6 @@
             "match": "image-only-candidate",
             "distance": 2
           }
-        },
-        {
-          "id": "ST20-004_c4122~zh-cn",
-          "uuid": "cae0f74a-5b07-525c-a197-ebf59a0e296e",
-          "versionId": "e21a365d-b57f-5ac8-9d07-8db8c37ca646",
-          "illustrationId": "47f362ae-3e74-5cb9-b218-99bbc229be09",
-          "language": "zh-cn",
-          "set": "CN-TRAINING",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887439ST20-004.png",
-          "cardSet": "豪华训练套装",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST20-004~fr",
-          "uuid": "42799e70-c09e-5b20-889b-ed4692b36bc6",
-          "versionId": "65fe006c-a389-512c-ae53-5b800bf90e87",
-          "illustrationId": "0a5858d4-1f15-582c-9f95-0d5ca3b30f44",
-          "language": "fr",
-          "set": "ST20",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST20-004.webp",
-          "cardSet": "-JAUNE Charlotte Katakuri- [ST-20]",
-          "source": "bandai",
-          "twinOf": "ST20-004",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Koushi Rokushiro"
         },
         {
           "id": "ST20-004~ja",
@@ -727,6 +695,38 @@
             "cardmarketProductId": 802143
           },
           "artist": "Koushi Rokushiro"
+        },
+        {
+          "id": "ST20-004~fr",
+          "uuid": "42799e70-c09e-5b20-889b-ed4692b36bc6",
+          "versionId": "65fe006c-a389-512c-ae53-5b800bf90e87",
+          "illustrationId": "0a5858d4-1f15-582c-9f95-0d5ca3b30f44",
+          "language": "fr",
+          "set": "ST20",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST20-004.webp",
+          "cardSet": "-JAUNE Charlotte Katakuri- [ST-20]",
+          "source": "bandai",
+          "twinOf": "ST20-004",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Koushi Rokushiro"
+        },
+        {
+          "id": "ST20-004_c4122~zh-cn",
+          "uuid": "cae0f74a-5b07-525c-a197-ebf59a0e296e",
+          "versionId": "e21a365d-b57f-5ac8-9d07-8db8c37ca646",
+          "illustrationId": "47f362ae-3e74-5cb9-b218-99bbc229be09",
+          "language": "zh-cn",
+          "set": "CN-TRAINING",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887439ST20-004.png",
+          "cardSet": "豪华训练套装",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST20-004~ko",
@@ -753,8 +753,8 @@
         "en": "Charlotte Linlin",
         "ja": "シャーロット・リンリン",
         "fr": "Charlotte Linlin",
-        "ko": "샬롯 링링",
-        "zh-cn": "夏洛特·玲玲"
+        "zh-cn": "夏洛特·玲玲",
+        "ko": "샬롯 링링"
       },
       "category": "Character",
       "cost": 6,
@@ -779,11 +779,11 @@
         "fr": {
           "effect": "[Jouée] Vous pouvez défausser 1 carte de votre main : Votre adversaire effectue l'un des choix suivants :\n• Votre adversaire défausse 2 cartes de sa main.\n• Votre adversaire place dans sa Défausse 1 carte du dessus de sa Vie."
         },
-        "ko": {
-          "effect": "【등장 시】자신의 패 1장을 버릴 수 있다: 상대는 아래에서 하나를 선택한다.\n・상대는 자신의 패 2장을 버린다.\n・상대의 라이프 위에서 1장을 트래시로 보낸다."
-        },
         "zh-cn": {
           "effect": "【登场时】可以丢弃我方的1张手牌：对方选择以下的1项。\n・对方丢弃其2张手牌。\n・将对方生命区最上方的1张卡牌放置到废弃区。"
+        },
+        "ko": {
+          "effect": "【등장 시】자신의 패 1장을 버릴 수 있다: 상대는 아래에서 하나를 선택한다.\n・상대는 자신의 패 2장을 버린다.\n・상대의 라이프 위에서 1장을 트래시로 보낸다."
         }
       },
       "keywords": [
@@ -801,13 +801,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST20-005.png",
           "cardSet": "-Yellow Charlotte Katakuri- [ST-20]",
           "source": "bandai",
+          "artist": "Misa Matoki",
           "identifiers": {
-            "cardmarketProductId": 794681,
             "tcgplayerProductIds": [
               581065
-            ]
+            ],
+            "cardmarketProductId": 794681
           },
-          "artist": "Misa Matoki",
           "finishes": [
             "foil"
           ],
@@ -816,115 +816,6 @@
             "match": "image-only-candidate",
             "distance": 2
           }
-        },
-        {
-          "id": "ST20-005_c4123~zh-cn",
-          "uuid": "b51af470-4bc8-50aa-a0c0-9135ec9a09e1",
-          "versionId": "aef910d9-b9fd-58d9-ba62-d819574d62fc",
-          "illustrationId": "318d31a4-5e16-5cd2-8395-82cd884e840a",
-          "language": "zh-cn",
-          "set": "CN-TRAINING",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887439ST20-005.png",
-          "cardSet": "豪华训练套装",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST20-005_c7030~zh-cn",
-          "uuid": "fc357317-12ff-514c-8a45-1ca451d77acf",
-          "versionId": "5fd85aad-33e4-5a19-b221-a05c7bd46a79",
-          "illustrationId": "95f81401-3103-5f50-8a71-6f9df02c2961",
-          "language": "zh-cn",
-          "set": "P",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/e5da3438cb67431692b5e45a2f3b0626.png",
-          "cardSet": "宣传卡",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST20-005_p1~fr",
-          "uuid": "982568d0-3249-5f1f-af13-98f675128e00",
-          "versionId": "14e595b4-cb58-5237-9c24-f27881283c5a",
-          "illustrationId": "e0d7a951-9b76-51c0-a80e-9a67b94ab2dc",
-          "language": "fr",
-          "set": "P",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST20-005_p1.webp",
-          "cardSet": "Promo Pack Vol.0",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST20-005_p2~fr",
-          "uuid": "409254bd-d3e6-5d94-a91d-73367189447b",
-          "versionId": "3716d0de-013d-5a9d-bf82-82fc9d71f987",
-          "illustrationId": "fef4e335-46fc-53bd-a67e-aa6cbcf0eacb",
-          "language": "fr",
-          "set": "P",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST20-005_p2.webp",
-          "cardSet": "Promo Pack Vol.0",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST20-005~fr",
-          "uuid": "108dccb7-15af-537d-9e06-b142fc002d7f",
-          "versionId": "dc11db4e-c85c-57b7-a0b6-d6afdf4ba427",
-          "illustrationId": "34f5786d-d361-5ef1-a9fb-6beeef03d9fc",
-          "language": "fr",
-          "set": "ST20",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST20-005.webp",
-          "cardSet": "-JAUNE Charlotte Katakuri- [ST-20]",
-          "source": "bandai",
-          "twinOf": "ST20-005",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Misa Matoki"
-        },
-        {
-          "id": "ST20-005~ja",
-          "uuid": "c18a378f-d8dc-598f-9bc4-b3717a4e15a9",
-          "versionId": "dc11db4e-c85c-57b7-a0b6-d6afdf4ba427",
-          "illustrationId": "34f5786d-d361-5ef1-a9fb-6beeef03d9fc",
-          "language": "ja",
-          "set": "ST20",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST20-005.png",
-          "cardSet": "スタートデッキ 黄 シャーロット・カタクリ【ST-20】",
-          "source": "bandai",
-          "twinOf": "ST20-005",
-          "finishes": [
-            "foil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 802144
-          },
-          "artist": "Misa Matoki"
-        },
-        {
-          "id": "ST20-005~ko",
-          "uuid": "41d29171-0904-5fd4-96be-c09095a09dd2",
-          "versionId": "535c764a-f9f4-51be-80ad-23807b6dde87",
-          "illustrationId": "1f7c4513-51c4-5659-b63d-ef49f81bde69",
-          "language": "ko",
-          "set": "P",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_103341_3b2a9517c8",
-          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
-          "source": "bandai",
-          "isReprint": true
         },
         {
           "id": "ST20-005~tcg714355",
@@ -958,8 +849,117 @@
               "category": "retail"
             }
           ],
-          "block": "3",
           "stamp": "4th Anniversary",
+          "isReprint": true,
+          "block": "3"
+        },
+        {
+          "id": "ST20-005~ja",
+          "uuid": "c18a378f-d8dc-598f-9bc4-b3717a4e15a9",
+          "versionId": "dc11db4e-c85c-57b7-a0b6-d6afdf4ba427",
+          "illustrationId": "34f5786d-d361-5ef1-a9fb-6beeef03d9fc",
+          "language": "ja",
+          "set": "ST20",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST20-005.png",
+          "cardSet": "スタートデッキ 黄 シャーロット・カタクリ【ST-20】",
+          "source": "bandai",
+          "twinOf": "ST20-005",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802144
+          },
+          "artist": "Misa Matoki"
+        },
+        {
+          "id": "ST20-005~fr",
+          "uuid": "108dccb7-15af-537d-9e06-b142fc002d7f",
+          "versionId": "dc11db4e-c85c-57b7-a0b6-d6afdf4ba427",
+          "illustrationId": "34f5786d-d361-5ef1-a9fb-6beeef03d9fc",
+          "language": "fr",
+          "set": "ST20",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST20-005.webp",
+          "cardSet": "-JAUNE Charlotte Katakuri- [ST-20]",
+          "source": "bandai",
+          "twinOf": "ST20-005",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Misa Matoki"
+        },
+        {
+          "id": "ST20-005_p1~fr",
+          "uuid": "982568d0-3249-5f1f-af13-98f675128e00",
+          "versionId": "14e595b4-cb58-5237-9c24-f27881283c5a",
+          "illustrationId": "e0d7a951-9b76-51c0-a80e-9a67b94ab2dc",
+          "language": "fr",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST20-005_p1.webp",
+          "cardSet": "Promo Pack Vol.0",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST20-005_p2~fr",
+          "uuid": "409254bd-d3e6-5d94-a91d-73367189447b",
+          "versionId": "3716d0de-013d-5a9d-bf82-82fc9d71f987",
+          "illustrationId": "fef4e335-46fc-53bd-a67e-aa6cbcf0eacb",
+          "language": "fr",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST20-005_p2.webp",
+          "cardSet": "Promo Pack Vol.0",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST20-005_c4123~zh-cn",
+          "uuid": "b51af470-4bc8-50aa-a0c0-9135ec9a09e1",
+          "versionId": "aef910d9-b9fd-58d9-ba62-d819574d62fc",
+          "illustrationId": "318d31a4-5e16-5cd2-8395-82cd884e840a",
+          "language": "zh-cn",
+          "set": "CN-TRAINING",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887439ST20-005.png",
+          "cardSet": "豪华训练套装",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST20-005_c7030~zh-cn",
+          "uuid": "fc357317-12ff-514c-8a45-1ca451d77acf",
+          "versionId": "5fd85aad-33e4-5a19-b221-a05c7bd46a79",
+          "illustrationId": "95f81401-3103-5f50-8a71-6f9df02c2961",
+          "language": "zh-cn",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/e5da3438cb67431692b5e45a2f3b0626.png",
+          "cardSet": "宣传卡",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST20-005~ko",
+          "uuid": "41d29171-0904-5fd4-96be-c09095a09dd2",
+          "versionId": "535c764a-f9f4-51be-80ad-23807b6dde87",
+          "illustrationId": "1f7c4513-51c4-5659-b63d-ef49f81bde69",
+          "language": "ko",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_103341_3b2a9517c8",
+          "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
+          "source": "bandai",
           "isReprint": true
         }
       ]

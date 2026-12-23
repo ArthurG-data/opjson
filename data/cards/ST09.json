@@ -8,8 +8,8 @@
       "names": {
         "en": "Yamato",
         "ja": "ヤマト",
-        "ko": "야마토",
-        "zh-cn": "大和"
+        "zh-cn": "大和",
+        "ko": "야마토"
       },
       "category": "Leader",
       "power": 5000,
@@ -30,11 +30,11 @@
         "ja": {
           "effect": "【ドン!!×1】【相手のターン中】自分のライフが2枚以下の場合、このリーダーはパワー+1000。"
         },
-        "ko": {
-          "effect": "【두웅!!×1】【상대의 턴 동안】자신의 라이프가 2장 이하인 경우, 이 리더의 파워 +1000."
-        },
         "zh-cn": {
           "effect": "【咚!!×1】【对方的回合中】我方生命卡牌不多于2张的场合，此领袖的力量+1000。"
+        },
+        "ko": {
+          "effect": "【두웅!!×1】【상대의 턴 동안】자신의 라이프가 2장 이하인 경우, 이 리더의 파워 +1000."
         }
       },
       "keywords": [
@@ -53,13 +53,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-001.png",
           "cardSet": "-Yamato-[ST-09]",
           "source": "bandai",
+          "artist": "NIJIMAARC",
           "identifiers": {
-            "cardmarketProductId": 727587,
             "tcgplayerProductIds": [
               503523
-            ]
+            ],
+            "cardmarketProductId": 727587
           },
-          "artist": "NIJIMAARC",
           "finishes": [
             "foil"
           ],
@@ -68,24 +68,6 @@
             "match": "image-only-candidate",
             "distance": 6
           }
-        },
-        {
-          "id": "ST09-001_c2372~zh-cn",
-          "uuid": "0940b8aa-75ff-5a1f-9353-d25819f9f1af",
-          "versionId": "5e18595d-357c-5f58-9ea2-26d65a61150b",
-          "illustrationId": "d18a5b36-b57d-50a8-b182-6f9b9c4fc9b8",
-          "language": "zh-cn",
-          "set": "ST09",
-          "rarity": "L",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656219ST09-001.png",
-          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
-          "source": "bandai",
-          "twinOf": "ST09-001",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "NIJIMAARC"
         },
         {
           "id": "ST09-001~ja",
@@ -106,6 +88,24 @@
           "identifiers": {
             "cardmarketProductId": 835370
           },
+          "artist": "NIJIMAARC"
+        },
+        {
+          "id": "ST09-001_c2372~zh-cn",
+          "uuid": "0940b8aa-75ff-5a1f-9353-d25819f9f1af",
+          "versionId": "5e18595d-357c-5f58-9ea2-26d65a61150b",
+          "illustrationId": "d18a5b36-b57d-50a8-b182-6f9b9c4fc9b8",
+          "language": "zh-cn",
+          "set": "ST09",
+          "rarity": "L",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656219ST09-001.png",
+          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
+          "source": "bandai",
+          "twinOf": "ST09-001",
+          "finishes": [
+            "foil"
+          ],
           "artist": "NIJIMAARC"
         },
         {
@@ -136,8 +136,8 @@
       "names": {
         "en": "Uzuki Tempura",
         "ja": "雨月天ぷら",
-        "ko": "우즈키 텐푸라",
-        "zh-cn": "雨月天妇罗"
+        "zh-cn": "雨月天妇罗",
+        "ko": "우즈키 텐푸라"
       },
       "category": "Character",
       "cost": 4,
@@ -159,11 +159,11 @@
         "ja": {
           "trigger": "【トリガー】相手のコスト2以下のキャラ1枚までを、レストにし、このカードを手札に加える。"
         },
-        "ko": {
-          "effect": "【트리거】 상대의 코스트 2 이하인 캐릭터를 1장까지 레스트로 하고, 이 카드를 패에 더한다."
-        },
         "zh-cn": {
           "trigger": "【触发】将对方最多1张费用不高于2的角色转为休息状态，并将此卡牌加入手牌。"
+        },
+        "ko": {
+          "effect": "【트리거】 상대의 코스트 2 이하인 캐릭터를 1장까지 레스트로 하고, 이 카드를 패에 더한다."
         }
       },
       "keywords": [
@@ -181,13 +181,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-002.png",
           "cardSet": "-Yamato-[ST-09]",
           "source": "bandai",
+          "artist": "Studio Vigor Co. Ltd",
           "identifiers": {
-            "cardmarketProductId": 727588,
             "tcgplayerProductIds": [
               504457
-            ]
+            ],
+            "cardmarketProductId": 727588
           },
-          "artist": "Studio Vigor Co. Ltd",
           "finishes": [
             "nonfoil"
           ],
@@ -196,24 +196,6 @@
             "match": "image-only-candidate",
             "distance": 8
           }
-        },
-        {
-          "id": "ST09-002_c2373~zh-cn",
-          "uuid": "b9a43cc0-98ba-5898-9cab-8f38bb1f6bba",
-          "versionId": "30127fcb-c353-5486-b0c1-2d6df0ef37b0",
-          "illustrationId": "c3a2dad1-5471-5617-b465-b403dba17913",
-          "language": "zh-cn",
-          "set": "ST09",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656220ST09-002.png",
-          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
-          "source": "bandai",
-          "twinOf": "ST09-002",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Studio Vigor Co. Ltd"
         },
         {
           "id": "ST09-002~ja",
@@ -234,6 +216,24 @@
           "identifiers": {
             "cardmarketProductId": 835371
           },
+          "artist": "Studio Vigor Co. Ltd"
+        },
+        {
+          "id": "ST09-002_c2373~zh-cn",
+          "uuid": "b9a43cc0-98ba-5898-9cab-8f38bb1f6bba",
+          "versionId": "30127fcb-c353-5486-b0c1-2d6df0ef37b0",
+          "illustrationId": "c3a2dad1-5471-5617-b465-b403dba17913",
+          "language": "zh-cn",
+          "set": "ST09",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656220ST09-002.png",
+          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
+          "source": "bandai",
+          "twinOf": "ST09-002",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "Studio Vigor Co. Ltd"
         },
         {
@@ -264,8 +264,8 @@
       "names": {
         "en": "Ulti",
         "ja": "うるティ",
-        "ko": "울티",
-        "zh-cn": "润媞"
+        "zh-cn": "润媞",
+        "ko": "울티"
       },
       "category": "Character",
       "cost": 4,
@@ -292,13 +292,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-003.png",
           "cardSet": "-Yamato-[ST-09]",
           "source": "bandai",
+          "artist": "Sunohara",
           "identifiers": {
-            "cardmarketProductId": 727589,
             "tcgplayerProductIds": [
               504464
-            ]
+            ],
+            "cardmarketProductId": 727589
           },
-          "artist": "Sunohara",
           "finishes": [
             "nonfoil"
           ],
@@ -307,24 +307,6 @@
             "match": "image-only-candidate",
             "distance": 12
           }
-        },
-        {
-          "id": "ST09-003_c2374~zh-cn",
-          "uuid": "45384602-bda3-53e3-b774-5d8566360dad",
-          "versionId": "794c7c3c-f9ed-5eb9-91b6-a11ea4773979",
-          "illustrationId": "88941c2c-f4ac-5239-a451-722285047ad0",
-          "language": "zh-cn",
-          "set": "ST09",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656221ST09-003.png",
-          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
-          "source": "bandai",
-          "twinOf": "ST09-003",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Sunohara"
         },
         {
           "id": "ST09-003~ja",
@@ -345,6 +327,24 @@
           "identifiers": {
             "cardmarketProductId": 835372
           },
+          "artist": "Sunohara"
+        },
+        {
+          "id": "ST09-003_c2374~zh-cn",
+          "uuid": "45384602-bda3-53e3-b774-5d8566360dad",
+          "versionId": "794c7c3c-f9ed-5eb9-91b6-a11ea4773979",
+          "illustrationId": "88941c2c-f4ac-5239-a451-722285047ad0",
+          "language": "zh-cn",
+          "set": "ST09",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656221ST09-003.png",
+          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
+          "source": "bandai",
+          "twinOf": "ST09-003",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "Sunohara"
         },
         {
@@ -375,8 +375,8 @@
       "names": {
         "en": "Kaido",
         "ja": "カイドウ",
-        "ko": "카이도",
-        "zh-cn": "盖德"
+        "zh-cn": "盖德",
+        "ko": "카이도"
       },
       "category": "Character",
       "cost": 4,
@@ -399,11 +399,11 @@
         "ja": {
           "effect": "【ドン!!×1】自分のライフが2枚以下の場合、このキャラはバトルでKOされない。"
         },
-        "ko": {
-          "effect": "【두웅!!×1】자신의 라이프가 2장 이하인 경우, 이 캐릭터는 배틀에서는 KO당하지 않는다."
-        },
         "zh-cn": {
           "effect": "【咚!!×1】我方生命卡牌不多于2张的场合，此角色在战斗中不会被KO。"
+        },
+        "ko": {
+          "effect": "【두웅!!×1】자신의 라이프가 2장 이하인 경우, 이 캐릭터는 배틀에서는 KO당하지 않는다."
         }
       },
       "keywords": [
@@ -421,13 +421,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-004.png",
           "cardSet": "-Yamato-[ST-09]",
           "source": "bandai",
+          "artist": "Ryuda",
           "identifiers": {
-            "cardmarketProductId": 727590,
             "tcgplayerProductIds": [
               504465
-            ]
+            ],
+            "cardmarketProductId": 727590
           },
-          "artist": "Ryuda",
           "finishes": [
             "nonfoil"
           ],
@@ -436,24 +436,6 @@
             "match": "image-only-candidate",
             "distance": 8
           }
-        },
-        {
-          "id": "ST09-004_c2375~zh-cn",
-          "uuid": "0ca87374-5c51-5f02-a1f8-3b2596c26785",
-          "versionId": "59ef82d8-a663-5faf-af08-8da99126ff4e",
-          "illustrationId": "f4b7748f-4abf-5590-b0f6-45072325be60",
-          "language": "zh-cn",
-          "set": "ST09",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656222ST09-004.png",
-          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
-          "source": "bandai",
-          "twinOf": "ST09-004",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Ryuda"
         },
         {
           "id": "ST09-004~ja",
@@ -474,6 +456,24 @@
           "identifiers": {
             "cardmarketProductId": 835373
           },
+          "artist": "Ryuda"
+        },
+        {
+          "id": "ST09-004_c2375~zh-cn",
+          "uuid": "0ca87374-5c51-5f02-a1f8-3b2596c26785",
+          "versionId": "59ef82d8-a663-5faf-af08-8da99126ff4e",
+          "illustrationId": "f4b7748f-4abf-5590-b0f6-45072325be60",
+          "language": "zh-cn",
+          "set": "ST09",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656222ST09-004.png",
+          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
+          "source": "bandai",
+          "twinOf": "ST09-004",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "Ryuda"
         },
         {
@@ -504,8 +504,8 @@
       "names": {
         "en": "Kouzuki Oden",
         "ja": "光月おでん",
-        "ko": "코즈키 오뎅",
-        "zh-cn": "光月御殿"
+        "zh-cn": "光月御殿",
+        "ko": "코즈키 오뎅"
       },
       "category": "Character",
       "cost": 7,
@@ -527,11 +527,11 @@
         "ja": {
           "effect": "【ドン!!×1】このキャラは【ダブルアタック】を得る。\n(このカードが与えるダメージは2になる)\n【KO時】自分の手札2枚を捨てることができる：自分のデッキの上から1枚までを、ライフの上に加える。"
         },
-        "ko": {
-          "effect": "【두웅!!×1】이 캐릭터는 【더블 어택】을 얻는다.\n(이 카드가 주는 대미지는 2가 된다)\n【KO 시】자신의 패 2장을 버릴 수 있다: 자신의 덱 위에서 1장까지를 라이프 맨 위에 더한다."
-        },
         "zh-cn": {
           "effect": "【咚!!×1】此角色获得【双重攻击】效果。\n（此卡牌给予的伤害变为2）\n【KO时】可以丢弃我方的2张手牌：将我方卡组最上方的最多1张卡牌加入生命区最上方。"
+        },
+        "ko": {
+          "effect": "【두웅!!×1】이 캐릭터는 【더블 어택】을 얻는다.\n(이 카드가 주는 대미지는 2가 된다)\n【KO 시】자신의 패 2장을 버릴 수 있다: 자신의 덱 위에서 1장까지를 라이프 맨 위에 더한다."
         }
       },
       "keywords": [
@@ -551,13 +551,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-005.png",
           "cardSet": "-Yamato-[ST-09]",
           "source": "bandai",
+          "artist": "Makitoshi",
           "identifiers": {
-            "cardmarketProductId": 727591,
             "tcgplayerProductIds": [
               503654
-            ]
+            ],
+            "cardmarketProductId": 727591
           },
-          "artist": "Makitoshi",
           "finishes": [
             "foil"
           ],
@@ -566,24 +566,6 @@
             "match": "image-only-candidate",
             "distance": 3
           }
-        },
-        {
-          "id": "ST09-005_c2376~zh-cn",
-          "uuid": "6a1dd12a-dfe8-503d-96b7-fa463d96cfb4",
-          "versionId": "25fb51ee-1239-5d4f-8a8f-d32483249ce5",
-          "illustrationId": "f5d64128-0587-5e0b-8cf9-8c6cf210cf3e",
-          "language": "zh-cn",
-          "set": "ST09",
-          "rarity": "SR",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656222ST09-005.png",
-          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
-          "source": "bandai",
-          "twinOf": "ST09-005",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Makitoshi"
         },
         {
           "id": "ST09-005~ja",
@@ -604,6 +586,24 @@
           "identifiers": {
             "cardmarketProductId": 835374
           },
+          "artist": "Makitoshi"
+        },
+        {
+          "id": "ST09-005_c2376~zh-cn",
+          "uuid": "6a1dd12a-dfe8-503d-96b7-fa463d96cfb4",
+          "versionId": "25fb51ee-1239-5d4f-8a8f-d32483249ce5",
+          "illustrationId": "f5d64128-0587-5e0b-8cf9-8c6cf210cf3e",
+          "language": "zh-cn",
+          "set": "ST09",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656222ST09-005.png",
+          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
+          "source": "bandai",
+          "twinOf": "ST09-005",
+          "finishes": [
+            "foil"
+          ],
           "artist": "Makitoshi"
         },
         {
@@ -634,8 +634,8 @@
       "names": {
         "en": "Kouzuki Momonosuke",
         "ja": "光月モモの助",
-        "ko": "코즈키 모모노스케",
-        "zh-cn": "光月桃之助"
+        "zh-cn": "光月桃之助",
+        "ko": "코즈키 모모노스케"
       },
       "category": "Character",
       "cost": 2,
@@ -663,13 +663,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-006.png",
           "cardSet": "-Yamato-[ST-09]",
           "source": "bandai",
+          "artist": "KISUKE",
           "identifiers": {
-            "cardmarketProductId": 727592,
             "tcgplayerProductIds": [
               504456
-            ]
+            ],
+            "cardmarketProductId": 727592
           },
-          "artist": "KISUKE",
           "finishes": [
             "nonfoil"
           ],
@@ -678,24 +678,6 @@
             "match": "image-only-candidate",
             "distance": 3
           }
-        },
-        {
-          "id": "ST09-006_c2377~zh-cn",
-          "uuid": "875b47d4-425c-56d2-a0db-c73d78459032",
-          "versionId": "e99aaf48-1793-593f-a1ff-e2442c7566a8",
-          "illustrationId": "e8705465-6dbf-5c94-8212-af4dc6967e41",
-          "language": "zh-cn",
-          "set": "ST09",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656223ST09-006.png",
-          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
-          "source": "bandai",
-          "twinOf": "ST09-006",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "KISUKE"
         },
         {
           "id": "ST09-006~ja",
@@ -716,6 +698,24 @@
           "identifiers": {
             "cardmarketProductId": 835375
           },
+          "artist": "KISUKE"
+        },
+        {
+          "id": "ST09-006_c2377~zh-cn",
+          "uuid": "875b47d4-425c-56d2-a0db-c73d78459032",
+          "versionId": "e99aaf48-1793-593f-a1ff-e2442c7566a8",
+          "illustrationId": "e8705465-6dbf-5c94-8212-af4dc6967e41",
+          "language": "zh-cn",
+          "set": "ST09",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656223ST09-006.png",
+          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
+          "source": "bandai",
+          "twinOf": "ST09-006",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "KISUKE"
         },
         {
@@ -746,8 +746,8 @@
       "names": {
         "en": "Shinobu",
         "ja": "しのぶ",
-        "ko": "시노부",
-        "zh-cn": "阿忍"
+        "zh-cn": "阿忍",
+        "ko": "시노부"
       },
       "category": "Character",
       "cost": 3,
@@ -768,11 +768,11 @@
         "ja": {
           "effect": "【ブロッカー】(相手のアタックの後、このカードをレストにし、アタックの対象をこのカードにできる)\n【ブロック時】自分のライフの上か下から1枚を手札に加えることができる：このキャラは、このバトル中、パワー+4000。"
         },
-        "ko": {
-          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【블록 시】자신의 라이프 위나 아래에서 1장을 패에 더할 수 있다: 이번 배틀 동안, 이 캐릭터의 파워 +4000."
-        },
         "zh-cn": {
           "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【阻挡时】可以将我方生命区最上方或最下方的1张卡牌加入手牌：本次战斗中，此角色的力量+4000。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【블록 시】자신의 라이프 위나 아래에서 1장을 패에 더할 수 있다: 이번 배틀 동안, 이 캐릭터의 파워 +4000."
         }
       },
       "keywords": [
@@ -791,13 +791,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-007.png",
           "cardSet": "-Yamato-[ST-09]",
           "source": "bandai",
+          "artist": "Sunohara",
           "identifiers": {
-            "cardmarketProductId": 727593,
             "tcgplayerProductIds": [
               504459
-            ]
+            ],
+            "cardmarketProductId": 727593
           },
-          "artist": "Sunohara",
           "finishes": [
             "nonfoil"
           ],
@@ -806,24 +806,6 @@
             "match": "image-only-candidate",
             "distance": 6
           }
-        },
-        {
-          "id": "ST09-007_c2378~zh-cn",
-          "uuid": "d621f80b-fbf3-5304-a969-2ccb57d78abf",
-          "versionId": "1794aca3-ebef-541f-a19e-09f95f0f74bd",
-          "illustrationId": "18cf45d1-ce7f-5740-8b21-e052861081dc",
-          "language": "zh-cn",
-          "set": "ST09",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656223ST09-007.png",
-          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
-          "source": "bandai",
-          "twinOf": "ST09-007",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Sunohara"
         },
         {
           "id": "ST09-007~ja",
@@ -844,6 +826,24 @@
           "identifiers": {
             "cardmarketProductId": 835376
           },
+          "artist": "Sunohara"
+        },
+        {
+          "id": "ST09-007_c2378~zh-cn",
+          "uuid": "d621f80b-fbf3-5304-a969-2ccb57d78abf",
+          "versionId": "1794aca3-ebef-541f-a19e-09f95f0f74bd",
+          "illustrationId": "18cf45d1-ce7f-5740-8b21-e052861081dc",
+          "language": "zh-cn",
+          "set": "ST09",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656223ST09-007.png",
+          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
+          "source": "bandai",
+          "twinOf": "ST09-007",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "Sunohara"
         },
         {
@@ -874,8 +874,8 @@
       "names": {
         "en": "Shimotsuki Ushimaru",
         "ja": "霜月牛マル",
-        "ko": "시모츠키 우시마루",
-        "zh-cn": "霜月牛丸"
+        "zh-cn": "霜月牛丸",
+        "ko": "시모츠키 우시마루"
       },
       "category": "Character",
       "cost": 5,
@@ -896,11 +896,11 @@
         "ja": {
           "effect": "【ドン!!×1】【アタック時】自分のライフの上か下から1枚を手札に加えることができる：自分の手札からコスト4以下の黄の特徴《ワノ国》を持つキャラカード1枚までを、登場させる。"
         },
-        "ko": {
-          "effect": "【두웅!!×1】【어택 시】자신의 라이프 위나 아래에서 1장을 패에 더할 수 있다: 자신의 패에서 코스트 4 이하이고 황색인 《와노쿠니》 특징을 가진 캐릭터 카드를 1장까지 등장시킨다."
-        },
         "zh-cn": {
           "effect": "【咚!!×1】【攻击时】可以将我方生命区最上方或最下方的1张卡牌加入手牌：将我方手牌中最多1张费用不高于4且拥有《和之国》特征的黄色角色卡牌登场。"
+        },
+        "ko": {
+          "effect": "【두웅!!×1】【어택 시】자신의 라이프 위나 아래에서 1장을 패에 더할 수 있다: 자신의 패에서 코스트 4 이하이고 황색인 《와노쿠니》 특징을 가진 캐릭터 카드를 1장까지 등장시킨다."
         }
       },
       "keywords": [
@@ -919,13 +919,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-008.png",
           "cardSet": "-Yamato-[ST-09]",
           "source": "bandai",
+          "artist": "Studio Vigor Co. Ltd",
           "identifiers": {
-            "cardmarketProductId": 727594,
             "tcgplayerProductIds": [
               504455
-            ]
+            ],
+            "cardmarketProductId": 727594
           },
-          "artist": "Studio Vigor Co. Ltd",
           "finishes": [
             "nonfoil"
           ],
@@ -934,24 +934,6 @@
             "match": "image-only-candidate",
             "distance": 14
           }
-        },
-        {
-          "id": "ST09-008_c2379~zh-cn",
-          "uuid": "149f07f0-05f3-50a6-8759-7bdee9352944",
-          "versionId": "429f84f7-8056-5e59-a884-fd4172991a79",
-          "illustrationId": "a2e3c582-7be2-552f-a893-03518eb7292d",
-          "language": "zh-cn",
-          "set": "ST09",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656224ST09-008.png",
-          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
-          "source": "bandai",
-          "twinOf": "ST09-008",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Studio Vigor Co. Ltd"
         },
         {
           "id": "ST09-008~ja",
@@ -972,6 +954,24 @@
           "identifiers": {
             "cardmarketProductId": 835377
           },
+          "artist": "Studio Vigor Co. Ltd"
+        },
+        {
+          "id": "ST09-008_c2379~zh-cn",
+          "uuid": "149f07f0-05f3-50a6-8759-7bdee9352944",
+          "versionId": "429f84f7-8056-5e59-a884-fd4172991a79",
+          "illustrationId": "a2e3c582-7be2-552f-a893-03518eb7292d",
+          "language": "zh-cn",
+          "set": "ST09",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656224ST09-008.png",
+          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
+          "source": "bandai",
+          "twinOf": "ST09-008",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "Studio Vigor Co. Ltd"
         },
         {
@@ -1002,8 +1002,8 @@
       "names": {
         "en": "Fugetsu Omusubi",
         "ja": "風月おむすび",
-        "ko": "후게츠 오무스비",
-        "zh-cn": "风月饭团"
+        "zh-cn": "风月饭团",
+        "ko": "후게츠 오무스비"
       },
       "category": "Character",
       "cost": 3,
@@ -1025,11 +1025,11 @@
         "ja": {
           "trigger": "【トリガー】相手のコスト1以下のキャラ1枚までを、KOし、このカードを手札に加える。"
         },
-        "ko": {
-          "trigger": "상대의 코스트 1 이하인 캐릭터를 1장까지 KO하고, 이 카드를 패에 더한다."
-        },
         "zh-cn": {
           "trigger": "【触发】将对方最多1张费用不高于1的角色KO，并将此卡牌加入手牌。"
+        },
+        "ko": {
+          "trigger": "상대의 코스트 1 이하인 캐릭터를 1장까지 KO하고, 이 카드를 패에 더한다."
         }
       },
       "keywords": [
@@ -1047,13 +1047,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-009.png",
           "cardSet": "-Yamato-[ST-09]",
           "source": "bandai",
+          "artist": "Studio Vigor Co. Ltd",
           "identifiers": {
-            "cardmarketProductId": 727595,
             "tcgplayerProductIds": [
               504460
-            ]
+            ],
+            "cardmarketProductId": 727595
           },
-          "artist": "Studio Vigor Co. Ltd",
           "finishes": [
             "nonfoil"
           ],
@@ -1062,24 +1062,6 @@
             "match": "image-only-candidate",
             "distance": 5
           }
-        },
-        {
-          "id": "ST09-009_c2380~zh-cn",
-          "uuid": "2e51c840-7cc2-5bdc-970e-2fad9e39a09a",
-          "versionId": "84680265-e7f9-58b1-8cce-d25684440ee0",
-          "illustrationId": "d69e3cfd-f8ee-5b75-ac74-a23bcf694f8e",
-          "language": "zh-cn",
-          "set": "ST09",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656224ST09-009.png",
-          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
-          "source": "bandai",
-          "twinOf": "ST09-009",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Studio Vigor Co. Ltd"
         },
         {
           "id": "ST09-009~ja",
@@ -1100,6 +1082,24 @@
           "identifiers": {
             "cardmarketProductId": 835378
           },
+          "artist": "Studio Vigor Co. Ltd"
+        },
+        {
+          "id": "ST09-009_c2380~zh-cn",
+          "uuid": "2e51c840-7cc2-5bdc-970e-2fad9e39a09a",
+          "versionId": "84680265-e7f9-58b1-8cce-d25684440ee0",
+          "illustrationId": "d69e3cfd-f8ee-5b75-ac74-a23bcf694f8e",
+          "language": "zh-cn",
+          "set": "ST09",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656224ST09-009.png",
+          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
+          "source": "bandai",
+          "twinOf": "ST09-009",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "Studio Vigor Co. Ltd"
         },
         {
@@ -1130,8 +1130,8 @@
       "names": {
         "en": "Portgas.D.Ace",
         "ja": "ポートガス・D・エース",
-        "ko": "포트거스 D. 에이스",
-        "zh-cn": "波特夹斯·D·艾斯"
+        "zh-cn": "波特夹斯·D·艾斯",
+        "ko": "포트거스 D. 에이스"
       },
       "category": "Character",
       "cost": 6,
@@ -1153,11 +1153,11 @@
         "ja": {
           "effect": "【ターン1回】このキャラがKOされる場合、代わりに自分のライフの上か下から1枚をトラッシュに置くことができる。"
         },
-        "ko": {
-          "effect": "【턴 1회】이 캐릭터가 KO 당할 경우, 대신 자신의 라이프 위나 아래에서 1장을 트래시에 놓을 수 있다."
-        },
         "zh-cn": {
           "effect": "【每回合1次】此角色将要被KO的场合，可以改为将我方生命区最上方或最下方的1张卡牌放置到废弃区，使此角色不会被KO。"
+        },
+        "ko": {
+          "effect": "【턴 1회】이 캐릭터가 KO 당할 경우, 대신 자신의 라이프 위나 아래에서 1장을 트래시에 놓을 수 있다."
         }
       },
       "keywords": [
@@ -1175,13 +1175,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-010.png",
           "cardSet": "-Yamato-[ST-09]",
           "source": "bandai",
+          "artist": "Studio Vigor Co. Ltd",
           "identifiers": {
-            "cardmarketProductId": 727596,
             "tcgplayerProductIds": [
               503538
-            ]
+            ],
+            "cardmarketProductId": 727596
           },
-          "artist": "Studio Vigor Co. Ltd",
           "finishes": [
             "foil"
           ],
@@ -1190,24 +1190,6 @@
             "match": "image-only-candidate",
             "distance": 5
           }
-        },
-        {
-          "id": "ST09-010_c2381~zh-cn",
-          "uuid": "89fb7017-8bba-52d0-96d2-8757f777b847",
-          "versionId": "9d52efa6-d240-5ad8-ba79-06bf5b06c6f7",
-          "illustrationId": "03ab5103-ac5a-5518-8a8e-29b87299f24f",
-          "language": "zh-cn",
-          "set": "ST09",
-          "rarity": "SR",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656224ST09-010.png",
-          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
-          "source": "bandai",
-          "twinOf": "ST09-010",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Studio Vigor Co. Ltd"
         },
         {
           "id": "ST09-010~ja",
@@ -1228,6 +1210,24 @@
           "identifiers": {
             "cardmarketProductId": 835379
           },
+          "artist": "Studio Vigor Co. Ltd"
+        },
+        {
+          "id": "ST09-010_c2381~zh-cn",
+          "uuid": "89fb7017-8bba-52d0-96d2-8757f777b847",
+          "versionId": "9d52efa6-d240-5ad8-ba79-06bf5b06c6f7",
+          "illustrationId": "03ab5103-ac5a-5518-8a8e-29b87299f24f",
+          "language": "zh-cn",
+          "set": "ST09",
+          "rarity": "SR",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656224ST09-010.png",
+          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
+          "source": "bandai",
+          "twinOf": "ST09-010",
+          "finishes": [
+            "foil"
+          ],
           "artist": "Studio Vigor Co. Ltd"
         },
         {
@@ -1258,8 +1258,8 @@
       "names": {
         "en": "Monkey.D.Luffy",
         "ja": "モンキー・D・ルフィ",
-        "ko": "몽키 D. 루피",
-        "zh-cn": "蒙奇·D·路飞"
+        "zh-cn": "蒙奇·D·路飞",
+        "ko": "몽키 D. 루피"
       },
       "category": "Character",
       "cost": 3,
@@ -1287,13 +1287,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-011.png",
           "cardSet": "-Yamato-[ST-09]",
           "source": "bandai",
+          "artist": "Misa Matoki",
           "identifiers": {
-            "cardmarketProductId": 727597,
             "tcgplayerProductIds": [
               504454
-            ]
+            ],
+            "cardmarketProductId": 727597
           },
-          "artist": "Misa Matoki",
           "finishes": [
             "nonfoil"
           ],
@@ -1302,24 +1302,6 @@
             "match": "image-only-candidate",
             "distance": 5
           }
-        },
-        {
-          "id": "ST09-011_c2382~zh-cn",
-          "uuid": "685df2b4-9e60-5770-86c0-87d16373f26e",
-          "versionId": "ceda3401-792b-5de5-bd78-ad68af339763",
-          "illustrationId": "d7654fc2-c820-5230-aeb8-7b7da44774db",
-          "language": "zh-cn",
-          "set": "ST09",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656224ST09-011.png",
-          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
-          "source": "bandai",
-          "twinOf": "ST09-011",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Misa Matoki"
         },
         {
           "id": "ST09-011~ja",
@@ -1340,6 +1322,24 @@
           "identifiers": {
             "cardmarketProductId": 835380
           },
+          "artist": "Misa Matoki"
+        },
+        {
+          "id": "ST09-011_c2382~zh-cn",
+          "uuid": "685df2b4-9e60-5770-86c0-87d16373f26e",
+          "versionId": "ceda3401-792b-5de5-bd78-ad68af339763",
+          "illustrationId": "d7654fc2-c820-5230-aeb8-7b7da44774db",
+          "language": "zh-cn",
+          "set": "ST09",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656224ST09-011.png",
+          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
+          "source": "bandai",
+          "twinOf": "ST09-011",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "Misa Matoki"
         },
         {
@@ -1370,8 +1370,8 @@
       "names": {
         "en": "Yamato",
         "ja": "ヤマト",
-        "ko": "야마토",
-        "zh-cn": "大和"
+        "zh-cn": "大和",
+        "ko": "야마토"
       },
       "category": "Character",
       "cost": 3,
@@ -1393,11 +1393,11 @@
         "ja": {
           "effect": "【アタック時】自分のライフの上か下から1枚を手札に加えることができる：このキャラは、次の自分のターン開始時まで、パワー+2000。"
         },
-        "ko": {
-          "effect": "【어택 시】자신의 라이프 위나 아래에서 1장을 패에 더할 수 있다: 다음 자신의 턴 개시 시까지 이 캐릭터의 파워 +2000."
-        },
         "zh-cn": {
           "effect": "【攻击时】可以将我方生命区最上方或最下方的1张卡牌加入手牌：直到下个我方的回合开始时为止，此角色的力量+2000。"
+        },
+        "ko": {
+          "effect": "【어택 시】자신의 라이프 위나 아래에서 1장을 패에 더할 수 있다: 다음 자신의 턴 개시 시까지 이 캐릭터의 파워 +2000."
         }
       },
       "keywords": [
@@ -1415,13 +1415,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-012.png",
           "cardSet": "-Yamato-[ST-09]",
           "source": "bandai",
+          "artist": "Saya Tsuruta",
           "identifiers": {
-            "cardmarketProductId": 727598,
             "tcgplayerProductIds": [
               504461
-            ]
+            ],
+            "cardmarketProductId": 727598
           },
-          "artist": "Saya Tsuruta",
           "finishes": [
             "nonfoil"
           ],
@@ -1430,6 +1430,73 @@
             "match": "image-only-candidate",
             "distance": 6
           }
+        },
+        {
+          "id": "ST09-012_p1",
+          "uuid": "d4b43c92-b1ab-5672-9ddf-707db3d173e9",
+          "versionId": "736b2789-9ea8-59e4-9317-db32991d2318",
+          "illustrationId": "fbba709d-c746-56fa-b843-6d46ee789439",
+          "set": "OTHER",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-012_p1.png",
+          "cardSet": "GIFT COLLECTION 2023 [GC-01]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              523763
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Yamato (Gift Collection 2023)",
+            "match": "image",
+            "distance": 21
+          },
+          "promoTypes": [
+            {
+              "type": "retail_product",
+              "category": "retail"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST09-012~ja",
+          "uuid": "89c97c7e-0e0a-5d91-a727-4932bd976982",
+          "versionId": "23cbd7a0-e228-5181-98d9-0c1fd06c8105",
+          "illustrationId": "59be0ad8-a6d8-5b66-8fbf-817830c062e1",
+          "language": "ja",
+          "set": "ST09",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST09-012.png",
+          "cardSet": "Side ヤマト【ST-09】",
+          "source": "bandai",
+          "twinOf": "ST09-012",
+          "finishes": [
+            "nonfoil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 835381
+          },
+          "artist": "Saya Tsuruta"
+        },
+        {
+          "id": "ST09-012_p1~ja",
+          "uuid": "0c1a5e3a-c680-5a25-ab54-fa52e36a7322",
+          "versionId": "1d097ed8-b4bf-57b3-aec2-33ee2add7457",
+          "illustrationId": "bbc6633b-db1e-5f67-ba36-a5a5aae02bf1",
+          "language": "ja",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST09-012_p1.png",
+          "cardSet": "プロモーションカードセット",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST09-012_c2383~zh-cn",
@@ -1461,91 +1528,10 @@
           "image": "https://source.windoent.com/OnePiecePc/Picture/1700100740033ST09-012HP.png",
           "cardSet": "究极进阶卡组 “三方船长”集结【STC-10】",
           "source": "bandai",
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST09-012_p1",
-          "uuid": "d4b43c92-b1ab-5672-9ddf-707db3d173e9",
-          "versionId": "736b2789-9ea8-59e4-9317-db32991d2318",
-          "illustrationId": "fbba709d-c746-56fa-b843-6d46ee789439",
-          "set": "OTHER",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-012_p1.png",
-          "cardSet": "GIFT COLLECTION 2023 [GC-01]",
-          "source": "bandai",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              523763
-            ]
-          },
           "finishes": [
             "foil"
           ],
-          "tcgplayer": {
-            "name": "Yamato (Gift Collection 2023)",
-            "match": "image",
-            "distance": 21
-          },
-          "promoTypes": [
-            {
-              "type": "retail_product",
-              "category": "retail"
-            }
-          ]
-        },
-        {
-          "id": "ST09-012_p1~ja",
-          "uuid": "0c1a5e3a-c680-5a25-ab54-fa52e36a7322",
-          "versionId": "1d097ed8-b4bf-57b3-aec2-33ee2add7457",
-          "illustrationId": "bbc6633b-db1e-5f67-ba36-a5a5aae02bf1",
-          "language": "ja",
-          "set": "P",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST09-012_p1.png",
-          "cardSet": "プロモーションカードセット",
-          "source": "bandai",
           "isReprint": true
-        },
-        {
-          "id": "ST09-012_p1~ko",
-          "uuid": "f7a8cefd-3baa-5f89-bb71-dce9f601af2b",
-          "versionId": "38b8ec00-a668-5db4-8482-49ef88b70633",
-          "illustrationId": "3e94a69a-b885-52ac-8719-7a07659ed3a9",
-          "language": "ko",
-          "set": "P",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_122859_d619c05c7d",
-          "cardSet": "【프로모션】 프로모션 카드 세트",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST09-012~ja",
-          "uuid": "89c97c7e-0e0a-5d91-a727-4932bd976982",
-          "versionId": "23cbd7a0-e228-5181-98d9-0c1fd06c8105",
-          "illustrationId": "59be0ad8-a6d8-5b66-8fbf-817830c062e1",
-          "language": "ja",
-          "set": "ST09",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST09-012.png",
-          "cardSet": "Side ヤマト【ST-09】",
-          "source": "bandai",
-          "twinOf": "ST09-012",
-          "finishes": [
-            "nonfoil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 835381
-          },
-          "artist": "Saya Tsuruta"
         },
         {
           "id": "ST09-012~ko",
@@ -1564,6 +1550,20 @@
             "nonfoil"
           ],
           "artist": "Saya Tsuruta"
+        },
+        {
+          "id": "ST09-012_p1~ko",
+          "uuid": "f7a8cefd-3baa-5f89-bb71-dce9f601af2b",
+          "versionId": "38b8ec00-a668-5db4-8482-49ef88b70633",
+          "illustrationId": "3e94a69a-b885-52ac-8719-7a07659ed3a9",
+          "language": "ko",
+          "set": "P",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_122859_d619c05c7d",
+          "cardSet": "【프로모션】 프로모션 카드 세트",
+          "source": "bandai",
+          "isReprint": true
         }
       ]
     },
@@ -1575,8 +1575,8 @@
       "names": {
         "en": "Yamato",
         "ja": "ヤマト",
-        "ko": "야마토",
-        "zh-cn": "大和"
+        "zh-cn": "大和",
+        "ko": "야마토"
       },
       "category": "Character",
       "cost": 5,
@@ -1603,13 +1603,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-013.png",
           "cardSet": "-Yamato-[ST-09]",
           "source": "bandai",
+          "artist": "Moopic",
           "identifiers": {
-            "cardmarketProductId": 727599,
             "tcgplayerProductIds": [
               504462
-            ]
+            ],
+            "cardmarketProductId": 727599
           },
-          "artist": "Moopic",
           "finishes": [
             "nonfoil"
           ],
@@ -1618,24 +1618,6 @@
             "match": "image-only-candidate",
             "distance": 4
           }
-        },
-        {
-          "id": "ST09-013_c2384~zh-cn",
-          "uuid": "7c2e8e4d-4c85-518b-a44c-11fdce580f33",
-          "versionId": "e634e22a-23de-5c35-8765-c7584c943257",
-          "illustrationId": "46122170-f0ed-59a2-b1e0-235f6cf52913",
-          "language": "zh-cn",
-          "set": "ST09",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656225ST09-013.png",
-          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
-          "source": "bandai",
-          "twinOf": "ST09-013",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Moopic"
         },
         {
           "id": "ST09-013~ja",
@@ -1656,6 +1638,24 @@
           "identifiers": {
             "cardmarketProductId": 835382
           },
+          "artist": "Moopic"
+        },
+        {
+          "id": "ST09-013_c2384~zh-cn",
+          "uuid": "7c2e8e4d-4c85-518b-a44c-11fdce580f33",
+          "versionId": "e634e22a-23de-5c35-8765-c7584c943257",
+          "illustrationId": "46122170-f0ed-59a2-b1e0-235f6cf52913",
+          "language": "zh-cn",
+          "set": "ST09",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656225ST09-013.png",
+          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
+          "source": "bandai",
+          "twinOf": "ST09-013",
+          "finishes": [
+            "nonfoil"
+          ],
           "artist": "Moopic"
         },
         {
@@ -1687,8 +1687,8 @@
         "en": "Narikabura Arrow",
         "ja": "鳴鏑",
         "fr": "Flèche sonore",
-        "ko": "우는살",
-        "zh-cn": "鸣镝"
+        "zh-cn": "鸣镝",
+        "ko": "우는살"
       },
       "category": "Event",
       "cost": 1,
@@ -1711,13 +1711,13 @@
           "effect": "[Contre] Si vous avez 2 cartes ou moins dans votre Vie, jusqu'à 1 Leader ou Personnage adverse perd -3000 de puissance pour tout le tour.",
           "trigger": "[Déclenchement] Vous pouvez défausser 2 cartes de votre main : Ajoutez au-dessus de votre Vie jusqu'à 1 carte du dessus de votre deck."
         },
-        "ko": {
-          "effect": "【카운터】자신의 라이프가 2장 이하인 경우, 이번 턴 동안, 상대의 리더 또는 캐릭터 1장까지의 파워 -3000.",
-          "trigger": "자신의 패 2장을 버릴 수 있다: 자신의 덱 위에서 1장까지를 라이프 맨 위에 더한다."
-        },
         "zh-cn": {
           "effect": "【反击】我方生命卡牌不多于2张的场合，本回合中，对方最多1张领袖或角色力量-3000。",
           "trigger": "【触发】可以丢弃我方的2张手牌：将我方卡组最上方的最多1张卡牌加入生命区最上方。"
+        },
+        "ko": {
+          "effect": "【카운터】자신의 라이프가 2장 이하인 경우, 이번 턴 동안, 상대의 리더 또는 캐릭터 1장까지의 파워 -3000.",
+          "trigger": "자신의 패 2장을 버릴 수 있다: 자신의 덱 위에서 1장까지를 라이프 맨 위에 더한다."
         }
       },
       "keywords": [
@@ -1737,10 +1737,10 @@
           "cardSet": "-Yamato-[ST-09]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 727600,
             "tcgplayerProductIds": [
               504463
-            ]
+            ],
+            "cardmarketProductId": 727600
           },
           "finishes": [
             "nonfoil"
@@ -1750,6 +1750,240 @@
             "match": "image-only-candidate",
             "distance": 3
           }
+        },
+        {
+          "id": "ST09-014_p2",
+          "uuid": "fc175223-cdbc-5d72-9891-b13dd1e459cf",
+          "versionId": "6c611dd2-8dda-51b8-8afe-3d98e0b4cc34",
+          "illustrationId": "f169d143-3d26-59b3-b5c0-b8cf8711b04d",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-014_p2.png",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              593678
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Narikabura Arrow (Jolly Roger Foil)",
+            "match": "image+order",
+            "distance": 1
+          },
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "artOf": "ST09-014",
+          "isReprint": true
+        },
+        {
+          "id": "ST09-014_p3",
+          "uuid": "911698a8-faaf-50c5-af5c-585739cae006",
+          "versionId": "01050157-b53a-5d60-9dd3-68a4067eedd4",
+          "illustrationId": "f169d143-3d26-59b3-b5c0-b8cf8711b04d",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-014_p3.png",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              593904
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Narikabura Arrow (Textured Foil)",
+            "match": "whole-card",
+            "distance": 3
+          },
+          "promoTypes": [
+            {
+              "type": "textured",
+              "category": "foil-pattern"
+            }
+          ],
+          "artOf": "ST09-014",
+          "isReprint": true
+        },
+        {
+          "id": "ST09-014_r1",
+          "uuid": "a9eba15e-267c-5aa3-add7-09f08baf4964",
+          "versionId": "155b5c39-41ee-5a33-99dc-3b09dda7fb62",
+          "illustrationId": "f169d143-3d26-59b3-b5c0-b8cf8711b04d",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-014_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "artOf": "ST09-014",
+          "isReprint": true,
+          "finishes": [
+            "nonfoil"
+          ]
+        },
+        {
+          "id": "ST09-014~ja",
+          "uuid": "b0fe5f26-2c53-5e12-9bc2-fdff84d16b0c",
+          "versionId": "29f02eac-caac-50be-b97e-3ddb88d3c792",
+          "illustrationId": "f169d143-3d26-59b3-b5c0-b8cf8711b04d",
+          "language": "ja",
+          "set": "ST09",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST09-014.png",
+          "cardSet": "Side ヤマト【ST-09】",
+          "source": "bandai",
+          "twinOf": "ST09-014",
+          "finishes": [
+            "nonfoil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 835383
+          }
+        },
+        {
+          "id": "ST09-014_p1~ja",
+          "uuid": "58b3f3c5-1ebf-5808-a31d-253c7909cdc3",
+          "versionId": "01050157-b53a-5d60-9dd3-68a4067eedd4",
+          "illustrationId": "f169d143-3d26-59b3-b5c0-b8cf8711b04d",
+          "language": "ja",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST09-014_p1.png",
+          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
+          "source": "bandai",
+          "twinOf": "ST09-014_p3",
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "textured",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST09-014_p2~ja",
+          "uuid": "231349fc-ecb2-5bbb-94b4-d3d90c2f935d",
+          "versionId": "6c611dd2-8dda-51b8-8afe-3d98e0b4cc34",
+          "illustrationId": "f169d143-3d26-59b3-b5c0-b8cf8711b04d",
+          "language": "ja",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST09-014_p2.png",
+          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
+          "source": "bandai",
+          "twinOf": "ST09-014_p2",
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST09-014_r1~ja",
+          "uuid": "156fa501-217e-5fe3-8c21-14de96084695",
+          "versionId": "155b5c39-41ee-5a33-99dc-3b09dda7fb62",
+          "illustrationId": "f169d143-3d26-59b3-b5c0-b8cf8711b04d",
+          "language": "ja",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST09-014_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
+          "source": "bandai",
+          "twinOf": "ST09-014_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST09-014_p1~fr",
+          "uuid": "bb4e5426-ed78-5cfb-b96a-36ac816418e7",
+          "versionId": "c0ae8523-5550-5759-90a0-6e4d84339efa",
+          "illustrationId": "73b4bf88-dbeb-5073-bc7f-5a28429d548b",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST09-014_p1.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST09-014_p2~fr",
+          "uuid": "41753385-ac55-58b1-8a63-585e10dde1bb",
+          "versionId": "6c611dd2-8dda-51b8-8afe-3d98e0b4cc34",
+          "illustrationId": "f169d143-3d26-59b3-b5c0-b8cf8711b04d",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST09-014_p2.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST09-014_p2",
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "jolly_roger_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST09-014_p3~fr",
+          "uuid": "b2aebe07-d0dc-5642-9ba1-2a468313b63b",
+          "versionId": "01050157-b53a-5d60-9dd3-68a4067eedd4",
+          "illustrationId": "f169d143-3d26-59b3-b5c0-b8cf8711b04d",
+          "language": "fr",
+          "set": "PRB01",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST09-014_p3.webp",
+          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
+          "source": "bandai",
+          "twinOf": "ST09-014_p3",
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "textured",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
         },
         {
           "id": "ST09-014_c2385~zh-cn",
@@ -1811,240 +2045,6 @@
           "isReprint": true
         },
         {
-          "id": "ST09-014_p1~fr",
-          "uuid": "bb4e5426-ed78-5cfb-b96a-36ac816418e7",
-          "versionId": "c0ae8523-5550-5759-90a0-6e4d84339efa",
-          "illustrationId": "73b4bf88-dbeb-5073-bc7f-5a28429d548b",
-          "language": "fr",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST09-014_p1.webp",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST09-014_p1~ja",
-          "uuid": "58b3f3c5-1ebf-5808-a31d-253c7909cdc3",
-          "versionId": "01050157-b53a-5d60-9dd3-68a4067eedd4",
-          "illustrationId": "f169d143-3d26-59b3-b5c0-b8cf8711b04d",
-          "language": "ja",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST09-014_p1.png",
-          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
-          "source": "bandai",
-          "twinOf": "ST09-014_p3",
-          "promoTypes": [
-            {
-              "type": "textured",
-              "category": "foil-pattern"
-            }
-          ],
-          "finishes": [
-            "foil"
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST09-014_p2",
-          "uuid": "fc175223-cdbc-5d72-9891-b13dd1e459cf",
-          "versionId": "6c611dd2-8dda-51b8-8afe-3d98e0b4cc34",
-          "illustrationId": "f169d143-3d26-59b3-b5c0-b8cf8711b04d",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-014_p2.png",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              593678
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Narikabura Arrow (Jolly Roger Foil)",
-            "match": "image+order",
-            "distance": 1
-          },
-          "promoTypes": [
-            {
-              "type": "jolly_roger_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "artOf": "ST09-014"
-        },
-        {
-          "id": "ST09-014_p2~fr",
-          "uuid": "41753385-ac55-58b1-8a63-585e10dde1bb",
-          "versionId": "6c611dd2-8dda-51b8-8afe-3d98e0b4cc34",
-          "illustrationId": "f169d143-3d26-59b3-b5c0-b8cf8711b04d",
-          "language": "fr",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST09-014_p2.webp",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "twinOf": "ST09-014_p2",
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "jolly_roger_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST09-014_p2~ja",
-          "uuid": "231349fc-ecb2-5bbb-94b4-d3d90c2f935d",
-          "versionId": "6c611dd2-8dda-51b8-8afe-3d98e0b4cc34",
-          "illustrationId": "f169d143-3d26-59b3-b5c0-b8cf8711b04d",
-          "language": "ja",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST09-014_p2.png",
-          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
-          "source": "bandai",
-          "twinOf": "ST09-014_p2",
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "jolly_roger_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST09-014_p3",
-          "uuid": "911698a8-faaf-50c5-af5c-585739cae006",
-          "versionId": "01050157-b53a-5d60-9dd3-68a4067eedd4",
-          "illustrationId": "f169d143-3d26-59b3-b5c0-b8cf8711b04d",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-014_p3.png",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              593904
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Narikabura Arrow (Textured Foil)",
-            "match": "whole-card",
-            "distance": 3
-          },
-          "promoTypes": [
-            {
-              "type": "textured",
-              "category": "foil-pattern"
-            }
-          ],
-          "artOf": "ST09-014"
-        },
-        {
-          "id": "ST09-014_p3~fr",
-          "uuid": "b2aebe07-d0dc-5642-9ba1-2a468313b63b",
-          "versionId": "01050157-b53a-5d60-9dd3-68a4067eedd4",
-          "illustrationId": "f169d143-3d26-59b3-b5c0-b8cf8711b04d",
-          "language": "fr",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST09-014_p3.webp",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "twinOf": "ST09-014_p3",
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "textured",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST09-014_r1",
-          "uuid": "a9eba15e-267c-5aa3-add7-09f08baf4964",
-          "versionId": "155b5c39-41ee-5a33-99dc-3b09dda7fb62",
-          "illustrationId": "f169d143-3d26-59b3-b5c0-b8cf8711b04d",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST09-014_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST- [PRB-01]",
-          "source": "bandai",
-          "isReprint": true,
-          "finishes": [
-            "nonfoil"
-          ],
-          "artOf": "ST09-014"
-        },
-        {
-          "id": "ST09-014_r1~ja",
-          "uuid": "156fa501-217e-5fe3-8c21-14de96084695",
-          "versionId": "155b5c39-41ee-5a33-99dc-3b09dda7fb62",
-          "illustrationId": "f169d143-3d26-59b3-b5c0-b8cf8711b04d",
-          "language": "ja",
-          "set": "PRB01",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST09-014_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST【PRB-01】",
-          "source": "bandai",
-          "twinOf": "ST09-014_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST09-014~ja",
-          "uuid": "b0fe5f26-2c53-5e12-9bc2-fdff84d16b0c",
-          "versionId": "29f02eac-caac-50be-b97e-3ddb88d3c792",
-          "illustrationId": "f169d143-3d26-59b3-b5c0-b8cf8711b04d",
-          "language": "ja",
-          "set": "ST09",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST09-014.png",
-          "cardSet": "Side ヤマト【ST-09】",
-          "source": "bandai",
-          "twinOf": "ST09-014",
-          "finishes": [
-            "nonfoil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 835383
-          }
-        },
-        {
           "id": "ST09-014~ko",
           "uuid": "053fe149-bc4e-59d6-b131-e74a45a984f0",
           "versionId": "29f02eac-caac-50be-b97e-3ddb88d3c792",
@@ -2071,8 +2071,8 @@
       "names": {
         "en": "Thunder Bagua",
         "ja": "雷鳴八卦",
-        "ko": "뇌명팔괘",
-        "zh-cn": "雷鸣八卦"
+        "zh-cn": "雷鸣八卦",
+        "ko": "뇌명팔괘"
       },
       "category": "Event",
       "cost": 2,
@@ -2091,13 +2091,13 @@
           "effect": "【カウンター】自分のリーダーかキャラ1枚までを、このバトル中、パワー+4000。その後、自分のライフが2枚以下の場合、相手のコスト3以下のキャラ1枚までを、持ち主のライフの上か下に表向きで加える。",
           "trigger": "【トリガー】カード1枚を引く。"
         },
-        "ko": {
-          "effect": "【카운터】이번 배틀 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +4000. 그 후, 자신의 라이프가 2장 이하인 경우, 상대의 코스트 3 이하인 캐릭터를 1장까지 주인의 라이프 맨 위나 아래에 앞면으로 더한다.",
-          "trigger": "카드를 1장 뽑는다."
-        },
         "zh-cn": {
           "effect": "【反击】本次战斗中，我方最多1张领袖或角色力量+4000。之后，我方生命卡牌不多于2张的场合，将对方最多1张费用不高于3的角色正面朝上加入其持有者的生命区最上方或最下方。",
           "trigger": "【触发】抽取1张卡牌。"
+        },
+        "ko": {
+          "effect": "【카운터】이번 배틀 동안, 자신의 리더 또는 캐릭터 1장까지의 파워 +4000. 그 후, 자신의 라이프가 2장 이하인 경우, 상대의 코스트 3 이하인 캐릭터를 1장까지 주인의 라이프 맨 위나 아래에 앞면으로 더한다.",
+          "trigger": "카드를 1장 뽑는다."
         }
       },
       "keywords": [
@@ -2117,10 +2117,10 @@
           "cardSet": "-Yamato-[ST-09]",
           "source": "bandai",
           "identifiers": {
-            "cardmarketProductId": 727601,
             "tcgplayerProductIds": [
               504458
-            ]
+            ],
+            "cardmarketProductId": 727601
           },
           "finishes": [
             "nonfoil"
@@ -2130,23 +2130,6 @@
             "match": "image-only-candidate",
             "distance": 7
           }
-        },
-        {
-          "id": "ST09-015_c2386~zh-cn",
-          "uuid": "fc49b618-8adb-5df5-b165-a8d38940bcc3",
-          "versionId": "5b7b4549-7d97-59f8-8699-421ec36118b0",
-          "illustrationId": "85c77301-880e-5e0b-a0b6-0fb472cfe919",
-          "language": "zh-cn",
-          "set": "ST09",
-          "rarity": "C",
-          "block": "1",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656225ST09-015.png",
-          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
-          "source": "bandai",
-          "twinOf": "ST09-015",
-          "finishes": [
-            "nonfoil"
-          ]
         },
         {
           "id": "ST09-015~ja",
@@ -2167,6 +2150,23 @@
           "identifiers": {
             "cardmarketProductId": 835384
           }
+        },
+        {
+          "id": "ST09-015_c2386~zh-cn",
+          "uuid": "fc49b618-8adb-5df5-b165-a8d38940bcc3",
+          "versionId": "5b7b4549-7d97-59f8-8699-421ec36118b0",
+          "illustrationId": "85c77301-880e-5e0b-a0b6-0fb472cfe919",
+          "language": "zh-cn",
+          "set": "ST09",
+          "rarity": "C",
+          "block": "1",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1691139656225ST09-015.png",
+          "cardSet": "基本卡组 继承御殿遗志的人【STC-09】",
+          "source": "bandai",
+          "twinOf": "ST09-015",
+          "finishes": [
+            "nonfoil"
+          ]
         },
         {
           "id": "ST09-015~ko",

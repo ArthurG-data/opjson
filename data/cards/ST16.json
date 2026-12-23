@@ -9,8 +9,8 @@
         "en": "Uta",
         "ja": "ウタ",
         "fr": "Uta",
-        "ko": "우타",
-        "zh-cn": "乌塔"
+        "zh-cn": "乌塔",
+        "ko": "우타"
       },
       "category": "Character",
       "cost": 4,
@@ -34,11 +34,11 @@
         "fr": {
           "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Activation : Principale] [Une fois par tour] Vous pouvez défausser 1 carte de type {FILM} de votre main : Donnez jusqu'à 1 carte DON!! épuisée à votre Leader ou à 1 de vos Personnages."
         },
-        "ko": {
-          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【기동: 메인】【턴 1회】자신의 패에서 《FILM》 특징을 가진 카드 1장을 버릴 수 있다: 자신의 리더 또는 캐릭터 1장에게 레스트 상태인 두웅!!을 1장까지 부여한다."
-        },
         "zh-cn": {
           "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【启动主要】【每回合1次】可以丢弃我方手牌中1张拥有《FILM》特征的卡牌：赋予我方1张领袖或角色最多1张休息状态的咚!!。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【기동: 메인】【턴 1회】자신의 패에서 《FILM》 특징을 가진 카드 1장을 버릴 수 있다: 자신의 리더 또는 캐릭터 1장에게 레스트 상태인 두웅!!을 1장까지 부여한다."
         }
       },
       "keywords": [
@@ -58,13 +58,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST16-001.png",
           "cardSet": "-Green Uta- [ST-16]",
           "source": "bandai",
+          "artist": "Yosuke Adachi",
           "identifiers": {
-            "cardmarketProductId": 794643,
             "tcgplayerProductIds": [
               581001
-            ]
+            ],
+            "cardmarketProductId": 794643
           },
-          "artist": "Yosuke Adachi",
           "finishes": [
             "foil"
           ],
@@ -75,32 +75,25 @@
           }
         },
         {
-          "id": "ST16-001_c4094~zh-cn",
-          "uuid": "244dc71b-82cd-5da9-9f4e-524a501fab33",
-          "versionId": "10e8591e-f2d0-50e0-b15d-eaa985e773ac",
-          "illustrationId": "3a674e82-6ba9-5fad-ab80-9276e2e17e4a",
-          "language": "zh-cn",
-          "set": "CN-TRAINING",
+          "id": "ST16-001~ja",
+          "uuid": "c74325df-46f6-55a4-98a3-88ace40c9f05",
+          "versionId": "d7b80726-cefa-5189-bfa0-29d18f0c9156",
+          "illustrationId": "4a10023b-3692-5518-a584-d81c8bd7de26",
+          "language": "ja",
+          "set": "ST16",
           "rarity": "SR",
           "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887402ST16-001.png",
-          "cardSet": "豪华训练套装",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST16-001.png",
+          "cardSet": "スタートデッキ 緑 ウタ【ST-16】",
           "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST16-001_c4300~zh-cn",
-          "uuid": "552576c0-7c5e-541e-bc90-cbe19fe7101d",
-          "versionId": "bfabb611-eda3-5572-8673-4b936ae02a17",
-          "illustrationId": "7d9a028b-8f5f-5f41-add4-4c7979d9a47e",
-          "language": "zh-cn",
-          "set": "OTHER",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1736149318092ST16-001_01.png",
-          "cardSet": "5包现开赛特典包",
-          "source": "bandai",
-          "isReprint": true
+          "twinOf": "ST16-001",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802114
+          },
+          "artist": "Yosuke Adachi"
         },
         {
           "id": "ST16-001_p1~ja",
@@ -149,25 +142,32 @@
           "artist": "Yosuke Adachi"
         },
         {
-          "id": "ST16-001~ja",
-          "uuid": "c74325df-46f6-55a4-98a3-88ace40c9f05",
-          "versionId": "d7b80726-cefa-5189-bfa0-29d18f0c9156",
-          "illustrationId": "4a10023b-3692-5518-a584-d81c8bd7de26",
-          "language": "ja",
-          "set": "ST16",
+          "id": "ST16-001_c4094~zh-cn",
+          "uuid": "244dc71b-82cd-5da9-9f4e-524a501fab33",
+          "versionId": "10e8591e-f2d0-50e0-b15d-eaa985e773ac",
+          "illustrationId": "3a674e82-6ba9-5fad-ab80-9276e2e17e4a",
+          "language": "zh-cn",
+          "set": "CN-TRAINING",
           "rarity": "SR",
           "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST16-001.png",
-          "cardSet": "スタートデッキ 緑 ウタ【ST-16】",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887402ST16-001.png",
+          "cardSet": "豪华训练套装",
           "source": "bandai",
-          "twinOf": "ST16-001",
-          "finishes": [
-            "foil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 802114
-          },
-          "artist": "Yosuke Adachi"
+          "isReprint": true
+        },
+        {
+          "id": "ST16-001_c4300~zh-cn",
+          "uuid": "552576c0-7c5e-541e-bc90-cbe19fe7101d",
+          "versionId": "bfabb611-eda3-5572-8673-4b936ae02a17",
+          "illustrationId": "7d9a028b-8f5f-5f41-add4-4c7979d9a47e",
+          "language": "zh-cn",
+          "set": "OTHER",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1736149318092ST16-001_01.png",
+          "cardSet": "5包现开赛特典包",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST16-001~ko",
@@ -194,8 +194,8 @@
         "en": "Gordon",
         "ja": "ゴードン",
         "fr": "Gordon",
-        "ko": "고든",
-        "zh-cn": "哥顿"
+        "zh-cn": "哥顿",
+        "ko": "고든"
       },
       "category": "Character",
       "cost": 2,
@@ -219,11 +219,11 @@
         "fr": {
           "effect": "[Bloqueur] (Après que votre adversaire a déclaré une attaque, vous pouvez épuiser cette carte pour qu'elle devienne la cible de l'attaque.)\n[Attaque adverse] Vous pouvez défausser autant de cartes de type {Musique} de votre main que vous le voulez. Pour chaque carte défaussée, votre Leader ou 1 de vos Personnages gagne +1000 de puissance pour tout le combat."
         },
-        "ko": {
-          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【상대의 어택 시】자신의 패에서 《음악》 특징을 가진 카드를 원하는 수만큼 버릴 수 있다. 버린 카드 1장당, 이번 배틀 동안, 자신의 리더 또는 캐릭터 1장의 파워 +1000."
-        },
         "zh-cn": {
           "effect": "【阻挡者】（对方攻击后，可以将此卡牌转为休息状态，并将攻击对象改为此卡牌）\n【对方的攻击时】可以丢弃我方手牌中任意张数的拥有《音乐》特征的卡牌。每丢弃1张卡牌，本次战斗中，我方的1张领袖或角色力量+1000。"
+        },
+        "ko": {
+          "effect": "【블로커】(상대의 어택 선언 후, 이 카드를 레스트로 하고 어택의 대상을 이 카드로 할 수 있다)\n【상대의 어택 시】자신의 패에서 《음악》 특징을 가진 카드를 원하는 수만큼 버릴 수 있다. 버린 카드 1장당, 이번 배틀 동안, 자신의 리더 또는 캐릭터 1장의 파워 +1000."
         }
       },
       "keywords": [
@@ -242,13 +242,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST16-002.png",
           "cardSet": "-Green Uta- [ST-16]",
           "source": "bandai",
+          "artist": "kankurou",
           "identifiers": {
-            "cardmarketProductId": 794644,
             "tcgplayerProductIds": [
               581002
-            ]
+            ],
+            "cardmarketProductId": 794644
           },
-          "artist": "kankurou",
           "finishes": [
             "nonfoil"
           ],
@@ -257,38 +257,6 @@
             "match": "image-only-candidate",
             "distance": 2
           }
-        },
-        {
-          "id": "ST16-002_c4095~zh-cn",
-          "uuid": "31e5259d-c343-577d-adfc-8ae3299ac245",
-          "versionId": "d63e3114-06c1-570b-865a-e5ffad383719",
-          "illustrationId": "e8fc44d1-7330-56a1-a5cb-6a131270f19c",
-          "language": "zh-cn",
-          "set": "CN-TRAINING",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887403ST16-002.png",
-          "cardSet": "豪华训练套装",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST16-002~fr",
-          "uuid": "77d37a46-e9c2-561c-83b2-8d895be0d588",
-          "versionId": "9c8510d0-8d9b-5a2f-b95f-c5d10b1d6343",
-          "illustrationId": "7f67780d-22ac-5cbc-ac97-7f32aa7ebd80",
-          "language": "fr",
-          "set": "ST16",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-002.webp",
-          "cardSet": "-VERT Uta- [ST-16]",
-          "source": "bandai",
-          "twinOf": "ST16-002",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "kankurou"
         },
         {
           "id": "ST16-002~ja",
@@ -310,6 +278,38 @@
             "cardmarketProductId": 802113
           },
           "artist": "kankurou"
+        },
+        {
+          "id": "ST16-002~fr",
+          "uuid": "77d37a46-e9c2-561c-83b2-8d895be0d588",
+          "versionId": "9c8510d0-8d9b-5a2f-b95f-c5d10b1d6343",
+          "illustrationId": "7f67780d-22ac-5cbc-ac97-7f32aa7ebd80",
+          "language": "fr",
+          "set": "ST16",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-002.webp",
+          "cardSet": "-VERT Uta- [ST-16]",
+          "source": "bandai",
+          "twinOf": "ST16-002",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "kankurou"
+        },
+        {
+          "id": "ST16-002_c4095~zh-cn",
+          "uuid": "31e5259d-c343-577d-adfc-8ae3299ac245",
+          "versionId": "d63e3114-06c1-570b-865a-e5ffad383719",
+          "illustrationId": "e8fc44d1-7330-56a1-a5cb-6a131270f19c",
+          "language": "zh-cn",
+          "set": "CN-TRAINING",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887403ST16-002.png",
+          "cardSet": "豪华训练套装",
+          "source": "bandai",
+          "isReprint": true
         },
         {
           "id": "ST16-002~ko",
@@ -336,8 +336,8 @@
         "en": "Charlotte Katakuri",
         "ja": "シャーロット・カタクリ",
         "fr": "Charlotte Katakuri",
-        "ko": "샬롯 카타쿠리",
-        "zh-cn": "夏洛特·卡塔库栗"
+        "zh-cn": "夏洛特·卡塔库栗",
+        "ko": "샬롯 카타쿠리"
       },
       "category": "Character",
       "cost": 3,
@@ -363,11 +363,11 @@
         "fr": {
           "effect": "Si votre Leader est de type {FILM} et que vous avez 6 cartes ou plus épuisées, ce Personnage gagne +2000 de puissance."
         },
-        "ko": {
-          "effect": "자신의 리더가 《FILM》 특징을 가지고, 자신의 레스트 상태인 카드가 6장 이상인 경우, 이 캐릭터의 파워 +2000."
-        },
         "zh-cn": {
           "effect": "我方领袖拥有《FILM》特征，且我方场上存在6张或更多处于休息状态的卡牌的场合，此角色的力量+2000。"
+        },
+        "ko": {
+          "effect": "자신의 리더가 《FILM》 특징을 가지고, 자신의 레스트 상태인 카드가 6장 이상인 경우, 이 캐릭터의 파워 +2000."
         }
       },
       "printings": [
@@ -382,13 +382,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST16-003.png",
           "cardSet": "-Green Uta- [ST-16]",
           "source": "bandai",
+          "artist": "eiji kaneda",
           "identifiers": {
-            "cardmarketProductId": 794645,
             "tcgplayerProductIds": [
               581003
-            ]
+            ],
+            "cardmarketProductId": 794645
           },
-          "artist": "eiji kaneda",
           "finishes": [
             "nonfoil"
           ],
@@ -397,6 +397,198 @@
             "match": "image-only-candidate",
             "distance": 1
           }
+        },
+        {
+          "id": "ST16-003_p1",
+          "uuid": "6ac386c8-881c-527f-936e-7541b63e869e",
+          "versionId": "614410b0-519c-5425-9e85-8a79f974cbcc",
+          "illustrationId": "0656537f-e97e-5c3b-ac8c-29ef7906b4b3",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST16-003_p1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "eiji kaneda",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656068
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Charlotte Katakuri (Pirate Foil)",
+            "match": "image",
+            "distance": 4
+          },
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "artOf": "ST16-003",
+          "isReprint": true
+        },
+        {
+          "id": "ST16-003_r1",
+          "uuid": "a1350b62-ca1b-59ac-bb5f-a59b7bbd496b",
+          "versionId": "c9697809-d0eb-5501-8518-b3041655eac4",
+          "illustrationId": "0656537f-e97e-5c3b-ac8c-29ef7906b4b3",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST16-003_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "eiji kaneda",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656066
+            ]
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "tcgplayer": {
+            "name": "Charlotte Katakuri (Reprint)",
+            "match": "image",
+            "distance": 4
+          },
+          "treatments": [
+            "reprint"
+          ],
+          "artOf": "ST16-003",
+          "isReprint": true
+        },
+        {
+          "id": "ST16-003~ja",
+          "uuid": "64f525a4-b27d-5b0d-990c-7c50fd62bfcb",
+          "versionId": "df542684-50f6-5c48-9af3-c759cfaf8cee",
+          "illustrationId": "0656537f-e97e-5c3b-ac8c-29ef7906b4b3",
+          "language": "ja",
+          "set": "ST16",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST16-003.png",
+          "cardSet": "スタートデッキ 緑 ウタ【ST-16】",
+          "source": "bandai",
+          "twinOf": "ST16-003",
+          "finishes": [
+            "nonfoil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802112
+          },
+          "artist": "eiji kaneda"
+        },
+        {
+          "id": "ST16-003_p1~ja",
+          "uuid": "8536ae49-a1bf-504b-bb43-450ef5bcbb23",
+          "versionId": "614410b0-519c-5425-9e85-8a79f974cbcc",
+          "illustrationId": "0656537f-e97e-5c3b-ac8c-29ef7906b4b3",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST16-003_p1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST16-003_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "eiji kaneda",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST16-003_r1~ja",
+          "uuid": "4e01b1c3-e1bb-5228-a189-f6a098159b2f",
+          "versionId": "c9697809-d0eb-5501-8518-b3041655eac4",
+          "illustrationId": "0656537f-e97e-5c3b-ac8c-29ef7906b4b3",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST16-003_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST16-003_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "eiji kaneda",
+          "isReprint": true
+        },
+        {
+          "id": "ST16-003~fr",
+          "uuid": "69b2f74e-660b-5f56-9d36-f8aa7cf0cded",
+          "versionId": "df542684-50f6-5c48-9af3-c759cfaf8cee",
+          "illustrationId": "0656537f-e97e-5c3b-ac8c-29ef7906b4b3",
+          "language": "fr",
+          "set": "ST16",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-003.webp",
+          "cardSet": "-VERT Uta- [ST-16]",
+          "source": "bandai",
+          "twinOf": "ST16-003",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "eiji kaneda"
+        },
+        {
+          "id": "ST16-003_p1~fr",
+          "uuid": "69928786-b497-5ab7-9fb1-49dc16e8c4b0",
+          "versionId": "614410b0-519c-5425-9e85-8a79f974cbcc",
+          "illustrationId": "0656537f-e97e-5c3b-ac8c-29ef7906b4b3",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-003_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST16-003_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "eiji kaneda",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST16-003_r1~fr",
+          "uuid": "e973235c-e11f-53d4-9086-eb232a34d930",
+          "versionId": "c9697809-d0eb-5501-8518-b3041655eac4",
+          "illustrationId": "0656537f-e97e-5c3b-ac8c-29ef7906b4b3",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-003_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST16-003_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "eiji kaneda",
+          "isReprint": true
         },
         {
           "id": "ST16-003_c4096~zh-cn",
@@ -441,198 +633,6 @@
           "isReprint": true
         },
         {
-          "id": "ST16-003_p1",
-          "uuid": "6ac386c8-881c-527f-936e-7541b63e869e",
-          "versionId": "614410b0-519c-5425-9e85-8a79f974cbcc",
-          "illustrationId": "0656537f-e97e-5c3b-ac8c-29ef7906b4b3",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST16-003_p1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "eiji kaneda",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656068
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Charlotte Katakuri (Pirate Foil)",
-            "match": "image",
-            "distance": 4
-          },
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "artOf": "ST16-003"
-        },
-        {
-          "id": "ST16-003_p1~fr",
-          "uuid": "69928786-b497-5ab7-9fb1-49dc16e8c4b0",
-          "versionId": "614410b0-519c-5425-9e85-8a79f974cbcc",
-          "illustrationId": "0656537f-e97e-5c3b-ac8c-29ef7906b4b3",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-003_p1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST16-003_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "eiji kaneda",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST16-003_p1~ja",
-          "uuid": "8536ae49-a1bf-504b-bb43-450ef5bcbb23",
-          "versionId": "614410b0-519c-5425-9e85-8a79f974cbcc",
-          "illustrationId": "0656537f-e97e-5c3b-ac8c-29ef7906b4b3",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST16-003_p1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST16-003_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "eiji kaneda",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST16-003_r1",
-          "uuid": "a1350b62-ca1b-59ac-bb5f-a59b7bbd496b",
-          "versionId": "c9697809-d0eb-5501-8518-b3041655eac4",
-          "illustrationId": "0656537f-e97e-5c3b-ac8c-29ef7906b4b3",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST16-003_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "eiji kaneda",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656066
-            ]
-          },
-          "finishes": [
-            "nonfoil"
-          ],
-          "tcgplayer": {
-            "name": "Charlotte Katakuri (Reprint)",
-            "match": "image",
-            "distance": 4
-          },
-          "treatments": [
-            "reprint"
-          ],
-          "artOf": "ST16-003"
-        },
-        {
-          "id": "ST16-003_r1~fr",
-          "uuid": "e973235c-e11f-53d4-9086-eb232a34d930",
-          "versionId": "c9697809-d0eb-5501-8518-b3041655eac4",
-          "illustrationId": "0656537f-e97e-5c3b-ac8c-29ef7906b4b3",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-003_r1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST16-003_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "eiji kaneda",
-          "isReprint": true
-        },
-        {
-          "id": "ST16-003_r1~ja",
-          "uuid": "4e01b1c3-e1bb-5228-a189-f6a098159b2f",
-          "versionId": "c9697809-d0eb-5501-8518-b3041655eac4",
-          "illustrationId": "0656537f-e97e-5c3b-ac8c-29ef7906b4b3",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST16-003_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST16-003_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "eiji kaneda",
-          "isReprint": true
-        },
-        {
-          "id": "ST16-003~fr",
-          "uuid": "69b2f74e-660b-5f56-9d36-f8aa7cf0cded",
-          "versionId": "df542684-50f6-5c48-9af3-c759cfaf8cee",
-          "illustrationId": "0656537f-e97e-5c3b-ac8c-29ef7906b4b3",
-          "language": "fr",
-          "set": "ST16",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-003.webp",
-          "cardSet": "-VERT Uta- [ST-16]",
-          "source": "bandai",
-          "twinOf": "ST16-003",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "eiji kaneda"
-        },
-        {
-          "id": "ST16-003~ja",
-          "uuid": "64f525a4-b27d-5b0d-990c-7c50fd62bfcb",
-          "versionId": "df542684-50f6-5c48-9af3-c759cfaf8cee",
-          "illustrationId": "0656537f-e97e-5c3b-ac8c-29ef7906b4b3",
-          "language": "ja",
-          "set": "ST16",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST16-003.png",
-          "cardSet": "スタートデッキ 緑 ウタ【ST-16】",
-          "source": "bandai",
-          "twinOf": "ST16-003",
-          "finishes": [
-            "nonfoil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 802112
-          },
-          "artist": "eiji kaneda"
-        },
-        {
           "id": "ST16-003~ko",
           "uuid": "8960b98b-4bd2-512e-81e2-dce2ffdf0d29",
           "versionId": "1af51aeb-25ed-5eb1-b528-95fe0e3dc637",
@@ -657,8 +657,8 @@
         "en": "Shanks",
         "ja": "シャンクス",
         "fr": "Shanks",
-        "ko": "샹크스",
-        "zh-cn": "杰克斯"
+        "zh-cn": "杰克斯",
+        "ko": "샹크스"
       },
       "category": "Character",
       "cost": 9,
@@ -684,11 +684,11 @@
         "fr": {
           "effect": "[Jouée] Mettez KO jusqu'à 1 Personnage adverse épuisé."
         },
-        "ko": {
-          "effect": "【등장 시】상대의 레스트 상태인 캐릭터를 1장까지 KO 시킨다."
-        },
         "zh-cn": {
           "effect": "【登场时】将对方最多1张处于休息状态的角色KO。"
+        },
+        "ko": {
+          "effect": "【등장 시】상대의 레스트 상태인 캐릭터를 1장까지 KO 시킨다."
         }
       },
       "keywords": [
@@ -706,13 +706,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST16-004.png",
           "cardSet": "-Green Uta- [ST-16]",
           "source": "bandai",
+          "artist": "Nijihayashi",
           "identifiers": {
-            "cardmarketProductId": 794646,
             "tcgplayerProductIds": [
               581004
-            ]
+            ],
+            "cardmarketProductId": 794646
           },
-          "artist": "Nijihayashi",
           "finishes": [
             "foil"
           ],
@@ -721,76 +721,6 @@
             "match": "image-only-candidate",
             "distance": 1
           }
-        },
-        {
-          "id": "ST16-004_c4097~zh-cn",
-          "uuid": "23df73c8-239a-5010-bf43-cf5a877d3b6f",
-          "versionId": "59dfc80c-ed2d-592d-bac7-fdf18fbf86f0",
-          "illustrationId": "b1aa7644-179d-5f91-b0e0-48032bf7b81c",
-          "language": "zh-cn",
-          "set": "CN-TRAINING",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887407ST16-004.png",
-          "cardSet": "豪华训练套装",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST16-004_c4639~zh-cn",
-          "uuid": "ebdced58-a09a-56d4-8714-71c24028aa51",
-          "versionId": "961be393-080c-597d-b9bd-f0d4507bcb8e",
-          "illustrationId": "8580582b-b260-5ea4-9a69-9f555fcdddc8",
-          "language": "zh-cn",
-          "set": "OP11",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1743991893674ST16-004_01.png",
-          "cardSet": "补充包 神速之拳【OPC-11】",
-          "source": "bandai",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST16-004_c5206~zh-cn",
-          "uuid": "b69aa9d8-2ccb-53f9-aee4-2accb879e5bf",
-          "versionId": "19bd0bcb-c08b-5598-969d-78faf31d0d03",
-          "illustrationId": "e95074d5-1180-58f6-882e-7c630dd1b51e",
-          "language": "zh-cn",
-          "set": "PRB02",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895775ST16-004_02.png",
-          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai",
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST16-004_c5207~zh-cn",
-          "uuid": "a53dca47-9d8f-5c94-975f-6c1bf84c3993",
-          "versionId": "337a4af1-3b54-5981-be2d-d7929d2b402f",
-          "illustrationId": "69a345d2-bcde-503a-9a6c-f7d3a6aa16cb",
-          "language": "zh-cn",
-          "set": "PRB02",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895776ST16-004_03.png",
-          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
-          "source": "bandai",
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
         },
         {
           "id": "ST16-004_p1",
@@ -803,16 +733,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST16-004_p1.png",
           "cardSet": "-A FIST OF DIVINE SPEED- [OP-11]",
           "source": "bandai",
+          "artist": "Sunohara",
           "identifiers": {
-            "cardmarketProductId": 827266,
             "tcgplayerProductIds": [
               632508
-            ]
+            ],
+            "cardmarketProductId": 827266
           },
-          "artist": "Sunohara",
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
           "finishes": [
             "foil"
           ],
@@ -823,21 +750,94 @@
           },
           "treatments": [
             "sp"
-          ]
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         },
         {
-          "id": "ST16-004_p1~fr",
-          "uuid": "1d3f575b-7fdb-555d-962e-c5fe6f96109e",
-          "versionId": "3a2df9b3-c285-523b-8be5-fb7e21baf3b6",
-          "illustrationId": "3cfe98e9-6d80-5932-8441-bc0922856eb3",
-          "language": "fr",
-          "set": "P",
+          "id": "ST16-004_p2",
+          "uuid": "81e0d6b8-2270-52f7-bc10-3d5c46de0a5d",
+          "versionId": "9a3e8e47-41fd-5c98-820a-50e30dd36815",
+          "illustrationId": "ac82e4d3-0cad-56dc-87d6-0941acff2711",
+          "set": "PRB02",
           "rarity": "SR",
           "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-004_p1.webp",
-          "cardSet": "Promo Pack Vol.0",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST16-004_p2.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
           "source": "bandai",
+          "artist": "Nijihayashi",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              653839
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Shanks - ST16-004 (Alternate Art)",
+            "match": "image",
+            "distance": 3
+          },
+          "treatments": [
+            "alternate_art"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
           "isReprint": true
+        },
+        {
+          "id": "ST16-004_r1",
+          "uuid": "76913a68-599b-5b27-add9-a5649a9bfb44",
+          "versionId": "55b53880-e5ab-5ad3-86fa-7d5449647a18",
+          "illustrationId": "6a3775a8-c321-5d30-aa00-8828db45035e",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST16-004_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Nijihayashi",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656060
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Shanks - ST16-004 (Reprint)",
+            "match": "image",
+            "distance": 1
+          },
+          "treatments": [
+            "reprint"
+          ],
+          "artOf": "ST16-004",
+          "isReprint": true
+        },
+        {
+          "id": "ST16-004~ja",
+          "uuid": "c673c717-060f-5b24-9b9c-99197819cc80",
+          "versionId": "6300cf2a-0cc5-5931-9ced-811fcd7fe75a",
+          "illustrationId": "6a3775a8-c321-5d30-aa00-8828db45035e",
+          "language": "ja",
+          "set": "ST16",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST16-004.png",
+          "cardSet": "スタートデッキ 緑 ウタ【ST-16】",
+          "source": "bandai",
+          "twinOf": "ST16-004",
+          "finishes": [
+            "foil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802111
+          },
+          "artist": "Nijihayashi"
         },
         {
           "id": "ST16-004_p1~ja",
@@ -867,76 +867,6 @@
           "isReprint": true
         },
         {
-          "id": "ST16-004_p1~ko",
-          "uuid": "77ae1c7c-7d97-505f-8fcc-d09d3457a474",
-          "versionId": "8ad45eaa-ab46-5d3d-ab14-d655817398be",
-          "illustrationId": "a8488e5f-9851-522c-b861-fb8d482ce769",
-          "language": "ko",
-          "set": "OP11",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260320_171609_73188b71be",
-          "cardSet": "[OPK-11] 부스터 팩 신속의 권",
-          "source": "bandai",
-          "twinOf": "ST16-004_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Sunohara",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST16-004_p2",
-          "uuid": "81e0d6b8-2270-52f7-bc10-3d5c46de0a5d",
-          "versionId": "9a3e8e47-41fd-5c98-820a-50e30dd36815",
-          "illustrationId": "ac82e4d3-0cad-56dc-87d6-0941acff2711",
-          "set": "PRB02",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST16-004_p2.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "Nijihayashi",
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              653839
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Shanks - ST16-004 (Alternate Art)",
-            "match": "image",
-            "distance": 3
-          },
-          "treatments": [
-            "alternate_art"
-          ]
-        },
-        {
-          "id": "ST16-004_p2~fr",
-          "uuid": "5d54df63-5fa0-5780-a8a0-864a6ad2b691",
-          "versionId": "3e460091-acba-560d-9c57-0e00264bb9be",
-          "illustrationId": "00016aad-3baa-5136-95e5-2856d3df5c92",
-          "language": "fr",
-          "set": "P",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-004_p2.webp",
-          "cardSet": "Promo Pack Vol.0",
-          "source": "bandai",
-          "isReprint": true
-        },
-        {
           "id": "ST16-004_p2~ja",
           "uuid": "66f6b05f-ee92-5ecc-9374-269db7afb1d5",
           "versionId": "9a3e8e47-41fd-5c98-820a-50e30dd36815",
@@ -958,100 +888,6 @@
           ],
           "hasParallelStar": true,
           "isFullArt": true,
-          "isReprint": true
-        },
-        {
-          "id": "ST16-004_p3~fr",
-          "uuid": "21a880c7-8cc8-55f7-a871-14043bfd7449",
-          "versionId": "18ae24bb-a522-5292-9f35-312fc87addd7",
-          "illustrationId": "f9d68f72-a2fc-52c4-9327-9242edd59bc3",
-          "language": "fr",
-          "set": "OP11",
-          "rarity": "SP",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-004_p3.webp",
-          "cardSet": "-DES POINGS VIFS COMME L'ÉCLAIR- [OP-11]",
-          "source": "bandai",
-          "treatments": [
-            "sp"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST16-004_p4~fr",
-          "uuid": "cfaefc3a-489d-5f47-a5fb-6be5176af187",
-          "versionId": "810c77c9-0837-5cec-a444-5093fcbb55af",
-          "illustrationId": "0e38a057-f91d-54fb-8bfe-074f34318d17",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-004_p4.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "treatments": [
-            "parallel"
-          ],
-          "hasParallelStar": true,
-          "isFullArt": true,
-          "isReprint": true,
-          "finishes": [
-            "foil"
-          ]
-        },
-        {
-          "id": "ST16-004_r1",
-          "uuid": "76913a68-599b-5b27-add9-a5649a9bfb44",
-          "versionId": "55b53880-e5ab-5ad3-86fa-7d5449647a18",
-          "illustrationId": "6a3775a8-c321-5d30-aa00-8828db45035e",
-          "set": "PRB02",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST16-004_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "Nijihayashi",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656060
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Shanks - ST16-004 (Reprint)",
-            "match": "image",
-            "distance": 1
-          },
-          "treatments": [
-            "reprint"
-          ],
-          "artOf": "ST16-004"
-        },
-        {
-          "id": "ST16-004_r1~fr",
-          "uuid": "3a349c06-9ffa-5150-8d4d-18b28c2c3f2b",
-          "versionId": "55b53880-e5ab-5ad3-86fa-7d5449647a18",
-          "illustrationId": "6a3775a8-c321-5d30-aa00-8828db45035e",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "SR",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-004_r1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST16-004_r1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Nijihayashi",
           "isReprint": true
         },
         {
@@ -1092,25 +928,165 @@
           "artist": "Nijihayashi"
         },
         {
-          "id": "ST16-004~ja",
-          "uuid": "c673c717-060f-5b24-9b9c-99197819cc80",
-          "versionId": "6300cf2a-0cc5-5931-9ced-811fcd7fe75a",
-          "illustrationId": "6a3775a8-c321-5d30-aa00-8828db45035e",
-          "language": "ja",
-          "set": "ST16",
+          "id": "ST16-004_p1~fr",
+          "uuid": "1d3f575b-7fdb-555d-962e-c5fe6f96109e",
+          "versionId": "3a2df9b3-c285-523b-8be5-fb7e21baf3b6",
+          "illustrationId": "3cfe98e9-6d80-5932-8441-bc0922856eb3",
+          "language": "fr",
+          "set": "P",
           "rarity": "SR",
           "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST16-004.png",
-          "cardSet": "スタートデッキ 緑 ウタ【ST-16】",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-004_p1.webp",
+          "cardSet": "Promo Pack Vol.0",
           "source": "bandai",
-          "twinOf": "ST16-004",
+          "isReprint": true
+        },
+        {
+          "id": "ST16-004_p2~fr",
+          "uuid": "5d54df63-5fa0-5780-a8a0-864a6ad2b691",
+          "versionId": "3e460091-acba-560d-9c57-0e00264bb9be",
+          "illustrationId": "00016aad-3baa-5136-95e5-2856d3df5c92",
+          "language": "fr",
+          "set": "P",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-004_p2.webp",
+          "cardSet": "Promo Pack Vol.0",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST16-004_p3~fr",
+          "uuid": "21a880c7-8cc8-55f7-a871-14043bfd7449",
+          "versionId": "18ae24bb-a522-5292-9f35-312fc87addd7",
+          "illustrationId": "f9d68f72-a2fc-52c4-9327-9242edd59bc3",
+          "language": "fr",
+          "set": "OP11",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-004_p3.webp",
+          "cardSet": "-DES POINGS VIFS COMME L'ÉCLAIR- [OP-11]",
+          "source": "bandai",
           "finishes": [
             "foil"
           ],
-          "identifiers": {
-            "cardmarketProductId": 802111
-          },
-          "artist": "Nijihayashi"
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST16-004_p4~fr",
+          "uuid": "cfaefc3a-489d-5f47-a5fb-6be5176af187",
+          "versionId": "810c77c9-0837-5cec-a444-5093fcbb55af",
+          "illustrationId": "0e38a057-f91d-54fb-8bfe-074f34318d17",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-004_p4.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "parallel"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST16-004_r1~fr",
+          "uuid": "3a349c06-9ffa-5150-8d4d-18b28c2c3f2b",
+          "versionId": "55b53880-e5ab-5ad3-86fa-7d5449647a18",
+          "illustrationId": "6a3775a8-c321-5d30-aa00-8828db45035e",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-004_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST16-004_r1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Nijihayashi",
+          "isReprint": true
+        },
+        {
+          "id": "ST16-004_c4097~zh-cn",
+          "uuid": "23df73c8-239a-5010-bf43-cf5a877d3b6f",
+          "versionId": "59dfc80c-ed2d-592d-bac7-fdf18fbf86f0",
+          "illustrationId": "b1aa7644-179d-5f91-b0e0-48032bf7b81c",
+          "language": "zh-cn",
+          "set": "CN-TRAINING",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1732685887407ST16-004.png",
+          "cardSet": "豪华训练套装",
+          "source": "bandai",
+          "isReprint": true
+        },
+        {
+          "id": "ST16-004_c4639~zh-cn",
+          "uuid": "ebdced58-a09a-56d4-8714-71c24028aa51",
+          "versionId": "961be393-080c-597d-b9bd-f0d4507bcb8e",
+          "illustrationId": "8580582b-b260-5ea4-9a69-9f555fcdddc8",
+          "language": "zh-cn",
+          "set": "OP11",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1743991893674ST16-004_01.png",
+          "cardSet": "补充包 神速之拳【OPC-11】",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
+        },
+        {
+          "id": "ST16-004_c5206~zh-cn",
+          "uuid": "b69aa9d8-2ccb-53f9-aee4-2accb879e5bf",
+          "versionId": "19bd0bcb-c08b-5598-969d-78faf31d0d03",
+          "illustrationId": "e95074d5-1180-58f6-882e-7c630dd1b51e",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895775ST16-004_02.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST16-004_c5207~zh-cn",
+          "uuid": "a53dca47-9d8f-5c94-975f-6c1bf84c3993",
+          "versionId": "337a4af1-3b54-5981-be2d-d7929d2b402f",
+          "illustrationId": "69a345d2-bcde-503a-9a6c-f7d3a6aa16cb",
+          "language": "zh-cn",
+          "set": "PRB02",
+          "rarity": "SR",
+          "block": "3",
+          "image": "https://source.windoent.com/OnePiecePc/Picture/1755138895776ST16-004_03.png",
+          "cardSet": "豪华补充包 历代典藏合集Vol.2【PRBC-02】",
+          "source": "bandai",
+          "finishes": [
+            "foil"
+          ],
+          "isReprint": true
         },
         {
           "id": "ST16-004~ko",
@@ -1125,6 +1101,30 @@
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
           "source": "bandai",
           "isReprint": true
+        },
+        {
+          "id": "ST16-004_p1~ko",
+          "uuid": "77ae1c7c-7d97-505f-8fcc-d09d3457a474",
+          "versionId": "8ad45eaa-ab46-5d3d-ab14-d655817398be",
+          "illustrationId": "a8488e5f-9851-522c-b861-fb8d482ce769",
+          "language": "ko",
+          "set": "OP11",
+          "rarity": "SP",
+          "block": "3",
+          "image": "https://onepiece-cardgame.kr/fileDownload?downname=20260320_171609_73188b71be",
+          "cardSet": "[OPK-11] 부스터 팩 신속의 권",
+          "source": "bandai",
+          "twinOf": "ST16-004_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Sunohara",
+          "treatments": [
+            "sp"
+          ],
+          "hasParallelStar": true,
+          "isFullArt": true,
+          "isReprint": true
         }
       ]
     },
@@ -1137,8 +1137,8 @@
         "en": "Monkey.D.Luffy",
         "ja": "モンキー・D・ルフィ",
         "fr": "Monkey D. Luffy",
-        "ko": "몽키 D. 루피",
-        "zh-cn": "蒙奇·D·路飞"
+        "zh-cn": "蒙奇·D·路飞",
+        "ko": "몽키 D. 루피"
       },
       "category": "Character",
       "cost": 2,
@@ -1165,11 +1165,11 @@
         "fr": {
           "effect": "Si une de vos [Uta] est épuisée, ce Personnage gagne +1000 de puissance."
         },
-        "ko": {
-          "effect": "자신의 「우타」가 레스트 상태인 경우, 이 캐릭터의 파워 +1000."
-        },
         "zh-cn": {
           "effect": "我方的“乌塔”处于休息状态的场合，此角色的力量+1000。"
+        },
+        "ko": {
+          "effect": "자신의 「우타」가 레스트 상태인 경우, 이 캐릭터의 파워 +1000."
         }
       },
       "printings": [
@@ -1184,13 +1184,13 @@
           "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST16-005.png",
           "cardSet": "-Green Uta- [ST-16]",
           "source": "bandai",
+          "artist": "Yasushi Yamaguchi",
           "identifiers": {
-            "cardmarketProductId": 794647,
             "tcgplayerProductIds": [
               581005
-            ]
+            ],
+            "cardmarketProductId": 794647
           },
-          "artist": "Yasushi Yamaguchi",
           "finishes": [
             "nonfoil"
           ],
@@ -1199,6 +1199,296 @@
             "match": "image-only-candidate",
             "distance": 2
           }
+        },
+        {
+          "id": "ST16-005_p1",
+          "uuid": "19e3e91a-746e-5c06-a92a-f2c5be3dfe0e",
+          "versionId": "0330d8f7-b4fd-585b-9867-26cda7146582",
+          "illustrationId": "62499876-5c42-5ff5-8f6f-95469b95ee14",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST16-005_p1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Yasushi Yamaguchi",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656053
+            ]
+          },
+          "finishes": [
+            "foil"
+          ],
+          "tcgplayer": {
+            "name": "Monkey.D.Luffy - ST16-005 (Pirate Foil)",
+            "match": "image+name",
+            "distance": 2
+          },
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "artOf": "ST16-005",
+          "isReprint": true
+        },
+        {
+          "id": "ST16-005_r1",
+          "uuid": "dd8c0e5e-b5be-5f94-8539-b3679956af39",
+          "versionId": "c8bc4840-0e21-5ad1-98ca-ecb810837173",
+          "illustrationId": "62499876-5c42-5ff5-8f6f-95469b95ee14",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST16-005_r1.png",
+          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
+          "source": "bandai",
+          "artist": "Yasushi Yamaguchi",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              656051
+            ]
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "tcgplayer": {
+            "name": "Monkey.D.Luffy - ST16-005 (Reprint)",
+            "match": "image+name",
+            "distance": 4
+          },
+          "treatments": [
+            "reprint"
+          ],
+          "artOf": "ST16-005",
+          "isReprint": true
+        },
+        {
+          "id": "ST16-005~tcg636545",
+          "uuid": "04afa371-334a-56c9-9da9-54b95a5a5cf4",
+          "versionId": "26ddbac9-4c48-50cb-b68e-73467767d9af",
+          "illustrationId": "593f11f2-aeec-53f9-a425-7caa28f8b6e4",
+          "set": "P",
+          "rarity": "C",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/636545_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              636545
+            ]
+          },
+          "tcgplayer": {
+            "name": "Monkey.D.Luffy (Beginners Deck Party [ST-23] - [ST-28] Participation Pack)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "promoTypes": [
+            {
+              "type": "event_pack",
+              "category": "event"
+            }
+          ],
+          "isReprint": true,
+          "block": "3"
+        },
+        {
+          "id": "ST16-005~tcg636546",
+          "uuid": "5b0eda20-177e-5590-9bf0-7716716b67ee",
+          "versionId": "66eb0762-5948-58cd-9cb4-01b11367bd42",
+          "illustrationId": "1f2e2a94-6fef-5c1c-bac9-ec731b4e09c5",
+          "set": "P",
+          "rarity": "C",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/636546_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              636546
+            ]
+          },
+          "tcgplayer": {
+            "name": "Monkey.D.Luffy (Beginners Deck Party [ST-23] - [ST-28] Winner Pack)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "foil"
+          ],
+          "promoTypes": [
+            {
+              "type": "event_pack",
+              "category": "event"
+            },
+            {
+              "type": "placement",
+              "category": "placement"
+            }
+          ],
+          "stamp": "Winner",
+          "isReprint": true,
+          "block": "3"
+        },
+        {
+          "id": "ST16-005~tcg652240",
+          "uuid": "9c35a530-cbe8-5f16-97ca-2b95b7afbf14",
+          "versionId": "4fed384b-4a4c-5fcd-b99e-1b5a19c16967",
+          "illustrationId": "4780ca54-5f58-5c44-b7dc-716bb17ebcd2",
+          "set": "P",
+          "rarity": "C",
+          "image": "https://tcgplayer-cdn.tcgplayer.com/product/652240_in_400x400.jpg",
+          "source": "tcgplayer",
+          "identifiers": {
+            "tcgplayerProductIds": [
+              652240
+            ]
+          },
+          "tcgplayer": {
+            "name": "Monkey.D.Luffy (Welcome Pack Vol. 2)",
+            "match": "minted",
+            "distance": null
+          },
+          "finishes": [
+            "nonfoil"
+          ],
+          "promoTypes": [
+            {
+              "type": "retail_product",
+              "category": "retail"
+            }
+          ],
+          "isReprint": true,
+          "block": "3"
+        },
+        {
+          "id": "ST16-005~ja",
+          "uuid": "1a140375-8b97-5068-be1c-fdb60fe60df3",
+          "versionId": "dfea82b4-bf40-52ef-b3c4-cb12b0deb5f3",
+          "illustrationId": "62499876-5c42-5ff5-8f6f-95469b95ee14",
+          "language": "ja",
+          "set": "ST16",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST16-005.png",
+          "cardSet": "スタートデッキ 緑 ウタ【ST-16】",
+          "source": "bandai",
+          "twinOf": "ST16-005",
+          "finishes": [
+            "nonfoil"
+          ],
+          "identifiers": {
+            "cardmarketProductId": 802110
+          },
+          "artist": "Yasushi Yamaguchi"
+        },
+        {
+          "id": "ST16-005_p1~ja",
+          "uuid": "77563b3a-528c-55eb-9607-57ed83d6f8e4",
+          "versionId": "0330d8f7-b4fd-585b-9867-26cda7146582",
+          "illustrationId": "62499876-5c42-5ff5-8f6f-95469b95ee14",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST16-005_p1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST16-005_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Yasushi Yamaguchi",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST16-005_r1~ja",
+          "uuid": "e635a728-bec3-56e8-b1d1-8dfde2192cb3",
+          "versionId": "c8bc4840-0e21-5ad1-98ca-ecb810837173",
+          "illustrationId": "62499876-5c42-5ff5-8f6f-95469b95ee14",
+          "language": "ja",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST16-005_r1.png",
+          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
+          "source": "bandai",
+          "twinOf": "ST16-005_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Yasushi Yamaguchi",
+          "isReprint": true
+        },
+        {
+          "id": "ST16-005~fr",
+          "uuid": "99bab363-ed9c-50c1-b6ed-53509c94aabe",
+          "versionId": "dfea82b4-bf40-52ef-b3c4-cb12b0deb5f3",
+          "illustrationId": "62499876-5c42-5ff5-8f6f-95469b95ee14",
+          "language": "fr",
+          "set": "ST16",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-005.webp",
+          "cardSet": "-VERT Uta- [ST-16]",
+          "source": "bandai",
+          "twinOf": "ST16-005",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Yasushi Yamaguchi"
+        },
+        {
+          "id": "ST16-005_p1~fr",
+          "uuid": "f0d4988c-899a-5e58-a02c-317711557c7e",
+          "versionId": "0330d8f7-b4fd-585b-9867-26cda7146582",
+          "illustrationId": "62499876-5c42-5ff5-8f6f-95469b95ee14",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-005_p1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST16-005_p1",
+          "finishes": [
+            "foil"
+          ],
+          "artist": "Yasushi Yamaguchi",
+          "promoTypes": [
+            {
+              "type": "pirate_foil",
+              "category": "foil-pattern"
+            }
+          ],
+          "isReprint": true
+        },
+        {
+          "id": "ST16-005_r1~fr",
+          "uuid": "195a0abb-3197-5c70-9a2d-40d43b7e205f",
+          "versionId": "c8bc4840-0e21-5ad1-98ca-ecb810837173",
+          "illustrationId": "62499876-5c42-5ff5-8f6f-95469b95ee14",
+          "language": "fr",
+          "set": "PRB02",
+          "rarity": "C",
+          "block": "3",
+          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-005_r1.webp",
+          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
+          "source": "bandai",
+          "twinOf": "ST16-005_r1",
+          "finishes": [
+            "nonfoil"
+          ],
+          "artist": "Yasushi Yamaguchi",
+          "isReprint": true
         },
         {
           "id": "ST16-005_c4098~zh-cn",
@@ -1257,198 +1547,6 @@
           "isReprint": true
         },
         {
-          "id": "ST16-005_p1",
-          "uuid": "19e3e91a-746e-5c06-a92a-f2c5be3dfe0e",
-          "versionId": "0330d8f7-b4fd-585b-9867-26cda7146582",
-          "illustrationId": "62499876-5c42-5ff5-8f6f-95469b95ee14",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST16-005_p1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "Yasushi Yamaguchi",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656053
-            ]
-          },
-          "finishes": [
-            "foil"
-          ],
-          "tcgplayer": {
-            "name": "Monkey.D.Luffy - ST16-005 (Pirate Foil)",
-            "match": "image+name",
-            "distance": 2
-          },
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "artOf": "ST16-005"
-        },
-        {
-          "id": "ST16-005_p1~fr",
-          "uuid": "f0d4988c-899a-5e58-a02c-317711557c7e",
-          "versionId": "0330d8f7-b4fd-585b-9867-26cda7146582",
-          "illustrationId": "62499876-5c42-5ff5-8f6f-95469b95ee14",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-005_p1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST16-005_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Yasushi Yamaguchi",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST16-005_p1~ja",
-          "uuid": "77563b3a-528c-55eb-9607-57ed83d6f8e4",
-          "versionId": "0330d8f7-b4fd-585b-9867-26cda7146582",
-          "illustrationId": "62499876-5c42-5ff5-8f6f-95469b95ee14",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST16-005_p1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST16-005_p1",
-          "finishes": [
-            "foil"
-          ],
-          "artist": "Yasushi Yamaguchi",
-          "promoTypes": [
-            {
-              "type": "pirate_foil",
-              "category": "foil-pattern"
-            }
-          ],
-          "isReprint": true
-        },
-        {
-          "id": "ST16-005_r1",
-          "uuid": "dd8c0e5e-b5be-5f94-8539-b3679956af39",
-          "versionId": "c8bc4840-0e21-5ad1-98ca-ecb810837173",
-          "illustrationId": "62499876-5c42-5ff5-8f6f-95469b95ee14",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://en.onepiece-cardgame.com/images/cardlist/card/ST16-005_r1.png",
-          "cardSet": "-ONE PIECE CARD THE BEST vol.2- [PRB-02]",
-          "source": "bandai",
-          "artist": "Yasushi Yamaguchi",
-          "isReprint": true,
-          "identifiers": {
-            "tcgplayerProductIds": [
-              656051
-            ]
-          },
-          "finishes": [
-            "nonfoil"
-          ],
-          "tcgplayer": {
-            "name": "Monkey.D.Luffy - ST16-005 (Reprint)",
-            "match": "image+name",
-            "distance": 4
-          },
-          "treatments": [
-            "reprint"
-          ],
-          "artOf": "ST16-005"
-        },
-        {
-          "id": "ST16-005_r1~fr",
-          "uuid": "195a0abb-3197-5c70-9a2d-40d43b7e205f",
-          "versionId": "c8bc4840-0e21-5ad1-98ca-ecb810837173",
-          "illustrationId": "62499876-5c42-5ff5-8f6f-95469b95ee14",
-          "language": "fr",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-005_r1.webp",
-          "cardSet": "PREMIUM BOOSTER -ONE PIECE CARD THE BEST VOL.2- [PRB-02]",
-          "source": "bandai",
-          "twinOf": "ST16-005_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Yasushi Yamaguchi",
-          "isReprint": true
-        },
-        {
-          "id": "ST16-005_r1~ja",
-          "uuid": "e635a728-bec3-56e8-b1d1-8dfde2192cb3",
-          "versionId": "c8bc4840-0e21-5ad1-98ca-ecb810837173",
-          "illustrationId": "62499876-5c42-5ff5-8f6f-95469b95ee14",
-          "language": "ja",
-          "set": "PRB02",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST16-005_r1.png",
-          "cardSet": "ONE PIECE CARD THE BEST vol.2【PRB-02】",
-          "source": "bandai",
-          "twinOf": "ST16-005_r1",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Yasushi Yamaguchi",
-          "isReprint": true
-        },
-        {
-          "id": "ST16-005~fr",
-          "uuid": "99bab363-ed9c-50c1-b6ed-53509c94aabe",
-          "versionId": "dfea82b4-bf40-52ef-b3c4-cb12b0deb5f3",
-          "illustrationId": "62499876-5c42-5ff5-8f6f-95469b95ee14",
-          "language": "fr",
-          "set": "ST16",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://fr.onepiece-cardgame.com/images/cardlist/card/ST16-005.webp",
-          "cardSet": "-VERT Uta- [ST-16]",
-          "source": "bandai",
-          "twinOf": "ST16-005",
-          "finishes": [
-            "nonfoil"
-          ],
-          "artist": "Yasushi Yamaguchi"
-        },
-        {
-          "id": "ST16-005~ja",
-          "uuid": "1a140375-8b97-5068-be1c-fdb60fe60df3",
-          "versionId": "dfea82b4-bf40-52ef-b3c4-cb12b0deb5f3",
-          "illustrationId": "62499876-5c42-5ff5-8f6f-95469b95ee14",
-          "language": "ja",
-          "set": "ST16",
-          "rarity": "C",
-          "block": "3",
-          "image": "https://www.onepiece-cardgame.com/images/cardlist/card/ST16-005.png",
-          "cardSet": "スタートデッキ 緑 ウタ【ST-16】",
-          "source": "bandai",
-          "twinOf": "ST16-005",
-          "finishes": [
-            "nonfoil"
-          ],
-          "identifiers": {
-            "cardmarketProductId": 802110
-          },
-          "artist": "Yasushi Yamaguchi"
-        },
-        {
           "id": "ST16-005~ko",
           "uuid": "f9fe2f5c-e21f-51e1-9361-179f68748cfa",
           "versionId": "3f22b33a-0c38-5f4f-946e-db7e1884df60",
@@ -1460,104 +1558,6 @@
           "image": "https://onepiece-cardgame.kr/fileDownload?downname=20250919_101840_8cc0e7205e",
           "cardSet": "【프로모션】 프로모션 팩 2025 Vol.1",
           "source": "bandai",
-          "isReprint": true
-        },
-        {
-          "id": "ST16-005~tcg636545",
-          "uuid": "04afa371-334a-56c9-9da9-54b95a5a5cf4",
-          "versionId": "26ddbac9-4c48-50cb-b68e-73467767d9af",
-          "illustrationId": "593f11f2-aeec-53f9-a425-7caa28f8b6e4",
-          "set": "P",
-          "rarity": "C",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/636545_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              636545
-            ]
-          },
-          "tcgplayer": {
-            "name": "Monkey.D.Luffy (Beginners Deck Party [ST-23] - [ST-28] Participation Pack)",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "nonfoil"
-          ],
-          "promoTypes": [
-            {
-              "type": "event_pack",
-              "category": "event"
-            }
-          ],
-          "block": "3",
-          "isReprint": true
-        },
-        {
-          "id": "ST16-005~tcg636546",
-          "uuid": "5b0eda20-177e-5590-9bf0-7716716b67ee",
-          "versionId": "66eb0762-5948-58cd-9cb4-01b11367bd42",
-          "illustrationId": "1f2e2a94-6fef-5c1c-bac9-ec731b4e09c5",
-          "set": "P",
-          "rarity": "C",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/636546_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              636546
-            ]
-          },
-          "tcgplayer": {
-            "name": "Monkey.D.Luffy (Beginners Deck Party [ST-23] - [ST-28] Winner Pack)",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "foil"
-          ],
-          "promoTypes": [
-            {
-              "type": "event_pack",
-              "category": "event"
-            },
-            {
-              "type": "placement",
-              "category": "placement"
-            }
-          ],
-          "block": "3",
-          "stamp": "Winner",
-          "isReprint": true
-        },
-        {
-          "id": "ST16-005~tcg652240",
-          "uuid": "9c35a530-cbe8-5f16-97ca-2b95b7afbf14",
-          "versionId": "4fed384b-4a4c-5fcd-b99e-1b5a19c16967",
-          "illustrationId": "4780ca54-5f58-5c44-b7dc-716bb17ebcd2",
-          "set": "P",
-          "rarity": "C",
-          "image": "https://tcgplayer-cdn.tcgplayer.com/product/652240_in_400x400.jpg",
-          "source": "tcgplayer",
-          "identifiers": {
-            "tcgplayerProductIds": [
-              652240
-            ]
-          },
-          "tcgplayer": {
-            "name": "Monkey.D.Luffy (Welcome Pack Vol. 2)",
-            "match": "minted",
-            "distance": null
-          },
-          "finishes": [
-            "nonfoil"
-          ],
-          "promoTypes": [
-            {
-              "type": "retail_product",
-              "category": "retail"
-            }
-          ],
-          "block": "3",
           "isReprint": true
         }
       ]

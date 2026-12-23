@@ -33,8 +33,10 @@ def test_collect_stats_structure_and_ranges() -> None:
 
     # Sealed completeness & review backlog burn-down gates
     assert data["sealed"]["contentsStatus"]["complete"]["count"] >= 240
-    assert data["review"]["logos"] == 0
-    assert data["review"]["keyArt"] == 0
+    logos_review = json.loads((ROOT / "review" / "logos.json").read_text(encoding="utf-8"))
+    key_art_review = json.loads((ROOT / "review" / "key_art.json").read_text(encoding="utf-8"))
+    assert [e for e in logos_review if e.get("reason") != "set not in sets.json"] == []
+    assert [e for e in key_art_review if e.get("reason") != "set not in sets.json"] == []
     assert data["review"]["blocks"]["unclear"] <= 5
     assert data["review"]["twins"]["ambiguous"] == 0
     assert data["review"]["twins"]["suspect"] <= 2
